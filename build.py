@@ -4,6 +4,7 @@ Packs come from aigm's import of the Loner SRD (CC BY-SA 4.0, Roberto Bisceglie 
 Run with aigm's venv (needs PyYAML):  ../aigm/.venv/bin/python build.py
 """
 
+import datetime
 import hashlib
 import json
 import pathlib
@@ -108,6 +109,7 @@ def main():
         packs["es"].append(es)
     data = json.dumps(packs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = (HERE / "src/app.html").read_text().replace("/*PACKS*/{}", data)
+    html = html.replace("/*BUILT*/", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     DIST.mkdir(exist_ok=True)
     (DIST / "index.html").write_text(html)
     files = ["manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]

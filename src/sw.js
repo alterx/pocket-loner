@@ -4,7 +4,8 @@ const C = 'pocket-loner-/*BUILD*/';
 const CORE = /*FILES*/[];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(C).then(c => c.addAll(CORE)));
+  // cache: 'reload' skips the browser's HTTP cache, so a fresh deploy never stores yesterday's page.
+  e.waitUntil(caches.open(C).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('pocket-loner') && x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim()));
