@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pocket Loner</title>
+<meta name="claude:search" content="An offline solo role-playing journal built on the Loner tabletop rules, in English and Spanish. Each scene is dealt as cards taped into a paper journal: where you are, who is there, and the trouble. You write the story while the felt dice tray rolls Chance and Risk dice for yes/no oracle answers, tracks the Twist counter, Luck conflicts and faction clocks, and remembers the people and places you meet. A GM emulator for solo TTRPG play with no AI.">
+<meta name="theme-color" content="#0f3d3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pocket Loner">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&family=Caveat:wght@500;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f6f4ee,#1b1a20);--card:light-dark(#ffffff,#25242c);--line:light-dark(#e3ddcc,#2a2931);--rule:light-dark(#d9d4c6,#3a3944);
+--ink:light-dark(#1d1b2e,#ecebe6);--soft:light-dark(#5e5a70,#aaa7b8);--faint:light-dark(#8b8673,#7b788c);
+--blue:light-dark(#2b4fd6,#98acff);--red:light-dark(#c43d2b,#ff8f7d);--hi:light-dark(#ffe14d,#6b5a12);
+--felt:#0f3d3a;--felt2:#145049;--felt3:#0a2b29;--feltline:#2b6a61;--brass:#d9a441;--brass2:#9c7224;--ivory:#f4efe3;--mint:#b9cfc8;
+--tapeg:rgba(20,80,73,.5);--tapey:rgba(217,164,65,.62);--tapeb:rgba(43,79,214,.32);
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--hand:"Caveat","Bradley Hand","Segoe Print",cursive;--cond:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+--feltbg:radial-gradient(140% 120% at 30% 0%,var(--felt2) 0%,var(--felt) 60%,var(--felt3) 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 var(--serif);overflow:hidden;display:flex;flex-direction:column}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;border-radius:10px;min-height:44px;padding:0 14px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+input,textarea,select{font-size:16px;background:var(--card);border:1.5px solid var(--rule);border-radius:10px;padding:10px 12px;width:100%}
+textarea{resize:vertical}
+a{color:var(--blue)}
+h2{font:italic 600 clamp(28px,4vw,34px)/1.1 var(--serif);margin:4px 0 14px}
+h3{font:700 23px/1.1 var(--hand);margin:24px 0 8px}
+p{margin:0 0 10px}
+.btn{background:var(--felt);color:var(--ivory);font:700 17px var(--cond);letter-spacing:.03em;text-transform:uppercase}
+.btn.blue{background:var(--brass);color:#101614}.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--rule);font:16px var(--serif);text-transform:none;letter-spacing:0}
+.btn.ghost.on{border-color:var(--ink);background:var(--card);font-weight:600}
+.small{font-size:14px;color:var(--soft)}
+.hand{font-family:var(--hand);font-size:20px;line-height:1.2;color:var(--blue)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.scroll{overflow-x:auto}
+.lab{font:700 12.5px/1.2 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--felt)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lab{color:var(--mint)}}
+
+/* taped cards */
+.tcard{position:relative;background:var(--card);border:1px solid var(--rule);padding:14px 10px 9px;box-shadow:0 2px 5px #0000001f;transform:rotate(var(--r,0deg));display:flex;flex-direction:column;gap:3px}
+.tcard>.tape{position:absolute;top:-9px;left:50%;width:52px;height:18px;margin-left:-26px;background:var(--tapeg);transform:rotate(var(--tr,-4deg));pointer-events:none}
+.tcard>.tape.y{background:var(--tapey)}.tcard>.tape.b{background:var(--tapeb)}
+.tcard b{font:800 18px/1.08 var(--cond)}
+.tcard .tx{font-size:14px;line-height:1.35;color:var(--soft)}
+.tcard .hand{font-size:17px;line-height:1.1}
+.tcard.foe{border:2px solid var(--red)}.tcard.foe .lab{color:var(--red)}
+.tcard.ally{border:2px solid var(--brass)}.tcard.ally .lab{color:var(--brass2)}
+
+/* header */
+header{background:var(--paper);display:flex;align-items:center;gap:10px;padding:8px max(12px,env(safe-area-inset-right)) 8px max(6px,env(safe-area-inset-left));padding-top:max(8px,env(safe-area-inset-top));border-bottom:1px solid var(--rule)}
+header .ttl{flex:1;line-height:1.15}
+header .ttl span{font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+header .ttl b{display:block;font:italic 600 21px/1.15 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .ttl b small{font-weight:400;font-size:15px;color:var(--soft)}
+#menuBtn{color:var(--ink);padding:0 10px}
+.meter{display:flex;flex-direction:column;align-items:flex-end;gap:1px;font:700 11px var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.coins{display:flex;gap:3px}.coins i{width:11px;height:11px;border-radius:50%;border:1.5px dashed var(--faint)}
+.coins i.on{background:var(--brass);border:1.5px solid var(--brass2)}
+.coins.foe i.on{background:var(--red);border-color:#8f2a1d}
+.tw{font:700 21px/16px var(--hand);color:var(--ink);letter-spacing:1px}.tw i{font-style:normal;color:var(--rule)}.tw i.on{color:var(--red)}
+
+#conf{display:none;background:var(--feltbg);color:var(--ivory);padding:8px 14px;gap:8px 14px;align-items:center;flex-wrap:wrap;font-size:15px}
+#conf.on{display:flex}
+#conf>b{font:800 16px var(--cond);letter-spacing:.05em;text-transform:uppercase;color:var(--brass)}
+#conf .side{display:flex;align-items:center;gap:6px;font:700 15px var(--cond)}
+#conf button{min-height:34px;min-width:34px;padding:0 8px;color:var(--ivory);border:1.5px solid var(--feltline)}
+#conf .coins i{width:13px;height:13px;border-color:var(--feltline)}
+
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.view{display:none;min-height:0;overflow:auto;padding:16px max(16px,env(safe-area-inset-right)) 28px max(16px,env(safe-area-inset-left))}
+.view.on{display:block}
+#v-story{padding:0;flex-direction:column}
+#v-story.on{display:flex}
+@media(min-width:980px){
+ main{grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr)}
+ #v-story{display:flex;border-right:1px solid var(--rule)}
+ nav button[data-t=story]{display:none}
+ .view:not(#v-story){padding-inline:24px}
+}
+
+/* journal */
+#log{flex:1;overflow:auto;list-style:none;margin:0;padding:18px 16px 30px;display:flex;flex-direction:column;gap:14px;
+ background:repeating-linear-gradient(var(--paper) 0 27px,var(--line) 27px 28px);background-attachment:local}
+#log>li{max-width:680px;width:100%;margin:0 auto;cursor:pointer}
+.note p{font:17px/28px var(--serif);margin:0;white-space:pre-wrap}
+.ask{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ask .q{font:italic 16px/1.4 var(--serif);color:var(--soft)}
+.stamp{display:inline-flex;align-items:center;gap:7px;border:2.5px solid var(--blue);color:var(--blue);border-radius:7px;padding:4px 12px 4px 6px;transform:rotate(var(--r,-1.5deg));background:color-mix(in srgb,var(--paper) 70%,transparent)}
+.ask.no .stamp{border-color:var(--red);color:var(--red)}
+.stamp .out{font:600 22px/1 var(--serif)}
+.ask .m{font-size:14px;color:var(--soft);line-height:1.45}
+.ask .m b{color:var(--ink);font-weight:600}
+.die{width:26px;height:26px;flex:none}
+.die.c rect{fill:var(--ivory);stroke:#101614;stroke-width:1.2}.die.c circle{fill:#101614}
+.die.r rect{fill:#c43d2b}.die.r circle{fill:var(--ivory)}
+.die.off{opacity:.3}
+.scene{padding-top:6px}
+.scene h4{margin:0;font:italic 600 23px/1.15 var(--serif)}
+.scene h4 small{font-style:normal;font-weight:400;font-size:15px;color:var(--soft)}
+.scene>.hand{font-size:18px;color:var(--soft);margin:2px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:12px 8px;margin:18px 0 4px}
+.cards .tcard:nth-child(1){--r:-2.5deg;--tr:4deg}.cards .tcard:nth-child(2){--r:1.8deg;--tr:-3deg}.cards .tcard:nth-child(3){--r:-1deg;--tr:-6deg}
+.cards .tcard b{font-size:17px}
+.cards .tcard .tx{font-size:13.5px}
+.fr{margin:8px 0 0;display:grid;gap:0}
+.fr p{margin:0;font:18px/28px var(--hand);color:var(--ink)}.fr p b{font-weight:700;color:var(--soft)}
+.moves{display:flex;flex-direction:column;align-items:flex-start;margin-top:8px}
+.moves>.hand{font-size:22px;line-height:28px;color:var(--ink)}
+.moves button{display:flex;gap:9px;align-items:center;text-align:left;min-height:40px;padding:0 6px 0 2px;font:16px/1.3 var(--serif);color:var(--ink);border-radius:6px}
+.moves button:hover{background:color-mix(in srgb,var(--hi) 45%,transparent)}
+.moves .box{flex:none;width:15px;height:15px;border:1.6px solid currentColor;border-radius:2px}
+.moves em{font:700 12px var(--cond);font-style:normal;background:var(--brass);color:#101614;padding:1px 6px;border-radius:8px}
+.moves button[data-mv=fight]{color:var(--red)}
+.moves button[data-mv=now]{color:var(--soft);font-style:italic}
+li.tcard.wide{--r:-.6deg;padding:15px 14px 10px}
+li.tcard.wide:nth-child(even){--r:.7deg}
+li.tcard.wide b{font:600 18px/1.35 var(--serif);white-space:pre-wrap}
+li.tcard.twist{border:2px solid var(--red)}li.tcard.twist .lab{color:var(--red)}
+.sys{text-align:center;font:19px/1.3 var(--hand);color:var(--soft)}
+.empty{margin:auto;text-align:center;color:var(--soft);max-width:420px;padding:30px}
+.empty svg{width:120px;height:auto;margin-bottom:10px}
+.empty .hand{font-size:26px;color:var(--ink)}
+
+/* dock: the felt dice tray */
+#dock{background:var(--feltbg);color:var(--ivory);border-radius:16px 16px 0 0;padding:12px 12px 10px;display:grid;gap:8px;box-shadow:0 -6px 18px #0000002e}
+#quick{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+#quick button{flex:none;border:1.5px solid var(--feltline);color:var(--ivory);font:700 15px var(--cond);letter-spacing:.04em;text-transform:uppercase;padding:0 12px;min-height:38px;border-radius:19px}
+#quick button.hot2{background:var(--brass);color:#101614;border-color:var(--brass)}
+#quick button.hot{border-color:#ff8f7d;color:#ffb4a6}
+#tags{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+#tags:empty{display:none}
+#tags button{flex:none;min-height:32px;font:600 14px var(--cond);letter-spacing:.02em;border-radius:99px;padding:0 11px;border:1.5px dashed var(--feltline);color:var(--mint)}
+#tags button.h{border-color:var(--brass);color:var(--brass)}#tags button.k{border-color:#ff8f7d;color:#ffb4a6}
+#tags button[aria-pressed=true].h{background:var(--brass);color:#101614;border-style:solid}
+#tags button[aria-pressed=true].k{background:#c43d2b;color:#fff;border-style:solid}
+.comp{display:flex;gap:8px;align-items:flex-end}
+.comp textarea{flex:1;min-height:46px;max-height:30vh;font:italic 17px var(--serif);background:var(--paper);color:var(--ink);border:0}
+.seg{display:flex;border:1.5px solid var(--feltline);border-radius:10px;overflow:hidden}
+.seg button{border-radius:0;min-height:34px;font:700 14px var(--cond);letter-spacing:.04em;text-transform:uppercase;padding:0 10px;color:var(--mint);flex:1}
+.seg button[aria-pressed=true]{background:var(--ivory);color:#101614}
+#sheet .seg{border-color:var(--rule)}#sheet .seg button{color:var(--soft)}#sheet .seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.seg button[data-s="1"][aria-pressed=true]{background:var(--brass);color:#101614}
+.seg button[data-s="-1"][aria-pressed=true]{background:#c43d2b;color:#fff}
+.acts{display:flex;flex-direction:column;gap:6px}
+.acts .btn{min-height:40px;padding:0 12px}
+.acts .ghost{color:var(--ivory);border-color:var(--feltline);font:700 17px var(--cond);text-transform:uppercase;letter-spacing:.03em}
+
+nav{display:flex;background:var(--felt3);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border-radius:0;font:700 15px var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--mint);min-height:50px;border-bottom:3px solid transparent}
+nav button[aria-current=true]{color:var(--ivory);border-bottom-color:var(--brass)}
+
+/* panels */
+.card{background:var(--card);border:1px solid var(--rule);padding:14px;margin-bottom:12px;box-shadow:0 2px 5px #0000001a}
+.fld{display:grid;gap:2px;margin-bottom:12px}
+.fld label{font:700 13px var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.fld .in{display:flex;gap:6px;align-items:flex-end}
+.fld .in input,.fld .in textarea,.under{border:0;border-bottom:1.5px solid var(--ink);border-radius:0;background:transparent;padding:6px 2px;font-size:17px}
+.fld .in button{flex:none;border:1.5px dashed var(--faint);font:italic 15px var(--serif);padding:0 12px;min-height:38px;border-radius:19px;color:var(--soft)}
+.luck{display:flex;gap:5px;flex-wrap:wrap}
+.luck button{width:40px;height:40px;padding:0;border-radius:50%;border:2px dashed var(--faint);font:800 16px var(--cond);color:var(--soft)}
+.luck button.on{background:var(--brass);border:2px solid var(--brass2);color:#101614}
+.hero-card{--r:-1deg;padding:18px 14px 14px;margin:10px 0 18px}
+.hero-card .tape{left:18%}.hero-card .tape.y{left:82%}
+.hero-card h2{margin:0;font:800 28px/1 var(--cond);font-style:normal}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.list li{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:4px 0}
+.list li .tx{flex:1}
+.list li.done .tx{text-decoration:line-through;color:var(--soft)}
+.list li button,.mini{flex:none;min-height:38px;padding:0 10px;font-size:14px;color:var(--soft);border:1px solid var(--rule);border-radius:8px}
+.list .tg{font-size:14px;color:var(--soft);display:block}
+.list li.none{border:0;font:19px var(--hand);color:var(--soft)}
+.scrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:20px 12px;margin-top:16px}
+.scrap .tcard:nth-child(4n+1){--r:-2deg;--tr:-6deg}.scrap .tcard:nth-child(4n+2){--r:1.6deg;--tr:5deg}.scrap .tcard:nth-child(4n+3){--r:.8deg;--tr:3deg}.scrap .tcard:nth-child(4n){--r:-1.2deg;--tr:-4deg}
+.scrap .top{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.scrap .acts2{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
+.scrap .acts2 button{min-height:34px;padding:0 8px;font-size:13px;color:var(--soft);border:1px solid var(--rule);border-radius:8px}
+.clock{display:flex;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.clock .tx{flex:1;font-size:16px;line-height:1.3}
+.pie{flex:none}.pie path{fill:var(--card);stroke:var(--ink);stroke-width:1.6}.pie path.on{fill:var(--blue);fill-opacity:.85}
+.tbl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:8px}
+.tbl button{background:var(--card);border:1px solid var(--rule);text-align:left;display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:16px;padding:8px 12px;border-radius:4px;box-shadow:0 1px 3px #00000014}
+.tbl button small{color:var(--soft);font:600 13px var(--cond);flex:none}
+.tbl button.core{border-left:4px solid var(--felt)}
+#last{display:none;margin:12px 0 18px}
+#last.on{display:flex}#last b{font:600 19px/1.35 var(--serif);white-space:pre-wrap}
+details{border-top:1px solid var(--rule);padding:4px 0}
+summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
+.md{font-size:16px}.md li{margin-bottom:4px}.md table{border-collapse:collapse;font-size:14px;margin:8px 0}.md td,.md th{border:1px solid var(--rule);padding:4px 8px;text-align:left;vertical-align:top}
+.ref dt{font:700 22px var(--hand);margin-top:14px}.ref dd{margin:2px 0 0}
+.harm{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:15px}
+.pks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:14px 10px;margin:6px 0 4px}
+.pks button{text-align:left;min-height:84px;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:2px;padding:9px 10px;display:flex;flex-direction:column;justify-content:space-between;gap:4px;box-shadow:0 2px 4px #0000001a}
+.pks button:nth-child(odd){transform:rotate(-1.2deg)}.pks button:nth-child(even){transform:rotate(1deg)}
+.pks button b{font:800 19px/1.05 var(--cond)}
+.pks button span{font:15px/1.15 var(--hand);color:var(--blue)}
+.pks button[aria-pressed=true]{background:var(--felt);color:var(--ivory);border:3px solid var(--brass)}
+.pks button[aria-pressed=true] span{color:#e8d6a8}
+
+/* sheet + toast */
+#ov{position:fixed;inset:0;background:#0009;display:none;align-items:flex-end;justify-content:center;z-index:9}
+#ov.on{display:flex}
+#sheet{background:var(--paper);width:min(560px,100%);max-height:88%;overflow:auto;border-radius:18px 18px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom))}
+@media(min-width:640px){#ov{align-items:center}#sheet{border-radius:6px}}
+#sheet .x{float:right;color:var(--soft);font-style:italic}
+#sheet .stack{display:grid;gap:8px}
+#toast{position:fixed;left:12px;right:12px;margin:0 auto;width:fit-content;top:calc(66px + env(safe-area-inset-top));background:var(--feltbg);color:var(--ivory);border-radius:12px;padding:6px 6px 6px 14px;display:none;align-items:center;gap:8px;z-index:10;max-width:min(92vw,520px);box-shadow:0 8px 24px #0005;border:1px solid var(--feltline)}
+#toast.on{display:flex}#toast span{flex:1;font:600 16px var(--serif)}
+#toast button{color:#101614;background:var(--brass);font:800 15px var(--cond);text-transform:uppercase;min-height:36px}
+/* the roll: a full-screen dice tray */
+#tray{position:fixed;inset:0;z-index:11;display:none;flex-direction:column;justify-content:flex-end;background:#0008}
+#tray.on{display:flex}
+#tray .felt{background:var(--feltbg);color:var(--ivory);border-radius:20px 20px 0 0;box-shadow:0 -10px 30px #0006;padding:14px 18px calc(16px + env(safe-area-inset-bottom));width:min(560px,100%);margin:0 auto;min-height:min(70vh,600px);max-height:100%;overflow:auto;display:flex;flex-direction:column}
+@media(min-width:640px){#tray{justify-content:center}#tray .felt{border-radius:14px}}
+#tray .grip{width:44px;height:5px;border-radius:3px;background:var(--feltline);margin:0 auto 16px;flex:none}
+#tray .qc{background:#fff;color:#1d1b2e;padding:13px 15px 12px;transform:rotate(-1.5deg);position:relative;box-shadow:0 4px 10px #0006;flex:none}
+#tray .qc::before{content:"";position:absolute;top:-9px;left:50%;margin-left:-26px;width:52px;height:18px;background:var(--tapey)}
+#tray .qc .q{font:italic 19px/1.3 var(--serif)}#tray .qc .q.none{color:#5e5a70}
+#tray .qc .ch{margin-top:7px;display:flex;gap:6px;flex-wrap:wrap}
+#tray .qc .ch span{font:700 13px var(--cond);text-transform:uppercase;letter-spacing:.03em;padding:2px 9px;border-radius:10px;background:#d9a441;color:#101614}
+#tray .qc .ch span.dis{background:#c43d2b;color:#fff}
+#tray .tbl{position:relative;height:200px;margin-top:14px;flex:none}
+#tray .td{position:absolute;left:var(--x);top:var(--y);display:flex;flex-direction:column;align-items:center;gap:6px}
+#tray .td .die{width:78px;height:78px;transform:rotate(var(--r));filter:drop-shadow(0 6px 6px #0007)}
+#tray .td .die.c rect{stroke:var(--brass);stroke-width:1.4}
+#tray .td.off .die{width:56px;height:56px;opacity:.45;filter:none}
+#tray .td b{font:700 14px var(--cond);text-transform:uppercase;letter-spacing:.04em;color:var(--brass);white-space:nowrap}
+#tray .td.r b{color:#ffb4a6}#tray .td.off b{display:none}
+#tray .verdict{align-self:center;background:#f6f4ee;color:#2b4fd6;border:3px solid #2b4fd6;border-radius:8px;padding:6px 24px;transform:rotate(-4deg);font:600 36px/1.15 var(--serif);box-shadow:0 6px 12px #0005;text-align:center;flex:none}
+#tray .verdict.no{color:#c43d2b;border-color:#c43d2b;transform:rotate(3deg)}
+#tray .flav{text-align:center;font:500 22px/1.2 var(--hand);color:#e8d6a8;margin-top:14px}
+#tray .bits{text-align:center;font:15px/1.45 var(--serif);color:var(--mint);margin:8px auto 0;max-width:30em}#tray .bits b{color:var(--ivory)}
+#tray .ra{margin-top:auto;display:flex;gap:8px;padding-top:18px;flex:none}
+#tray .ra button{min-height:50px;border-radius:12px;font:800 17px var(--cond);text-transform:uppercase;letter-spacing:.03em}
+#tray .ra .go{flex:1;background:var(--brass);color:#101614}
+#tray .ra .gh{border:1.5px solid #6f9c92;color:var(--ivory);font-weight:700}
+@media(prefers-reduced-motion:no-preference){
+ #tray.on .felt{animation:trUp .28s cubic-bezier(.2,.9,.3,1)}@keyframes trUp{from{transform:translateY(60%);opacity:.4}}
+ #tray.rolling .td{animation:tumble .95s cubic-bezier(.25,.8,.35,1) both;animation-delay:var(--d)}
+ @keyframes tumble{0%{transform:translate(var(--fx),-170px) rotate(var(--fr)) scale(1.25);opacity:0}12%{opacity:1}55%{transform:translate(calc(var(--fx)*-.12),14px) rotate(calc(var(--fr)*-.15))}78%{transform:translate(0,-6px) rotate(4deg)}100%{transform:none}}
+ #tray.rolling .verdict{animation:stampIn .4s cubic-bezier(.2,1.5,.4,1) 1.05s both}@keyframes stampIn{from{opacity:0;transform:scale(1.9) rotate(-12deg)}}
+ #tray.rolling .flav,#tray.rolling .bits,#tray.rolling .ra{animation:fadeIn .3s ease-out 1.3s both}@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}}
+ #tray.rolling .td b{animation:fadeIn .25s ease-out 1s both}
+ #tray.done *{animation:none!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ #log>li:last-child{animation:pop .25s ease-out}@keyframes pop{from{opacity:0;transform:translateY(6px) rotate(var(--r,0deg))}}
+ #log>li.ask:last-child .stamp{animation:stamp .35s cubic-bezier(.2,1.4,.4,1)}@keyframes stamp{from{opacity:0;transform:scale(1.6) rotate(-8deg)}}
+}
+</style>
+</head>
+<body>
+<header>
+ <button id="menuBtn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 5h16M3 11h16M3 17h16"/></svg></button>
+ <div class="ttl"><span id="gSub"></span><b id="gName">Pocket Loner</b></div>
+ <div class="meter"><span id="lLuck">Luck</span><div class="coins" id="hLuck"></div></div>
+ <div class="meter"><span id="lTwist">Twist</span><div class="tw" id="hTwist"></div></div>
+</header>
+<div id="conf"></div>
+<main>
+ <section id="v-story" class="view">
+  <ol id="log"></ol>
+  <div id="dock">
+   <div id="quick">
+    <button id="qNow" class="hot2"></button><button id="qScene"></button><button id="qInspire"></button><button id="qTwist"></button><button id="qConflict"></button><button id="qDead"></button>
+   </div>
+   <div id="tags"></div>
+   <div class="seg" role="group" id="segDice"><button data-s="-1"></button><button data-s="0"></button><button data-s="1"></button></div>
+   <div class="comp">
+    <textarea id="txt" rows="1"></textarea>
+    <div class="acts"><button class="btn blue" id="ask"></button><button class="btn ghost" id="write"></button></div>
+   </div>
+  </div>
+ </section>
+ <section id="v-hero" class="view"></section>
+ <section id="v-world" class="view"></section>
+ <section id="v-tables" class="view"></section>
+ <section id="v-rules" class="view"></section>
+</main>
+<nav><button data-t="story"></button><button data-t="hero"></button><button data-t="world"></button><button data-t="tables"></button><button data-t="rules"></button></nav>
+<div id="ov"><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="toast"><span></span><button></button></div>
+<div id="tray" role="dialog" aria-modal="true" aria-labelledby="trOut"></div>
+
+<script type="application/json" id="packs">/*PACKS*/{}</script>
+<script>
+{
+/* ---------- language ---------- */
+const LANG=()=>(typeof S!=='undefined'&&S?.lang)||'en';
+const ES=()=>LANG()==='es';
+/* tx(english, spanish): the string for the current language; Spanish also contracts "a el"/"de el". */
+const tx=(en,es)=>ES()?String(es).replace(/\ba el\b/g,'al').replace(/\bde el\b/g,'del'):en;
+
+/* ---------- Loner 4e core tables (Roberto Bisceglie, CC BY-SA 4.0), English and Spanish ---------- */
+const CORE={en:{
+TW_S:["A third party","The Protagonist","An encounter","A physical event","An emotional event","An object"],
+TW_A:["Appears","Alters the location","Helps the Protagonist","Hinders the Protagonist","Changes the goal","Ends the scene"],
+SETUP:{Who:["Authority","Organization","Ally","Mentor","Help-seeker","Blackmailer"],What:["Rescue","Protection","Exploitation","Exploration","Escape","Pursuit"],When:["Tonight","Within days","At a planned event","Before it closes","After a change","Right now"],Where:["Person","Group","Treasure","Location","McGuffin","Confession"],Why:["Aid","Fortune","Coercion","Impulse","Ambition","Revenge"],How:["Chance encounter","Old connection","Rumor or message","Capture or threat","Mishap","Object delivered"]},
+SETUP_L:{Who:"Who",What:"What",When:"When",Where:"Where",Why:"Why",How:"How"},
+VERBS:[["inject","pass","own","divide","bury","borrow"],["continue","learn","ask","multiply","receive","imagine"],["develop","behave","replace","damage","collect","turn"],["share","hand","play","explain","improve","cough"],["face","expand","found","gather","prefer","belong"],["trip","want","miss","dry","employ","destroy"]],
+ADJS:[["frequent","faulty","obscene","scarce","rigid","long-term"],["ethereal","sophisticated","rightful","knowledgeable","astonishing","ordinary"],["descriptive","insidious","poor","proud","reflective","amusing"],["silky","worthless","fixed","loose","willing","cold"],["quiet","stormy","spooky","delirious","innate","late"],["magnificent","arrogant","unhealthy","enormous","truculent","charming"]],
+NOUNS:[["cause","stage","change","verse","thrill","spot"],["front","event","home","bag","measure","birth"],["prose","motion","trade","memory","chance","drop"],["instrument","friend","talk","liquid","fact","price"],["word","morning","edge","room","system","camp"],["key","income","use","humor","statement","argument"]],
+SETTINGS:[["Post-Apocalyptic Wasteland","High Fantasy Kingdom","Medieval War and Intrigue","Cyberpunk Megacorporation","Futuristic Space Colony","Supernatural Noir City"],["Alternate History","Pirate-Filled Seas","Wild West Frontier","Dark Fantasy Realm","Futuristic Dystopian City","Ancient Greek Mythology"],["Space Opera Adventure","Samurai-Era Japan","Zombie Survival","Superhero Metropolis","Cold War Espionage","Modern Crime Syndicate"],["Magic School for Young Mages","Horror-Filled Asylum","Epic Fantasy Quest","Cybernetic Organisms and Androids","Lovecraftian Cosmic Horrors","Sword and Sorcery Adventure"],["Urban Fantasy Underworld","Abandoned Space Station","Colonial America","Mythical Creatures and Legends","Martial Arts Action","Horror-Stricken Carnival"],["Underwater Adventure and Exploration","Jungle-Covered Planet","Steampunk Victorian Era","Time Travel Paradoxes","Intergalactic Starfighter Battles","Survival in a Savage Land"]],
+TONES:[["Dark and brooding","Melancholic and poetic","Lighthearted and humorous","Quirky and absurd","Gritty and realistic","Violent and brutal"],["Epic and grandiose","Majestic and inspiring","Suspenseful and thrilling","Fast-paced and chaotic","Mysterious and enigmatic","Philosophical and introspective"],["Action-packed and adventurous","Heroic and daring","Romantic and whimsical","Tragic and melancholic","Horror-filled and terrifying","Oppressive and claustrophobic"],["Technologically advanced and sleek","Optimistic and utopian","Grungy and dirty","Bleak and hopeless","Gothic and ominous","Cosmic and unknowable"],["Surreal and dreamlike","Psychedelic and hallucinatory","Futuristic and dystopian","Cynical and satirical","Nostalgic and timeless","Folkloric and mythical"],["Eerie and paranormal","Unsettling and uncanny","Martial and disciplined","Cold and detached","Gracious and elegant","Ceremonial and ritualistic"]],
+THINGS:[[["Magic","Monsters","Ancient relics","Medieval castle","Futuristic technology","Spaceship"],["Ancient ruins","Forbidden knowledge","Secret society","Dangerous quest","Band of adventurers","Unseen forces"],["Hidden treasure","Dark magic","Mystical creatures","Supernatural powers","Epic battle","Intriguing plot"],["Suspicious characters","War-torn land","Dangerous wilderness","Political intrigue","World domination","Suspenseful journey"],["Dark secrets","Forbidden love","Intense conflict","Death-defying stunts","Powerful artifacts","Epic journeys"],["Unpredictable twists","Dynamic characters","Different factions","Vast empires","Epic heroes","Legendary creatures"]],[["Sealed bunker","Clockwork automaton","Dragon-infested skies","Haunted mansion","Corporate arcology","Intergalactic trade routes"],["Lost city of gold","Artificial intelligence","Pirate's cove","Time-travel paradox","Espionage","Extraterrestrial beings"],["Submerged archive","Epic sea voyage","Superheroic powers","Time loops","Alternate realities","Virtual reality simulation"],["Intriguing mystery","Mutant uprising","Advanced biotechnology","Enforced hierarchy","Divergent bloodline","Underground network"],["Forbidden chronicle","Unstoppable virus","Enchanted forest","The unknown frontiers","Advanced robotics","Secrets of the universe"],["End of the world scenarios","Telekinetic abilities","Futuristic weapons","Dimension hopping","Techno-sorcery","Superpowered conflict"]],[["Lost civilization","Ruined district","Shadow cult","Outlaw's cache","Futuristic cyberwarfare","Space exploration"],["Political uprising","Artificial lifeforms","Mercenaries and assassins","Time-traveling adventures","Espionage mission","Alien invasion"],["Underwater adventure","Epic siege","Magical abilities","Time anomalies","Alternate timeline","Virtual reality nightmare"],["Intriguing conspiracy","Mutant insurgency","Cybernetic enhancements","Enforced paradise","Suppressed history","Cyberpunk rebellion"],["Cartographer's journal","Unstoppable monster","Enchanted kingdom","The final frontier","Robotic revolution","Secrets of the ancients"],["End of the era scenarios","Psionic abilities","Futuristic battlefields","Interdimensional portals","Technomancy","Superpowered diplomacy"]]],
+ACTIONS:[["Cast","Battle","Free","Explore","Upgrade","Pilot"],["Decipher","Seek","Infiltrate","Complete","Join","Uncover"],["Find","Master","Tame","Harness","Win","Unravel"],["Interrogate","Navigate","Survive","Influence","Overthrow","Endure"],["Expose","Pursue","Resolve","Perform","Acquire","Embark"],["Anticipate","Develop","Ally","Expand","Become","Slay"]],
+OPPS:[["Dark wizards","Savage beasts","Malevolent spirits","Arrogant noblemen","Dangerous traps","Ruthless bandits"],["Undead armies","Corrupt politicians","Sinister organizations","Vicious monsters","Treacherous terrain","Despotic rulers"],["Relentless hunters","Merciless assassins","Dangerous creatures","Ancient curses","Fanatical zealots","Arcane guardian"],["Ruthless mercenaries","Dark forces","Shadow broker","Insidious plots","Vicious predators","Unforgiving elements"],["Assassin's guild","Doom cult","Manipulative patron","Hex-wielding coven","Ruthless warlords","Spectral host"],["Terrible curses","Devious traps","Sinister conspiracies","Mind-warping entity","Malevolent entities","Ruthless factions"]],
+OUT:{yes_and:["Yes, and…","Success, with something extra."],yes:["Yes","A clean success."],yes_but:["Yes, but…","Success, at a cost."],no_but:["No, but…","It fails, but leaves something useful."],no:["No","It fails."],no_and:["No, and…","It fails, and things get worse."]},
+SCENE:{dramatic:["Dramatic","The pressure rises. Something comes at the Protagonist, who has to respond."],quiet:["Quiet","A pause to recover, plan, or deepen a connection."],meanwhile:["Meanwhile","Cut to whoever holds power. Update their tags, then ask whether an ally acts on their own."]},
+HERO_F:[["name","Name"],["concept","Concept"],["skills","Skills (two)"],["frailty","Frailty"],["gear","Gear (two)"],["goal","Goal"],["motive","Motive"],["nemesis","Nemesis"]],
+},es:{
+TW_S:["Un tercero","El Protagonista","Un encuentro","Un suceso físico","Un suceso emocional","Un objeto"],
+TW_A:["Aparece","Altera el lugar","Ayuda al Protagonista","Obstaculiza al Protagonista","Cambia el objetivo","Termina la escena"],
+SETUP:{Who:["Autoridad","Organización","Aliado","Mentor","Alguien que pide ayuda","Chantajista"],What:["Rescate","Protección","Explotación","Exploración","Huida","Persecución"],When:["Esta noche","En unos días","En un evento previsto","Antes de que cierre","Tras un cambio","Ahora mismo"],Where:["Persona","Grupo","Tesoro","Lugar","McGuffin","Confesión"],Why:["Ayuda","Fortuna","Coacción","Impulso","Ambición","Venganza"],How:["Encuentro fortuito","Vieja relación","Rumor o mensaje","Captura o amenaza","Percance","Objeto entregado"]},
+SETUP_L:{Who:"Quién",What:"Qué",When:"Cuándo",Where:"Dónde",Why:"Por qué",How:"Cómo"},
+VERBS:[["inyectar","pasar","poseer","dividir","enterrar","tomar prestado"],["continuar","aprender","preguntar","multiplicar","recibir","imaginar"],["desarrollar","comportarse","reemplazar","dañar","coleccionar","girar"],["compartir","entregar","jugar","explicar","mejorar","toser"],["afrontar","expandir","fundar","reunir","preferir","pertenecer"],["tropezar","querer","extrañar","secar","emplear","destruir"]],
+ADJS:[["frecuente","defectuoso","obsceno","escaso","rígido","duradero"],["etéreo","sofisticado","legítimo","entendido","asombroso","corriente"],["descriptivo","insidioso","pobre","orgulloso","reflexivo","divertido"],["sedoso","inútil","fijo","suelto","dispuesto","frío"],["silencioso","tormentoso","fantasmal","delirante","innato","tardío"],["magnífico","arrogante","insalubre","enorme","pendenciero","encantador"]],
+NOUNS:[["causa","escenario","cambio","verso","emoción","lugar"],["frente","evento","hogar","bolsa","medida","nacimiento"],["prosa","movimiento","comercio","recuerdo","oportunidad","gota"],["instrumento","amigo","charla","líquido","hecho","precio"],["palabra","mañana","borde","habitación","sistema","campamento"],["llave","ingreso","uso","humor","declaración","discusión"]],
+SETTINGS:[["Páramo postapocalíptico","Reino de alta fantasía","Guerra e intriga medievales","Megacorporación ciberpunk","Colonia espacial futurista","Ciudad noir sobrenatural"],["Historia alternativa","Mares infestados de piratas","Frontera del Salvaje Oeste","Reino de fantasía oscura","Ciudad distópica futurista","Mitología de la antigua Grecia"],["Aventura de ópera espacial","Japón de la era samurái","Supervivencia zombi","Metrópolis de superhéroes","Espionaje de la Guerra Fría","Sindicato del crimen moderno"],["Escuela de magia para jóvenes magos","Manicomio lleno de horrores","Búsqueda de fantasía épica","Organismos cibernéticos y androides","Horrores cósmicos lovecraftianos","Aventura de espada y brujería"],["Inframundo de fantasía urbana","Estación espacial abandonada","América colonial","Criaturas míticas y leyendas","Acción de artes marciales","Feria del horror"],["Aventura y exploración submarinas","Planeta cubierto de selva","Era victoriana steampunk","Paradojas de viajes en el tiempo","Batallas de cazas intergalácticos","Supervivencia en una tierra salvaje"]],
+TONES:[["Oscuro y taciturno","Melancólico y poético","Desenfadado y humorístico","Estrafalario y absurdo","Crudo y realista","Violento y brutal"],["Épico y grandioso","Majestuoso e inspirador","Tenso y emocionante","Trepidante y caótico","Misterioso y enigmático","Filosófico e introspectivo"],["Lleno de acción y aventura","Heroico y audaz","Romántico y caprichoso","Trágico y melancólico","Terrorífico y espantoso","Opresivo y claustrofóbico"],["Tecnológico y pulido","Optimista y utópico","Mugriento y sucio","Desolador y sin esperanza","Gótico y ominoso","Cósmico e incognoscible"],["Surrealista y onírico","Psicodélico y alucinatorio","Futurista y distópico","Cínico y satírico","Nostálgico y atemporal","Folclórico y mítico"],["Inquietante y paranormal","Perturbador y siniestro","Marcial y disciplinado","Frío y distante","Cortés y elegante","Ceremonial y ritual"]],
+THINGS:[[["Magia","Monstruos","Reliquias antiguas","Castillo medieval","Tecnología futurista","Nave espacial"],["Ruinas antiguas","Conocimiento prohibido","Sociedad secreta","Misión peligrosa","Banda de aventureros","Fuerzas invisibles"],["Tesoro oculto","Magia oscura","Criaturas místicas","Poderes sobrenaturales","Batalla épica","Trama intrigante"],["Personajes sospechosos","Tierra asolada por la guerra","Naturaleza salvaje peligrosa","Intriga política","Dominación mundial","Viaje lleno de suspenso"],["Secretos oscuros","Amor prohibido","Conflicto intenso","Proezas temerarias","Artefactos poderosos","Viajes épicos"],["Giros imprevisibles","Personajes dinámicos","Facciones diversas","Vastos imperios","Héroes épicos","Criaturas legendarias"]],[["Búnker sellado","Autómata de relojería","Cielos infestados de dragones","Mansión encantada","Arcología corporativa","Rutas comerciales intergalácticas"],["Ciudad perdida de oro","Inteligencia artificial","Cala pirata","Paradoja temporal","Espionaje","Seres extraterrestres"],["Archivo sumergido","Viaje épico por mar","Superpoderes heroicos","Bucles temporales","Realidades alternativas","Simulación de realidad virtual"],["Misterio intrigante","Levantamiento mutante","Biotecnología avanzada","Jerarquía impuesta","Linaje divergente","Red clandestina"],["Crónica prohibida","Virus imparable","Bosque encantado","Las fronteras desconocidas","Robótica avanzada","Secretos del universo"],["Escenarios del fin del mundo","Habilidades telequinéticas","Armas futuristas","Saltos entre dimensiones","Tecnohechicería","Conflicto superpoderoso"]],[["Civilización perdida","Distrito en ruinas","Culto de las sombras","Alijo de un forajido","Ciberguerra futurista","Exploración espacial"],["Levantamiento político","Formas de vida artificiales","Mercenarios y asesinos","Aventuras de viajes en el tiempo","Misión de espionaje","Invasión alienígena"],["Aventura submarina","Asedio épico","Habilidades mágicas","Anomalías temporales","Línea temporal alternativa","Pesadilla de realidad virtual"],["Conspiración intrigante","Insurgencia mutante","Mejoras cibernéticas","Paraíso impuesto","Historia silenciada","Rebelión ciberpunk"],["Diario de un cartógrafo","Monstruo imparable","Reino encantado","La última frontera","Revolución robótica","Secretos de los antiguos"],["Escenarios del fin de una era","Habilidades psiónicas","Campos de batalla futuristas","Portales interdimensionales","Tecnomancia","Diplomacia superpoderosa"]]],
+ACTIONS:[["Lanzar","Combatir","Liberar","Explorar","Mejorar","Pilotar"],["Descifrar","Buscar","Infiltrarse","Completar","Unirse","Desvelar"],["Encontrar","Dominar","Domar","Aprovechar","Ganar","Desentrañar"],["Interrogar","Navegar","Sobrevivir","Influir","Derrocar","Resistir"],["Exponer","Perseguir","Resolver","Actuar","Adquirir","Embarcarse"],["Anticipar","Desarrollar","Aliarse","Expandir","Convertirse","Matar"]],
+OPPS:[["Magos oscuros","Bestias salvajes","Espíritus malévolos","Nobles arrogantes","Trampas peligrosas","Bandidos despiadados"],["Ejércitos de no muertos","Políticos corruptos","Organizaciones siniestras","Monstruos feroces","Terreno traicionero","Gobernantes despóticos"],["Cazadores implacables","Asesinos sin piedad","Criaturas peligrosas","Maldiciones antiguas","Fanáticos exaltados","Guardián arcano"],["Mercenarios despiadados","Fuerzas oscuras","Traficante de secretos","Complots insidiosos","Depredadores feroces","Elementos implacables"],["Gremio de asesinos","Culto apocalíptico","Mecenas manipulador","Aquelarre de hechiceras","Señores de la guerra despiadados","Hueste espectral"],["Maldiciones terribles","Trampas arteras","Conspiraciones siniestras","Entidad que deforma la mente","Entidades malévolas","Facciones despiadadas"]],
+OUT:{yes_and:["Sí, y…","Éxito, con algo extra."],yes:["Sí","Un éxito limpio."],yes_but:["Sí, pero…","Éxito, con un coste."],no_but:["No, pero…","Fracasa, pero deja algo útil."],no:["No","Fracasa."],no_and:["No, y…","Fracasa, y las cosas empeoran."]},
+SCENE:{dramatic:["Dramática","La presión sube. Algo se le viene encima al Protagonista, que tiene que responder."],quiet:["Tranquila","Una pausa para recuperarse, planear o estrechar un vínculo."],meanwhile:["Mientras tanto","Corte a quien tiene el poder. Actualiza sus etiquetas y pregunta si algún aliado actúa por su cuenta."]},
+HERO_F:[["name","Nombre"],["concept","Concepto"],["skills","Habilidades (dos)"],["frailty","Debilidad"],["gear","Equipo (dos)"],["goal","Objetivo"],["motive","Motivo"],["nemesis","Némesis"]],
+}};
+const C=()=>CORE[LANG()];
+const OUT=()=>C().OUT,SCENE=()=>C().SCENE;
+const HARM={yes_and:[1,3],yes:[1,2],yes_but:[1,1],no_but:[0,1],no:[0,2],no_and:[0,3]};
+
+const ALL=JSON.parse(document.getElementById('packs').textContent||'{}');
+let PACKS=[],PK={};
+function setPacks(){PACKS=[...(ALL[LANG()]||ALL.en||[])];for(const p of S?.packs||[])if(!PACKS.find(x=>x.key===p.key))PACKS.push(p);PK=Object.fromEntries(PACKS.map(p=>[p.key,p]))}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rnd=n=>{try{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n}catch{return Math.floor(Math.random()*n)}};
+const d6=()=>1+rnd(6);
+const cell=t=>t[rnd(6)][rnd(6)];
+const uid=()=>Date.now().toString(36)+rnd(1e6).toString(36);
+const roman=n=>{if(!n||n>3999)return String(n);let r='';for(const[v,s]of[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']])while(n>=v){r+=s;n-=v}return r};
+const KEY='pocket-loner:v1';
+/* A name read inside a sentence: "The Root Choir" → "the Root Choir", "La Corona" → "la Corona". */
+const art=s=>String(s||'').replace(/^(The|El|La|Los|Las) /,m=>m.toLowerCase());
+const packTitle=p=>p?String(p.name).replace(/^Loner:? /,'').replace(/ Adventure Pack$| Pack$/,'').replace(/^Pack de aventura del /,'El ').replace(/^Pack de aventura de /,'').replace(/^Pack de aventura /,'Aventura ').replace(/^./,c=>c.toUpperCase()):tx('Core rules only','Solo reglas básicas');
+
+/* ---------- state ---------- */
+let S=null;const ui={tab:'story',side:'hero',stance:0,tag:null,last:null,filter:'',npk:'fantasy'};let hist=[];
+const G=()=>S.games[S.cur];
+const pack=()=>PK[G()?.pack]||null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))}catch{return null}}
+function newGame(name,packKey){
+ return {id:uid(),name:name||tx('Untitled story','Historia sin título'),pack:packKey||'',made:Date.now(),
+  hero:{name:'',concept:'',skills:'',frailty:'',gear:'',goal:'',motive:'',nemesis:'',notes:'',luck:6},
+  meters:Object.fromEntries((PK[packKey]?.meters||[]).map(m=>[m.key,m.start??m.min??0])),
+  twist:0,scene:0,conf:null,threads:[],cast:[],log:[]};
+}
+function push(g,e){e.id=uid();e.ts=Date.now();g.log.push(e);return e}
+
+/* ---------- dice ---------- */
+const PIPS={1:[[2,2]],2:[[1,1],[3,3]],3:[[1,1],[2,2],[3,3]],4:[[1,1],[3,1],[1,3],[3,3]],5:[[1,1],[3,1],[2,2],[1,3],[3,3]],6:[[1,1],[3,1],[1,2],[3,2],[1,3],[3,3]]};
+const die=(v,c)=>`<svg class="die ${c}" viewBox="0 0 30 30" role="img" aria-label="${c.startsWith('c')?tx('Chance','Suerte'):tx('Risk','Riesgo')} ${v}"><rect x="1" y="1" width="28" height="28" rx="6"/>${PIPS[v].map(([x,y])=>`<circle cx="${x*7.5}" cy="${y*7.5}" r="2.7"/>`).join('')}</svg>`;
+function askBits(e){const bits=[];
+  if(e.st)bits.push(`<b>${e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja')}</b>${e.tag?tx(' from ',' por ')+esc(e.tag):''}.`);
+  if(e.tw)bits.push(`<b>${tx('Doubles','Dobles')}:</b> ${tx('Twist counter','contador de Giro')} ${e.tw}/3${e.tw>=3?tx(' — Twist!',' — ¡Giro!'):''}.`);
+  if(e.hm||e.harm)bits.push(`<b>${esc(e.hm?harmText(e.hm):e.harm)}</b>`);if(e.note)bits.push(esc(e.note));
+  if(e.clv||e.cl)bits.push(`<b>${esc(e.clv?clText(e.clv):e.cl)}</b>`);
+  if(e.rm)bits.push(esc(e.rmAtt?tx(`${e.rm} is now ${attWord(e.rmAtt)}, and will remember this.`,`${e.rm} es ahora ${attWord(e.rmAtt)}, y lo recordará.`):e.rm.includes(' is now ')?e.rm+' will remember this.':tx(`${e.rm} will remember this.`,`${e.rm} lo recordará.`)));
+  return bits}
+function oracle(st){
+ const C=[d6()],R=[d6()];if(st>0)C.push(d6());if(st<0)R.push(d6());
+ const c=Math.max(...C),r=Math.max(...R);
+ if(c===r)return{C,R,out:'yes_but',dbl:true};
+ const tail=c<=3&&r<=3?'_but':c>=4&&r>=4?'_and':'';
+ return{C,R,out:(c>r?'yes':'no')+tail,dbl:false};
+}
+function rollDice(d){
+ if(d==='d66'){const a=d6(),b=d6();return{v:a*10+b,s:`${a}${b}`}}
+ const m=/^(\d*)d(\d+)$/.exec(d)||[0,1,6];let v=0;for(let i=0;i<(+m[1]||1);i++)v+=1+rnd(+m[2]);return{v,s:String(v)};
+}
+function rollTable(t){const r=rollDice(t.dice);const row=t.rows.find(x=>r.v>=x[0]&&r.v<=x[1])||t.rows[rnd(t.rows.length)];return{roll:`${t.dice} ${r.s}`,text:row[2]}}
+const findT=(p,name)=>p?.tables.find(t=>t.name===name);
+const twistText=()=>`${C().TW_S[rnd(6)]} — ${C().TW_A[rnd(6)].toLowerCase()}`;
+const inspire=()=>`${cell(C().ADJS)} · ${cell(C().VERBS)} · ${cell(C().NOUNS)}`;
+const setupText=()=>Object.entries(C().SETUP).map(([k,v])=>`${C().SETUP_L[k]}: ${v[rnd(6)]}`).join('\n');
+function premiseText(){const c=C(),th=c.THINGS[rnd(3)];return `${tx('Setting','Ambientación')}: ${cell(c.SETTINGS)}\n${tx('Tone','Tono')}: ${cell(c.TONES)}\n${tx('Things','Elementos')}: ${cell(th)}; ${cell(th)}\n${tx('Opposition','Oposición')}: ${cell(c.OPPS)}\n${tx('Actions','Acciones')}: ${cell(c.ACTIONS)}; ${cell(c.ACTIONS)}`}
+
+/* ---------- actions (each one undoable) ---------- */
+function act(msg,fn,opt={}){
+ const g=G();hist.push(JSON.stringify(g));if(hist.length>30)hist.shift();
+ fn(g);save();render();if(opt.scroll!==false)scrollLog();
+ toast(msg,true);
+}
+function undo(){const s=hist.pop();if(!s)return;const g=JSON.parse(s);S.games[g.id]=g;S.cur=g.id;save();render();toast(tx('Undone','Deshecho'))}
+function addRoll(title,roll,text){act(text.split('\n')[0],g=>push(g,{k:'roll',title,roll,text}));ui.last={title,roll,text};renderLast()}
+
+function endConflict(g,won){
+ const c=g.cast.find(x=>x.id===g.conf.cid||x.name===g.conf.name)||meet(g,{name:g.conf.name,kind:'threat',tags:''},g.scene);
+ remember(g,c,won===true?tx('You beat them in a fight','Le venciste en una pelea'):won===false?tx('They beat you in a fight','Te vencieron en una pelea'):tx('You fought; nobody won','Pelearon; nadie ganó'),'enemy');
+ g.conf=null;g.hero.luck=6;
+}
+const attWord=a=>a==='ally'?tx('an ally','un aliado'):tx('an enemy','un enemigo');
+function doAsk(){
+ const q=$('#txt').value.trim();const st=ui.stance,tag=ui.tag,pend=ui.pending;ui.pending=null;
+ act('',g=>{
+  g.clocks??=[];
+  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});
+  const lq=q.toLowerCase(),target=pend?.who?g.cast.find(c=>c.id===pend.who):g.cast.find(c=>c.name.length>3&&lq.includes(c.name.toLowerCase()));
+  if(target&&!g.conf){const was=target.att;remember(g,target,`${OUT()[o.out][0]}${q?` — “${q}”`:''}`,pend?.social?(/^yes(_and)?$/.test(o.out)&&was!=='enemy'?'ally':o.out==='no_and'?'enemy':null):null);
+   e.rm=target.name;if(target.att!==was)e.rmAtt=target.att}
+  if(pend?.clock){const cl=g.clocks.find(x=>x.id===pend.clock),d={yes_and:-2,yes:-1,yes_but:-1,no_and:1}[o.out]||0;if(cl&&d&&advance(g,cl,d,e))fireClock(g,cl)}
+  else if(o.out==='no_and'&&!g.conf&&g.clocks.length&&rnd(2)){const sc=g.log.filter(x=>x.k==='scene').pop();const cl=g.clocks.find(x=>x.cid===sc?.wid)||pick(g.clocks);if(advance(g,cl,1,e))fireClock(g,cl)}
+  if(g.conf){
+   const [who,n]=HARM[o.out];
+   if(who){g.conf.foe=Math.max(0,g.conf.foe-n);e.hm={foe:g.conf.name,n,left:g.conf.foe}}
+   else{g.hero.luck=Math.max(0,g.hero.luck-n);e.hm={n,left:g.hero.luck}}
+   if(g.conf.foe===0||g.hero.luck===0){const won=g.conf.foe===0;push(g,{k:'sys',text:won?tx(`${g.conf.name} is beaten. The conflict is won. They will remember.`,`${g.conf.name}: derrotado. Ganas el conflicto. Lo recordará.`):tx('Out of Luck. The conflict is lost: knocked out, cornered, disarmed or forced to concede.','Sin Suerte. Pierdes el conflicto: noqueado, acorralado, desarmado u obligado a ceder.')});endConflict(g,won)}
+  }else if(o.dbl){
+   g.twist++;e.tw=g.twist;
+   if(g.twist>=3){g.twist=0;const tw=push(g,{k:'twist',text:twistText()});if(g.clocks.length&&rnd(2)){const cl=pick(g.clocks);if(advance(g,cl,1,tw))fireClock(g,cl)}}
+  }
+  toastMsg=OUT()[o.out][0]+(e.hm?' · '+harmText(e.hm):'');
+ });
+ $('#txt').value='';ui.stance=0;ui.tag=null;renderDock();fit();
+ if(S.tray!==false){const e=[...G().log].reverse().find(x=>x.k==='ask');if(e)showTray(e)}
+}
+/* The roll: the dice tumble across the felt, then the answer is stamped. Tap to skip. */
+let trayT=[],trayBack=null;
+const RM=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function showTray(e){
+ toast('');const t=$('#tray');trayBack=document.activeElement;
+ const kc=Math.max(...e.C),kr=Math.max(...e.R);let uc=false,ur=false;
+ const dice=[...e.C.map(v=>{const off=v!==kc||uc;if(!off)uc=true;return{v,k:'c',off}}),...e.R.map(v=>{const off=v!==kr||ur;if(!off)ur=true;return{v,k:'r',off}})];
+ const rr=(a,b)=>a+Math.random()*(b-a);
+ const td=dice.map((d,i)=>{
+  const x=d.off?rr(36,48):d.k==='c'?rr(4,16):rr(58,68),y=d.off?rr(118,134):rr(8,46);
+  const lab=d.k==='c'?`${tx('Chance','Suerte')} ${d.v}${e.C.length>1?tx(' (kept)',' (se queda)'):''}`:`${tx('Risk','Riesgo')} ${d.v}${e.R.length>1?tx(' (kept)',' (se queda)'):''}`;
+  return`<div class="td ${d.k}${d.off?' off':''}" data-v="${d.v}" style="--x:${x}%;--y:${y}px;--r:${rr(-18,18)|0}deg;--fx:${(d.k==='c'?-1:1)*rr(40,110)|0}px;--fr:${(rr(0,1)<.5?-1:1)*rr(220,420)|0}deg;--d:${i*.09}s">${die(d.v,d.k+(d.off?' off':''))}<b>${lab}</b></div>`}).join('');
+ const no=e.out.startsWith('no'),O=OUT()[e.out];
+ const ch=[e.st?`<span class="${e.st<0?'dis':''}">${e.st>0?'+ ':'− '}${esc(e.tag||(e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja')))}</span>`:''].join('');
+ const bits=askBits(e).filter(b=>!/^<b>(Advantage|Disadvantage|Ventaja|Desventaja)<\/b>/.test(b));
+ t.innerHTML=`<div class="felt"><div class="grip"></div>
+  <div class="qc"><div class="q${e.q?'':' none'}">${e.q?esc(e.q):tx('A question left unspoken…','Una pregunta sin palabras…')}</div>${ch?`<div class="ch">${ch}</div>`:''}</div>
+  <div class="tbl" aria-hidden="true">${td}</div>
+  <p class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">${dice.filter(d=>!d.off).map(d=>(d.k==='c'?tx('Chance','Suerte'):tx('Risk','Riesgo'))+' '+d.v).join(', ')}</p>
+  <div class="verdict${no?' no':''}" id="trOut">${O[0]}</div>
+  <div class="flav">${esc(O[1].toLowerCase())}</div>
+  ${bits.length?`<div class="bits">${bits.join(' ')}</div>`:''}
+  <div class="ra"><button class="go" data-tray="write">${tx('Write what happens','Escribir lo que pasa')}</button><button class="gh" data-tray="undo">${tx('Undo','Deshacer')}</button></div></div>`;
+ trayT.forEach(clearTimeout);trayT=[];
+ t.className='on'+(RM()?' done':' rolling');
+ if(!RM()){ /* the pips flicker while the dice tumble */
+  const els=[...t.querySelectorAll('.td')];let n=0;
+  const flick=()=>{els.forEach(el=>{const d=el.classList.contains('c')?'c':'r';el.querySelector('svg').outerHTML=die(1+rnd(6),d+(el.classList.contains('off')?' off':''))});if(++n<9)trayT.push(setTimeout(flick,70+n*12));else settle()};
+  const settle=()=>els.forEach(el=>{const d=el.classList.contains('c')?'c':'r';el.querySelector('svg').outerHTML=die(+el.dataset.v,d+(el.classList.contains('off')?' off':''))});
+  trayT.push(setTimeout(flick,60));t._settle=settle;
+ }
+ t.querySelector('.go').focus({preventScroll:true});
+}
+function skipTray(){const t=$('#tray');if(!t.classList.contains('rolling')||t.classList.contains('done'))return false;trayT.forEach(clearTimeout);trayT=[];t._settle?.();t.classList.add('done');return true}
+function closeTray(focusTxt){const t=$('#tray');if(!t.classList.contains('on'))return;trayT.forEach(clearTimeout);trayT=[];t.className='';t.innerHTML='';
+ if(focusTxt)$('#txt').focus();else trayBack?.focus?.({preventScroll:true});trayBack=null}
+const harmText=h=>h.foe?tx(`${h.foe} loses ${h.n} Luck (${h.left} left).`,`${h.foe} pierde ${h.n} de Suerte (le quedan ${h.left}).`):tx(`You lose ${h.n} Luck (${h.left} left).`,`Pierdes ${h.n} de Suerte (te quedan ${h.left}).`);
+const clText=c=>c.d>0?tx(`${c.name}’s plans advance: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} avanzan: ${c.seg}/${c.max}.`):tx(`${c.name}’s plans are set back: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} retroceden: ${c.seg}/${c.max}.`);
+let toastMsg='';
+function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();act(tx('Written','Escrito'),g=>push(g,{k:'note',text:t}));$('#txt').value='';fit()}
+
+/* ---------- the director: frames each scene from the pack so the world keeps moving ---------- */
+const pick=a=>a[rnd(a.length)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const split=s=>String(s||'').split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
+const short=t=>{const s=String(t).split(/ — | - |: |\. /)[0];return s.length>60?s.slice(0,57)+'…':s};
+const snip=t=>{t=String(t).replace(/\s+/g,' ').trim();return t.length>110?t.slice(0,107)+'…':t};
+const tagOf=(c,k)=>new RegExp(k+': ([^;]+)').exec(c?.tags||'')?.[1]||'';
+/* Pack tables are matched by their English names (Spanish tables keep it in "en"). */
+const CAT={place:[/locat|places?\b|district|settlement|sacred site|ruins|forgotten cit|hidden (reach|place)|communit/i,/rumou?r|whisper|treasure|name/i],
+ trouble:[/encounter|complicat|hazard|danger|peril|threat|random event|setback|betray|journey compl/i,null],
+ quiet:[/rumou?r|hook|discover|social event|village event|feast|opportunit|ongoing event|activit/i,null],
+ weather:[/weather|sea condition/i,null]};
+
+/* The anywhere layer: setting-free tables every pack can draw on (Pocket Loner's own, CC BY-SA 4.0). */
+const ANY_ROWS={
+ place:[["A crossroads with a forgotten marker","Un cruce con un hito olvidado"],["A crowded market","Un mercado abarrotado"],["An abandoned watchpost","Un puesto de guardia abandonado"],["A flooded lower level","Un sótano inundado"],["A rooftop above the crowds","Una azotea sobre el gentío"],["A narrow bridge over a long drop","Un puente estrecho sobre un gran vacío"],["A hidden back room","Una trastienda oculta"],["A camp of strangers","Un campamento de desconocidos"],["A place of worship","Un lugar de culto"],["A workshop full of half-finished things","Un taller lleno de cosas a medio hacer"],["The home of someone who owes you","La casa de alguien que te debe un favor"],["A ruin older than anyone remembers","Una ruina más antigua que cualquier recuerdo"],["A border checkpoint","Un control fronterizo"],["A grave or memorial","Una tumba o un memorial"],["A place where something was recently destroyed","Un lugar donde algo fue destruido hace poco"],["A hall where a gathering is under way","Un salón donde se celebra una reunión"],["A wild place far from help","Un paraje salvaje lejos de toda ayuda"],["A tunnel under the ground","Un túnel bajo tierra"],["A busy dock or landing","Un muelle o embarcadero concurrido"],["A quiet garden or courtyard","Un jardín o patio tranquilo"],["A storehouse full of goods","Un almacén lleno de mercancías"],["A sickroom","Una sala de enfermos"],["A lookout with a wide view","Un mirador con vistas amplias"],["A place you were warned about","Un lugar del que te advirtieron"]],
+ trouble:[["Someone you need is missing","Alguien a quien necesitas ha desaparecido"],["The way forward is blocked","El camino está bloqueado"],["A debt comes due","Vence una deuda"],["You are being followed","Te están siguiendo"],["An ally makes a demand","Un aliado te exige algo"],["Something valuable breaks or is lost","Algo valioso se rompe o se pierde"],["The wrong person arrives at the worst moment","La persona equivocada llega en el peor momento"],["The weather turns dangerous","El tiempo se vuelve peligroso"],["You are mistaken for someone else","Te confunden con otra persona"],["A fire, flood or collapse begins","Empieza un incendio, una inundación o un derrumbe"],["Someone innocent is in danger","Alguien inocente está en peligro"],["A rival gets there first","Un rival llega primero"],["Your frailty catches up with you","Tu debilidad te pasa factura"],["A trap is sprung","Salta una trampa"],["An accusation is made against you","Alguien te acusa"],["The price just went up","El precio acaba de subir"],["A promise you made is tested","Se pone a prueba una promesa que hiciste"],["Supplies run low","Los suministros escasean"],["A secret of yours is out","Uno de tus secretos sale a la luz"],["Guards, enforcers or watchers take an interest","Guardias, matones o vigías se fijan en ti"],["Something dangerous is disturbed","Algo peligroso despierta"],["Two things you need are in different places","Dos cosas que necesitas están en lugares distintos"],["Someone gives you a deadline","Alguien te pone un plazo"],["Someone switches sides","Alguien cambia de bando"]],
+ quiet:[["A stranger asks for help","Un desconocido pide ayuda"],["You find a message meant for someone else","Encuentras un mensaje dirigido a otra persona"],["A celebration or ritual is under way","Se celebra una fiesta o un ritual"],["Someone offers a trade","Alguien te ofrece un trato"],["An old acquaintance appears","Aparece un viejo conocido"],["You overhear a rumour about your nemesis","Oyes un rumor sobre tu némesis"],["A chance to rest properly","Una ocasión para descansar de verdad"],["A map, record or clue turns up","Aparece un mapa, un registro o una pista"],["Someone wants to join you","Alguien quiere unirse a ti"],["A local tells a story about this place","Alguien del lugar cuenta una historia de este sitio"],["A gift arrives with no sender","Llega un regalo sin remitente"],["An expert is available, for a price","Hay un experto disponible, por un precio"],["News from somewhere you've been","Noticias de un lugar donde estuviste"],["Someone recognises you","Alguien te reconoce"],["A quiet moment to remember why you started","Un momento de calma para recordar por qué empezaste"],["A monument with a strange detail","Un monumento con un detalle extraño"],["A game of chance or skill","Un juego de azar o de destreza"],["A merchant with an unusual item","Un mercader con un objeto insólito"],["Someone is watching, but doesn't approach","Alguien observa, pero no se acerca"],["A door that was locked is now open","Una puerta que estaba cerrada ahora está abierta"],["A warning from an unlikely source","Una advertencia de quien menos esperas"],["An argument between locals you could settle","Una discusión entre lugareños que podrías zanjar"],["Signs that someone was here before you","Señales de que alguien estuvo aquí antes"],["An offer that seems too good","Una oferta que parece demasiado buena"]],
+ weather:[["Rain that won't stop","Lluvia que no para"],["Heavy fog","Niebla espesa"],["Stifling heat","Calor sofocante"],["Bitter cold","Frío cortante"],["A storm building","Se prepara una tormenta"],["Clear and very still","Despejado y muy quieto"],["Wind full of dust or ash","Viento cargado de polvo o ceniza"],["Deep night, almost no light","Noche cerrada, casi sin luz"],["A strange colour in the sky","Un color extraño en el cielo"],["Loud: crowds, machines or water","Mucho ruido: gentío, máquinas o agua"],["An eerie quiet","Un silencio inquietante"],["Smoke on the air","Humo en el aire"]],
+ want:[["to be left alone","que le dejen en paz"],["money, and soon","dinero, y pronto"],["revenge for an old wrong","vengar una vieja ofensa"],["to protect someone","proteger a alguien"],["to get out of here","salir de aquí"],["to be believed","que le crean"],["power over others","poder sobre los demás"],["to pay off a debt","saldar una deuda"],["to find someone lost","encontrar a alguien perdido"],["to keep a secret buried","mantener enterrado un secreto"],["to prove themselves","demostrar su valía"],["a way to make amends","una forma de enmendarse"]],
+ quirk:[["never stops talking","no para de hablar"],["won't meet your eyes","no te mira a los ojos"],["hums the same tune","tararea siempre la misma canción"],["laughs at the wrong moments","se ríe a destiempo"],["is missing a finger","le falta un dedo"],["dresses far too well","viste demasiado bien"],["keeps checking the exits","no deja de mirar las salidas"],["smells of smoke","huele a humo"],["collects small trinkets","colecciona baratijas"],["speaks very formally","habla con mucha formalidad"],["is unusually calm","está extrañamente tranquilo"],["has a nervous animal with them","lleva consigo un animal nervioso"]]};
+const ANY={key:'any',get name(){return tx('Anywhere','Cualquier lugar')},get tables(){const l=ES()?1:0;return Object.entries(ANY_ROWS).map(([cat,rows])=>({cat,name:cat,en:'any '+cat,dice:'deck',rows:rows.map((r,i)=>[i+1,i+1,r[l]])}))}};
+const anyT=cat=>ANY.tables.find(t=>t.cat===cat);
+
+const FAM=p=>p?.family?PACKS.filter(q=>q.family===p.family&&q.key!==p.key):[];
+/* Each story borrows from two kin packs, chosen once, so its flavour stays consistent. */
+function sources(g){const p=PK[g.pack]||null;if(g.borrow===false||!p)return{p,kin:[]};
+ if(!g.kin||g.kin.some(k=>!PK[k]))g.kin=shuffle(FAM(p).filter(q=>q.tables.length>12)).slice(0,2).map(q=>q.key);
+ return{p,kin:g.kin.map(k=>PK[k])}}
+/* A deck, not dice: rows already drawn this story don't come back until the table runs out. */
+function draw(g,p,t){
+ const k=p.key+'/'+(t.en||t.name),used=((g.used??={})[k]??=[]);
+ let free=t.rows.map((_,i)=>i).filter(i=>!used.includes(i));
+ if(!free.length){used.length=0;free=t.rows.map((_,i)=>i)}
+ const i=pick(free);used.push(i);return t.rows[i][2];
+}
+function catRoll(g,cat){
+ const{p,kin}=sources(g),[re,no]=CAT[cat],nm=t=>t.en||t.name,ok=t=>re.test(nm(t))&&!(no&&no.test(nm(t)));
+ const groups=[[.6,p?p.tables.filter(ok).map(t=>[p,t]):[]],[.25,kin.flatMap(q=>q.tables.filter(ok).map(t=>[q,t]))],[.25,[[ANY,anyT(cat)]]]].filter(x=>x[1].length);
+ let r=Math.random()*groups.reduce((a,x)=>a+x[0],0),grp=groups[groups.length-1][1];
+ for(const[w,l]of groups){if((r-=w)<0){grp=l;break}}
+ const[q,t]=pick(grp);return{text:draw(g,q,t),src:t.name,from:q===p||q===ANY?'':packTitle(q)};
+}
+
+/* Memory: what the world remembers about people and places. */
+function remember(g,x,text,att){if(!x)return;x.mem=[...(x.mem||[]),{n:g.scene,text:snip(text)}].slice(-6);if(att)x.att=att;x.seen=g.scene}
+const lastMem=x=>{const m=x?.mem?.[x.mem.length-1];return m?`${tx('Scene','Escena')} ${m.n}: ${m.text}`:''};
+function meet(g,pc,n){
+ let c=g.cast.find(x=>x.name===pc.name);
+ if(!c){c={id:uid(),name:pc.name,tags:typeof pc.tags==='string'?pc.tags:castTags(pc),kind:pc.kind,att:pc.kind==='threat'?'enemy':'neutral',met:n,mem:[]};g.cast.push(c)}
+ if(c.kind==='faction')clockFor(g,c);
+ return c;
+}
+/* Tags are stored with English keys (the director reads them); shown in the reader's language. */
+const TAGK={concept:'concepto',skills:'habilidades',frailty:'debilidad',gear:'equipo',goal:'objetivo',motive:'motivo',nemesis:'némesis',wants:'quiere',quirk:'rasgo',role:'papel',name:'nombre'};
+const tagsTxt=s=>ES()?String(s||'').replace(/\b(concept|skills|frailty|gear|goal|motive|nemesis|wants|quirk|role|name):/g,(m,k)=>TAGK[k]+':'):String(s||'');
+const castTags=c=>Object.entries(c.tags||{}).filter(([,v])=>v).map(([k,v])=>`${k}: ${v}`).join('; ')||c.text||'';
+function genNPC(g,hostile){
+ const{p}=sources(g),tr=p?.traits||{},R=k=>{const t=tr[k]&&findT(p,tr[k]);return t?draw(g,p,t):''};
+ const name=[R(rnd(2)?'name_female':'name_male')||R('name'),R('surname')].filter(Boolean).join(' ')||pick(ES()?['La desconocida','El viajero','La vigía','El lugareño','La mercader','El veterano','La vagabunda','El erudito']:['The stranger','The traveller','The watcher','The local','The merchant','The veteran','The drifter','The scholar']);
+ return{name,kind:hostile?'threat':'npc',tags:{concept:R('concept'),frailty:R('frailty'),wants:draw(g,ANY,anyT('want')),quirk:draw(g,ANY,anyT('quirk'))}};
+}
+function unmet(g,kinds){
+ const{p,kin}=sources(g),has=x=>g.cast.some(c=>c.name===x.name);
+ const own=(p?.cast||[]).filter(x=>kinds.includes(x.kind)&&!has(x));
+ return own.length?own:kin.flatMap(q=>q.cast).filter(x=>kinds.includes(x.kind)&&!has(x));
+}
+/* Prefer people not seen for a while. */
+const stale=(list,n)=>{if(!list.length)return null;const w=list.map(c=>Math.max(1,n-(c.seen??c.met??0)));let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<list.length;i++)if((r-=w[i])<0)return list[i];return list[0]};
+
+/* Faction clocks: what powerful people achieve while you're busy elsewhere. */
+function clockFor(g,c){
+ g.clocks??=[];let cl=g.clocks.find(x=>x.cid===c.id);
+ if(!cl&&(c.kind==='faction'||c.att==='enemy')){cl={id:uid(),cid:c.id,name:c.name,goal:tagOf(c,'goal')||tagOf(c,'wants')||tx(`gain power over ${cell(C().NOUNS)}`,`hacerse con el poder sobre: ${cell(C().NOUNS)}`),seg:0,max:4};g.clocks.push(cl)}
+ return cl;
+}
+function advance(g,cl,d,e){
+ if(!cl)return false;cl.seg=Math.max(0,Math.min(cl.max,cl.seg+d));
+ if(e)e.clv={name:cl.name,d,seg:cl.seg,max:cl.max};
+ return cl.seg>=cl.max;
+}
+function fireClock(g,cl){
+ const c=g.cast.find(x=>x.id===cl.cid);
+ push(g,{k:'clock',name:cl.name,goal:cl.goal,text:`${tx('What changes','Qué cambia')}: ${inspire()}`});
+ g.threads.push({id:uid(),text:tx(`Deal with the fallout: ${cl.name} achieved “${cl.goal}”`,`Afronta las consecuencias: ${cl.name} logró «${cl.goal}»`),done:false});
+ remember(g,c,`${tx('Achieved their goal','Logró su objetivo')}: ${cl.goal}`);
+ cl.seg=0;cl.fired=(cl.fired||0)+1;cl.goal=tx(`go further: ${cell(C().ACTIONS).toLowerCase()} ${cell(C().NOUNS)}`,`ir más allá: ${cell(C().ACTIONS).toLowerCase()} — ${cell(C().NOUNS)}`);
+}
+
+function newPlace(g){
+ const{p}=sources(g),known=new Set((g.places||[]).map(x=>x.name));
+ const fresh=(p?.places||[]).filter(x=>!known.has(short(x.name)));
+ let pl;
+ if(fresh.length&&rnd(5)<2){const x=pick(fresh);pl={name:short(x.name),text:x.text}}
+ else{const r=catRoll(g,'place');pl=r?{name:short(r.text),text:r.text===short(r.text)?'':r.text,from:r.from}:null}
+ if(!pl||known.has(pl.name))pl=ES()?{name:`${pick(['El camino','La sala','El mercado','La ruina','La torre','El campamento','El puente','El santuario','La guarida','El puerto','La bodega','El cruce','La taberna','La puerta','La arboleda','El taller'])} ${cell(C().ADJS)}`,text:`Algo aquí tiene que ver con «${cell(C().NOUNS)}».`}
+  :{name:`The ${cell(C().ADJS)} ${pick(['road','hall','market','ruin','tower','camp','bridge','shrine','den','harbor','cellar','crossroads','tavern','gate','grove','workshop'])}`,text:`Something here has to do with “${cell(C().NOUNS)}”.`};
+ const rec={id:uid(),...pl,mem:[]};(g.places??=[]).push(rec);return rec;
+}
+function frame(g,opt={}){
+ g.clocks??=[];g.places??=[];
+ const n=g.scene,f=opt.kind?0:d6();
+ let kind=opt.kind||(f<=3?'dramatic':f<=5?'quiet':'meanwhile');if(opt.place&&kind==='meanwhile')kind='dramatic';
+ const e={k:'scene',n,f,kind};
+ const setWho=c=>{if(!c)return;e.who=c.name;e.wid=c.id;e.att=c.att;e.mem=lastMem(c);e.back=(c.mem||[]).length>0;c.seen=n};
+ if(kind==='meanwhile'){
+  let c=rnd(3)?stale(g.cast.filter(x=>x.kind==='faction'||x.att==='enemy'),n):null;
+  if(!c){const u=unmet(g,['faction']);if(u.length)c=meet(g,pick(u),n)}
+  if(c){setWho(c);const cl=clockFor(g,c);if(cl){e.goal=cl.goal;if(advance(g,cl,d6()>=5?2:1,e))e.fire=cl.id}
+   e.hook=cl?tx(`${c.name} makes a move toward their goal: ${cl.goal}. How? ${inspire()}`,`${c.name} mueve ficha hacia su objetivo: ${cl.goal}. ¿Cómo? ${inspire()}`):tx(`${c.name} makes a move. How? ${inspire()}`,`${c.name} mueve ficha. ¿Cómo? ${inspire()}`)}
+  else e.hook=tx(`Whoever holds power acts. How? ${inspire()}`,`Quien tiene el poder actúa. ¿Cómo? ${inspire()}`);
+  e.moves=buildMoves(g,e);return e;
+ }
+ const pl=opt.place||(g.places.length&&rnd(5)<2?stale(g.places,n):newPlace(g));
+ e.place=pl.name;e.pid=pl.id;e.ptext=pl.text||'';e.pmem=lastMem(pl);e.pfrom=pl.from||'';pl.seen=n;pl.visits=(pl.visits||0)+1;
+ if(rnd(2)){const w=catRoll(g,'weather');if(w)e.air=short(w.text)}
+ const r=rnd(100);let c=null;
+ if(kind==='dramatic'){
+  const foes=g.cast.filter(x=>x.att==='enemy'&&x.seen!==n-1);
+  if(foes.length&&r<30)c=stale(foes,n);
+  else if(r<65){const u=unmet(g,['threat']);if(u.length)c=meet(g,pick(u),n)}
+  else if(r<80)c=meet(g,genNPC(g,true),n);
+  const t=catRoll(g,'trouble');e.hook=t.text;e.from=t.from;
+ }else{
+  const friends=g.cast.filter(x=>x.att!=='enemy'&&x.kind!=='faction'&&x.seen!==n-1);
+  if(friends.length&&r<40)c=stale(friends,n);
+  else if(r<62){const u=unmet(g,['npc','faction']);if(u.length)c=meet(g,pick(u),n)}
+  if(!c&&r<90)c=meet(g,genNPC(g,false),n);
+  const t=catRoll(g,'quiet');e.hook=t.text;e.from=t.from;
+ }
+ setWho(c);
+ const th=(g.threads||[]).filter(t=>!t.done);if(th.length)e.thread=pick(th).text;
+ e.moves=buildMoves(g,e);
+ return e;
+}
+/* When a scene closes, the place and the person in it remember how it ended. */
+function closeScene(g){
+ const i=g.log.map(e=>e.k).lastIndexOf('scene');if(i<0)return;const s=g.log[i];
+ const notes=g.log.slice(i+1).filter(e=>e.k==='note');const last=notes[notes.length-1];if(!last)return;
+ const pl=(g.places||[]).find(x=>x.id===s.pid);if(pl)remember(g,pl,last.text);
+ const c=g.cast.find(x=>x.id===s.wid);
+ const word=c?.name.split(' ').filter(w=>w.length>2&&!/^(the|el|la|los|las|del|de)$/i.test(w))[0]?.toLowerCase();
+ if(c&&word&&notes.some(nn=>nn.text.toLowerCase().includes(word)))remember(g,c,last.text);
+}
+function doScene(opt={}){
+ act('',g=>{closeScene(g);g.scene++;const e=push(g,frame(g,opt));
+  if(e.fire){const cl=g.clocks.find(x=>x.id===e.fire);delete e.fire;fireClock(g,cl)}
+  toastMsg=`${tx('Scene','Escena')} ${g.scene}: ${SCENE()[e.kind][0]}${e.place?tx(' at ',' en ')+e.place:''}`});
+ $('#txt').placeholder=tx('What do you do?','¿Qué haces?');
+}
+
+/* Moves: built from the scene's trouble, who is there, what they remember, and your own tags.
+   Each move: [label, question, label in Spanish, question in Spanish]. The patterns match both languages. */
+const KW=[[/trap|pit\b|collaps|cave-in|flood|fire|explo|fall|trampa|foso|derrumb|inund|fuego|incendi|caíd|cae\b|hund/i,[['Spot it in time','Do I see it coming in time?','Verlo a tiempo','¿Lo veo venir a tiempo?'],['Brace and endure','Do I come through it in one piece?','Aguantar el golpe','¿Salgo de esta de una pieza?']]],
+[/guard|patrol|soldier|agent|enforcer|watch|sentr|police|cop|knight|guardia|patrulla|soldad|agente|matón|vigía|centinela|policía|caballero/i,[['Slip past','Do I slip past unseen?','Colarme','¿Paso sin que me vean?'],['Bluff','Do they buy my story?','Echarme un farol','¿Se tragan mi historia?']]],
+[/chase|pursu|hunt|follow|track|persecu|persig|caza|sigu|rastr/i,[['Outrun them','Do I outrun them?','Dejarlos atrás','¿Consigo dejarlos atrás?'],['Lose them','Do I shake them off?','Despistarlos','¿Consigo despistarlos?']]],
+[/lock|door|seal|vault|puzzle|rune|mechanism|gate|cerrad|puerta|sell|cámara|acertijo|runa|mecanismo|portón/i,[['Find another way in','Is there another way in?','Buscar otra entrada','¿Hay otra forma de entrar?'],['Work it open','Do I get it open?','Forzarlo','¿Consigo abrirlo?']]],
+[/beast|creature|monster|swarm|wolf|wolves|spider|serpent|dragon|undead|ghoul|zombie|drone|robot|thing|bestia|criatura|monstruo|enjambre|lobo|araña|serpiente|dragón|no muerto|necrófago|zombi|dron/i,[['Scare it off','Do I drive it off without a fight?','Ahuyentarlo','¿Lo ahuyento sin pelear?'],['Stand my ground','Do I hold my ground?','Mantenerme firme','¿Aguanto mi posición?']]],
+[/sick|\bill\b|wound|poison|plague|disease|injur|fever|bleed|enferm|herid|veneno|plaga|fiebre|sangr/i,[['Tend to it','Can I treat it here?','Atenderlo','¿Puedo curarlo aquí?']]],
+[/storm|rain|snow|fog|heat|sand|wind|cold|blizzard|weather|tormenta|lluvia|nieve|niebla|calor|arena|viento|frío|ventisca/i,[['Find shelter','Do I find shelter in time?','Buscar refugio','¿Encuentro refugio a tiempo?']]],
+[/deal|trade|offer|bribe|debt|price|merchant|pay|contract|job|trato|comercio|oferta|soborn|deuda|precio|mercader|pag|contrato|encargo/i,[['Make a deal','Do we strike a fair deal?','Cerrar un trato','¿Cerramos un trato justo?'],['Haggle','Do I get a better price?','Regatear','¿Consigo un precio mejor?']]],
+[/rumou?r|whisper|secret|clue|letter|message|map|record|journal|lead|story|susurr|secreto|pista|carta|mensaje|mapa|registro|diario|historia/i,[['Dig deeper','Do I find out more?','Indagar más','¿Averiguo algo más?']]],
+[/missing|lost|kidnap|captive|prisoner|rescue|innocent|desapareci|perdid|secuestr|cautiv|prisioner|rescat|inocente/i,[['Search for them','Do I find a trace of them?','Buscar su rastro','¿Encuentro algún rastro?']]],
+[/fight|attack|ambush|raid|battle|bandit|thug|assassin|mercenar|pelea|ataque|ataca|embosc|incursión|batalla|bandid|asesin/i,[['Strike first','Do I strike before they do?','Golpear primero','¿Golpeo antes que ellos?']]],
+[/ritual|spell|magic|sorcer|curse|spirit|ghost|haunt|psychic|hechiz|magia|brujer|maldici|espíritu|fantasma|encantad|psíquic/i,[['Resist it','Do I resist its pull?','Resistirme','¿Resisto su influjo?'],['Break it','Can I break it?','Romperlo','¿Puedo romperlo?']]],
+[/stranger|help|join|recogni|acquaint|desconocid|ayuda|unirse|reconoc|conocido/i,[['Hear them out','Is what they say true?','Escucharle','¿Es verdad lo que dice?']]]];
+const GEN_D=[['ask','Talk my way through','Can I talk my way through this?','Salir hablando','¿Puedo salir de esta hablando?'],['ask','Get away','Do I get away clean?','Escapar','¿Escapo sin daños?'],['ask','Push through','Do I push through before it gets worse?','Abrirme paso','¿Me abro paso antes de que empeore?'],['ask','Hide','Do I find somewhere to hide?','Esconderme','¿Encuentro dónde esconderme?'],['ask','Take a bold risk','Does my gamble pay off?','Arriesgarlo todo','¿Me sale bien la apuesta?'],['inspire','Look for an edge','','Buscar una ventaja','']];
+const GEN_Q=[['inspire','Look around','','Echar un vistazo',''],['rest','Rest and recover','','Descansar y recuperarme',''],['ask','Gather supplies','Do I find what I need here?','Reunir provisiones','¿Encuentro aquí lo que necesito?'],['ask','Make a friend','Does someone here take my side?','Hacer un amigo','¿Alguien de aquí se pone de mi parte?'],['ask','Plan ahead','Do I learn something useful about what lies ahead?','Planear','¿Averiguo algo útil sobre lo que me espera?'],['ask','Ask around','Has anyone here heard anything useful?','Preguntar por ahí','¿Alguien de aquí ha oído algo útil?']];
+function buildMoves(g,e){
+ const M=[],seen=new Set(),add=(t,l,q,o={})=>{if(!seen.has(l)){seen.add(l);M.push([t,l,q,o])}};
+ const c=e.wid&&g.cast.find(x=>x.id===e.wid),w=art(e.who);
+ if(e.kind==='meanwhile'){add('ask',tx('Does an ally act on their own?','¿Actúa algún aliado por su cuenta?'),tx('Does an ally act on their own?','¿Actúa algún aliado por su cuenta?'));add('ask',tx('Do I hear of it?','¿Me entero?'),w?tx(`Do I learn what ${w} did?`,`¿Me entero de lo que hizo ${w}?`):tx('Do I learn what they did?','¿Me entero de lo que hicieron?'));add('scene',tx('Back to the Protagonist','Volver al Protagonista'),'');return M}
+ if(c){
+  if(e.kind==='dramatic'||c.att==='enemy')add('fight',tx(`Fight ${w}`,`Luchar contra ${w}`),c.name,{who:c.id});
+  if(c.att==='enemy')add('ask',tx(`Settle the score with ${w}`,`Ajustar cuentas con ${w}`),tx(`Do I finally get the better of ${w}?`,`¿Por fin le gano la partida a ${w}?`),{who:c.id,social:1});
+  else if(c.att==='ally')add('ask',tx(`Ask ${w} for help`,`Pedir ayuda a ${w}`),tx(`Will ${w} help me?`,`¿Me ayudará ${w}?`),{who:c.id,social:1});
+  else add('ask',tx(`Talk to ${w}`,`Hablar con ${w}`),e.kind==='dramatic'?tx(`Can I talk ${w} down?`,`¿Consigo calmar a ${w}?`):tx(`Does ${w} tell me something useful?`,`¿Me cuenta ${w} algo útil?`),{who:c.id,social:1});
+  const cl=(g.clocks||[]).find(x=>x.cid===c.id);if(cl)add('ask',tx(`Undermine ${w}`,`Sabotear a ${w}`),tx(`Do I set back ${w}’s plans?`,`¿Consigo frenar los planes de ${w}?`),{clock:cl.id,who:c.id});
+ }
+ const L=ES()?2:0;
+ for(const m of shuffle(KW.filter(([re])=>re.test((e.hook||'')+' '+(e.air||''))).flatMap(x=>x[1])).slice(0,2))add('ask',m[L],m[L+1]);
+ const tags=[...split(g.hero.skills),...split(g.hero.gear)];
+ if(tags.length){const t=pick(tags);add('ask',tx(`Use ${t}`,`Usar: ${t}`),tx(`Does my ${t.toLowerCase()} get me through this?`,`¿Me saca de esta mi ${t.toLowerCase()}?`),{st:1,tag:t})}
+ if(e.thread&&e.kind==='quiet')add('ask',tx('Follow a lead','Seguir una pista'),tx(`Do I find a lead on “${e.thread}”?`,`¿Encuentro una pista sobre «${e.thread}»?`));
+ for(const m of shuffle(e.kind==='dramatic'?GEN_D:GEN_Q)){if(M.length>=6)break;add(m[0],m[ES()?3:1],m[ES()?4:2])}
+ return M;
+}
+function whatNow(){
+ const g=G(),pl=g.places||[],th=g.threads.filter(t=>!t.done);
+ sheet(`<h2>${tx('What now?','¿Y ahora?')}</h2><p class="small">${tx('Go anywhere, talk to anyone, chase anything. Or let the dice decide.','Ve a donde quieras, habla con quien quieras, persigue lo que quieras. O deja que decidan los dados.')}</p><div class="stack">
+ <button class="btn blue" data-mv="scene">${tx('Let the dice decide (next scene)','Que decidan los dados (siguiente escena)')}</button>
+ <button class="btn ghost" data-mv="travel">${tx('Go somewhere new','Ir a un lugar nuevo')}</button>
+ <button class="btn ghost" data-mv="explore">${tx('Explore where I am','Explorar donde estoy')}</button>
+ <button class="btn ghost" data-mv="rest">${tx('Rest and recover','Descansar y recuperarme')}</button>
+ <button class="btn ghost" data-mv="shake">${tx('Shake things up (Twist)','Agitar las cosas (Giro)')}</button></div>
+ ${pl.length?`<h3>${tx('Return to…','Volver a…')}</h3><div class="row">${pl.map(x=>`<button class="btn ghost" data-goto="${x.id}">${esc(x.name)}</button>`).join('')}</div>`:''}
+ ${g.cast.length?`<h3>${tx('Seek out…','Buscar a…')}</h3><div class="row">${g.cast.map(c=>`<button class="btn ghost" data-seek="${c.id}">${esc(c.name)}</button>`).join('')}</div>`:''}
+ ${th.length?`<h3>${tx('Chase a thread','Seguir un hilo')}</h3><div class="stack">${th.map(t=>`<button class="btn ghost" data-chase="${t.id}" style="text-align:left">${esc(t.text)}</button>`).join('')}</div>`:''}`);
+}
+function prefill(q,o={}){closeSheet();ui.tab='story';ui.stance=o.st||0;ui.tag=o.tag||null;ui.pending=(o.who||o.clock)?o:null;render();const t=$('#txt');t.value=q;fit();t.focus();t.setSelectionRange(q.length,q.length)}
+function resolveThread(id){
+ act('',g=>{const t=g.threads.find(x=>x.id===id);t.done=!t.done;if(!t.done)return;
+  push(g,{k:'sys',text:tx(`Milestone: “${t.text}” is resolved.`,`Hito: «${t.text}» queda resuelto.`)});
+  const p=pack(),st=p?.seeds&&findT(p,p.seeds);const r=st?{roll:'',text:draw(g,p,st)}:{roll:'',text:setupText().replace(/\n/g,'; ')};
+  push(g,{k:'roll',title:tx('The world moves on — a new hook','El mundo sigue — un nuevo gancho'),roll:r.roll,text:r.text});g.threads.push({id:uid(),text:r.text,done:false});
+  toastMsg=tx('Milestone! A new hook appears.','¡Hito! Aparece un nuevo gancho.')});
+}
+function doDead(){
+ const o=oracle(0);
+ act('',g=>{const e=push(g,{k:'ask',q:tx('Dead end: does something or someone point toward a new way forward?','Callejón sin salida: ¿algo o alguien señala un nuevo camino?'),st:0,...o});
+  e.note=o.out.startsWith('yes')?tx('A new element appears.','Aparece un elemento nuevo.'):o.out==='no_but'?tx('The path stays closed, and you see why.','El camino sigue cerrado, y ves por qué.'):tx('Pull back to the goal and start a scene from another angle.','Vuelve al objetivo y empieza una escena desde otro ángulo.');toastMsg=OUT()[o.out][0]});
+}
+
+/* ---------- render ---------- */
+function renderShell(){
+ document.documentElement.lang=LANG();
+ const set=(s,t)=>{const el=$(s);if(el)el.textContent=t};
+ set('#lLuck',tx('Luck','Suerte'));set('#lTwist',tx('Twist','Giro'));
+ set('#qNow',tx('What now?','¿Y ahora?'));set('#qScene',tx('Next scene','Siguiente escena'));set('#qInspire',tx('Inspire','Inspiración'));set('#qTwist',tx('Twist','Giro'));set('#qDead',tx('Dead end','Sin salida'));
+ const sg=document.querySelectorAll('#segDice button');sg[0].textContent=tx('Disadvantage','Desventaja');sg[1].textContent=tx('Even','Normal');sg[2].textContent=tx('Advantage','Ventaja');
+ $('#segDice').setAttribute('aria-label',tx('Dice','Dados'));$('#menuBtn').setAttribute('aria-label',tx('Menu','Menú'));
+ set('#ask',tx('Ask','Preguntar'));set('#write',tx('Write','Escribir'));set('#toast button',tx('Undo','Deshacer'));
+ const tt=$('#txt');if(!tt.value)tt.placeholder=tx('Ask a yes/no question, or write what happens…','Haz una pregunta de sí o no, o escribe lo que pasa…');
+ const N={story:tx('Story','Historia'),hero:tx('Hero','Héroe'),world:tx('World','Mundo'),tables:tx('Tables','Tablas'),rules:tx('Rules','Reglas')};
+ for(const b of document.querySelectorAll('nav button'))b.textContent=N[b.dataset.t];
+}
+function render(){
+ const g=G();if(!g)return;const p=pack();
+ $('#gSub').textContent=[g.name,packTitle(p)].join(' · ');
+ $('#gName').innerHTML=g.scene?`${tx('Scene','Escena')} ${roman(g.scene)} <small>· ${esc(SCENE()[g.log.filter(e=>e.k==='scene').pop()?.kind||'quiet'][0].toLowerCase())}</small>`:esc(tx('Before the first scene','Antes de la primera escena'));
+ $('#hLuck').innerHTML=Array.from({length:6},(_,i)=>`<i class="${i<g.hero.luck?'on':''}"></i>`).join('');
+ $('#hTwist').innerHTML=Array.from({length:3},(_,i)=>`<i class="${i<g.twist?'on':''}">/</i>`).join('');
+ $('#hTwist').setAttribute('aria-label',`${g.twist}/3`);$('#hLuck').setAttribute('aria-label',`${g.hero.luck}/6`);
+ renderConf();renderLog();renderDock();renderTabs();
+ const t=ui.tab==='story'?ui.side:ui.tab;
+ ({hero:renderHero,world:renderWorld,tables:renderTables,rules:renderRules})[t]?.();
+}
+function renderTabs(){
+ const wide=matchMedia('(min-width:980px)').matches;
+ if(ui.tab!=='story')ui.side=ui.tab;
+ const cur=wide&&ui.tab==='story'?ui.side:ui.tab;
+ for(const v of document.querySelectorAll('.view'))v.classList.toggle('on',v.id==='v-'+cur||(wide&&v.id==='v-story'));
+ for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-current',b.dataset.t===cur);
+}
+const coins=(n,foe)=>`<div class="coins${foe?' foe':''}">${Array.from({length:6},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}</div>`;
+function renderConf(){
+ const g=G(),c=g.conf,el=$('#conf');el.classList.toggle('on',!!c);
+ $('#qConflict').textContent=c?tx('End conflict','Terminar conflicto'):tx('Conflict','Conflicto');$('#qConflict').classList.toggle('hot',!!c);
+ if(!c)return el.innerHTML='';
+ el.innerHTML=`<b>${tx('Conflict','Conflicto')}</b><div class="side">${esc(G().hero.name||tx('You','Tú'))} ${coins(g.hero.luck)}<button data-l="me-1" aria-label="${tx('Lose 1 Luck','Perder 1 de Suerte')}">−</button><button data-l="me+1" aria-label="${tx('Gain 1 Luck','Ganar 1 de Suerte')}">+</button></div>
+ <div class="side">${esc(c.name)} ${coins(c.foe,1)}<button data-l="foe-1" aria-label="${tx('Opponent loses 1','El rival pierde 1')}">−</button><button data-l="foe+1" aria-label="${tx('Opponent gains 1','El rival gana 1')}">+</button></div>`;
+}
+const ROT=['-1.6deg','1.1deg','-.7deg','1.6deg'];
+function entryHTML(e,i){
+ if(e.k==='note')return`<li class="note" data-i="${i}"><p>${esc(e.text)}</p></li>`;
+ if(e.k==='ask'){
+  const kc=Math.max(...e.C),kr=Math.max(...e.R);let usedC=false,usedR=false;
+  const dc=e.C.map(v=>{const off=v!==kc||usedC;if(!off)usedC=true;return die(v,'c'+(off?' off':''))}).join('');
+  const dr=e.R.map(v=>{const off=v!==kr||usedR;if(!off)usedR=true;return die(v,'r'+(off?' off':''))}).join('');
+  const bits=[OUT()[e.out][1],...askBits(e)];
+  return`<li class="ask ${e.out.split('_')[0]}" data-i="${i}" style="--r:${ROT[i%4]}">${e.q?`<div class="q">${esc(e.q)}</div>`:''}<div class="stamp">${dc}${dr}<span class="out">${OUT()[e.out][0]}</span></div><div class="m">${bits.join(' ')}</div></li>`;
+ }
+ if(e.k==='twist')return`<li class="tcard wide twist" data-i="${i}"><i class="tape y"></i><span class="lab">${tx('Twist','Giro')}</span><b>${esc(e.text)}</b></li>`;
+ if(e.k==='scene'){
+  if(!e.moves)e.moves=buildMoves(G(),e);
+  const from=x=>x?` <span class="small">(${tx('from','de')} ${esc(x)})</span>`:'';
+  const card=(lab,name,body,cls,tape)=>`<div class="tcard ${cls||''}"><i class="tape ${tape||''}"></i><span class="lab">${lab}</span>${name?`<b>${esc(name)}</b>`:''}${body||''}</div>`;
+  const cards=[];
+  let pt=e.ptext&&e.ptext!==e.place?e.ptext:'';const base=String(e.place||'').replace(/…$/,'');if(pt.startsWith(base))pt=pt.slice(base.length).replace(/^[\s—:.\-…)(]+/,'');
+  if(e.place)cards.push(card(tx('Where','Dónde'),e.place,`${pt?`<span class="tx">${esc(snip(pt))}</span>`:''}${from(e.pfrom)}${e.pmem?`<span class="hand">${tx('last time','la última vez')}: ${esc(e.pmem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`));
+  if(e.who){const foe=e.att==='enemy',al=e.att==='ally';cards.push(card(`${tx('Who','Quién')}${foe?' · '+tx('Enemy','Enemigo'):al?' · '+tx('Ally','Aliado'):''}`,e.who,`${e.back?`<span class="tx">${tx('Returns.','Vuelve.')}</span>`:''}${e.mem?`<span class="hand">${esc(e.mem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`,foe?'foe':al?'ally':'','y'))}
+  if(e.hook){const s=short(e.hook),nm=s.endsWith('…')?'':s,rest=nm?e.hook.slice(s.length).replace(/^[\s—:.\-]+/,''):e.hook;
+   cards.push(card(e.kind==='dramatic'?tx('Trouble','Problema'):e.kind==='quiet'?tx('Here','Aquí'):tx('Meanwhile','Mientras tanto'),nm,`${rest?`<span class="tx">${esc(rest)}</span>`:''}${from(e.from)}${e.clv||e.cl?`<span class="hand">${esc(e.clv?clText(e.clv):e.cl)}</span>`:''}`,'',''))}
+  const lines=[e.air&&`<p><b>${tx('Air','Ambiente')}:</b> ${esc(e.air)}</p>`,e.thread&&`<p><b>${tx('On your mind','En tu cabeza')}:</b> ${esc(e.thread)}</p>`].filter(Boolean).join('');
+  const mv=i===lastScene?`<div class="moves"><span class="hand">${tx('What will you do?','¿Qué vas a hacer?')}</span>${e.moves.map(([t,l,x,o])=>`<button data-mv="${t}" data-x="${esc(x||'')}" data-o="${esc(JSON.stringify(o||{}))}"><i class="box"></i><span>${esc(l)}</span>${o?.st?'<em>+1</em>':''}</button>`).join('')}<button data-mv="now">${tx('…or something else','…o algo distinto')}</button></div>`:'';
+  return`<li class="scene" data-i="${i}"><h4>${tx('Scene','Escena')} ${roman(e.n)} <small>· ${SCENE()[e.kind][0].toLowerCase()}${e.f?` (${tx('rolled','tirada')} ${e.f})`:''}</small></h4><p class="hand">${SCENE()[e.kind][1]}</p>${cards.length?`<div class="cards">${cards.join('')}</div>`:''}${lines?`<div class="fr">${lines}</div>`:''}${mv}</li>`;
+ }
+ if(e.k==='clock')return`<li class="tcard wide twist" data-i="${i}"><i class="tape"></i><span class="lab">${tx('Faction clock filled','Reloj de facción completo')}</span><b>${esc(tx(`${e.name} achieves their goal: ${e.goal}`,`${e.name} logra su objetivo: ${e.goal}`))}</b><span class="tx">${esc(e.text)} ${tx('A new thread opens.','Se abre un nuevo hilo.')}</span></li>`;
+ if(e.k==='roll')return`<li class="tcard wide" data-i="${i}"><i class="tape ${i%2?'y':''}"></i><span class="lab">${esc(e.title)}${e.roll?' · '+esc(e.roll):''}</span><b>${esc(e.text)}</b></li>`;
+ return`<li class="sys" data-i="${i}">${esc(e.text)}</li>`;
+}
+let lastScene=-1;
+const bigDie=(v,cls,x,y,r)=>`<g transform="translate(${x},${y}) rotate(${r} 25 25)"><rect width="50" height="50" rx="10" class="${cls}"/>${PIPS[v].map(([a,b])=>`<circle cx="${a*12.5}" cy="${b*12.5}" r="4.5" class="${cls}p"/>`).join('')}</g>`;
+function renderLog(){
+ const g=G();lastScene=g.log.map(e=>e.k).lastIndexOf('scene');
+ $('#log').innerHTML=g.log.length?g.log.map(entryHTML).join(''):`<li class="empty" style="cursor:default"><svg viewBox="0 0 130 70" aria-hidden="true"><style>.c{fill:#f4efe3;stroke:#101614;stroke-width:1.5}.cp{fill:#101614}.r{fill:#c43d2b}.rp{fill:#f4efe3}</style>${bigDie(5,'c',8,10,-8)}${bigDie(2,'r',68,14,10)}</svg><p class="hand">${tx('A blank page.','Una página en blanco.')}</p><p>${tx('Tap <b>Next scene</b> to start, or roll a seed in <b>Tables</b>. Write what happens. When you don\'t know, ask the oracle.','Pulsa <b>Siguiente escena</b> para empezar, o tira una semilla en <b>Tablas</b>. Escribe lo que pasa. Cuando no lo sepas, pregunta al oráculo.')}</p></li>`;
+}
+const scrollLog=()=>requestAnimationFrame(()=>{const l=$('#log');l.scrollTop=l.scrollHeight});
+function renderDock(){
+ for(const b of document.querySelectorAll('.seg button'))b.setAttribute('aria-pressed',+b.dataset.s===ui.stance);
+ const h=G().hero,sp=s=>String(s||'').split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
+ const tags=[...sp(h.concept),...sp(h.skills),...sp(h.gear)].map(t=>[t,'h']).concat(sp(h.frailty).map(t=>[t,'k']));
+ $('#tags').innerHTML=tags.map(([t,c])=>`<button class="${c}" data-tag="${esc(t)}" data-c="${c}" aria-pressed="${ui.tag===t}">${c==='h'?'+':'−'} ${esc(t)}</button>`).join('');
+}
+function renderHero(){
+ const g=G(),h=g.hero,p=pack(),tr=p?.traits||{};
+ const can={name:!!(tr.name_female||tr.name_male||tr.name),concept:!!tr.concept,skills:!!tr.skills,frailty:!!tr.frailty,gear:!!tr.gear};
+ const F=C().HERO_F,lab=k=>F.find(x=>x[0]===k)[1];
+ const fld=k=>`<div class="fld"><label for="h-${k}">${lab(k)}</label><div class="in">${k==='skills'||k==='gear'?`<textarea id="h-${k}" data-h="${k}" rows="2">${esc(h[k])}</textarea>`:`<input id="h-${k}" data-h="${k}" value="${esc(h[k])}" autocomplete="off">`}${can[k]?`<button data-rh="${k}" aria-label="${tx('Roll','Tirar')}: ${lab(k)}">${tx('roll','tirar')}</button>`:''}</div></div>`;
+ $('#v-hero').innerHTML=`<div class="tcard hero-card"><i class="tape"></i><i class="tape y"></i>
+  <h2 id="heroName">${esc(h.name||tx('Your Protagonist','Tu Protagonista'))}</h2><span class="small" style="font-style:italic">${esc(h.concept||'')}</span>
+  <div class="fld" style="margin:12px 0 0"><label>${tx('Luck','Suerte')}</label><div class="luck">${Array.from({length:7},(_,i)=>`<button data-luck="${i}" class="${i<=h.luck&&i>0?'on':''}">${i}</button>`).join('')}</div><span class="hand" style="font-size:17px">${tx('starts at 6 for each conflict and resets after','empieza en 6 en cada conflicto y se repone al terminar')}</span></div></div>
+ <div class="row" style="margin-bottom:14px">${p&&tr.concept?`<button class="btn blue" id="rollHero">${tx('Roll a whole hero','Tirar un héroe completo')}</button>`:''}<span class="small">${tx('No stats: just tags. Skills and gear help a roll, a frailty hurts it.','Sin atributos: solo etiquetas. Las habilidades y el equipo ayudan en una tirada; la debilidad la perjudica.')}</span></div>
+ ${F.map(([k])=>fld(k)).join('')}
+ ${(p?.meters||[]).map(m=>{const v=g.meters[m.key]??m.start??0;return`<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(m.label)}</b><div class="row"><button class="btn ghost" data-m="${m.key}" data-d="-1" aria-label="${tx('Lower','Bajar')}">−</button><b style="font-size:22px">${v}${m.steps?' · '+esc(m.steps[v-(m.min||0)]||''):''}</b><button class="btn ghost" data-m="${m.key}" data-d="1" aria-label="${tx('Raise','Subir')}">+</button></div></div><p class="small" style="margin:6px 0 0">${esc(m.note||'')}</p></div>`}).join('')}
+ <div class="fld"><label for="h-notes">${tx('Notes, relationships, conditions','Notas, relaciones, estados')}</label><textarea id="h-notes" data-h="notes" rows="4">${esc(h.notes)}</textarea></div>
+ <p class="hand" style="font-size:18px">${tx('tap a skill or piece of gear above the question box, and the roll gets advantage','toca una habilidad o equipo sobre la caja de preguntas y la tirada tendrá ventaja')}</p>`;
+}
+const pie=(seg,max,s=40)=>{const r=s/2-2,c=s/2;let p='';for(let i=0;i<max;i++){const a0=i/max*2*Math.PI-Math.PI/2,a1=(i+1)/max*2*Math.PI-Math.PI/2;p+=`<path d="M${c} ${c}L${(c+r*Math.cos(a0)).toFixed(1)} ${(c+r*Math.sin(a0)).toFixed(1)}A${r} ${r} 0 0 1 ${(c+r*Math.cos(a1)).toFixed(1)} ${(c+r*Math.sin(a1)).toFixed(1)}Z" class="${i<seg?'on':''}"/>`}return`<svg class="pie" width="${s}" height="${s}" viewBox="0 0 ${s} ${s}" role="img" aria-label="${seg}/${max}">${p}</svg>`};
+function renderWorld(){
+ const g=G(),p=pack(),A={ally:tx('Ally','Aliado'),enemy:tx('Foe','Enemigo')};
+ const people=[...g.cast].sort((a,b)=>(b.seen??b.met??0)-(a.seen??a.met??0));
+ $('#v-world').innerHTML=`<h2>${tx('The scrapbook','El álbum')}</h2><p class="hand" style="color:var(--soft)">${tx('everyone you\'ve met, where you\'ve been, what\'s coming','todos los que conociste, dónde estuviste, lo que se avecina')}</p>
+ <h3>${tx('People','Personas')}</h3>
+ <div class="scrap">${people.map(c=>`<div class="tcard ${c.att==='enemy'?'foe':c.att==='ally'?'ally':''}"><i class="tape ${c.att==='ally'?'y':''}"></i><div class="top"><b>${esc(c.name)}</b><span class="lab">${A[c.att]||'?'}</span></div>${c.tags?`<span class="tx">${esc(snip(tagsTxt(c.tags)))}</span>`:''}${(c.mem||[]).slice(-3).map(m=>`<span class="hand">${tx('sc','esc')} ${m.n}: ${esc(m.text)}</span>`).join('')}<div class="acts2"><button data-att="${c.id}">${tx('Attitude','Actitud')}</button><button data-ca="${c.id}">${tx('Delete','Borrar')}</button></div></div>`).join('')}</div>
+ ${people.length?'':`<p class="hand" style="color:var(--soft)">${tx('No one yet.','Nadie todavía.')}</p>`}
+ <form class="stack" id="fCast" style="display:grid;gap:8px;margin:16px 0 8px"><input id="nCast" placeholder="${tx('Name','Nombre')}"><input id="tCast" placeholder="${tx('Tags: concept, skills, frailty, what they want','Etiquetas: concepto, habilidades, debilidad, lo que quiere')}"><div class="row"><button class="btn">${tx('Add','Añadir')}</button><button type="button" class="btn ghost" id="rCast">${tx('Roll','Tirar')}</button>${p?.cast.length?`<button type="button" class="btn ghost" id="pCast">${tx('From the pack','Del pack')}</button>`:''}</div></form>
+ <h3>${tx('What they\'re working toward','Hacia dónde van')}</h3><p class="small">${tx('Faction clocks move in Meanwhile scenes, on twists and on bad rolls. Undermine them in play to push them back. When one fills, the world changes.','Los relojes de facción avanzan en escenas de Mientras tanto, con los giros y con las malas tiradas. Sabotéalos en juego para hacerlos retroceder. Cuando uno se llena, el mundo cambia.')}</p>
+ ${(g.clocks||[]).map(cl=>`<div class="clock">${pie(cl.seg,cl.max)}<span class="tx"><b>${esc(cl.name)}</b>: ${esc(cl.goal)}${cl.fired?` · ${tx('achieved','logrado')} ${cl.fired}×`:''}${cl.max-cl.seg===1?` <span class="hand" style="color:var(--red)">${tx('one more!','¡uno más!')}</span>`:''}</span><button class="mini" data-clk="${cl.id}" data-d="-1" aria-label="${tx('Set back','Retrasar')}">−</button><button class="mini" data-clk="${cl.id}" data-d="1" aria-label="${tx('Advance','Avanzar')}">+</button><button class="mini" data-clkdel="${cl.id}" aria-label="${tx('Delete','Borrar')}">×</button></div>`).join('')||`<p class="hand" style="color:var(--soft)">${tx('No clocks yet. They appear when you meet a faction.','Aún no hay relojes. Aparecen cuando conoces a una facción.')}</p>`}
+ <form class="row" id="fClock" style="margin-top:8px"><input id="nClock" placeholder="${tx('Who','Quién')}" style="flex:1 1 120px"><input id="gClock" placeholder="${tx('Wants to…','Quiere…')}" style="flex:2 1 160px"><button class="btn">${tx('Add clock','Añadir reloj')}</button></form>
+ <h3>${tx('Threads','Hilos')}</h3><p class="small">${tx('Open goals, mysteries and promises. Roll one when the story needs a push.','Objetivos, misterios y promesas abiertos. Tira uno cuando la historia necesite un empujón.')}</p>
+ <ul class="list">${g.threads.map(t=>`<li class="${t.done?'done':''}"><span class="tx">${esc(t.text)}</span><button data-th="${t.id}" data-a="done">${t.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button><button data-th="${t.id}" data-a="del">${tx('Delete','Borrar')}</button></li>`).join('')||`<li class="none">${tx('No threads yet.','Aún no hay hilos.')}</li>`}</ul>
+ <form class="row" id="fThread" style="margin-top:8px"><input id="nThread" placeholder="${tx('Find who sold the map','Descubrir quién vendió el mapa')}" style="flex:1"><button class="btn">${tx('Add','Añadir')}</button><button type="button" class="btn ghost" id="rThread">${tx('Roll','Tirar')}</button></form>
+ <h3>${tx('Places I\'ve been','Lugares donde estuve')}</h3>
+ <ul class="list">${(g.places||[]).map(x=>`<li><span class="tx"><b>${esc(x.name)}</b>${x.visits?` <span class="small">×${x.visits}</span>`:''}${x.mem?.length?` <span class="hand">${esc(x.mem[x.mem.length-1].text)}</span>`:''}</span><button data-goto="${x.id}">${tx('Go','Ir')}</button></li>`).join('')||`<li class="none">${tx('None yet: tap “What now?” and go somewhere new.','Ninguno todavía: pulsa «¿Y ahora?» y ve a un lugar nuevo.')}</li>`}</ul>
+ ${p?.places.length?`<h3>${tx('Places in','Lugares de')} ${esc(packTitle(p))}</h3>${p.places.map((pl,i)=>`<details><summary>${esc(pl.name)}</summary><p>${esc(pl.text)}</p><button class="btn ghost" data-pl="${i}">${tx('Go here (add to journal)','Ir aquí (añadir al diario)')}</button></details>`).join('')}`:''}`;
+}
+function renderLast(){const el=$('#last');if(!el)return;const l=ui.last;el.classList.toggle('on',!!l);if(l)el.innerHTML=`<i class="tape y"></i><span class="lab">${esc(l.title)}${l.roll?' · '+esc(l.roll):''}</span><b>${esc(l.text)}</b>`}
+function renderTables(){
+ const p=pack(),f=ui.filter.toLowerCase();
+ const groups={};(p?.tables||[]).forEach((t,i)=>{if(f&&!(t.name+' '+t.section).toLowerCase().includes(f))return;(groups[t.section]??=[]).push([t,i])});
+ const core=[['oracle',tx('Oracle (yes/no)','Oráculo (sí/no)'),'2d6'],['inspire',tx('Inspiration','Inspiración'),'d66×3'],['twist',tx('Twist','Giro'),'2d6'],['scene',tx('Scene transition','Transición de escena'),'d6'],['setup',tx('Build the setup','Preparar la situación'),'6d6'],['premise',tx('Adventure maker','Generador de aventuras'),'d66'],['d6',tx('Plain d6','d6 simple'),'d6'],['d66',tx('Plain d66','d66 simple'),'d66']];
+ $('#v-tables').innerHTML=`<h2>${tx('Tables','Tablas')}</h2><div id="last" class="tcard"></div>
+ <h3>${tx('Loner core','Núcleo de Loner')}</h3><div class="tbl">${core.map(([k,n,d])=>`<button class="core" data-core="${k}">${n}<small>${d}</small></button>`).join('')}</div>
+ ${p?`<h3>${esc(packTitle(p))}</h3><input id="tFilter" placeholder="${tx(`Filter ${p.tables.length} tables`,`Filtrar ${p.tables.length} tablas`)}" value="${esc(ui.filter)}" style="margin-bottom:10px">
+ ${Object.entries(groups).map(([s,ts])=>`<p class="small" style="margin:14px 0 6px"><b>${esc(s)}</b></p><div class="tbl">${ts.map(([t,i])=>`<button data-pt="${i}">${esc(t.name)}<small>${esc(t.dice)}</small></button>`).join('')}</div>`).join('')||`<p class="small">${tx('No tables match.','Ninguna tabla coincide.')}</p>`}`:`<p class="small">${tx('This story uses core rules only. Pick an adventure pack from the menu to get its tables.','Esta historia usa solo las reglas básicas. Elige un pack de aventura en el menú para tener sus tablas.')}</p>`}`;
+ renderLast();
+}
+function md(t){
+ const L=esc(t).split('\n');let h='',ul=false,tb=[];
+ const inl=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|\W)\*(\S.*?)\*/g,'$1<i>$2</i>');
+ const flushT=()=>{if(!tb.length)return;const rows=tb.filter(r=>!/^\|?\s*:?-{2,}/.test(r)).map(r=>r.replace(/^\||\|$/g,'').split('|'));h+=`<div class="scroll"><table>${rows.map((r,i)=>`<tr>${r.map(c=>`<${i?'td':'th'}>${inl(c.trim())}</${i?'td':'th'}>`).join('')}</tr>`).join('')}</table></div>`;tb=[]};
+ for(const raw of L){const l=raw.trim();
+  if(l.startsWith('|')){if(ul){h+='</ul>';ul=false}tb.push(l);continue}flushT();
+  if(/^[-*] /.test(l)){if(!ul){h+='<ul>';ul=true}h+=`<li>${inl(l.slice(2))}</li>`;continue}
+  if(ul){h+='</ul>';ul=false}
+  if(!l)continue;const m=/^(#{1,6})\s+(.*)/.exec(l);
+  h+=m?`<p><b>${inl(m[2])}</b></p>`:`<p>${inl(l)}</p>`;
+ }
+ flushT();if(ul)h+='</ul>';return h;
+}
+function renderRules(){
+ const p=pack(),O=OUT();
+ const R=ES()?[
+ ['El bucle','Plantea una escena. Escribe lo que hace tu Protagonista. Cuando el resultado sea incierto, pregunta al oráculo. Interpreta la respuesta en la historia y escribe lo que pasa. Cuando el objetivo de la escena se resuelva, se bloquee o se abandone, tira la siguiente escena.'],
+ ['El oráculo','Haz una pregunta de sí o no orientada a lo que quiere tu Protagonista, de modo que «Sí, y…» sea el mejor resultado. Tira un dado de Suerte (marfil) y uno de Riesgo (rojo). Si Suerte es mayor: <b>Sí</b>. Si Riesgo es mayor: <b>No</b>. Si son distintos y ambos son 3 o menos, añade <b>pero…</b>; si ambos son 4 o más, añade <b>y…</b>. Dados iguales: <b>Sí, pero…</b> y el contador de Giro sube 1. Lo obvio no se tira.'],
+ ['Ventaja y desventaja','Una habilidad, un equipo o una etiqueta útil para el momento añade un segundo dado de Suerte. Una debilidad, una herida o un estado hostil añade un segundo dado de Riesgo. Quédate con el más alto de cada color. Se anulan entre sí, y las etiquetas extra nunca añaden más dados. Toca una etiqueta sobre la caja de preguntas para aplicarla.'],
+ ['Giros','Los dobles suman 1 al contador de Giro. Al llegar a 3, tira un Sujeto y una Acción en la tabla de Giros y vuelve a 0. El contador no se mueve durante un conflicto de Suerte.'],
+ ['Escenas','Plantea cada escena: dónde estás, quién está aquí, qué quieres. Tras una escena, tira 1d6: 1–3 <b>Dramática</b> (sube la presión), 4–5 <b>Tranquila</b> (recuperarse, planear, conectar), 6 <b>Mientras tanto</b> (corte a quien tiene el poder).'],
+ ['Conflicto y Suerte',`En una pelea, una persecución o una discusión, ambos bandos empiezan con 6 de Suerte. Pregunta desde tu lado («¿Lo acierto? ¿Lo esquivo?») y el resultado mueve la Suerte:<div class="harm" style="margin-top:6px"><b>${O.yes_and[0]}</b><span>rival −3</span><b>${O.yes[0]}</b><span>rival −2</span><b>${O.yes_but[0]}</b><span>rival −1</span><b>${O.no_but[0]}</b><span>tú −1</span><b>${O.no[0]}</b><span>tú −2</span><b>${O.no_and[0]}</b><span>tú −3</span></div>A 0 se pierde el conflicto: noqueado, acorralado, desarmado u obligado a ceder. Retirarse antes cuesta algo en la historia. Un grupo anónimo comparte una reserva; un rival con nombre tiene la suya.`],
+ ['Callejones sin salida','Cuando un camino se hunde, deja de preguntar por él. Pregunta una vez si algo señala un nuevo camino. Cualquier Sí trae un elemento nuevo; No, pero… muestra por qué el camino está cerrado; si no, vuelve al objetivo y prueba otro ángulo.'],
+ ['Inspiración','Cuando un sí o un no no basta, tira un adjetivo, un verbo y un sustantivo, e interprétalos con lo que ya hay en la escena.'],
+ ['El mundo vivo','Cada escena se te plantea: dónde, quién, qué pasa. Las personas y los lugares <b>recuerdan</b>: vence a alguien y volverá como enemigo; ayúdale y puede convertirse en aliado. Cada lugar recuerda cómo acabó tu última visita. <b>Las facciones tienen relojes</b> hacia sus objetivos; cuando uno se llena, el mundo cambia y se abre un hilo nuevo. Los packs pequeños <b>toman prestado</b> material de packs parecidos y de una capa común «cualquier lugar» (puedes desactivarlo en el menú). Las tablas se reparten como una baraja: nada se repite hasta agotar la tabla.'],
+ ['Crear un Protagonista','Un nombre, un concepto en una línea, dos habilidades, una debilidad, dos piezas de equipo, un objetivo y un motivo, y si quieres una némesis. Suerte 6. El objetivo, el motivo y la némesis pueden surgir jugando.']]:[
+ ['The loop','Frame a scene. Write what your Protagonist does. When the outcome is uncertain, ask the oracle. Read the answer into the story and write what happens. When the scene\'s goal is resolved, blocked or abandoned, roll the next scene.'],
+ ['The oracle','Ask a yes/no question aimed at what your Protagonist wants, so that "Yes, and…" is the best outcome. Roll a Chance die (ivory) and a Risk die (red). Chance higher: <b>Yes</b>. Risk higher: <b>No</b>. If they differ and both are 3 or under, add <b>but…</b>; both 4 or over, add <b>and…</b>. Equal dice: <b>Yes, but…</b> and the Twist counter goes up by 1. An obvious outcome doesn\'t roll.'],
+ ['Advantage and disadvantage','A skill, piece of gear or helpful tag that bears on the moment adds a second Chance die. A frailty, wound or hostile condition adds a second Risk die. Keep the highest of each colour. They cancel, and extra tags never add more dice. Tap a tag above the question box to apply it.'],
+ ['Twists','Doubles add 1 to the Twist counter. At 3, roll a Subject and an Action on the Twist table and reset to 0. The counter doesn\'t move during a Luck conflict.'],
+ ['Scenes','Frame each scene: where you are, who is here, what you want. After a scene, roll d6: 1–3 <b>Dramatic</b> (pressure rises), 4–5 <b>Quiet</b> (recover, plan, connect), 6 <b>Meanwhile</b> (cut to whoever holds power).'],
+ ['Conflict and Luck',`For a fight, chase or argument, both sides start at 6 Luck. Ask from your side ("Do I land it? Do I dodge it?") and the outcome moves Luck:<div class="harm" style="margin-top:6px"><b>Yes, and…</b><span>opponent −3</span><b>Yes</b><span>opponent −2</span><b>Yes, but…</b><span>opponent −1</span><b>No, but…</b><span>you −1</span><b>No</b><span>you −2</span><b>No, and…</b><span>you −3</span></div>At 0 the conflict is lost: knocked out, cornered, disarmed or forced to concede. Withdrawing early costs something in the story. A faceless group shares one pool; a named rival keeps their own.`],
+ ['Dead ends','When a path collapses, stop asking about it. Ask once whether something points a new way. Any Yes brings a new element; No, but… shows why the way is closed; otherwise pull back to the goal and try another angle.'],
+ ['Inspiration','When yes/no won\'t do, roll an adjective, a verb and a noun, and read them back into what is already in the scene.'],
+ ['The living world','Each scene is framed for you: where, who, what\'s happening. People and places <b>remember</b>: beat someone and they come back as an enemy; help them and they may become an ally. Each place remembers how your last visit ended. <b>Factions run clocks</b> toward their goals; when one fills, the world changes and a new thread opens. Small packs <b>borrow</b> scene material from similar packs and from a shared “anywhere” layer (switch it off in the menu). Tables deal like a deck, so nothing repeats until a table is used up.'],
+ ['Making a Protagonist','A name, a one-line concept, two skills, a frailty, two pieces of gear, a goal and motive, and optionally a nemesis. Luck 6. The goal, motive and nemesis can come out of play.']];
+ $('#v-rules').innerHTML=`<h2>${tx('How to play','Cómo se juega')}</h2>
+ <dl class="ref">${R.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
+ ${p?`<h3>${esc(packTitle(p))}</h3><p>${esc(p.summary)}</p>${p.sections.map(s=>`<details><summary>${esc(s.name)}</summary><div class="md">${md(s.text)}</div></details>`).join('')}`:''}
+ <h3>${tx('Credits','Créditos')}</h3><p class="small">${tx('Rules and adventure packs: <i>Loner</i> by Roberto Bisceglie (Zotiquest Games), <a href="https://github.com/zotiquestgames/lonersrd">Loner SRD</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, adapted and restated here. Pocket Loner is an unofficial fan tool and is not affiliated with Zotiquest Games. It is shared under the same licence.','Reglas y packs de aventura: <i>Loner</i> de Roberto Bisceglie (Zotiquest Games), <a href="https://github.com/zotiquestgames/lonersrd">Loner SRD</a>, con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, adaptados y traducidos aquí. Pocket Loner es una herramienta no oficial hecha por fans, sin relación con Zotiquest Games. Se comparte con la misma licencia.')}</p>`;
+}
+
+/* ---------- sheet, toast ---------- */
+function sheet(html,focus=true){$('#sheet').innerHTML=`<button class="x" data-close>${tx('Close','Cerrar')}</button>`+html;$('#ov').classList.add('on');$('#sheet').scrollTop=0;if(focus)$('#sheet').querySelector('input:not([type=hidden]),textarea,select')?.focus()}
+const closeSheet=()=>$('#ov').classList.remove('on');
+let tt;function toast(msg,canUndo){msg=toastMsg||msg;toastMsg='';const t=$('#toast');if(!msg){t.classList.remove('on');return}if($('#toast button').dataset.upd)return;t.querySelector('span').textContent=msg;t.querySelector('button').style.display=canUndo?'':'none';t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),4200)}
+function fit(){const t=$('#txt');t.style.height='auto';t.style.height=Math.min(t.scrollHeight+3,innerHeight*.3)+'px'}
+function download(name,text,type){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.append(a);a.click();a.remove()}catch{toast(tx('Download blocked here; use Copy','Descarga bloqueada aquí; usa Copiar'))}}
+async function copy(text){try{await navigator.clipboard.writeText(text);toast(tx('Copied','Copiado'))}catch{toast(tx('Copy blocked here','Copia bloqueada aquí'))}}
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'story';
+function journalMD(g){
+ const p=PK[g.pack],h=g.hero,O=OUT();
+ return [`# ${g.name}`,p?`*${p.name}*`:'', `**${h.name||tx('Protagonist','Protagonista')}**${h.concept?' — '+h.concept:''}`,'',...g.log.map(e=>{
+  if(e.k==='note')return e.text+'\n';
+  if(e.k==='ask')return `> ${e.q?e.q+' ':''}**${O[e.out][0]}** (${tx('Chance','Suerte')} ${e.C.join('/')} · ${tx('Risk','Riesgo')} ${e.R.join('/')})${e.hm?' — '+harmText(e.hm):e.harm?' — '+e.harm:''}\n`;
+  if(e.k==='twist')return `> **${tx('Twist','Giro')}:** ${e.text}\n`;
+  if(e.k==='clock')return `> **${tx(`${e.name} achieves their goal:`,`${e.name} logra su objetivo:`)}** ${e.goal}. ${e.text}\n`;
+  if(e.k==='scene')return `## ${tx('Scene','Escena')} ${e.n} · ${SCENE()[e.kind][0]}\n`;
+  if(e.k==='roll')return `> *${e.title}:* ${e.text.replace(/\n/g,'; ')}\n`;
+  return `*${e.text}*\n`;
+ })].join('\n');
+}
+
+/* Lonelog 1.7 (notation by Roberto Bisceglie): @ action, ? question, d: verdict, tbl: content, -> answer, => consequence,
+   [N:] [L:] [PC:] [Thread:] [Clock:] [Track:] [E:] tags. Notation sits in ``` blocks; your own prose sits between them. */
+function lonelog(g,only){
+ const p=PK[g.pack],h=g.hero,O=OUT(),q=v=>JSON.stringify(String(v||'')),day=t=>new Date(t||Date.now()).toISOString().slice(0,10);
+ const tg=(k,name,...v)=>`[${k}:${String(name).replace(/[\[\]|]/g,'')}${v.filter(Boolean).map(x=>'|'+String(x).replace(/[\[\]|]/g,'').replace(/\s+/g,' ').trim()).join('')}]`;
+ const pcName=h.name||tx('Protagonist','Protagonista');
+ const pc=tg('PC',pcName,h.concept,h.skills&&tx('skills:','habilidades:')+h.skills,h.frailty&&tx('frailty:','debilidad:')+h.frailty,h.gear&&tx('gear:','equipo:')+h.gear,`${tx('Luck','Suerte')} ${h.luck??6}`);
+ const ATT={enemy:tx('enemy','enemigo'),ally:tx('ally','aliado'),neutral:''};
+ const out=[];let blk=[];const flush=()=>{if(blk.length){out.push('```',...blk,'```','');blk=[]}};
+ const one=t=>String(t||'').replace(/\s*\n\s*/g,'; ').trim();
+ let on=!only,sn=0;
+ for(const e of g.log){
+  if(e.k==='scene'){if(only){if(on&&e.n!==only)break;on=e.n===only}if(!on)continue;
+   flush();sn=e.n;const ttl=e.kind==='meanwhile'?SCENE().meanwhile[0]:e.place||SCENE()[e.kind][0];
+   out.push(`### S${e.n} *${one(ttl).replace(/\*/g,'')}*`,'');
+   if(e.f)blk.push(`d: ${tx('Scene','Escena')} d6=${e.f} -> ${SCENE()[e.kind][0]}`);
+   if(e.place)blk.push(tg('L',e.place,e.ptext&&e.ptext!==e.place?snip(e.ptext):''));
+   if(e.air)blk.push(`=> ${tx('Air','Ambiente')}: ${one(e.air)}`);
+   if(e.who)blk.push(tg(e.back?'#N':'N',e.who,e.back?'':ATT[e.att]));
+   if(e.hook)blk.push(`=> ${one(e.hook)}`);
+   if(e.clv)blk.push(`=> ${tg('Clock',`${e.clv.name} ${e.clv.seg}/${e.clv.max}`)}`);
+   if(e.thread)blk.push(tg('Thread',e.thread,'Open'));
+   continue}
+  if(!on)continue;
+  if(e.k==='note'){flush();out.push(e.text,'');continue}
+  if(e.k==='ask'){
+   const mod=e.st?`${e.st>0?'+':'-'}[${e.tag||(e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja'))}] `:'';
+   if(e.q)blk.push(`? ${one(e.q)}`);
+   blk.push(`d: ${mod}${tx('Chance','Suerte')} ${e.C.join(',')} vs ${tx('Risk','Riesgo')} ${e.R.join(',')} -> ${O[e.out][0].replace(/…/g,'...')}`);
+   if(e.tw)blk.push(`=> ${tg('Track',`${tx('Twist','Giro')} ${e.tw}/3`)}`);
+   if(e.hm)blk.push(`=> ${e.hm.foe?tg('N',e.hm.foe,`${tx('Luck','Suerte')} ${e.hm.left}`):tg('PC',pcName,`${tx('Luck','Suerte')} ${e.hm.left}`)}`);
+   else if(e.harm)blk.push(`=> ${one(e.harm)}`);
+   if(e.clv)blk.push(`=> ${tg('Clock',`${e.clv.name} ${e.clv.seg}/${e.clv.max}`)}`);else if(e.cl)blk.push(`=> ${one(e.cl)}`);
+   if(e.rm)blk.push(`=> ${e.rmAtt?tg('N',e.rm,`${tx('attitude','actitud')}:${ATT[e.rmAtt]||e.rmAtt}`):tg('#N',e.rm)}`);
+   continue}
+  if(e.k==='twist'){blk.push(`tbl: ${tx('Twist','Giro')} -> ${one(e.text)}`);continue}
+  if(e.k==='clock'){blk.push(`=> ${tg('E',`${e.name}: ${e.goal}`)}`,`tbl: ${one(e.text).replace(/^([^:]+): /,'$1 -> ')}`);continue}
+  if(e.k==='roll'){blk.push(`tbl: ${one(e.title)}${e.roll?' '+e.roll:''} -> ${one(e.text)}`);continue}
+  blk.push(`=> ${one(e.text)}`);
+ }
+ flush();
+ const body=out.join('\n').replace(/\n{3,}/g,'\n\n').trim();
+ if(only)return body+'\n';
+ const cl=(g.clocks||[]).map(c=>tg('Clock',`${c.name} ${c.seg}/${c.max}`,c.goal)),th=(g.threads||[]).map(t=>tg('Thread',t.text,t.done?'Closed':'Open'));
+ const cast=g.cast.map(c=>tg('N',c.name,ATT[c.att]||'')),pl=(g.places||[]).map(x=>tg('L',x.name));
+ return ['---',`title: ${q(g.name)}`,`ruleset: "Loner 4e"`,p?`pack: ${q(p.name)}`:'',`pcs: ${q(pcName+' '+pc)}`,`start_date: ${day(g.made)}`,`last_update: ${day()}`,'notation: Lonelog','lonelog: "1.7"','---','',`# ${g.name}`,'',
+  `## Session 1`,`*${tx('Date','Fecha')}: ${day(g.made)}*`,'',body,'',
+  ...(cast.length||cl.length||th.length||pl.length?[`## ${tx('Where things stand','Estado actual')}`,'','```',pc,...cast,...pl,...cl,...th,'```','']:[])].filter((x,i,a)=>x!==''||a[i-1]!=='').join('\n');
+}
+function exportText(g){return ui.jfmt==='lone'?lonelog(g,+ui.jscope||0):journalMD(g)}
+function journalSheet(){
+ const g=G(),lone=ui.jfmt==='lone',scenes=g.log.filter(e=>e.k==='scene');
+ sheet(`<h2>${tx('Export journal','Exportar diario')}</h2>
+ <div class="seg" role="group" aria-label="${tx('Format','Formato')}" style="margin:6px 0 10px"><button class="${!lone?'on':''}" aria-pressed="${!lone}" data-jf="md">Markdown</button><button class="${lone?'on':''}" aria-pressed="${lone}" data-jf="lone">Lonelog</button></div>
+ <p class="small">${lone?tx('Lonelog notation (by Roberto Bisceglie): <b>?</b> questions, <b>d:</b> rolls, <b>tbl:</b> table results, <b>=></b> consequences and [N:] [L:] [Clock:] [Thread:] tags, with your own writing between the blocks. Opens in any text editor and in aigm.','Notación Lonelog (de Roberto Bisceglie): preguntas con <b>?</b>, tiradas con <b>d:</b>, resultados de tabla con <b>tbl:</b>, consecuencias con <b>=></b> y etiquetas [N:] [L:] [Clock:] [Thread:], con tu propio texto entre los bloques. Se abre en cualquier editor de texto y en aigm.'):tx('Your story as Markdown: scenes, prose and the oracle\'s answers.','Tu historia en Markdown: escenas, texto y respuestas del oráculo.')}</p>
+ ${lone?`<label class="small" for="jScope" style="display:block;margin-top:8px">${tx('What to export','Qué exportar')}</label><select id="jScope" style="width:100%;min-height:44px;margin:4px 0 10px"><option value="0">${tx('The whole adventure','Toda la aventura')}</option>${scenes.map(e=>`<option value="${e.n}" ${+ui.jscope===e.n?'selected':''}>${tx('Scene','Escena')} ${roman(e.n)}${e.place?' · '+esc(e.place):e.kind==='meanwhile'?' · '+SCENE().meanwhile[0]:''}</option>`).reverse().join('')}</select>`:''}
+ <div class="row"><button class="btn blue" data-m="dl-j">${tx('Download .md','Descargar .md')}</button><button class="btn ghost" data-m="cp-j">${tx('Copy','Copiar')}</button></div>
+ <pre id="jPrev" style="white-space:pre-wrap;font-size:13px;max-height:40vh;overflow:auto;background:var(--card);padding:10px;border-radius:6px">${esc(exportText(g).slice(0,4000))}</pre>`,false);
+}
+function menu(){
+ const g=G();
+ sheet(`<h2>${tx('Stories','Historias')}</h2><div class="stack">${Object.values(S.games).sort((a,b)=>b.made-a.made).map(x=>`<button class="btn ${x.id===g.id?'blue':'ghost'}" data-go="${x.id}" style="text-align:left;text-transform:none;letter-spacing:0">${esc(x.name)} <span style="opacity:.7;font-weight:400">· ${esc(PK[x.pack]?packTitle(PK[x.pack]):tx('Core','Básico'))} · ${x.log.length} ${tx('entries','entradas')}</span></button>`).join('')}
+ <button class="btn" data-m="new">${tx('New story','Nueva historia')}</button></div>
+ <h3>${tx('App','App')}</h3>${installBlock()}
+ <h3>Language · Idioma</h3><div class="row"><button class="btn ghost ${LANG()==='en'?'on':''}" data-lang="en" aria-pressed="${LANG()==='en'}">English</button><button class="btn ghost ${LANG()==='es'?'on':''}" data-lang="es" aria-pressed="${LANG()==='es'}">Español</button></div>
+ <p class="small" style="margin-top:6px">${tx('Changes the app, the rules and the pack tables. What you already wrote stays as it is.','Cambia la app, las reglas y las tablas de los packs. Lo que ya escribiste se queda como está.')}</p>
+ <h3>${tx('Dice tray','Bandeja de dados')}</h3><div class="row"><button class="btn ghost ${S.tray!==false?'on':''}" data-trayset="1" aria-pressed="${S.tray!==false}">${tx('Show the roll','Mostrar la tirada')}</button><button class="btn ghost ${S.tray===false?'on':''}" data-trayset="0" aria-pressed="${S.tray===false}">${tx('Just stamp it','Solo el sello')}</button></div>
+ <h3>${tx('This story','Esta historia')}</h3><div class="row"><button class="btn ghost" data-m="rename">${tx('Rename','Renombrar')}</button><button class="btn ghost" data-m="pack">${tx('Change pack','Cambiar pack')}</button><button class="btn ghost" data-m="journal">${tx('Export journal','Exportar diario')}</button><button class="btn ghost" data-m="borrow">${g.borrow===false?tx('Borrowing: off','Préstamo: desactivado'):tx(`Borrowing from ${sources(g).kin.map(k=>packTitle(k)).join(' and ')||'the anywhere layer'}`,`Toma prestado de ${sources(g).kin.map(k=>packTitle(k)).join(' y ')||'la capa común'}`)}</button><button class="btn ghost" data-m="del">${tx('Delete','Borrar')}</button></div>
+ <h3>${tx('Saves','Partidas guardadas')}</h3><p class="small">${tx('Everything is stored on this device only. Export a save to back it up or move it to another device.','Todo se guarda solo en este dispositivo. Exporta una copia para respaldarla o pasarla a otro dispositivo.')}</p>
+ <div class="row"><button class="btn ghost" data-m="export">${tx('Export all saves','Exportar todo')}</button><label class="btn ghost" style="display:inline-flex;align-items:center;border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer">${tx('Import save','Importar partida')}<input type="file" id="impSave" accept=".json,application/json" hidden></label><label class="btn ghost" style="display:inline-flex;align-items:center;border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer">${tx('Import a pack','Importar un pack')}<input type="file" id="impPack" accept=".json,application/json" hidden></label></div>`);
+}
+function packOptions(sel){return `<option value="">${tx('Core rules only','Solo reglas básicas')}</option>`+PACKS.map(p=>`<option value="${p.key}" ${p.key===sel?'selected':''}>${esc(packTitle(p))}</option>`).join('')}
+const FAMNAME={sword:['Swords & sorcery','Espada y brujería'],stars:['Among the stars','Entre las estrellas'],dark:['In the dark','En la oscuridad'],pulp:['Pulp & adventure','Pulp y aventura'],'':['More','Más']};
+function newStorySheet(){
+ const fams=Object.keys(FAMNAME),by=f=>PACKS.filter(p=>(p.family||'')===f);
+ sheet(`<h2>${tx('A new journal','Un diario nuevo')}</h2><form id="fNew" class="stack">
+ <p class="hand" style="font-size:22px;color:var(--ink);margin:0">${tx('What kind of story?','¿Qué tipo de historia?')}</p>
+ ${fams.map(f=>by(f).length?`<span class="lab" style="margin-top:8px">${FAMNAME[f][ES()?1:0]}</span><div class="pks">${by(f).map(p=>`<button type="button" data-npk="${p.key}" aria-pressed="${ui.npk===p.key}"><b>${esc(packTitle(p))}</b><span>${esc(p.summary.length>72?p.summary.slice(0,72).replace(/\s+\S*$/,'')+'…':p.summary)}</span></button>`).join('')}</div>`:'').join('')}
+ <div class="pks"><button type="button" data-npk="" aria-pressed="${ui.npk===''}"><b>${tx('Core rules only','Solo reglas básicas')}</b><span>${tx('roll a premise with the Adventure maker','tira una premisa con el Generador de aventuras')}</span></button></div>
+ <div class="fld" style="margin-top:10px"><label for="nName">${tx('Title','Título')}</label><div class="in"><input id="nName" placeholder="${tx('The salt road','El camino de la sal')}"></div></div>
+ <label class="row"><input type="checkbox" id="nHero" checked style="width:auto"> ${tx('Roll a hero from the pack','Tirar un héroe del pack')}</label>
+ <label class="row"><input type="checkbox" id="nSeed" checked style="width:auto"> ${tx('Deal an opening hook (pack seed, or the setup table)','Repartir un gancho inicial (semilla del pack o tabla de situación)')}</label>
+ <button class="btn blue">${tx('Deal the opening scene','Repartir la primera escena')}</button></form>`,false);
+}
+function rollHeroInto(h,p){
+ const tr=p.traits,R=n=>{const t=findT(p,tr[n]);return t?rollTable(t).text:''};
+ const nm=R(rnd(2)?'name_female':'name_male')||R('name');const sn=R('surname');
+ h.name=[nm,sn].filter(Boolean).join(' ')||h.name;h.concept=R('concept');
+ h.skills=[R('skills'),R('skills')].filter(Boolean).join(', ');h.frailty=R('frailty');h.gear=[R('gear'),R('gear')].filter(Boolean).join(', ');
+}
+function setLang(l){S.lang=l;setPacks();save();renderShell();render()}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+ if(e.target.closest('#tray')){const tb=e.target.closest('[data-tray]');
+  if(e.target.id==='tray'){if(!skipTray())closeTray();return}
+  if(!tb){skipTray();return}
+  if(tb.dataset.tray==='write')return closeTray(true);
+  if(tb.dataset.tray==='undo'){closeTray();return undo()}
+  return}
+ const b=e.target.closest('button,[data-i],li[data-i]');if(!b)return;const d=b.dataset;
+ if(e.target.closest('#ov')&&e.target.id==='ov'){closeSheet();return}
+ if('close'in d)return closeSheet();
+ if(d.t){ui.tab=d.t;render();if(d.t==='story')scrollLog();return}
+ if(b.id==='menuBtn')return menu();
+ if(b.id==='ask')return doAsk();
+ if(b.id==='write')return doWrite();
+ if(b.id==='qScene')return doScene();
+ if(b.id==='qNow')return whatNow();
+ if(d.lang){setLang(d.lang);return menu()}
+ if(d.jf){ui.jfmt=d.jf;return journalSheet()}
+ if(d.m==='install')return doInstall();
+ if(d.trayset){S.tray=d.trayset==='1';save();return menu()}
+ if(d.npk!==undefined){ui.npk=d.npk;for(const x of document.querySelectorAll('[data-npk]'))x.setAttribute('aria-pressed',x.dataset.npk===d.npk);return}
+ if(d.mv){const m=d.mv,x=d.x;let o={};try{o=JSON.parse(d.o||'{}')}catch{}
+  if(m==='now')return whatNow();
+  if(m==='fight'){closeSheet();return act('',g=>{g.conf={name:x,foe:6,cid:o.who};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${x}. Both sides at 6 Luck.`,`Conflicto con ${art(x)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side: “Do I land it?”','¡Conflicto! Pregunta desde tu lado: «¿Lo acierto?»')})}
+  if(m==='ask')return prefill(x,o);
+  closeSheet();
+  if(m==='scene')return doScene();
+  if(m==='travel')return act('',g=>{g.scene++;const e=push(g,frame(g,{place:newPlace(g)}));toastMsg=tx(`Scene ${g.scene}: on to ${e.place}`,`Escena ${g.scene}: rumbo a ${e.place}`)});
+  if(m==='inspire')return addRoll(tx('Inspiration','Inspiración'),'',inspire());
+  if(m==='explore'){addRoll(tx('Inspiration','Inspiración'),'',inspire());return prefill(tx('Do I find something useful here?','¿Encuentro algo útil aquí?'))}
+  if(m==='rest')return act('',g=>{g.hero.luck=6;push(g,{k:'sys',text:tx('You rest. Luck is back to 6.','Descansas. La Suerte vuelve a 6.')});toastMsg=tx('Rested','Descansado')});
+  if(m==='shake')return addRoll(tx('Twist','Giro'),'',twistText());
+ }
+ if(d.goto){const pl=(G().places||[]).find(x=>x.id===d.goto);closeSheet();return doScene({place:pl})}
+ if(d.seek){const c=G().cast.find(x=>x.id===d.seek);return prefill(tx(`Do I find ${c.name}?`,`¿Encuentro a ${art(c.name)}?`),{who:c.id})}
+ if(d.chase){const t=G().threads.find(x=>x.id===d.chase);return prefill(tx(`Do I find a lead on “${t.text}”?`,`¿Encuentro una pista sobre «${t.text}»?`))}
+ if(b.id==='qInspire')return addRoll(tx('Inspiration','Inspiración'),'',inspire());
+ if(b.id==='qTwist')return addRoll(tx('Twist','Giro'),'',twistText());
+ if(b.id==='qDead')return doDead();
+ if(b.id==='qConflict'){const g=G();
+  if(g.conf)return act(tx('Conflict over','Conflicto terminado'),g=>{push(g,{k:'sys',text:tx(`The conflict with ${g.conf.name} ends. Luck resets to 6.`,`El conflicto con ${art(g.conf.name)} termina. La Suerte vuelve a 6.`)});endConflict(g,null)});
+  return sheet(`<h2>${tx('Start a conflict','Empezar un conflicto')}</h2><p class="small">${tx('Both sides start at 6 Luck. Ask from your side; results move Luck.','Ambos bandos empiezan con 6 de Suerte. Pregunta desde tu lado; los resultados mueven la Suerte.')}</p><form id="fConf" class="stack"><input id="cName" placeholder="${tx('Who or what opposes you?','¿Quién o qué se te opone?')}" list="castNames"><datalist id="castNames">${g.cast.map(c=>`<option value="${esc(c.name)}">`).join('')}</datalist><button class="btn red">${tx('Fight','Luchar')}</button></form>`);}
+ if(d.s!==undefined&&b.closest('.seg')){ui.stance=+d.s;ui.tag=null;return renderDock()}
+ if(d.tag!==undefined){const on=ui.tag===d.tag;ui.tag=on?null:d.tag;ui.stance=on?0:d.c==='h'?1:-1;return renderDock()}
+ if(d.l){const [who,dl]=[d.l.slice(0,-2),+d.l.slice(-2)];return act('',g=>{if(who==='me')g.hero.luck=Math.max(0,Math.min(6,g.hero.luck+dl));else g.conf.foe=Math.max(0,Math.min(6,g.conf.foe+dl))},{scroll:false})}
+ // hero
+ if(d.rh){const p=pack(),tr=p.traits,h=G().hero,R=n=>{const t=findT(p,tr[n]);return t?rollTable(t).text:''};
+  if(d.rh==='name')h.name=[R(rnd(2)?'name_female':'name_male')||R('name'),R('surname')].filter(Boolean).join(' ');
+  else if(d.rh==='skills'||d.rh==='gear')h[d.rh]=[R(d.rh),R(d.rh)].join(', ');else h[d.rh]=R(d.rh);
+  save();render();return}
+ if(b.id==='rollHero'){rollHeroInto(G().hero,pack());save();render();return toast(tx('A new hero','Un héroe nuevo'))}
+ if(d.luck!==undefined){G().hero.luck=+d.luck;save();return render()}
+ if(d.m&&d.d){const g=G(),m=pack().meters.find(x=>x.key===d.m);g.meters[d.m]=Math.max(m.min??0,Math.min(m.max??99,(g.meters[d.m]??m.start??0)+ +d.d));save();return render()}
+ // world
+ if(d.th){if(d.a==='done')return resolveThread(d.th);return act(tx('Thread deleted','Hilo borrado'),g=>g.threads=g.threads.filter(x=>x.id!==d.th),{scroll:false})}
+ if(d.att){const c=G().cast.find(x=>x.id===d.att);c.att={neutral:'ally',ally:'enemy',enemy:'neutral'}[c.att||'neutral'];save();return render()}
+ if(d.clk)return act('',g=>{const cl=g.clocks.find(x=>x.id===d.clk);const e={};if(advance(g,cl,+d.d,e))fireClock(g,cl);toastMsg=clText(e.clv)},{scroll:false});
+ if(d.clkdel)return act(tx('Clock removed','Reloj eliminado'),g=>g.clocks=g.clocks.filter(x=>x.id!==d.clkdel),{scroll:false});
+ if(d.ca)return act(tx('Removed from cast','Quitado del reparto'),g=>g.cast=g.cast.filter(x=>x.id!==d.ca),{scroll:false});
+ if(b.id==='rThread'){const o=G().threads.filter(t=>!t.done);if(!o.length)return toast(tx('No open threads','No hay hilos abiertos'));return addRoll(tx('Thread','Hilo'),'',o[rnd(o.length)].text)}
+ if(b.id==='rCast'){const c=G().cast;if(!c.length)return toast(tx('No cast yet','Aún no hay reparto'));const x=c[rnd(c.length)];return addRoll(tx('Cast','Reparto'),'',x.name+(x.tags?' — '+tagsTxt(x.tags):''))}
+ if(b.id==='pCast'){const p=pack();return sheet(`<h2>${tx('Cast of','Reparto de')} ${esc(packTitle(p))}</h2><div class="stack">${p.cast.map((c,i)=>`<div class="card"><b>${esc(c.name)}</b> <span class="small">${esc(c.kind)}</span><p class="small" style="margin:4px 0 8px">${esc(tagsTxt(Object.entries(c.tags).map(([k,v])=>k+': '+v).join(' · '))||c.text)}</p><button class="btn ghost" data-pc="${i}">${tx('Add to cast','Añadir al reparto')}</button></div>`).join('')}</div>`)}
+ if(d.pc){const c=pack().cast[+d.pc];meet(G(),c,G().scene);save();render();return toast(tx(`${c.name} joins the cast`,`${c.name} se une al reparto`))}
+ if(d.pl){const pl=pack().places[+d.pl];return addRoll(tx('Place','Lugar'),'',pl.name+'\n'+pl.text)}
+ // tables
+ if(d.core){const k=d.core;
+  if(k==='oracle'){const o=oracle(0);return act('',g=>{push(g,{k:'ask',q:'',st:0,...o});toastMsg=OUT()[o.out][0];ui.last={title:tx('Oracle','Oráculo'),roll:`${tx('Chance','Suerte')} ${o.C} · ${tx('Risk','Riesgo')} ${o.R}`,text:OUT()[o.out][0]};renderLast()})}
+  if(k==='scene')return doScene();
+  if(k==='d6')return addRoll('d6','',String(d6()));
+  if(k==='d66')return addRoll('d66','',`${d6()}${d6()}`);
+  return addRoll({inspire:tx('Inspiration','Inspiración'),twist:tx('Twist','Giro'),setup:tx('Setup','Situación'),premise:tx('Adventure maker','Generador de aventuras')}[k],'',({inspire,twist:twistText,setup:setupText,premise:premiseText})[k]());
+ }
+ if(d.pt){const t=pack().tables[+d.pt],r=rollTable(t);return addRoll(t.name,r.roll,r.text)}
+ // menu
+ if(d.go){S.cur=d.go;hist=[];save();closeSheet();ui.tab='story';render();return scrollLog()}
+ if(d.m==='new')return newStorySheet();
+ if(d.m==='borrow'){const g=G();g.borrow=g.borrow===false;delete g.kin;save();toast(g.borrow?tx('Scenes can borrow from similar packs','Las escenas pueden tomar material de packs parecidos'):tx('Scenes use this pack only','Las escenas usan solo este pack'));return menu()}
+ if(d.m==='rename')return sheet(`<h2>${tx('Rename','Renombrar')}</h2><form id="fRen" class="stack"><input id="rn" value="${esc(G().name)}"><button class="btn blue">${tx('Save','Guardar')}</button></form>`);
+ if(d.m==='pack')return sheet(`<h2>${tx('Adventure pack','Pack de aventura')}</h2><p class="small">${tx('Changes the tables, cast and rules on offer. Your journal stays as it is.','Cambia las tablas, el reparto y las reglas disponibles. Tu diario se queda como está.')}</p><form id="fPack" class="stack"><select id="pk">${packOptions(G().pack)}</select><button class="btn blue">${tx('Use this pack','Usar este pack')}</button></form>`);
+ if(d.m==='del')return sheet(`<h2>${tx(`Delete “${esc(G().name)}”?`,`¿Borrar «${esc(G().name)}»?`)}</h2><p>${tx('The journal, hero and world for this story will be removed from this device. This can\'t be undone unless you exported a save.','El diario, el héroe y el mundo de esta historia se borrarán de este dispositivo. No se puede deshacer salvo que hayas exportado una copia.')}</p><div class="row"><button class="btn red" data-m="delyes">${tx('Delete story','Borrar historia')}</button><button class="btn ghost" data-close>${tx('Keep it','Conservarla')}</button></div>`);
+ if(d.m==='delyes'){delete S.games[S.cur];if(!Object.keys(S.games).length){const g=newGame(tx('Untitled story','Historia sin título'),'fantasy');S.games[g.id]=g}S.cur=Object.keys(S.games)[0];hist=[];save();closeSheet();return render()}
+ if(d.m==='export')return sheet(`<h2>${tx('Export saves','Exportar partidas')}</h2><p class="small">${tx('A JSON file with all your stories. Import it on another device from the menu.','Un archivo JSON con todas tus historias. Impórtalo en otro dispositivo desde el menú.')}</p><div class="row"><button class="btn blue" data-m="dl-save">${tx('Download','Descargar')}</button><button class="btn ghost" data-m="cp-save">${tx('Copy','Copiar')}</button></div>`);
+ if(d.m==='dl-save')return download(`pocket-loner-${new Date().toLocaleDateString('sv')}.json`,JSON.stringify(S,null,1),'application/json');
+ if(d.m==='cp-save')return copy(JSON.stringify(S));
+ if(d.m==='journal'){ui.jscope=0;return journalSheet()}
+ if(d.m==='dl-j')return download(slug(G().name)+(ui.jfmt==='lone'?(+ui.jscope?'-s'+ui.jscope:'')+'.lonelog':'')+'.md',exportText(G()),'text/markdown');
+ if(d.m==='cp-j')return copy(exportText(G()));
+ // journal entry
+ const li=e.target.closest('#log>li[data-i]');
+ if(li){const i=+li.dataset.i,en=G().log[i];
+  sheet(`<h2>${tx('Entry','Entrada')}</h2>${en.k==='note'?`<form id="fEdit" class="stack" data-i="${i}"><textarea id="ed" rows="6" style="font-family:var(--serif)">${esc(en.text)}</textarea><button class="btn blue">${tx('Save','Guardar')}</button></form>`:`<p class="small">${new Date(en.ts).toLocaleString(LANG())}</p>`}<div class="row" style="margin-top:10px"><button class="btn ghost" data-del="${i}">${tx('Delete entry','Borrar entrada')}</button></div>`);}
+ if(d.del){closeSheet();return act(tx('Entry deleted','Entrada borrada'),g=>g.log.splice(+d.del,1),{scroll:false})}
+});
+document.addEventListener('submit',e=>{
+ e.preventDefault();const f=e.target;
+ if(f.id==='fThread'){const v=$('#nThread').value.trim();if(!v)return;G().threads.push({id:uid(),text:v,done:false});save();render();$('#nThread').focus()}
+ if(f.id==='fCast'){const n=$('#nCast').value.trim();if(!n)return;G().cast.push({id:uid(),name:n,tags:$('#tCast').value.trim(),att:'neutral',met:G().scene,mem:[]});save();render()}
+ if(f.id==='fClock'){const n=$('#nClock').value.trim();if(!n)return;const g=G();let c=g.cast.find(x=>x.name===n);if(!c){c={id:uid(),name:n,kind:'faction',tags:'',att:'neutral',met:g.scene,mem:[]};g.cast.push(c)}(g.clocks??=[]).push({id:uid(),cid:c.id,name:n,goal:$('#gClock').value.trim()||tx('something only they understand','algo que solo ellos entienden'),seg:0,max:4});save();render()}
+ if(f.id==='fConf'){const n=$('#cName').value.trim()||tx('The opposition','La oposición');closeSheet();act('',g=>{g.conf={name:n,foe:6,cid:g.cast.find(c=>c.name===n)?.id};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${n}. Both sides at 6 Luck.`,`Conflicto con ${art(n)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side.','¡Conflicto! Pregunta desde tu lado.')})}
+ if(f.id==='fRen'){G().name=$('#rn').value.trim()||G().name;save();closeSheet();render()}
+ if(f.id==='fPack'){const g=G(),k=$('#pk').value;g.pack=k;for(const m of PK[k]?.meters||[])g.meters[m.key]??=m.start??m.min??0;ui.filter='';save();closeSheet();render()}
+ if(f.id==='fEdit'){const i=+f.dataset.i,t=$('#ed').value;closeSheet();act(tx('Edited','Editado'),g=>g.log[i].text=t,{scroll:false})}
+ if(f.id==='fNew'){
+  const k=ui.npk,p=PK[k],g=newGame($('#nName').value.trim()||(p?tx(`${packTitle(p)} story`,packTitle(p)):tx('Untitled story','Historia sin título')),k);
+  if(p)push(g,{k:'sys',text:p.summary});
+  if($('#nHero').checked&&p?.traits?.concept)rollHeroInto(g.hero,p);
+  if($('#nSeed').checked){const t=p?.seeds&&findT(p,p.seeds);if(t){const r=rollTable(t);push(g,{k:'roll',title:tx('Adventure seed','Semilla de aventura'),roll:r.roll,text:r.text});g.threads.push({id:uid(),text:r.text,done:false})}else{if(!p)push(g,{k:'roll',title:tx('Adventure maker','Generador de aventuras'),roll:'',text:premiseText()});push(g,{k:'roll',title:tx('Setup','Situación'),roll:'',text:setupText()})}}
+  g.scene=1;push(g,frame(g,{kind:'dramatic'}));
+  S.games[g.id]=g;S.cur=g.id;hist=[];save();closeSheet();ui.tab='story';render();scrollLog();
+ }
+});
+document.addEventListener('input',e=>{
+ const t=e.target;
+ if(t.dataset.h){G().hero[t.dataset.h]=t.value;save();renderDock();if(t.dataset.h==='name'){const h=$('#heroName');if(h)h.textContent=t.value||tx('Your Protagonist','Tu Protagonista')}}
+ if(t.id==='txt')fit();
+ if(t.id==='tFilter'){ui.filter=t.value;const pos=t.selectionStart;renderTables();const n=$('#tFilter');n.focus();n.setSelectionRange(pos,pos)}
+});
+document.addEventListener('change',async e=>{
+ if(e.target.id==='jScope'){ui.jscope=+e.target.value;$('#jPrev').textContent=exportText(G()).slice(0,4000);return}
+ const t=e.target;if(!t.files?.length)return;
+ let data;try{data=JSON.parse(await t.files[0].text())}catch{return toast(tx('That file is not valid JSON','Ese archivo no es un JSON válido'))}
+ if(t.id==='impSave'){
+  if(!data?.games)return toast(tx('Not a Pocket Loner save','No es una partida de Pocket Loner'));
+  for(const g of Object.values(data.games)){if(S.games[g.id])g.id=uid();S.games[g.id]=g}
+  save();closeSheet();render();toast(tx(`Imported ${Object.keys(data.games).length} stories`,`${Object.keys(data.games).length} historias importadas`));
+ }
+ if(t.id==='impPack'){
+  if(!data?.key||!data?.tables)return toast(tx('Not a Loner pack file','No es un archivo de pack de Loner'));
+  const tb=Object.fromEntries(data.tables.map(x=>[x._id,x]));
+  const p=data.rows?data:{key:data.key,name:data.name,summary:data.summary||'',sections:(data.sections||[]).filter(s=>s.text?.trim()).map(s=>({name:s.name,kind:s.kind,text:s.text})),
+   tables:data.tables.map(x=>({name:x.name,section:x.section,dice:x.dice,rows:x.rows.map(r=>Array.isArray(r)?r:[r.min,r.max,r.text])})),
+   cast:(data.cast||[]).map(c=>({name:c.name,kind:c.kind,tags:Array.isArray(c.tags)?Object.fromEntries(c.tags.map(x=>[x.key,x.text])):(c.tags||{}),text:c.text||''})),
+   places:(data.places||[]).map(x=>({name:x.name,text:x.text})),
+   traits:Object.fromEntries(Object.entries(data.traits||{}).map(([k,v])=>[k,tb[v]?.name||v])),seeds:tb[data.seeds]?.name||data.seeds||null,meters:data.meters||[]};
+  S.packs=(S.packs||[]).filter(x=>x.key!==p.key).concat(p);setPacks();
+  save();closeSheet();toast(tx(`Added ${p.name}`,`Añadido: ${p.name}`));
+ }
+ t.value='';
+});
+$('#txt').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();doAsk()}});
+$('#toast button').addEventListener('click',e=>{if(e.currentTarget.dataset.upd){swWaiting?.postMessage('skipWaiting');return}undo()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#tray').classList.contains('on'))return closeTray();closeSheet()}});
+matchMedia('(min-width:980px)').addEventListener('change',()=>render());
+
+/* ---------- boot ---------- */
+function sample(){
+ const g=newGame(tx('The moss-tongued village','El pueblo de lenguas de musgo'),'fantasy'),T=Date.now()-36e5;let n=0;const P=e=>{push(g,e);e.ts=T+(n++)*6e4};
+ Object.assign(g.hero,ES()?{name:'Elara Duskbane',concept:'Cazadora de reliquias',skills:'Observadora aguda, Lenguas antiguas',frailty:'Agarre débil',gear:'Antorcha, Gancho de escalada',goal:'Averiguar por qué Embermere habla en lenguas',motive:'Su hermana vive allí',luck:6}
+  :{name:'Elara Duskbane',concept:'Relic Hunter',skills:'Keen Observer, Old Tongues',frailty:'Weak Grip',gear:'Torch, Grappling hook',goal:'Learn why Embermere speaks in tongues',motive:'Her sister lives there',luck:6});
+ g.threads=[{id:uid(),text:tx('What woke the moss under Embermere?','¿Qué despertó el musgo bajo Embermere?'),done:false},{id:uid(),text:tx('Who sent the unsigned letter?','¿Quién envió la carta sin firma?'),done:false}];
+ const rcn=tx('The Root Choir','El Coro de Raíces'),goal=tx('Wake what sleeps under the chapel','Despertar lo que duerme bajo la capilla');
+ const rc={id:uid(),name:rcn,kind:'faction',att:'enemy',met:1,seen:2,tags:tx('concept: Moss-bound villagers who sing underground; goal: ','concept: Aldeanos cubiertos de musgo que cantan bajo tierra; goal: ')+goal,mem:[{n:1,text:tx('Their murmuring ring turned toward you at the well','Su corro murmurante se volvió hacia ti junto al pozo')}]};
+ g.cast=[{id:uid(),name:'Reeve Hollin',kind:'npc',att:'neutral',met:1,mem:[],tags:tx('concept: Tired village reeve; frailty: Afraid of the old chapel','concept: Alguacil cansado del pueblo; frailty: Le da miedo la vieja capilla')},rc];
+ g.clocks=[{id:uid(),cid:rc.id,name:rcn,goal,seg:2,max:4}];
+ P({k:'sys',text:tx('Sample story: play on, or start your own from the menu.','Historia de ejemplo: sigue jugando o empieza la tuya desde el menú.')});
+ P({k:'roll',title:tx('Adventure seed','Semilla de aventura'),roll:'d66 12',text:tx('Investigate the village of Embermere, where townsfolk awaken covered in moss — and speak in tongues.','Investiga el pueblo de Embermere, donde los vecinos despiertan cubiertos de musgo… y hablando en lenguas.')});
+ const vt=tx('A marsh village whose people wake covered in moss.','Un pueblo de la ciénaga cuyos vecinos despiertan cubiertos de musgo.');
+ g.places=[{id:uid(),name:'Embermere',text:vt}];
+ g.scene=1;P({k:'scene',n:1,f:2,kind:'dramatic',place:'Embermere',ptext:vt,hook:tx('The village bell rings at dusk with no one pulling the rope.','La campana del pueblo suena al anochecer sin que nadie tire de la cuerda.'),who:'Reeve Hollin',thread:g.threads[0].text});
+ P({k:'note',text:tx('Dusk on the marsh road. Embermere’s bell is ringing with no one pulling the rope. Elara wants to reach her sister’s house before full dark.','Anochece en el camino de la ciénaga. La campana de Embermere suena sin que nadie tire de la cuerda. Elara quiere llegar a casa de su hermana antes de que oscurezca del todo.')});
+ P({k:'ask',q:tx('Does she slip through the square without being noticed?','¿Cruza la plaza sin que nadie la vea?'),st:0,C:[5],R:[2],out:'yes',dbl:false});
+ P({k:'note',text:tx('The villagers stand in a ring around the well, murmuring in a language she almost knows. Nobody turns.','Los vecinos forman un corro alrededor del pozo y murmuran en una lengua que ella casi reconoce. Nadie se vuelve.')});
+ P({k:'ask',q:tx('Can she make out what they are saying?','¿Entiende lo que dicen?'),st:1,tag:ES()?'Lenguas antiguas':'Old Tongues',C:[3,4],R:[4],out:'yes_but',dbl:true,tw:1});
+ g.twist=1;
+ P({k:'note',text:tx('“Under the chapel, the root remembers.” And then, all at once, every head turns toward her.','«Bajo la capilla, la raíz recuerda.» Y entonces, de golpe, todas las cabezas se vuelven hacia ella.')});
+ g.scene=2;P({k:'scene',n:2,f:1,kind:'dramatic',place:'Embermere',ptext:'',hook:tx('The ring of villagers closes in, still murmuring, moss spreading across their hands.','El corro de vecinos se cierra, sin dejar de murmurar, con el musgo extendiéndose por sus manos.'),who:rcn,wid:rc.id,att:'enemy',back:true,mem:`${tx('Scene','Escena')} 1: ${rc.mem[0].text}`,air:tx('An eerie quiet','Un silencio inquietante'),thread:g.threads[1].text});
+ return g;
+}
+function start(data){
+ S=data&&data.games?data:load();
+ const lang=S?.lang||(/^es\b/i.test(navigator.language||'')?'es':'en');
+ if(!S||!S.games||!Object.keys(S.games).length){S={v:1,lang,games:{},packs:[]};setPacks();const g=sample();S.cur=g.id;S.games[g.id]=g}
+ S.lang??=lang;setPacks();
+ if(!S.games[S.cur])S.cur=Object.keys(S.games)[0];
+ renderShell();render();scrollLog();fit();
+}
+try{window.claude?.hot?.snapshot?.(()=>S)}catch{}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??null);
+/* ---------- install + offline (a PWA when served from its own https address) ---------- */
+const STANDALONE=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const IOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const HOSTED=window.top===window&&!location.hostname.endsWith('claude.ai')&&(location.protocol==='https:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname));
+let installEvt=null,swWaiting=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e});
+addEventListener('appinstalled',()=>{installEvt=null;toast(tx('Installed. Find Pocket Loner on your home screen.','Instalada. Busca Pocket Loner en tu pantalla de inicio.'))});
+function installBlock(){
+ if(STANDALONE())return`<p class="small">${tx('Installed. It runs offline; your stories stay on this device.','Instalada. Funciona sin conexión; tus historias se quedan en este dispositivo.')}</p>`;
+ if(installEvt)return`<div class="row"><button class="btn blue" data-m="install">${tx('Install Pocket Loner','Instalar Pocket Loner')}</button></div><p class="small">${tx('Adds it to your home screen or apps. It opens full screen and works with no connection.','La añade a tu pantalla de inicio o a tus apps. Se abre a pantalla completa y funciona sin conexión.')}</p>`;
+ if(!HOSTED)return`<p class="small">${tx('Open Pocket Loner from its own web address to install it. Inside this viewer it can’t be installed.','Abre Pocket Loner desde su propia dirección web para instalarla. Dentro de este visor no se puede instalar.')}</p>`;
+ if(IOS)return`<p class="small">${tx('In Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. It opens full screen and works offline.','En Safari, toca <b>Compartir</b> y luego <b>Añadir a pantalla de inicio</b>. Se abre a pantalla completa y funciona sin conexión.')}</p>`;
+ return`<p class="small">${tx('Use your browser’s menu: <b>Install app</b> or <b>Add to Home screen</b>. It works offline afterwards.','Usa el menú del navegador: <b>Instalar aplicación</b> o <b>Añadir a pantalla de inicio</b>. Después funciona sin conexión.')}</p>`;
+}
+async function doInstall(){if(!installEvt)return;installEvt.prompt();const r=await installEvt.userChoice;installEvt=null;if(r.outcome!=='accepted')menu();else closeSheet()}
+function offerUpdate(w){swWaiting=w;const t=$('#toast');t.querySelector('span').textContent=tx('A new version is ready.','Hay una versión nueva.');const b=t.querySelector('button');b.style.display='';b.textContent=tx('Update','Actualizar');b.dataset.upd='1';t.classList.add('on');clearTimeout(tt)}
+try{if('serviceWorker'in navigator&&HOSTED){
+ navigator.serviceWorker.register('sw.js').then(reg=>{
+  const watch=w=>w&&w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)offerUpdate(w)});
+  if(reg.waiting&&navigator.serviceWorker.controller)offerUpdate(reg.waiting);
+  reg.addEventListener('updatefound',()=>watch(reg.installing));
+  setInterval(()=>reg.update().catch(()=>{}),36e5);
+ });
+ let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;location.reload()});
+}}catch{}
+}
+</script>
+</body>
+</html>
