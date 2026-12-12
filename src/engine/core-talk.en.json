@@ -400,6 +400,86 @@
    "You burn through {track} for nothing (−1)",
    "Failure takes its toll on your {track}: −1",
    "−1 {track}, and nothing to show for it"
+  ],
+  "w.yes_and.secret": [
+   "{who} gives away more than they meant to",
+   "{who} lets something slip along the way",
+   "In the process, {who} shows their hand"
+  ],
+  "w.yes_and.lead": [
+   "It ties into {thread}",
+   "This bears on {thread}",
+   "It brings you closer to {thread}"
+  ],
+  "w.yes_and.more": [
+   "More than you expected",
+   "Even more so than you feared or hoped",
+   "Clearly and unmistakably"
+  ],
+  "w.yes_and.now": [
+   "And it happens right now",
+   "And it happens sooner than anyone expects",
+   "And others notice it too"
+  ],
+  "w.yes_but.who": [
+   "{who} hesitates first",
+   "{who} goes along with it, but not happily",
+   "{who} does it, but is hiding something"
+  ],
+  "w.yes_but.part": [
+   "Only partly",
+   "Only for a moment",
+   "Smaller than you thought"
+  ],
+  "w.yes_but.odd": [
+   "Not the way you think",
+   "Though something about it is off",
+   "For a reason you did not see coming"
+  ],
+  "w.yes_but.later": [
+   "Not yet: it takes time",
+   "There is a price to it",
+   "Someone else wants it too"
+  ],
+  "w.no_but.notice": [
+   "It points to {thread}",
+   "Not this, but it hints at {thread}",
+   "It makes you think of {thread}"
+  ],
+  "w.no_but.why": [
+   "You learn why not",
+   "There is a reason, and you can find it",
+   "The reason why not is a clue"
+  ],
+  "w.no_but.nearly": [
+   "Nearly, though",
+   "Not now, but maybe later",
+   "Not quite: something close to it"
+  ],
+  "w.no_but.instead": [
+   "Something else happens instead",
+   "Something milder happens instead",
+   "It leaves an opening"
+  ],
+  "w.no_and.who": [
+   "{who} has something worse in mind",
+   "{who} is up to something else entirely",
+   "{who} is waiting for a better moment"
+  ],
+  "w.no_and.trouble": [
+   "On top of that: {trouble}",
+   "And then: {trouble}",
+   "Instead: {trouble}"
+  ],
+  "w.no_and.clock": [
+   "Meanwhile, {faction} makes a move",
+   "While you wait, {faction} gains ground",
+   "{faction} takes advantage of the lull"
+  ],
+  "w.no_and.opp": [
+   "The opposite is true",
+   "Quite the reverse, and it matters",
+   "Not at all, and someone made sure of it"
   ]
  }
 }

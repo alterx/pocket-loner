@@ -493,6 +493,22 @@ function endConflict(g,won){
  g.conf=null;g.hero.luck=6;
 }
 const attWord=a=>a==='ally'?tx('an ally','un aliado'):tx('an enemy','un enemigo');
+/* Is the question about the hero's own action ("Can I…", "¿Consigo…?") or about the world ("Does he attack?")?
+   Only an action can fail; a question about the world gets a plain answer that "and" sharpens and "but" softens. */
+const ES_NOTV=new Set(['algo','alguno','ninguno','todo','cuanto','cuánto','como','cómo','eso','esto','aquello','otro','mucho','poco','tanto','cierto','solo','sólo','pero','luego','dentro','fuera','encima','debajo','junto','cuando','cuándo','acaso','claro']);
+function worldQ(g,q){
+ if(!q||g.conf)return false;
+ const s=plain(q).toLowerCase().replace(/^[\s¿¡"“«(]+/,''),hn=String(g.hero.name||'').split(/\s+/)[0].toLowerCase().replace(/[^\p{L}]/gu,'');
+ const me=`(i|we${hn.length>2?'|'+hn:''})`;
+ if(new RegExp(`^(${me}\\b|(can|could|do|did|does|will|would|should|may|might|shall)\\s+${me}\\b)`,'u').test(s))return false;
+ if(/\b(i|we)\s+(try|attempt|manage|want|go|use|get)\b/.test(s)||/\b(intento|intentamos|trato de|tratamos de)\b/.test(s))return false;
+ if(hn.length>2&&s.startsWith(hn+' '))return false;
+ const w=s.replace(/^no\s+/,'').replace(/^((me|te|lo|la|le|los|las|les|se|nos)\s+)+/,'').split(/[\s,?!.]/)[0]||'';
+ if(/^(puedo|podemos|consigo|conseguimos|logro|logramos|estoy|soy|voy|doy|estamos|somos|vamos)$/.test(w))return false;
+ if((ES()||q.includes('¿'))&&w.length>=3&&!ES_NOTV.has(w)&&/(o|amos|emos|imos)$/.test(w))return false;
+ return true}
+const OSUB_W={yes_and:['Yes, and more than that.','Sí, y hay más.'],yes:['A plain yes.','Sí, sin más.'],yes_but:['Yes, but with a catch.','Sí, pero con una pega.'],no_but:['No, but not entirely.','No, pero no del todo.'],no:['A plain no.','No, sin más.'],no_and:['No, and something worse.','No, y algo peor.']};
+const outSub=e=>e.qw?OSUB_W[e.out][LX()]:OUT()[e.out][1];
 function doAsk(){
  const q=$('#txt').value.trim();const ok=openKind(q);if(ok){const g=G(),ql=findLinks(g,q).find(l=>l.t==='c'&&l.id),lq=q.toLowerCase(),who=ql?g.cast.find(c=>c.id===ql.id):g.cast.find(c=>c.name.length>3&&(lq.includes(c.name.toLowerCase())||(c.name.includes(' ')&&c.name.split(' ')[0].length>3&&lq.includes(c.name.split(' ')[0].toLowerCase()))));
   if(who&&/\b(say|says|said|tell|tells|think|thinks|want|wants|reply|replies|answer|answers|know|knows)\b|dice|cuenta|piensa|quiere|responde|contesta|opina|sabe/i.test(q)){ui.pending=null;return doTalk(who.id,q)}
@@ -500,7 +516,7 @@ function doAsk(){
  const st=ui.stance,tag=ui.tag,pend=ui.pending;ui.pending=null;keepSafe();
  act('',g=>{
   g.clocks??=[];
-  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});
+  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});if(worldQ(g,q))e.qw=1;
   const ql=findLinks(g,q).filter(l=>l.id);if(ql.length)e.links=ql.map(({t,id,at,len})=>({t,id,at,len}));
   const lq=q.toLowerCase(),lc=ql.find(l=>l.t==='c'),target=pend?.who?g.cast.find(c=>c.id===pend.who):lc?g.cast.find(c=>c.id===lc.id):g.cast.find(c=>c.name.length>3&&lq.includes(c.name.toLowerCase()));
   if(!g.conf)tense(g,o.out);
@@ -545,7 +561,7 @@ function showTray(e){
   <div class="tbl" aria-hidden="true">${td}</div>
   <p class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">${dice.filter(d=>!d.off).map(d=>(d.k==='c'?tx('Chance','Suerte'):tx('Risk','Riesgo'))+' '+d.v).join(', ')}</p>
   <div class="verdict${no?' no':''}" id="trOut">${O[0]}</div>
-  <div class="flav">${esc(O[1].toLowerCase())}</div>
+  <div class="flav">${esc(outSub(e).toLowerCase())}</div>
   ${bits.length?`<div class="bits">${bits.join(' ')}</div>`:''}
   <div class="ra"><button class="go" data-tray="write">${tx('Write what happens','Escribir lo que pasa')}</button><button class="gh" data-tray="undo">${tx('Undo','Deshacer')}</button></div></div>`;
  trayT.forEach(clearTimeout);trayT=[];
@@ -839,7 +855,30 @@ function readOpts(g,e,target){
   cl=(g.clocks||[]).find(x=>x.cid===c?.id)||((g.clocks||[]).length?pick(g.clocks):null),gear=gearList(g),th=openTh(g),trk=(g.tracks||[]).filter(t=>t.v>0),conds=g.conds||[],L=LX();
  const O=[],add=(t,fx)=>O.push({t,fx});
  const cond=pick(CONDS.slice(0,6)),cn=cond[L];
- if(e.out==='yes_and'){
+ if(e.qw){
+  const ws=(key,o,en,es)=>say(g,'w.'+key,o,en,es),who=c&&c.kind!=='faction';
+  if(e.out==='yes_and'){
+   if(who&&!c.secretKnown)add(ws('yes_and.secret',{who:w},'{who} gives away more than they meant to','{who} deja ver más de lo que quería'),{secret:c.id});
+   if(th.length){const t=pick(th);add(ws('yes_and.lead',{thread:qt(t.text)},'It ties into {thread}','Tiene que ver con {thread}'),{tp:t.id,n:1})}
+   add(ws('yes_and.more',{},'More than you expected','Más de lo que esperabas'),{});
+   add(ws('yes_and.now',{},'And it happens right now','Y ocurre ahora mismo'),{});
+  }else if(e.out==='yes_but'){
+   if(who)add(ws('yes_but.who',{who:w},'{who} hesitates first','{who} duda antes'),{});
+   add(ws('yes_but.part',{},'Only partly','Solo en parte'),{});
+   add(ws('yes_but.odd',{},'Not the way you think','No como crees'),{});
+   add(ws('yes_but.later',{},'Not yet: it takes time','Aún no: lleva su tiempo'),{});
+  }else if(e.out==='no_but'){
+   if(th.length){const t=pick(th);add(ws('no_but.notice',{thread:qt(t.text)},'It points to {thread}','Apunta a {thread}'),{tp:t.id,n:1})}
+   add(ws('no_but.why',{},'You learn why not','Descubres por qué no'),{why:1});
+   add(ws('no_but.nearly',{},'Nearly, though','Por poco'),{});
+   add(ws('no_but.instead',{},'Something else happens instead','Pasa otra cosa en su lugar'),{});
+  }else if(e.out==='no_and'){
+   if(who)add(ws('no_and.who',{who:w},'{who} has something worse in mind','{who} trama algo peor'),{mem:c.id});
+   const tr=catRoll(g,'trouble');if(tr)add(ws('no_and.trouble',{trouble:lcFirst(untitle(short(tr.text)))},'On top of that: {trouble}','Y encima: {trouble}'),{trouble:tr.text});
+   if(cl)add(ws('no_and.clock',{faction:facS(cl.name)},'Meanwhile, {faction} makes a move','Mientras tanto, {faction} mueve ficha'),{clock:cl.id,d:1});
+   add(ws('no_and.opp',{},'The opposite is true','Es justo al revés'),{});
+  }
+ }else if(e.out==='yes_and'){
   {const it=findItem(g);add(say(g,'yes_and.find',{item:it},'You also find something useful: {item}','Además encuentras algo útil: {item}'),{gain:1,item:it})}
   if(c&&c.att!=='enemy'&&c.att!=='ally')add(say(g,'yes_and.ally',{who:w},'{who} is impressed and takes your side','{who} se pone de tu parte'),{att:c.id,v:'ally'});
   if(c&&!c.secretKnown&&c.kind!=='faction')add(say(g,'yes_and.secret',{who:w},'{who} lets a secret slip','A {who} se le escapa un secreto'),{secret:c.id});
@@ -887,7 +926,7 @@ function applyFx(g,fx,e){const cast=id=>g.cast.find(x=>x.id===id);let msg='';
  if(fx.adv){ui.stance=1;ui.tag=null;msg=tx('Your next roll has advantage','Tu próxima tirada tiene ventaja')}
  if(fx.trouble){push(g,{k:'roll',title:tx('New trouble','Problema nuevo'),roll:'',text:fx.trouble});msg=tx('New trouble','Problema nuevo')}
  if(fx.trk){const t=(g.tracks||[]).find(x=>x.id===fx.trk);if(t){t.v=Math.max(0,t.v+fx.d);msg=`${t.name}: ${t.v}${t.max?'/'+t.max:''}`}}
- if(fx.why){const r=openAnswer(g,'why');push(g,{k:'open',q:tx('Why did it fail?','¿Por qué ha fallado?'),kind:'why',...r});msg=r.a}
+ if(fx.why){const r=openAnswer(g,'why');push(g,{k:'open',q:e?.qw?tx('Why not?','¿Por qué no?'):tx('Why did it fail?','¿Por qué ha fallado?'),kind:'why',...r});msg=r.a}
  return msg}
 
 /* Pacing: tension rises with bad results and falls with good ones; threads gather progress toward a revelation, then a climax. */
@@ -1177,7 +1216,7 @@ function entryHTML(e,i){
   const kc=Math.max(...e.C),kr=Math.max(...e.R);let usedC=false,usedR=false;
   const dc=e.C.map(v=>{const off=v!==kc||usedC;if(!off)usedC=true;return die(v,'c'+(off?' off':''))}).join('');
   const dr=e.R.map(v=>{const off=v!==kr||usedR;if(!off)usedR=true;return die(v,'r'+(off?' off':''))}).join('');
-  const bits=[OUT()[e.out][1],...askBits(e)];
+  const bits=[outSub(e),...askBits(e)];
   const rd=e.read?`<div class="read">${esc(e.read)}</div>`:e.opts&&i===lastAsk&&!e.skip?`<div class="reads"><span class="hand">${tx('Read it as…','Interprétalo como…')}</span>${e.opts.map((o,j)=>`<button data-ro="${i}:${j}">${esc(o.t)}</button>`).join('')}<button class="skip" data-ro="${i}:x">${tx('…my own reading','…a mi manera')}</button></div>`:'';
   return`<li class="ask ${e.out.split('_')[0]}" data-i="${i}" style="--r:${ROT[i%4]}">${e.q?`<div class="q">${linked(e.q,e.links)}</div>`:''}<div class="stamp">${dc}${dr}<span class="out">${OUT()[e.out][0]}</span></div><div class="m">${bits.join(' ')}</div>${rd}</li>`;
  }

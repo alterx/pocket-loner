@@ -401,6 +401,86 @@
    "Gastas {track} para nada (−1)",
    "El fallo te pasa factura en {track}: −1",
    "−1 a {track}, y nada a cambio"
+  ],
+  "w.yes_and.secret": [
+   "{who} deja ver más de lo que quería",
+   "A {who} se le escapa algo de paso",
+   "De paso, {who} enseña sus cartas"
+  ],
+  "w.yes_and.lead": [
+   "Tiene que ver con {thread}",
+   "Esto toca de lleno {thread}",
+   "Te acerca a {thread}"
+  ],
+  "w.yes_and.more": [
+   "Más de lo que esperabas",
+   "Más aún de lo que temías o esperabas",
+   "Sin ninguna duda"
+  ],
+  "w.yes_and.now": [
+   "Y ocurre ahora mismo",
+   "Y ocurre antes de lo que nadie espera",
+   "Y otros también se dan cuenta"
+  ],
+  "w.yes_but.who": [
+   "{who} duda antes",
+   "{who} lo hace, pero a disgusto",
+   "{who} lo hace, pero esconde algo"
+  ],
+  "w.yes_but.part": [
+   "Solo en parte",
+   "Solo por un momento",
+   "Menos de lo que creías"
+  ],
+  "w.yes_but.odd": [
+   "No como crees",
+   "Aunque algo no encaja",
+   "Por un motivo que no veías venir"
+  ],
+  "w.yes_but.later": [
+   "Aún no: lleva su tiempo",
+   "Tiene un precio",
+   "Alguien más lo quiere también"
+  ],
+  "w.no_but.notice": [
+   "Apunta a {thread}",
+   "Esto no, pero da una pista sobre {thread}",
+   "Te hace pensar en {thread}"
+  ],
+  "w.no_but.why": [
+   "Descubres por qué no",
+   "Hay un motivo, y puedes averiguarlo",
+   "El porqué es una pista"
+  ],
+  "w.no_but.nearly": [
+   "Por poco",
+   "Ahora no, pero quizá más tarde",
+   "No del todo: algo parecido"
+  ],
+  "w.no_but.instead": [
+   "Pasa otra cosa en su lugar",
+   "Pasa algo más leve en su lugar",
+   "Queda una puerta abierta"
+  ],
+  "w.no_and.who": [
+   "{who} trama algo peor",
+   "{who} anda detrás de otra cosa",
+   "{who} espera un momento mejor"
+  ],
+  "w.no_and.trouble": [
+   "Y encima: {trouble}",
+   "Y entonces: {trouble}",
+   "En su lugar: {trouble}"
+  ],
+  "w.no_and.clock": [
+   "Mientras tanto, {faction} mueve ficha",
+   "Mientras esperas, {faction} gana terreno",
+   "{faction} aprovecha la calma"
+  ],
+  "w.no_and.opp": [
+   "Es justo al revés",
+   "Todo lo contrario, y eso importa",
+   "Para nada, y alguien se ha asegurado de ello"
   ]
  }
 }
