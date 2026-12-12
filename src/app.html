@@ -212,6 +212,19 @@ nav button[aria-current=true]{color:var(--ivory);border-bottom-color:var(--brass
 .scrap .acts2 button:hover{color:var(--ink)}
 .tcard .sub{font:italic 15px/1.3 var(--serif);color:var(--ink)}
 .tcard .kv{font-size:13.5px;line-height:1.35;color:var(--soft)}.tcard .kv b{font:700 11.5px var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--faint);margin-right:2px}
+.reads{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:8px}
+.reads>.hand{font-size:19px;color:var(--blue)}
+.reads button{display:flex;gap:8px;align-items:baseline;text-align:left;min-height:36px;padding:4px 8px 4px 2px;font:15.5px/1.3 var(--serif);color:var(--ink);border-radius:6px}
+.reads button::before{content:"→";color:var(--blue);font-weight:700}
+.reads button:hover{background:color-mix(in srgb,var(--hi) 45%,transparent)}
+.reads button.skip{color:var(--soft);font-style:italic;font-size:14px}.reads button.skip::before{content:""}
+.read{margin-top:6px;font:italic 15.5px/1.35 var(--serif);color:var(--ink)}.read::before{content:"→ ";color:var(--blue);font-style:normal;font-weight:700}
+li.offer{background:color-mix(in srgb,var(--hi) 22%,var(--card));border:1px dashed var(--rule);border-radius:8px;padding:8px 12px;cursor:default}
+li.offer .lab{display:block;margin-bottom:2px}
+li.talk q{font:600 18px/1.35 var(--serif);quotes:"“" "”" "‘" "’"}
+.pips6{display:inline-flex;gap:3px;vertical-align:middle;margin-left:6px}.pips6 i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--brass2)}.pips6 i.on{background:var(--brass2)}
+.tens{display:flex;gap:4px;align-items:center;margin:6px 0}.tens i{width:16px;height:10px;border-radius:2px;background:var(--line)}.tens i.on{background:var(--red)}
+.recap ul{margin:0;padding-left:18px}.recap li{margin:4px 0;line-height:1.4}
 .lnk{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:var(--blue);cursor:pointer}
 .lnk.t{text-decoration-style:dotted;text-decoration-color:var(--brass2)}.lnk.p{text-decoration-color:var(--felt)}
 li.open .q{font-style:italic;color:var(--soft);font-size:15px}
@@ -439,9 +452,10 @@ const PIPS={1:[[2,2]],2:[[1,1],[3,3]],3:[[1,1],[2,2],[3,3]],4:[[1,1],[3,1],[1,3]
 const die=(v,c)=>`<svg class="die ${c}" viewBox="0 0 30 30" role="img" aria-label="${c.startsWith('c')?tx('Chance','Suerte'):tx('Risk','Riesgo')} ${v}"><rect x="1" y="1" width="28" height="28" rx="6"/>${PIPS[v].map(([x,y])=>`<circle cx="${x*7.5}" cy="${y*7.5}" r="2.7"/>`).join('')}</svg>`;
 function askBits(e){const bits=[];
   if(e.st)bits.push(`<b>${e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja')}</b>${e.tag?tx(' from ',' por ')+esc(e.tag):''}.`);
-  if(e.tw)bits.push(`<b>${tx('Doubles','Dobles')}:</b> ${tx('Twist counter','contador de Giro')} ${e.tw}/3${e.tw>=3?tx(' — Twist!',' — ¡Giro!'):''}.`);
+  if(e.tw)bits.push(`<b>${tx('Doubles','Dobles')}:</b> ${tx('Twist counter','contador de Giro')} ${e.tw}/3${e.tw>=3?tx(' — Twist!',' — ¡Giro!'):'.'}`);
   if(e.hm||e.harm)bits.push(`<b>${esc(e.hm?harmText(e.hm):e.harm)}</b>`);if(e.note)bits.push(esc(e.note));
   if(e.clv||e.cl)bits.push(`<b>${esc(e.clv?clText(e.clv):e.cl)}</b>`);
+  if(e.tpv)bits.push(`<b>${esc(e.tpv)}</b>`);if(e.sec)bits.push(`<b>${tx('Secret','Secreto')}:</b> ${esc(e.sec)}.`);
   if(e.rm)bits.push(esc(e.rmAtt?tx(`${e.rm} is now ${attWord(e.rmAtt)}, and will remember this.`,`${e.rm} es ahora ${attWord(e.rmAtt)}, y lo recordará.`):e.rm.includes(' is now ')?e.rm+' will remember this.':tx(`${e.rm} will remember this.`,`${e.rm} lo recordará.`)));
   return bits}
 function oracle(st){
@@ -457,7 +471,7 @@ function rollDice(d){
 }
 function rollTable(t){const r=rollDice(t.dice);const row=t.rows.find(x=>r.v>=x[0]&&r.v<=x[1])||t.rows[rnd(t.rows.length)];return{roll:`${t.dice} ${r.s}`,text:row[2]}}
 const findT=(p,name)=>p?.tables.find(t=>t.name===name);
-const twistText=()=>`${C().TW_S[rnd(6)]} — ${C().TW_A[rnd(6)].toLowerCase()}`;
+const twistText=()=>{const b=`${C().TW_S[rnd(6)]} — ${C().TW_A[rnd(6)].toLowerCase()}`;const a=typeof S!=='undefined'&&S&&G()?anchor(G()):'';return a?b+tx(`. It involves ${a}.`,`. Tiene que ver con ${a}.`):b};
 const inspire=()=>`${cell(C().ADJS)} · ${cell(C().VERBS)} · ${cell(C().NOUNS)}`;
 const setupText=()=>Object.entries(C().SETUP).map(([k,v])=>`${C().SETUP_L[k]}: ${v[rnd(6)]}`).join('\n');
 function premiseText(){const c=C(),th=c.THINGS[rnd(3)];return `${tx('Setting','Ambientación')}: ${cell(c.SETTINGS)}\n${tx('Tone','Tono')}: ${cell(c.TONES)}\n${tx('Things','Elementos')}: ${cell(th)}; ${cell(th)}\n${tx('Opposition','Oposición')}: ${cell(c.OPPS)}\n${tx('Actions','Acciones')}: ${cell(c.ACTIONS)}; ${cell(c.ACTIONS)}`}
@@ -478,13 +492,18 @@ function endConflict(g,won){
 }
 const attWord=a=>a==='ally'?tx('an ally','un aliado'):tx('an enemy','un enemigo');
 function doAsk(){
- const q=$('#txt').value.trim();const ok=openKind(q);if(ok){ui.pending=null;return doOpen(q,ok)}
+ const q=$('#txt').value.trim();const ok=openKind(q);if(ok){const g=G(),ql=findLinks(g,q).find(l=>l.t==='c'&&l.id),lq=q.toLowerCase(),who=ql?g.cast.find(c=>c.id===ql.id):g.cast.find(c=>c.name.length>3&&(lq.includes(c.name.toLowerCase())||(c.name.includes(' ')&&c.name.split(' ')[0].length>3&&lq.includes(c.name.split(' ')[0].toLowerCase()))));
+  if(who&&/\b(say|says|said|tell|tells|think|thinks|want|wants|reply|replies|answer|answers|know|knows)\b|dice|cuenta|piensa|quiere|responde|contesta|opina|sabe/i.test(q)){ui.pending=null;return doTalk(who.id,q)}
+  ui.pending=null;return doOpen(q,ok)}
  const st=ui.stance,tag=ui.tag,pend=ui.pending;ui.pending=null;keepSafe();
  act('',g=>{
   g.clocks??=[];
   const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});
   const ql=findLinks(g,q).filter(l=>l.id);if(ql.length)e.links=ql.map(({t,id,at,len})=>({t,id,at,len}));
   const lq=q.toLowerCase(),lc=ql.find(l=>l.t==='c'),target=pend?.who?g.cast.find(c=>c.id===pend.who):lc?g.cast.find(c=>c.id===lc.id):g.cast.find(c=>c.name.length>3&&lq.includes(c.name.toLowerCase()));
+  if(!g.conf)tense(g,o.out);
+  if(target&&!g.conf&&o.out==='yes_and'&&(pend?.social||ql.length)&&target.kind!=='faction')revealSecret(g,target,e);
+  if(pend?.thread&&!g.conf&&/^yes/.test(o.out)){const t=g.threads.find(x=>x.id===pend.thread);if(t)e.tpv=tprog(g,t,o.out==='yes_and'?2:1)}
   if(target&&!g.conf){const was=target.att;remember(g,target,`${OUT()[o.out][0]}${q?` — “${q}”`:''}`,pend?.social?(/^yes(_and)?$/.test(o.out)&&was!=='enemy'?'ally':o.out==='no_and'?'enemy':null):null);
    e.rm=target.name;if(target.att!==was)e.rmAtt=target.att}
   if(pend?.clock){const cl=g.clocks.find(x=>x.id===pend.clock),d={yes_and:-2,yes:-1,yes_but:-1,no_and:1}[o.out]||0;if(cl&&d&&advance(g,cl,d,e))fireClock(g,cl)}
@@ -498,9 +517,10 @@ function doAsk(){
    g.twist++;e.tw=g.twist;
    if(g.twist>=3){g.twist=0;const tw=push(g,{k:'twist',text:twistText()});if(g.clocks.length&&rnd(2)){const cl=pick(g.clocks);if(advance(g,cl,1,tw))fireClock(g,cl)}}
   }
+  const ro=readOpts(g,e,target);if(ro?.length)e.opts=ro;
   toastMsg=OUT()[o.out][0]+(e.hm?' · '+harmText(e.hm):'');
  });
- $('#txt').value='';ui.stance=0;ui.tag=null;oqMode();suggest();renderDock();fit();
+ $('#txt').value='';ui.stance=0;ui.tag=null;ui.tagAuto=false;oqMode();suggest();renderDock();fit();
  if(S.tray!==false){const e=[...G().log].reverse().find(x=>x.k==='ask');if(e)showTray(e)}
 }
 /* The roll: the dice tumble across the felt, then the answer is stamped. Tap to skip. */
@@ -542,7 +562,7 @@ function closeTray(focusTxt){const t=$('#tray');if(!t.classList.contains('on'))r
 const harmText=h=>h.foe?tx(`${h.foe} loses ${h.n} Luck (${h.left} left).`,`${h.foe} pierde ${h.n} de Suerte (le quedan ${h.left}).`):tx(`You lose ${h.n} Luck (${h.left} left).`,`Pierdes ${h.n} de Suerte (te quedan ${h.left}).`);
 const clText=c=>c.d>0?tx(`${c.name}’s plans advance: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} avanzan: ${c.seg}/${c.max}.`):tx(`${c.name}’s plans are set back: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} retroceden: ${c.seg}/${c.max}.`);
 let toastMsg='';
-function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ')});$('#txt').value='';oqMode();suggest();fit()}
+function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ');const of=proseOffers(g,t);if(of.length)push(g,{k:'offer',opts:of})});$('#txt').value='';oqMode();suggest();fit()}
 
 /* ---------- the director: frames each scene from the pack so the world keeps moving ---------- */
 const pick=a=>a[rnd(a.length)];
@@ -632,6 +652,11 @@ function openAnswer(g,kind){
  const n=genNPC(g,false);return{a:n.name,sub:[n.tags.concept,n.tags.wants&&tx('wants ','quiere ')+n.tags.wants].filter(Boolean).join(' · ')||tx('Someone new','Alguien nuevo'),npc:n};
 }
 function doOpen(q,kind){act('',g=>{const r=openAnswer(g,kind);push(g,{k:'open',q,kind,...r});toastMsg=r.a;ui.last={title:`${tx('Open question','Pregunta abierta')} · ${OQL(kind)}`,roll:'',text:r.a+(r.sub?'\n'+r.sub:'')}});renderLast();$('#txt').value='';ui.stance=0;ui.tag=null;oqMode();renderDock();fit();keepSafe()}
+/* Tags you mention in a question are picked for you (a skill or gear gives advantage; a frailty or condition, a Risk die). */
+function autoTag(){if(ui.tag&&!ui.tagAuto)return;const v=$('#txt').value.toLowerCase(),h=G().hero,sp=s=>split(s);
+ const cand=[...sp(h.skills),...sp(h.gear),...sp(h.concept)].map(t=>[t,1]).concat([...sp(h.frailty),...(G().conds||[]).map(c=>c.text)].map(t=>[t,-1]));
+ const hit=v.length>6&&cand.find(([t])=>sigWords(t).some(w=>v.includes(w)));
+ if(hit){if(ui.tag!==hit[0]){ui.tag=hit[0];ui.stance=hit[1];ui.tagAuto=true;renderDock()}}else if(ui.tagAuto){ui.tag=null;ui.stance=0;ui.tagAuto=false;renderDock()}}
 function oqMode(){const t=$('#txt'),k=openKind(t.value);$('#dock').classList.toggle('oq',!!k);$('#oqHint').textContent=k?tx(`Open question (${OQL(k).toLowerCase()}): the oracle answers in words, not yes or no.`,`Pregunta abierta (${OQL(k).toLowerCase()}): el oráculo responde con palabras, no con sí o no.`):''}
 
 /* Links in your writing: @name for people and places, #thread for goals and mysteries.
@@ -649,15 +674,16 @@ function findLinks(g,text){
   if(hit){out.push({...hit,at:i,len:hit.len+1});re.lastIndex=i+hit.len+1}}
  return out}
 /* Link a note: new names join the cast, new threads open, and everyone named remembers the moment. */
-function applyLinks(g,e,mem=true){const L=findLinks(g,e.text),seen=new Set(),made=[];
+function applyLinks(g,e,mem=true){const L0=findLinks(g,e.text),L=L0.concat(implicitLinks(g,e.text,L0)),seen=new Set(),made=[];
  for(const l of L){
   if(l.t==='c'&&!l.id){const c=meet(g,{name:l.name,kind:'npc',tags:''},g.scene);l.id=c.id;made.push(c.name)}
   if(l.t==='t'&&!l.id){const t={id:uid(),text:l.name,done:false};g.threads.push(t);l.id=t.id;made.push('#'+l.name)}
   if(!mem||seen.has(l.id))continue;seen.add(l.id);
+  if(l.t==='t'){const t=g.threads.find(y=>y.id===l.id);if(t&&t.ps!==g.scene&&!made.includes('#'+l.name)){t.ps=g.scene;tprog(g,t,1)}continue}
   const x=l.t==='c'?g.cast.find(c=>c.id===l.id):l.t==='p'?(g.places||[]).find(p=>p.id===l.id):null;if(x)remember(g,x,e.text)}
- if(L.length)e.links=L.map(({t,id,at,len})=>({t,id,at,len}));else delete e.links;return made}
+ if(L.length)e.links=L.map(({t,id,at,len,m})=>m===0?{t,id,at,len,m}:{t,id,at,len});else delete e.links;return made}
 function linked(text,links){text=String(text||'');if(!links?.length)return esc(text);const g=G();let o='',p=0;
- for(const l of [...links].sort((a,b)=>a.at-b.at)){if(l.at<p)continue;o+=esc(text.slice(p,l.at));const s=text.slice(l.at+1,l.at+l.len);
+ for(const l of [...links].sort((a,b)=>a.at-b.at)){if(l.at<p)continue;o+=esc(text.slice(p,l.at));const s=l.m===0?text.slice(l.at,l.at+l.len):text.slice(l.at+1,l.at+l.len);
   const ok=l.t==='c'?g.cast.some(c=>c.id===l.id):l.t==='p'?(g.places||[]).some(x=>x.id===l.id):g.threads.some(x=>x.id===l.id);
   o+=ok?`<a href="#" class="lnk ${l.t}" data-lk="${l.t}:${l.id}">${esc(s)}</a>`:esc(s);p=l.at+l.len}
  return o+esc(text.slice(p))}
@@ -678,18 +704,223 @@ function linkSheet(t,id){const g=G();
  const mem=x=>(x.mem||[]).length?`<h3>${tx('Remembers','Recuerda')}</h3><ul class="list">${x.mem.slice().reverse().map(m=>`<li><span class="tx"><span class="small">${tx('Scene','Escena')} ${roman(m.n)} · </span>${esc(m.text)}</span></li>`).join('')}</ul>`:'';
  if(t==='c'){const c=g.cast.find(x=>x.id===id);if(!c)return;const A={ally:tx('Ally','Aliado'),enemy:tx('Enemy','Enemigo'),neutral:tx('Neutral','Neutral')};
   return sheet(`<h2>${esc(c.name)}</h2><div class="tcard ${c.att==='enemy'?'foe':c.att==='ally'?'ally':''}" style="margin:4px 0 8px"><span class="lab">${A[c.att||'neutral']}${tx(' · met in scene ',' · conocido en la escena ')}${roman(c.met||0)}</span>${castTagsHTML(c.tags)||`<span class="tx">${tx('No tags yet. Add them on the World tab.','Aún sin etiquetas.')}</span>`}</div>${mem(c)}${ment}
-  <div class="row" style="margin-top:14px"><button class="btn blue" data-seek="${c.id}">${tx('Seek them out','Buscarle')}</button><button class="btn ghost" data-att="${c.id}">${tx('Change attitude','Cambiar actitud')}</button></div>`,false)}
+  ${c.kind!=='faction'?(()=>{const v=voiceOf(c);return`<p class="small"><b>${tx('Talks','Habla')}:</b> ${esc(v.style)}; ${esc(v.habit)}.${c.secretKnown?` <b>${tx('Secret','Secreto')}:</b> ${esc(v.secret)}.`:''}</p>`})():''}
+  <div class="row" style="margin-top:14px">${c.kind!=='faction'?`<button class="btn blue" data-talk="${c.id}">${tx('What do they say?','¿Qué dice?')}</button>`:''}<button class="btn ghost" data-seek="${c.id}">${tx('Seek them out','Buscarle')}</button><button class="btn ghost" data-att="${c.id}">${tx('Change attitude','Cambiar actitud')}</button></div>`,false)}
  if(t==='p'){const x=(g.places||[]).find(y=>y.id===id);if(!x)return;
   return sheet(`<h2>${esc(x.name)}</h2>${x.text?`<p>${esc(x.text)}</p>`:''}<p class="small">${x.visits?tx(`Visited ${x.visits}×`,`Visitado ${x.visits}×`):''}</p>${mem(x)}${ment}<div class="row" style="margin-top:14px"><button class="btn blue" data-goto="${x.id}">${tx('Go there','Ir allí')}</button></div>`,false)}
  const th=g.threads.find(y=>y.id===id);if(!th)return;
- sheet(`<h2>${tx('Thread','Hilo')}</h2><p style="font-size:18px">${esc(th.text)}</p><p class="small">${th.done?tx('Resolved','Resuelto'):tx('Open','Abierto')}</p>${ment}<div class="row" style="margin-top:14px">${th.done?'':`<button class="btn blue" data-chase="${th.id}">${tx('Chase it','Seguirlo')}</button>`}<button class="btn ghost" data-th="${th.id}" data-a="done">${th.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button></div>`,false)}
+ sheet(`<h2>${tx('Thread','Hilo')}</h2><p style="font-size:18px">${esc(th.text)}</p><p class="small">${th.done?tx('Resolved','Resuelto'):tx('Open','Abierto')+' · '+tx('progress','avance')+` ${th.p||0}/${TMAX}`+pips6(th.p)}</p>${ment}<div class="row" style="margin-top:14px">${th.done?'':`<button class="btn blue" data-chase="${th.id}">${tx('Chase it','Seguirlo')}</button>`}<button class="btn ghost" data-th="${th.id}" data-a="done">${th.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button></div>`,false)}
+
+/* ---------- the story engine: callbacks, voices, readings, pacing (Pocket Loner's own, CC BY-SA 4.0) ---------- */
+const LX=()=>ES()?1:0;
+const fill=(t,o)=>t.replace(/\{(\w+)\}/g,(m,k)=>o[k]??m).replace(/([?!][”»"]?)[?.]/g,'$1');
+const qt=t=>tx(`“${t}”`,`«${t}»`);
+const lcFirst=t=>String(t||'').replace(/^\p{Lu}(?!\p{Lu})/u,c=>c.toLowerCase());
+const openTh=g=>(g.threads||[]).filter(t=>!t.done);
+const gearList=g=>split(g.hero.gear);
+/* Something already in the story, for twists to land on. */
+function anchor(g){if(rnd(10)<4)return'';const o=[];
+ const c=stale(g.cast.filter(x=>x.kind!=='faction'||rnd(2)),g.scene);if(c)o.push(c.name);
+ const t=openTh(g);if(t.length)o.push(qt(pick(t).text));
+ const pl=stale(g.places||[],g.scene);if(pl)o.push(pl.name);
+ return o.length?pick(o):''}
+/* Callbacks: scene hooks built from what the story already holds. */
+const CB={dramatic:[
+ ['{who} is back, and wants something from you.','{who} ha vuelto, y quiere algo de ti.','who'],
+ ['{who} has found out what you are after: {thread}.','{who} ha descubierto lo que buscas: {thread}.','who,thread'],
+ ['Someone is asking about you, on behalf of {who}.','Alguien pregunta por ti, de parte de {who}.','who'],
+ ['A clue about {thread} is here, and so is danger.','Aquí hay una pista sobre {thread}, y también peligro.','thread'],
+ ['What happened at {place} has followed you here.','Lo que pasó en {place} te ha seguido hasta aquí.','place'],
+ ['Your lost {item} turns up, in the wrong hands.','Tu {item} perdido aparece, en malas manos.','item'],
+ ['{foe} has set a trap for you.','{foe} te ha tendido una trampa.','foe'],
+ ['{faction} moves openly: {goal}.','{faction} actúa a las claras: {goal}.','faction']],
+ quiet:[
+ ['{who} seeks you out to talk.','{who} te busca para hablar.','who'],
+ ['News about {thread} reaches you.','Te llegan noticias sobre {thread}.','thread'],
+ ['Someone here knows {who}, and has an opinion.','Alguien de aquí conoce a {who}, y tiene su opinión.','who'],
+ ['You find a trace of {thread}.','Encuentras un rastro de {thread}.','thread'],
+ ['{ally} sends word, and a favour.','{ally} te manda recado, y un favor.','ally'],
+ ['People here are still talking about {place}.','Aquí la gente aún habla de {place}.','place']]};
+function callback(g,kind,c){
+ const fo=g.cast.filter(x=>x.att==='enemy'&&x.kind!=='faction'),al=g.cast.filter(x=>x.att==='ally'),th=openTh(g),pl=(g.places||[]).filter(x=>x.mem?.length&&x.name.length<=40&&!x.name.endsWith('…')),
+  lost=g.lost||[],fac=(g.clocks||[]).filter(x=>x.seg>0),people=g.cast.filter(x=>x.kind!=='faction'&&(x.mem?.length||x.att!=='neutral'));
+ const has={who:!!(c||people.length),thread:!!th.length,place:!!pl.length,item:!!lost.length,foe:!!fo.length,ally:!!al.length,faction:!!fac.length};
+ const opts=(CB[kind]||[]).filter(t=>t[2].split(',').every(k=>has[k]));if(!opts.length)return null;
+ const t=pick(opts),need=t[2].split(','),o={},r={};
+ if(need.includes('who')){const w=c||stale(people,g.scene);o.who=w.name;r.who=w}
+ if(need.includes('foe')){const w=stale(fo,g.scene);o.foe=w.name;r.who=w}
+ if(need.includes('ally')){const w=stale(al,g.scene);o.ally=w.name;r.who=w}
+ if(need.includes('thread')){const x=pick(th);o.thread=qt(x.text);r.tid=x.id}
+ if(need.includes('place')){o.place=stale(pl,g.scene).name}
+ if(need.includes('item'))o.item=pick(lost);
+ if(need.includes('faction')){const cl=pick(fac);o.faction=cl.name;o.goal=lcFirst(cl.goal);r.who=g.cast.find(x=>x.id===cl.cid)}
+ r.text=fill(t[LX()],o).replace(/^\p{Ll}/u,x=>x.toUpperCase());return r}
+
+/* Voices: how each person talks, and what they hide. Stored as table indexes so they follow the language. */
+const VOICE={style:[["nervous and quick","nervioso y rápido"],["slow and careful","lento y cuidadoso"],["blunt","directo, sin rodeos"],["flowery","florido"],["in a whisper","en susurros"],["loud and cheerful","alto y alegre"],["cold and formal","frío y formal"],["always joking","siempre bromeando"],["suspicious","receloso"],["weary","cansado"],["pleading","suplicante"],["proud","orgulloso"]],
+ habit:[["repeats your name","repite tu nombre"],["answers questions with questions","responde con preguntas"],["quotes old sayings","cita viejos refranes"],["never finishes a sentence","nunca acaba una frase"],["swears by something odd","jura por algo raro"],["fidgets with something","juguetea con algo"],["talks about the weather","habla del tiempo"],["overshares about family","cuenta demasiado de su familia"],["lies about small things","miente en cosas pequeñas"],["laughs nervously","se ríe con nervios"],["talks about themselves in the third person","habla de sí en tercera persona"],["keeps looking over their shoulder","no deja de mirar atrás"]],
+ secret:[["owes money to someone dangerous","debe dinero a alguien peligroso"],["was there when it happened","estaba allí cuando pasó"],["is secretly working for someone else","trabaja en secreto para otra persona"],["is hiding someone","esconde a alguien"],["knows a hidden way in","conoce una entrada oculta"],["stole something that matters","robó algo importante"],["is sick and hiding it","está enfermo y lo oculta"],["is not who they claim to be","no es quien dice ser"],["loves someone they shouldn't","ama a quien no debe"],["has seen your nemesis","ha visto a tu némesis"],["has a map they won't show","tiene un mapa que no enseña"],["is terrified of something here","le aterra algo de este lugar"]]};
+function voiceOf(c){c.vx??=[rnd(12),rnd(12),rnd(12)];const L=LX();return{style:VOICE.style[c.vx[0]][L],habit:VOICE.habit[c.vx[1]][L],secret:VOICE.secret[c.vx[2]][L]}}
+const LINES={want:[["All I want is {x}. Is that so much to ask?","Todo lo que quiero es {x}. ¿Es mucho pedir?"],["Help me with {x}, and I'll help you.","Ayúdame con {x} y yo te ayudo."]],
+ thread:[["{x}? I'd leave that alone, if I were you.","¿{x}? Yo que tú no me metería."],["Everyone is asking about {x}. Nobody likes the answer.","Todo el mundo pregunta por {x}. A nadie le gusta la respuesta."],["I might know something about {x}. Might.","Puede que sepa algo de {x}. Puede."]],
+ other:[["{x}? Don't trust them.","¿{x}? No te fíes."],["{x} was here earlier, asking questions.","{x} estuvo aquí antes, haciendo preguntas."],["If you see {x}, I said nothing.","Si ves a {x}, yo no he dicho nada."]],
+ place:[["Stay away from {x} after dark.","No te acerques a {x} de noche."],["Something is wrong at {x}. Everyone can feel it.","Algo va mal en {x}. Todo el mundo lo nota."]],
+ nemesis:[["I've heard the name {x}. I wish I hadn't.","He oído el nombre de {x}. Ojalá no lo hubiera oído."]],
+ rumour:[["Have you heard? {X}.","¿Te has enterado? {X}."]],
+ about:[["{X}? I'd leave that alone, if I were you.","¿{X}? Yo que tú no me metería."],["I might know something about {x}. Might.","Puede que sepa algo de {x}. Puede."],["Nobody talks about {x}. Not here.","De {x} no se habla. Aquí no."],["{X}? Ask {o}, not me.","¿{X}? Pregúntale a {o}, no a mí."]],
+ enemy:[["You've got some nerve, showing your face here.","Tienes valor, presentándote aquí."],["Why would I tell you anything?","¿Por qué iba a contarte nada?"],["Walk away while you still can.","Lárgate mientras puedas."]]};
+function talkLine(g,c,q=''){
+ const L=LX(),T=k=>pick(LINES[k])[L],top=[];
+ const want=tagOf(c,'wants')||tagOf(c,'goal');if(want)top.push(['want',lcFirst(want).replace(/^que le /,'que me ')]);
+ const th=openTh(g);if(th.length)top.push(['thread',qt(pick(th).text)]);
+ const ot=g.cast.filter(x=>x.id!==c.id);if(ot.length)top.push(['other',stale(ot,g.scene).name]);
+ const pl=(g.places||[]).filter(x=>x.id!==undefined);if(pl.length)top.push(['place',stale(pl,g.scene).name]);
+ if(g.hero.nemesis)top.push(['nemesis',g.hero.nemesis]);
+ const ru=catRoll(g,'quiet');if(ru)top.push(['rumour',lcFirst(short(ru.text)).replace(/…$/,'')]);
+ if(c.att==='enemy'&&rnd(2))return T('enemy');
+ const ab=/\b(?:about|of|on)\s+(.+?)[?.!]*$/i.exec(q)||/\b(?:sobre|de|del|acerca de)\s+(.+?)[?.!]*$/i.exec(q);
+ const up=t=>String(t).replace(/^\p{Ll}/u,m=>m.toUpperCase());
+ let k,x;if(ab&&ab[1].length<50){k='about';x=ab[1].replace(/^(el|la|los|las) /i,m=>m)}else[k,x]=pick(top.length?top:[['rumour',short(catRoll(g,'quiet').text)]]);
+ if(k==='rumour')x=String(x).replace(/…$/,'');
+ const others=g.cast.filter(y=>y.id!==c.id&&y.kind!=='faction');let tpl=T(k);if(tpl.includes('{o}')&&!others.length)tpl=LINES.about[0][L];
+ let line=up(fill(tpl,{x,X:up(x),o:others.length?stale(others,g.scene).name:''}));
+ if(c.att==='ally')line=tx('Good to see you. ','Me alegra verte. ')+line;return line}
+function doTalk(id,q){const c=G().cast.find(x=>x.id===id);if(!c)return;closeSheet();
+ act('',g=>{const cc=g.cast.find(x=>x.id===id),v=voiceOf(cc),line=talkLine(g,cc,q);push(g,{k:'talk',q:q||'',who:cc.name,wid:cc.id,style:v.style,habit:v.habit,line});remember(g,cc,tx(`Said: “${line}”`,`Dijo: «${line}»`));toastMsg=cc.name});
+ $('#txt').value='';oqMode();fit()}
+function revealSecret(g,c,e){if(!c||c.secretKnown)return;const v=voiceOf(c);c.secretKnown=1;
+ const text=`${c.name} ${v.secret}`;g.threads.push({id:uid(),text:tx(`Use what you know: ${text}`,`Usa lo que sabes: ${text}`),done:false});if(e)e.sec=text;remember(g,c,tx(`You learned their secret: ${v.secret}`,`Descubriste su secreto: ${v.secret}`))}
+
+/* Conditions: lasting harm that gives a roll its Risk die until you rest. */
+const CONDS=[["Hurt","Herido"],["Exhausted","Agotado"],["Shaken","Conmocionado"],["Exposed","Expuesto"],["Lost","Perdido"],["Hunted","Perseguido"],["In debt","Endeudado"],["Poisoned","Envenenado"]];
+const FINDS=[["a key","una llave"],["a map fragment","un trozo de mapa"],["a weapon","un arma"],["a purse of coins","una bolsa de monedas"],["a sealed letter","una carta sellada"],["medicine","medicinas"],["a lantern","un farol"],["rope","una cuerda"],["a disguise","un disfraz"],["food and water","comida y agua"],["a strange token","una ficha extraña"],["a good tool","una buena herramienta"]];
+function findItem(g){const p=PK[g.pack],t=p?.traits?.gear&&findT(p,p.traits.gear);return t?lcFirst(draw(g,p,t)):pick(FINDS)[LX()]}
+
+/* Readings: concrete ways to take a "but" or an "and", built from the scene. Each one changes the state when chosen. */
+function readOpts(g,e,target){
+ if(g.conf||!/_and|_but/.test(e.out))return null;
+ const sc=[...g.log].reverse().find(x=>x.k==='scene'),c=target||(sc?.wid&&g.cast.find(x=>x.id===sc.wid)),w=c?.name,
+  cl=(g.clocks||[]).find(x=>x.cid===c?.id)||((g.clocks||[]).length?pick(g.clocks):null),gear=gearList(g),th=openTh(g),trk=(g.tracks||[]).filter(t=>t.v>0),conds=g.conds||[],L=LX();
+ const O=[],add=(t,fx)=>O.push({t,fx});
+ const cond=pick(CONDS.slice(0,6)),cn=cond[L];
+ if(e.out==='yes_and'){
+  {const it=findItem(g);add(tx(`You also find something useful: ${it}`,`Además encuentras algo útil: ${it}`),{gain:1,item:it})}
+  if(c&&c.att!=='enemy'&&c.att!=='ally')add(tx(`${w} is impressed and takes your side`,`${w} queda impresionado y se pone de tu parte`),{att:c.id,v:'ally'});
+  if(c&&!c.secretKnown&&c.kind!=='faction')add(tx(`${w} lets a secret slip`,`A ${w} se le escapa un secreto`),{secret:c.id});
+  if(cl&&cl.seg>0)add(tx(`It sets back ${art(cl.name)}’s plans`,`Frena los planes de ${art(cl.name)}`),{clock:cl.id,d:-1});
+  if(conds.length)add(tx(`You shake off being ${conds[0].text.toLowerCase()}`,`Te sacudes el estado: ${conds[0].text.toLowerCase()}`),{uncond:conds[0].id});
+  if(th.length){const t=pick(th);add(tx(`A real lead on ${qt(t.text)}`,`Una pista de verdad sobre ${qt(t.text)}`),{tp:t.id,n:1})}
+  add(tx('You gain the upper hand: advantage on your next roll','Te haces con la ventaja: ventaja en tu próxima tirada'),{adv:1});
+ }else if(e.out==='yes_but'){
+  if(gear.length){const it=pick(gear);add(tx(`It costs you your ${it.toLowerCase()}`,`Te cuesta tu ${it.toLowerCase()}`),{lose:it})}
+  add(tx(`You make it, but end up ${cn.toLowerCase()}`,`Lo logras, pero acabas ${cn.toLowerCase()}`),{cond:cn});
+  if(cl)add(tx(`It takes too long: ${art(cl.name)} gains ground`,`Lleva demasiado tiempo: ${art(cl.name)} gana terreno`),{clock:cl.id,d:1});
+  if(c&&c.kind!=='faction')add(tx(`${w} sees what you did, and will remember`,`${w} ve lo que hiciste, y lo recordará`),{mem:c.id});
+  if(trk.length){const t=pick(trk);add(tx(`It uses up some ${t.name.toLowerCase()} (−1)`,`Gasta ${t.name.toLowerCase()} (−1)`),{trk:t.id,d:-1})}
+  add(tx('You make a promise you will have to keep','Haces una promesa que tendrás que cumplir'),{thread:tx('Keep the promise I made','Cumplir la promesa que hice')});
+ }else if(e.out==='no_but'){
+  if(th.length){const t=pick(th);add(tx(`You notice something about ${qt(t.text)}`,`Te fijas en algo sobre ${qt(t.text)}`),{tp:t.id,n:1})}
+  add(tx('You learn why it failed','Descubres por qué ha fallado'),{why:1});
+  add(tx('You see a better way: advantage on your next try','Ves una forma mejor: ventaja en tu próximo intento'),{adv:1});
+  if(c&&c.att==='ally')add(tx(`${w} steps in to help`,`${w} interviene para ayudar`),{mem:c.id});
+  if(conds.length)add(tx(`At least you recover from being ${conds[0].text.toLowerCase()}`,`Al menos te recuperas: ${conds[0].text.toLowerCase()}`),{uncond:conds[0].id});
+  {const it=findItem(g);add(tx(`Instead, you find something useful: ${it}`,`En su lugar, encuentras algo útil: ${it}`),{gain:1,item:it})}
+ }else if(e.out==='no_and'){
+  add(tx(`You end up ${cn.toLowerCase()}`,`Acabas ${cn.toLowerCase()}`),{cond:cn});
+  if(gear.length){const it=pick(gear);add(tx(`Your ${it.toLowerCase()} is lost or broken`,`Pierdes o rompes tu ${it.toLowerCase()}`),{lose:it})}
+  if(cl)add(tx(`${cl.name} seizes the moment`,`${cl.name} aprovecha el momento`),{clock:cl.id,d:1});
+  if(c&&c.att!=='enemy'&&c.kind!=='faction')add(tx(`${w} turns against you`,`${w} se vuelve contra ti`),{att:c.id,v:'enemy'});
+  const tr=catRoll(g,'trouble');if(tr)add(tx(`New trouble: ${short(tr.text)}`,`Un problema nuevo: ${short(tr.text)}`),{trouble:tr.text});
+  if(trk.length){const t=pick(trk);add(tx(`You lose ${t.name.toLowerCase()} (−1)`,`Pierdes ${t.name.toLowerCase()} (−1)`),{trk:t.id,d:-1})}
+ }
+ // the first option is the most specific; keep it and two others
+ const first=O.shift(),rest=shuffle(O);return[first,...rest].filter(Boolean).slice(0,3);
+}
+/* Apply a reading or an offer. */
+function applyFx(g,fx,e){const cast=id=>g.cast.find(x=>x.id===id);let msg='';
+ if(fx.gain){const it=fx.item||findItem(g);g.hero.gear=[...gearList(g),it.replace(/^(a|an|some|un|una|unos|unas) /i,'').replace(/^\p{Ll}/u,c=>c.toUpperCase())].join(', ');msg=tx(`Added to your gear`,`Añadido a tu equipo`)}
+ if(fx.lose){g.hero.gear=gearList(g).filter(x=>x!==fx.lose).join(', ');(g.lost??=[]).push(fx.lose.toLowerCase());msg=tx(`${fx.lose} is gone`,`${fx.lose}: perdido`)}
+ if(fx.cond){(g.conds??=[]).push({id:uid(),text:fx.cond});msg=tx(`Condition: ${fx.cond}`,`Estado: ${fx.cond}`)}
+ if(fx.uncond){g.conds=(g.conds||[]).filter(x=>x.id!==fx.uncond);msg=tx('Condition cleared','Estado eliminado')}
+ if(fx.clock){const cl=g.clocks.find(x=>x.id===fx.clock);if(cl){const z={};if(advance(g,cl,fx.d,z))fireClock(g,cl);msg=clText(z.clv)}}
+ if(fx.att){const c=cast(fx.att);if(c){c.att=fx.v;remember(g,c,e?.q||'',fx.v);msg=tx(`${c.name} is now ${attWord(fx.v)}`,`${c.name} es ahora ${attWord(fx.v)}`)}}
+ if(fx.mem){const c=cast(fx.mem);if(c){remember(g,c,e?.q||e?.read||'');msg=tx(`${c.name} will remember`,`${c.name} lo recordará`)}}
+ if(fx.secret){const c=cast(fx.secret);if(c){revealSecret(g,c,null);msg=`${c.name} ${voiceOf(c).secret}`}}
+ if(fx.thread){g.threads.push({id:uid(),text:fx.thread,done:false});msg=tx('New thread','Hilo nuevo')}
+ if(fx.tp){const t=g.threads.find(x=>x.id===fx.tp);if(t)msg=tprog(g,t,fx.n||1)}
+ if(fx.adv){ui.stance=1;ui.tag=null;msg=tx('Your next roll has advantage','Tu próxima tirada tiene ventaja')}
+ if(fx.trouble){push(g,{k:'roll',title:tx('New trouble','Problema nuevo'),roll:'',text:fx.trouble});msg=tx('New trouble','Problema nuevo')}
+ if(fx.trk){const t=(g.tracks||[]).find(x=>x.id===fx.trk);if(t){t.v=Math.max(0,t.v+fx.d);msg=`${t.name}: ${t.v}${t.max?'/'+t.max:''}`}}
+ if(fx.why){const r=openAnswer(g,'why');push(g,{k:'open',q:tx('Why did it fail?','¿Por qué ha fallado?'),kind:'why',...r});msg=r.a}
+ return msg}
+
+/* Pacing: tension rises with bad results and falls with good ones; threads gather progress toward a revelation, then a climax. */
+const TMAX=6;
+function tprog(g,t,n){if(t.done)return'';t.p=Math.min(TMAX,(t.p||0)+n);return tx(`Progress on ${qt(t.text)}: ${t.p}/${TMAX}`,`Avance en ${qt(t.text)}: ${t.p}/${TMAX}`)}
+const pips6=p=>`<span class="pips6" aria-label="${p||0}/${TMAX}">${Array.from({length:TMAX},(_,i)=>`<i class="${i<(p||0)?'on':''}"></i>`).join('')}</span>`;
+function tense(g,out){const d={yes_and:-1,yes:-1,no:1,no_and:1}[out]||0;g.tension=Math.max(1,Math.min(9,(g.tension??4)+d))}
+function beatThread(g){const th=openTh(g);return th.find(t=>(t.p||0)>=TMAX&&!t.climax)||th.find(t=>(t.p||0)>=3&&!t.rev)||null}
+
+/* Reading your prose by rules: name what was lost, hurt or found, and offer to record it. */
+const RX={loss:/\b(lose|loses|lost|drop|drops|dropped|break|breaks|broke|broken|shatters?|shattered|snaps?|snapped|stolen|steals?)\b|pierd|perdí|perdi\b|se me cae|se cae|se rompe|romp|rot[oa]\b|robad|quiebr/i,
+ wound:/\b(wounded|hurt|injured|bleed|bleeding|stabbed|bitten|burned|sprain\w*)\b|herid|lastim|sangr|mordid|quemad|torc/i,
+ poison:/\bpoison\w*|envenen/i,tired:/\bexhausted|\bworn out|agotad|extenuad/i,
+ find:/\b(?:find|found|pick up|picked up|take|took|grab|grabbed|pocket|pocketed|steal|stole)\s+(?:a|an|the|some)\s+([a-z][\w' -]{2,24}?)(?=[.,;!?]|\s+(?:and|but|from|off|out|that|which|with|in|on)\b|$)/i,
+ findEs:/(?:encuentro|encontré|recojo|cojo|cogí|tomo|tomé|me guardo|guardo|robo|robé)\s+(?:un|una|unos|unas|el|la|los|las)\s+(\p{L}[\p{L}' -]{2,24}?)(?=[.,;!?]|\s+(?:y|pero|de|del|que|con|en)\b|$)/iu};
+const sigWords=t=>String(t).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>3);
+function proseOffers(g,text){const O=[],low=text.toLowerCase(),sent=low.split(/[.!?;\n]+/);
+ for(const it of gearList(g)){const ws=sigWords(it);if(ws.length&&sent.some(s=>ws.some(w=>s.includes(w))&&RX.loss.test(s)))O.push({t:tx(`Mark ${it} as lost`,`Marcar ${it} como perdido`),fx:{lose:it}})}
+ const has=n=>(g.conds||[]).some(x=>x.text===n);
+ const cn=RX.poison.test(low)?CONDS[7]:RX.tired.test(low)?CONDS[1]:RX.wound.test(low)?CONDS[0]:null;
+ if(cn&&!has(cn[LX()]))O.push({t:tx(`Mark a condition: ${cn[LX()]}`,`Marcar un estado: ${cn[LX()]}`),fx:{cond:cn[LX()]}});
+ const f=RX.find.exec(text)||RX.findEs.exec(text);if(f){const it=f[1].trim();if(!gearList(g).some(x=>x.toLowerCase()===it.toLowerCase()))O.push({t:tx(`Add “${it}” to your gear`,`Añadir «${it}» a tu equipo`),fx:{gain:1,item:it}})}
+ return O.slice(0,3)}
+/* Names you typed without @ still link, when they are already in the story. */
+function implicitLinks(g,text,taken){const out=[],busy=(a,b)=>taken.concat(out).some(l=>a<l.at+l.len&&b>l.at);
+ const known=[...g.cast.map(c=>({t:'c',id:c.id,name:c.name})),...(g.places||[]).map(x=>({t:'p',id:x.id,name:x.name}))].filter(x=>x.name.length>=4).sort((a,b)=>b.name.length-a.name.length);
+ const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ for(const k of known){const re=new RegExp(`(?<![\\p{L}\\p{N}@#])${reEsc(k.name)}(?![\\p{L}\\p{N}])`,'giu');let m;
+  while((m=re.exec(text)))if(!busy(m.index,m.index+m[0].length))out.push({t:k.t,id:k.id,at:m.index,len:m[0].length,m:0})}
+ // a first name alone ("Reeve"), when only one person has it
+ const firsts={};for(const c of g.cast){const f=c.name.split(' ')[0];if(c.name.includes(' ')&&f.length>=4&&/^\p{Lu}/u.test(f)&&!/^(The|Los|Las|Lord|Lady|Sir|Doctor|Captain|Capitán|Señor|Señora|Don|Doña)$/.test(f))(firsts[f]??=[]).push(c)}
+ for(const[f,cs]of Object.entries(firsts)){if(cs.length!==1)continue;const re=new RegExp(`(?<![\\p{L}\\p{N}@#])${reEsc(f)}(?![\\p{L}\\p{N}])`,'gu');let m;
+  while((m=re.exec(text)))if(!busy(m.index,m.index+f.length))out.push({t:'c',id:cs[0].id,at:m.index,len:f.length,m:0})}
+ return out}
+
+/* Previously on…: a recap built from the last session (entries since the last long break). */
+const GAP=2*36e5;
+function lastSessionStart(g){const L=g.log;for(let i=L.length-1;i>0;i--)if((L[i].ts||0)-(L[i-1].ts||0)>GAP)return i;return 0}
+function recapSheet(){const g=G(),L=g.log;if(!L.length)return;
+ const now=Date.now(),lastTs=L[L.length-1].ts||now,i0=now-lastTs>GAP?lastSessionStart(g):Math.max(0,L.map(e=>e.k).lastIndexOf('scene',L.map(e=>e.k).lastIndexOf('scene')-1));
+ const part=L.slice(i0),sc=part.filter(e=>e.k==='scene'),B=[],S2=[];
+ const list=(a,n=4,more=tx('others','más'))=>{a=[...new Set(a)];if(a.length>n){const k=a.length-n+1;a=a.slice(0,n-1).concat(tx(`${k} ${more}`,`${k} ${more}`))}return a.length<2?a.join(''):a.slice(0,-1).join(', ')+tx(' and ',' y ')+a[a.length-1]};
+ if(sc.length){const pls0=sc.map(e=>e.place).filter(Boolean),pls=[...new Set(pls0)].filter(x=>x.length<=40&&!x.endsWith('…')).concat([...new Set(pls0)].filter(x=>x.length>40||x.endsWith('…')).length?[tx('other places','otros lugares')]:[]);B.push(sc.length>1?tx(`You played scenes ${roman(sc[0].n)} to ${roman(sc[sc.length-1].n)}`,`Jugaste las escenas ${roman(sc[0].n)} a ${roman(sc[sc.length-1].n)}`)+(pls.length?tx(`, at ${list(pls,4,'more places')}.`,`, en ${list(pls,4,'lugares más')}.`):'.'):tx(`You played scene ${roman(sc[0].n)}`,`Jugaste la escena ${roman(sc[0].n)}`)+(pls.length?tx(` at ${pls[0]}.`,` en ${pls[0]}.`):'.'))}
+ const n0=sc[0]?.n??g.scene,met=g.cast.filter(c=>(c.met??-1)>=n0&&c.kind!=='faction').map(c=>c.name);if(met.length)B.push(tx(`You met ${list(met)}.`,`Conociste a ${list(met)}.`));
+ for(const e of part){if(e.k==='ask'&&e.rmAtt)B.push(tx(`${e.rm} became ${attWord(e.rmAtt)}.`,`${e.rm} se convirtió en ${attWord(e.rmAtt)}.`))}
+ const big=part.filter(e=>e.k==='ask'&&e.q&&/_and$/.test(e.out)).slice(-2);for(const e of big)B.push(`${qt(plain(e.q))} — <b>${OUT()[e.out][0]}</b>${e.read?' '+esc(e.read.toLowerCase()):''}`);
+ const tw=part.filter(e=>e.k==='twist').pop();if(tw)B.push(`${tx('A twist','Un giro')}: ${esc(tw.text)}`);
+ for(const e of part.filter(e=>e.k==='clock'))B.push(tx(`${e.name} achieved their goal: ${e.goal}.`,`${e.name} logró su objetivo: ${e.goal}.`));
+ for(const e of part.filter(e=>e.k==='sys'&&/^(Milestone|Hito)/.test(e.text)))B.push(esc(e.text));
+ const secrets=part.filter(e=>e.sec).map(e=>e.sec);for(const x of secrets)B.push(tx(`You learned: ${x}.`,`Descubriste: ${x}.`));
+ const h=g.hero;S2.push(`${esc(h.name||tx('Your Protagonist','Tu Protagonista'))}: ${tx('Luck','Suerte')} ${h.luck}${(g.conds||[]).length?' · '+g.conds.map(c=>esc(c.text)).join(', '):''}${(g.tracks||[]).length?' · '+g.tracks.map(t=>`${esc(t.name)} ${t.v}${t.max?'/'+t.max:''}`).join(', '):''}`);
+ S2.push(`${tx('Tension','Tensión')}: ${g.tension??4}/9`);
+ for(const cl of (g.clocks||[]).filter(c=>c.max-c.seg<=1))S2.push(tx(`${cl.name} is one step from “${cl.goal}”.`,`A ${art(cl.name)} le falta un paso para «${cl.goal}».`));
+ for(const t of openTh(g).sort((a,b)=>(b.p||0)-(a.p||0)).slice(0,3))S2.push(`${esc(t.text)} ${pips6(t.p)}`);
+ const last=part.filter(e=>e.k==='note').pop();
+ g.recapAt=now;save();
+ sheet(`<h2>${tx('Previously on…','Anteriormente…')}</h2><p class="small">${esc(g.name)} · ${new Date(lastTs).toLocaleString(LANG(),{dateStyle:'medium',timeStyle:'short'})}</p>
+ ${B.length?`<div class="card recap"><ul>${B.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+ ${last?`<p class="hand" style="font-size:20px">${tx('where you left off','donde lo dejaste')}: ${esc(snip(plain(last.text)))}</p>`:''}
+ <h3>${tx('Where things stand','Cómo están las cosas')}</h3><div class="recap"><ul>${S2.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+ <div class="row" style="margin-top:14px"><button class="btn blue" data-close>${tx('Continue','Continuar')}</button></div>`,false)}
+function maybeRecap(){const g=G(),L=g?.log||[];if(!L.length||!g.scene)return;const t=L[L.length-1].ts||0;if(Date.now()-t>GAP&&(g.recapAt||0)<t)recapSheet()}
 
 /* Memory: what the world remembers about people and places. */
 function remember(g,x,text,att){if(!x)return;x.mem=[...(x.mem||[]),{n:g.scene,text:snip(plain(text))}].slice(-6);if(att)x.att=att;x.seen=g.scene}
 const lastMem=x=>{const m=x?.mem?.[x.mem.length-1];return m?`${tx('Scene','Escena')} ${m.n}: ${m.text}`:''};
 function meet(g,pc,n){
  let c=g.cast.find(x=>x.name===pc.name);
- if(!c){c={id:uid(),name:pc.name,tags:typeof pc.tags==='string'?pc.tags:castTags(pc),kind:pc.kind,att:pc.kind==='threat'?'enemy':'neutral',met:n,mem:[]};g.cast.push(c)}
+ if(!c){c={id:uid(),name:pc.name,tags:typeof pc.tags==='string'?pc.tags:castTags(pc),kind:pc.kind,att:pc.kind==='threat'?'enemy':'neutral',met:n,mem:[]};voiceOf(c);g.cast.push(c)}
  if(c.kind==='faction')clockFor(g,c);
  return c;
 }
@@ -742,14 +973,15 @@ function newPlace(g){
 }
 function frame(g,opt={}){
  g.clocks??=[];g.places??=[];
- const n=g.scene,f=opt.kind?0:d6();
- let kind=opt.kind||(f<=3?'dramatic':f<=5?'quiet':'meanwhile');if(opt.place&&kind==='meanwhile')kind='dramatic';
- const e={k:'scene',n,f,kind};
+ const n=g.scene,f=opt.kind?0:d6(),tn=g.tension??4,fa=f?Math.max(1,Math.min(6,f+(tn>=7?-1:tn<=2?1:0))):0;
+ let kind=opt.kind||(fa<=3?'dramatic':fa<=5?'quiet':'meanwhile');if(opt.place&&kind==='meanwhile')kind='dramatic';
+ const bt=opt.kind?null:beatThread(g);if(bt){const cl=(bt.p||0)>=TMAX;if(cl)kind='dramatic';else if(kind==='meanwhile')kind='quiet'}
+ const e={k:'scene',n,f,kind,tn};
  const setWho=c=>{if(!c)return;e.who=c.name;e.wid=c.id;e.att=c.att;e.mem=lastMem(c);e.back=(c.mem||[]).length>0;c.seen=n};
  if(kind==='meanwhile'){
   let c=rnd(3)?stale(g.cast.filter(x=>x.kind==='faction'||x.att==='enemy'),n):null;
   if(!c){const u=unmet(g,['faction']);if(u.length)c=meet(g,pick(u),n)}
-  if(c){setWho(c);const cl=clockFor(g,c);if(cl){e.goal=cl.goal;if(advance(g,cl,d6()>=5?2:1,e))e.fire=cl.id}
+  if(c){setWho(c);const cl=clockFor(g,c);if(cl){e.goal=cl.goal;if(advance(g,cl,d6()>=(tn>=7?3:5)?2:1,e))e.fire=cl.id}
    e.hook=cl?tx(`${c.name} makes a move toward their goal: ${cl.goal}. How? ${inspire()}`,`${c.name} mueve ficha hacia su objetivo: ${cl.goal}. ¿Cómo? ${inspire()}`):tx(`${c.name} makes a move. How? ${inspire()}`,`${c.name} mueve ficha. ¿Cómo? ${inspire()}`)}
   else e.hook=tx(`Whoever holds power acts. How? ${inspire()}`,`Quien tiene el poder actúa. ¿Cómo? ${inspire()}`);
   e.moves=buildMoves(g,e);return e;
@@ -763,16 +995,20 @@ function frame(g,opt={}){
   if(foes.length&&r<30)c=stale(foes,n);
   else if(r<65){const u=unmet(g,['threat']);if(u.length)c=meet(g,pick(u),n)}
   else if(r<80)c=meet(g,genNPC(g,true),n);
-  const t=catRoll(g,'trouble');e.hook=t.text;e.from=t.from;
+  if(!bt){const cb=rnd(100)<35?callback(g,'dramatic',c):null;if(cb){e.hook=cb.text;e.cb=1;if(!c&&cb.who)c=cb.who;if(cb.tid)e.tid=cb.tid}else{const t=catRoll(g,'trouble');e.hook=t.text;e.from=t.from}}
  }else{
   const friends=g.cast.filter(x=>x.att!=='enemy'&&x.kind!=='faction'&&x.seen!==n-1);
   if(friends.length&&r<40)c=stale(friends,n);
   else if(r<62){const u=unmet(g,['npc','faction']);if(u.length)c=meet(g,pick(u),n)}
   if(!c&&r<90)c=meet(g,genNPC(g,false),n);
-  const t=catRoll(g,'quiet');e.hook=t.text;e.from=t.from;
+  if(!bt){const cb=rnd(100)<35?callback(g,'quiet',c):null;if(cb){e.hook=cb.text;e.cb=1;if(!c&&cb.who)c=cb.who;if(cb.tid)e.tid=cb.tid}else{const t=catRoll(g,'quiet');e.hook=t.text;e.from=t.from}}
  }
+ if(bt){const climax=(bt.p||0)>=TMAX;e.beat=climax?'climax':'rev';e.tid=bt.id;
+  if(climax){bt.climax=1;const nem=g.hero.nemesis&&g.cast.find(x=>x.name.toLowerCase()===g.hero.nemesis.toLowerCase().trim());const foe=nem||stale(g.cast.filter(x=>x.att==='enemy'),n)||(g.clocks?.length?g.cast.find(x=>x.id===pick(g.clocks).cid):null);if(foe)c=foe;
+   e.hook=tx(`It all comes to a head: ${qt(bt.text)}.${foe?` ${foe.name} is here.`:''} Whatever happens next decides it.`,`Todo llega a su punto crítico: ${qt(bt.text)}.${foe?` ${foe.name} está aquí.`:''} Lo que pase ahora lo decide.`)}
+  else{bt.rev=1;e.hook=tx(`The truth about ${qt(bt.text)} starts to come out. What is it? ${inspire()}`,`La verdad sobre ${qt(bt.text)} empieza a salir. ¿Cuál es? ${inspire()}`)}}
  setWho(c);
- const th=(g.threads||[]).filter(t=>!t.done);if(th.length)e.thread=pick(th).text;
+ const th=(g.threads||[]).filter(t=>!t.done);if(e.tid&&th.some(t=>t.id===e.tid))e.thread=th.find(t=>t.id===e.tid).text;else if(th.length)e.thread=pick(th).text;
  e.moves=buildMoves(g,e);
  return e;
 }
@@ -812,19 +1048,21 @@ const GEN_Q=[['inspire','Look around','','Echar un vistazo',''],['rest','Rest an
 function buildMoves(g,e){
  const M=[],seen=new Set(),add=(t,l,q,o={})=>{if(!seen.has(l)){seen.add(l);M.push([t,l,q,o])}};
  const c=e.wid&&g.cast.find(x=>x.id===e.wid),w=art(e.who);
+ if(e.beat==='climax'&&e.tid){const t=g.threads.find(x=>x.id===e.tid);if(t)add('resolve',tx(`Settle it: ${short(t.text)}`,`Zanjarlo: ${short(t.text)}`),t.id)}
  if(e.kind==='meanwhile'){add('ask',tx('Does an ally act on their own?','¿Actúa algún aliado por su cuenta?'),tx('Does an ally act on their own?','¿Actúa algún aliado por su cuenta?'));add('ask',tx('Do I hear of it?','¿Me entero?'),w?tx(`Do I learn what ${w} did?`,`¿Me entero de lo que hizo ${w}?`):tx('Do I learn what they did?','¿Me entero de lo que hicieron?'));add('scene',tx('Back to the Protagonist','Volver al Protagonista'),'');return M}
  if(c){
   if(e.kind==='dramatic'||c.att==='enemy')add('fight',tx(`Fight ${w}`,`Luchar contra ${w}`),c.name,{who:c.id});
   if(c.att==='enemy')add('ask',tx(`Settle the score with ${w}`,`Ajustar cuentas con ${w}`),tx(`Do I finally get the better of ${w}?`,`¿Por fin le gano la partida a ${w}?`),{who:c.id,social:1});
   else if(c.att==='ally')add('ask',tx(`Ask ${w} for help`,`Pedir ayuda a ${w}`),tx(`Will ${w} help me?`,`¿Me ayudará ${w}?`),{who:c.id,social:1});
   else add('ask',tx(`Talk to ${w}`,`Hablar con ${w}`),e.kind==='dramatic'?tx(`Can I talk ${w} down?`,`¿Consigo calmar a ${w}?`):tx(`Does ${w} tell me something useful?`,`¿Me cuenta ${w} algo útil?`),{who:c.id,social:1});
+  if(c.kind!=='faction')add('talk',tx(`Hear what ${w} says`,`Oír lo que dice ${w}`),c.id);
   const cl=(g.clocks||[]).find(x=>x.cid===c.id);if(cl)add('ask',tx(`Undermine ${w}`,`Sabotear a ${w}`),tx(`Do I set back ${w}’s plans?`,`¿Consigo frenar los planes de ${w}?`),{clock:cl.id,who:c.id});
  }
  const L=ES()?2:0;
  for(const m of shuffle(KW.filter(([re])=>re.test((e.hook||'')+' '+(e.air||''))).flatMap(x=>x[1])).slice(0,2))add('ask',m[L],m[L+1]);
  const tags=[...split(g.hero.skills),...split(g.hero.gear)];
  if(tags.length){const t=pick(tags);add('ask',tx(`Use ${t}`,`Usar: ${t}`),tx(`Does my ${t.toLowerCase()} get me through this?`,`¿Me saca de esta mi ${t.toLowerCase()}?`),{st:1,tag:t})}
- if(e.thread&&e.kind==='quiet')add('ask',tx('Follow a lead','Seguir una pista'),tx(`Do I find a lead on “${e.thread}”?`,`¿Encuentro una pista sobre «${e.thread}»?`));
+ if(e.thread&&(e.kind==='quiet'||e.tid)){const t=g.threads.find(x=>x.text===e.thread);add('ask',tx('Follow a lead','Seguir una pista'),tx(`Do I find a lead on “${e.thread}”?`,`¿Encuentro una pista sobre «${e.thread}»?`),t?{thread:t.id}:{})}
  for(const m of shuffle(e.kind==='dramatic'?GEN_D:GEN_Q)){if(M.length>=6)break;add(m[0],m[ES()?3:1],m[ES()?4:2])}
  return M;
 }
@@ -840,7 +1078,7 @@ function whatNow(){
  ${g.cast.length?`<h3>${tx('Seek out…','Buscar a…')}</h3><div class="row">${g.cast.map(c=>`<button class="btn ghost" data-seek="${c.id}">${esc(c.name)}</button>`).join('')}</div>`:''}
  ${th.length?`<h3>${tx('Chase a thread','Seguir un hilo')}</h3><div class="stack">${th.map(t=>`<button class="btn ghost" data-chase="${t.id}" style="text-align:left">${esc(t.text)}</button>`).join('')}</div>`:''}`);
 }
-function prefill(q,o={}){closeSheet();ui.tab='story';ui.stance=o.st||0;ui.tag=o.tag||null;ui.pending=(o.who||o.clock)?o:null;render();const t=$('#txt');t.value=q;fit();t.focus();t.setSelectionRange(q.length,q.length)}
+function prefill(q,o={}){closeSheet();ui.tab='story';ui.stance=o.st||0;ui.tag=o.tag||null;ui.tagAuto=false;ui.pending=(o.who||o.clock||o.thread)?o:null;render();const t=$('#txt');t.value=q;fit();t.focus();t.setSelectionRange(q.length,q.length)}
 function resolveThread(id){
  act('',g=>{const t=g.threads.find(x=>x.id===id);t.done=!t.done;if(!t.done)return;
   push(g,{k:'sys',text:tx(`Milestone: “${t.text}” is resolved.`,`Hito: «${t.text}» queda resuelto.`)});
@@ -896,13 +1134,16 @@ function renderConf(){
 const ROT=['-1.6deg','1.1deg','-.7deg','1.6deg'];
 function entryHTML(e,i){
  if(e.k==='note')return`<li class="note" data-i="${i}"><p>${linked(e.text,e.links)}</p></li>`;
+ if(e.k==='talk')return`<li class="tcard wide talk" data-i="${i}"><i class="tape y"></i><span class="lab">${esc(e.who)} · ${esc(e.style)}</span>${e.q?`<span class="q" style="font-style:italic;color:var(--soft);font-size:15px">${esc(e.q)}</span>`:''}<q>${esc(e.line)}</q><span class="hand">${esc(e.habit)}</span></li>`;
+ if(e.k==='offer'){const open=(e.opts||[]).map((o,j)=>[o,j]).filter(([o])=>!o.done);if(!open.length&&!e.shown)return'';return`<li class="offer" data-i="${i}"><span class="lab">${tx('From what you wrote','Por lo que escribiste')}</span><div class="reads" style="margin:0">${e.opts.map((o,j)=>o.done?`<div class="read">${esc(o.t)}</div>`:o.no?'':`<button data-of="${i}:${j}">${esc(o.t)}</button>`).join('')}${open.some(([o])=>!o.no)?`<button class="skip" data-of="${i}:x">${tx('No, leave it','No, déjalo')}</button>`:''}</div></li>`}
  if(e.k==='open')return`<li class="tcard wide open" data-i="${i}"><i class="tape b"></i><span class="lab">${tx('Open question','Pregunta abierta')} · ${OQL(e.kind)}</span>${e.q?`<span class="q">${esc(e.q)}</span>`:''}<b>${esc(e.a)}</b>${e.sub?`<span class="tx">${esc(e.sub)}</span>`:''}${e.npc&&!G().cast.some(c=>c.name===e.npc.name)?`<button class="addc" data-addnpc="${i}">+ ${tx('Add to cast','Añadir al reparto')}</button>`:''}</li>`;
  if(e.k==='ask'){
   const kc=Math.max(...e.C),kr=Math.max(...e.R);let usedC=false,usedR=false;
   const dc=e.C.map(v=>{const off=v!==kc||usedC;if(!off)usedC=true;return die(v,'c'+(off?' off':''))}).join('');
   const dr=e.R.map(v=>{const off=v!==kr||usedR;if(!off)usedR=true;return die(v,'r'+(off?' off':''))}).join('');
   const bits=[OUT()[e.out][1],...askBits(e)];
-  return`<li class="ask ${e.out.split('_')[0]}" data-i="${i}" style="--r:${ROT[i%4]}">${e.q?`<div class="q">${linked(e.q,e.links)}</div>`:''}<div class="stamp">${dc}${dr}<span class="out">${OUT()[e.out][0]}</span></div><div class="m">${bits.join(' ')}</div></li>`;
+  const rd=e.read?`<div class="read">${esc(e.read)}</div>`:e.opts&&i===lastAsk&&!e.skip?`<div class="reads"><span class="hand">${tx('Read it as…','Interprétalo como…')}</span>${e.opts.map((o,j)=>`<button data-ro="${i}:${j}">${esc(o.t)}</button>`).join('')}<button class="skip" data-ro="${i}:x">${tx('…my own reading','…a mi manera')}</button></div>`:'';
+  return`<li class="ask ${e.out.split('_')[0]}" data-i="${i}" style="--r:${ROT[i%4]}">${e.q?`<div class="q">${linked(e.q,e.links)}</div>`:''}<div class="stamp">${dc}${dr}<span class="out">${OUT()[e.out][0]}</span></div><div class="m">${bits.join(' ')}</div>${rd}</li>`;
  }
  if(e.k==='twist')return`<li class="tcard wide twist" data-i="${i}"><i class="tape y"></i><span class="lab">${tx('Twist','Giro')}</span><b>${esc(e.text)}</b></li>`;
  if(e.k==='scene'){
@@ -917,7 +1158,7 @@ function entryHTML(e,i){
    cards.push(card(e.kind==='dramatic'?tx('Trouble','Problema'):e.kind==='quiet'?tx('Here','Aquí'):tx('Meanwhile','Mientras tanto'),nm,`${rest?`<span class="tx">${esc(rest)}</span>`:''}${from(e.from)}${e.clv||e.cl?`<span class="hand">${esc(e.clv?clText(e.clv):e.cl)}</span>`:''}`,'',''))}
   const lines=[e.air&&`<p><b>${tx('Air','Ambiente')}:</b> ${esc(e.air)}</p>`,e.thread&&`<p><b>${tx('On your mind','En tu cabeza')}:</b> ${esc(e.thread)}</p>`].filter(Boolean).join('');
   const mv=i===lastScene?`<div class="moves"><span class="hand">${tx('What will you do?','¿Qué vas a hacer?')}</span>${e.moves.map(([t,l,x,o],j)=>[j,`<button data-mv="${t}" data-pk="${j}" class="${(e.picked||[]).includes(j)?'done':''}" data-x="${esc(x||'')}" data-o="${esc(JSON.stringify(o||{}))}"><i class="box"></i><span>${esc(l)}</span>${o?.st?'<em>+1</em>':''}</button>`]).filter(([j])=>j<4||ui.moreMv===e.id||(e.picked||[]).includes(j)).map(x=>x[1]).join('')}${e.moves.length>4&&ui.moreMv!==e.id?`<button class="more" data-moremv="${i}">${tx(`${e.moves.length-4} more ideas…`,`${e.moves.length-4} ideas más…`)}</button>`:''}<button data-mv="now">${tx('…or something else','…o algo distinto')}</button></div>`:'';
-  return`<li class="scene" data-i="${i}"><h4>${tx('Scene','Escena')} ${roman(e.n)} <small>· ${SCENE()[e.kind][0].toLowerCase()}${e.f?` (${tx('rolled','tirada')} ${e.f})`:''}</small></h4><p class="hand">${SCENE()[e.kind][1]}</p>${cards.length?`<div class="cards">${cards.join('')}</div>`:''}${lines?`<div class="fr">${lines}</div>`:''}${mv}</li>`;
+  return`<li class="scene" data-i="${i}"><h4>${tx('Scene','Escena')} ${roman(e.n)} <small>· ${SCENE()[e.kind][0].toLowerCase()}${e.f?` (${tx('rolled','tirada')} ${e.f}${e.tn&&(e.tn>=7||e.tn<=2)?tx(`, tension ${e.tn}`,`, tensión ${e.tn}`):''})`:''}</small></h4>${e.beat?`<p class="hand" style="color:var(--red)">${e.beat==='climax'?tx('The climax of a thread','El clímax de un hilo'):tx('A revelation','Una revelación')}</p>`:''}<p class="hand">${SCENE()[e.kind][1]}</p>${cards.length?`<div class="cards">${cards.join('')}</div>`:''}${lines?`<div class="fr">${lines}</div>`:''}${mv}</li>`;
  }
  if(e.k==='clock')return`<li class="tcard wide twist" data-i="${i}"><i class="tape"></i><span class="lab">${tx('Faction clock filled','Reloj de facción completo')}</span><b>${esc(tx(`${e.name} achieves their goal: ${e.goal}`,`${e.name} logra su objetivo: ${e.goal}`))}</b><span class="tx">${esc(e.text)} ${tx('A new thread opens.','Se abre un nuevo hilo.')}</span></li>`;
  if(e.k==='roll')return`<li class="tcard wide" data-i="${i}"><i class="tape ${i%2?'y':''}"></i><span class="lab">${esc(e.title)}${e.roll?' · '+esc(e.roll):''}</span><b>${esc(e.text)}</b></li>`;
@@ -925,8 +1166,9 @@ function entryHTML(e,i){
 }
 let lastScene=-1;
 const bigDie=(v,cls,x,y,r)=>`<g transform="translate(${x},${y}) rotate(${r} 25 25)"><rect width="50" height="50" rx="10" class="${cls}"/>${PIPS[v].map(([a,b])=>`<circle cx="${a*12.5}" cy="${b*12.5}" r="4.5" class="${cls}p"/>`).join('')}</g>`;
+let lastAsk=-1;
 function renderLog(){
- const g=G();lastScene=g.log.map(e=>e.k).lastIndexOf('scene');
+ const g=G();lastScene=g.log.map(e=>e.k).lastIndexOf('scene');lastAsk=g.log.map(e=>e.k).lastIndexOf('ask');
  $('#log').innerHTML=g.log.length?g.log.map(entryHTML).join(''):`<li class="empty" style="cursor:default"><svg viewBox="0 0 130 70" aria-hidden="true"><style>.c{fill:#f4efe3;stroke:#101614;stroke-width:1.5}.cp{fill:#101614}.r{fill:#c43d2b}.rp{fill:#f4efe3}</style>${bigDie(5,'c',8,10,-8)}${bigDie(2,'r',68,14,10)}</svg><p class="hand">${tx('A blank page.','Una página en blanco.')}</p><p>${tx('Tap <b>Next scene</b> to start, or roll a seed in <b>Tables</b>. Write what happens. When you don\'t know, ask the oracle.','Pulsa <b>Siguiente escena</b> para empezar, o tira una semilla en <b>Tablas</b>. Escribe lo que pasa. Cuando no lo sepas, pregunta al oráculo.')}</p></li>`;
 }
 const scrollLog=()=>requestAnimationFrame(()=>{const l=$('#log');l.scrollTop=l.scrollHeight});
@@ -937,7 +1179,7 @@ function renderDock(){
  for(const b of document.querySelectorAll('#segDice button'))b.setAttribute('aria-pressed',+b.dataset.s===ui.stance);
  dockOpen();
  const h=G().hero,sp=s=>String(s||'').split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
- const tags=[...sp(h.concept),...sp(h.skills),...sp(h.gear)].map(t=>[t,'h']).concat(sp(h.frailty).map(t=>[t,'k']));
+ const tags=[...sp(h.concept),...sp(h.skills),...sp(h.gear)].map(t=>[t,'h']).concat(sp(h.frailty).map(t=>[t,'k'])).concat((G().conds||[]).map(c=>[c.text,'k']));
  $('#tags').innerHTML=tags.map(([t,c])=>`<button class="${c}" data-tag="${esc(t)}" data-c="${c}" aria-pressed="${ui.tag===t}">${c==='h'?'+':'−'} ${esc(t)}</button>`).join('');
 }
 const grow=t=>{t.style.height='auto';t.style.height=t.scrollHeight+'px'};
@@ -952,6 +1194,9 @@ function renderHero(){
  <div class="row" style="margin-bottom:14px">${p&&tr.concept?`<button class="btn blue" id="rollHero">${tx('Roll a whole hero','Tirar un héroe completo')}</button>`:''}<span class="small">${tx('No stats: just tags. Skills and gear help a roll, a frailty hurts it.','Sin atributos: solo etiquetas. Las habilidades y el equipo ayudan en una tirada; la debilidad la perjudica.')}</span></div>
  ${F.map(([k])=>fld(k)).join('')}
  ${(p?.meters||[]).map(m=>{const v=g.meters[m.key]??m.start??0;return`<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(m.label)}</b><div class="row"><button class="btn ghost" data-m="${m.key}" data-d="-1" aria-label="${tx('Lower','Bajar')}">−</button><b style="font-size:22px">${v}${m.steps?' · '+esc(m.steps[v-(m.min||0)]||''):''}</b><button class="btn ghost" data-m="${m.key}" data-d="1" aria-label="${tx('Raise','Subir')}">+</button></div></div><p class="small" style="margin:6px 0 0">${esc(m.note||'')}</p></div>`}).join('')}
+ <h3>${tx('Conditions','Estados')}</h3><p class="small">${tx('Lasting harm. Each one is a Risk die when it bears on a roll. Resting clears them.','Daños que duran. Cada uno es un dado de Riesgo cuando influye en una tirada. Descansar los quita.')}</p>
+ ${(g.conds||[]).map(c=>`<div class="trk"><span class="tx"><b style="color:var(--red)">${esc(c.text)}</b></span><button class="mini" data-cond="${c.id}" aria-label="${tx('Clear','Quitar')} ${esc(c.text)}">×</button></div>`).join('')||`<p class="hand" style="color:var(--soft)">${tx('none, for now','ninguno, por ahora')}</p>`}
+ <div class="row" style="margin:8px 0 18px">${CONDS.map(c=>c[LX()]).filter(t=>!(g.conds||[]).some(x=>x.text===t)).slice(0,5).map(t=>`<button class="btn ghost" data-condadd="${esc(t)}" style="min-height:36px;padding:0 10px;font-size:14px">+ ${esc(t)}</button>`).join('')}</div>
  <h3>${tx('Tracks','Contadores')}</h3><p class="small">${tx('Anything you want to count: supplies, a companion’s health, reputation, days left.','Lo que quieras contar: provisiones, la salud de un compañero, reputación, días que quedan.')}</p>
  ${(g.tracks||[]).map(t=>`<div class="trk"><span class="tx"><b>${esc(t.name)}</b></span>${t.max&&t.max<=10?`<span class="pips">${Array.from({length:t.max},(_,i)=>`<i class="${i<t.v?'on':''}"></i>`).join('')}</span>`:''}<span class="n">${t.v}${t.max?`<small style="font-size:13px;color:var(--soft)">/${t.max}</small>`:''}</span><button class="mini" data-trk="${t.id}" data-d="-1" aria-label="${tx('Lower','Bajar')} ${esc(t.name)}">−</button><button class="mini" data-trk="${t.id}" data-d="1" aria-label="${tx('Raise','Subir')} ${esc(t.name)}">+</button><button class="mini" data-trkdel="${t.id}" aria-label="${tx('Delete','Borrar')} ${esc(t.name)}">×</button></div>`).join('')}
  <form class="row" id="fTrack" style="margin:8px 0 18px"><input id="nTrack" placeholder="${tx('Supplies','Provisiones')}" style="flex:2 1 140px" autocomplete="off"><input id="mTrack" type="number" min="1" max="99" inputmode="numeric" placeholder="${tx('Max','Máx.')}" style="flex:0 1 84px"><button class="btn">${tx('Add','Añadir')}</button></form>
@@ -976,11 +1221,12 @@ function renderWorld(){
  <div class="scrap">${people.map(c=>`<div class="tcard ${c.att==='enemy'?'foe':c.att==='ally'?'ally':''}"><i class="tape ${c.att==='ally'?'y':''}"></i><div class="top"><b><a href="#" class="lnk c" data-lk="c:${c.id}">${esc(c.name)}</a></b>${A[c.att]?`<span class="lab">${A[c.att]}</span>`:''}</div>${castTagsHTML(c.tags)}${(c.mem||[]).slice(-3).map(m=>`<span class="hand">${tx('sc','esc')} ${m.n}: ${esc(m.text)}</span>`).join('')}<div class="acts2"><button data-att="${c.id}">${tx('Attitude','Actitud')}</button><button data-ca="${c.id}">${tx('Delete','Borrar')}</button></div></div>`).join('')}</div>
  ${people.length?'':`<p class="hand" style="color:var(--soft)">${tx('No one yet.','Nadie todavía.')}</p>`}
  <form class="stack" id="fCast" style="display:grid;gap:8px;margin:16px 0 8px"><input id="nCast" placeholder="${tx('Name','Nombre')}"><input id="tCast" placeholder="${tx('Tags: concept, skills, frailty, what they want','Etiquetas: concepto, habilidades, debilidad, lo que quiere')}"><div class="row"><button class="btn">${tx('Add','Añadir')}</button><button type="button" class="btn ghost" id="rCast">${tx('Roll','Tirar')}</button>${p?.cast.length?`<button type="button" class="btn ghost" id="pCast">${tx('From the pack','Del pack')}</button>`:''}</div></form>
+ <h3>${tx('Tension','Tensión')}</h3><div class="row" style="align-items:center"><div class="tens" aria-label="${g.tension??4}/9">${Array.from({length:9},(_,i)=>`<i class="${i<(g.tension??4)?'on':''}"></i>`).join('')}</div><b>${g.tension??4}</b><button class="mini" data-tn="-1" aria-label="${tx('Lower','Bajar')}">−</button><button class="mini" data-tn="1" aria-label="${tx('Raise','Subir')}">+</button></div><p class="small">${tx('Rises when things go badly, falls when they go well. High tension brings more dramatic scenes and bolder enemies; low tension, more quiet ones.','Sube cuando las cosas van mal y baja cuando van bien. Con tensión alta hay más escenas dramáticas y enemigos más audaces; con tensión baja, más calma.')}</p>
  <h3>${tx('What they\'re working toward','Hacia dónde van')}</h3><p class="small">${tx('Faction clocks move in Meanwhile scenes, on twists and on bad rolls. Undermine them in play to push them back. When one fills, the world changes.','Los relojes de facción avanzan en escenas de Mientras tanto, con los giros y con las malas tiradas. Sabotéalos en juego para hacerlos retroceder. Cuando uno se llena, el mundo cambia.')}</p>
  ${(g.clocks||[]).map(cl=>`<div class="clock">${pie(cl.seg,cl.max)}<span class="tx"><b>${esc(cl.name)}</b>: ${esc(cl.goal)}${cl.fired?` · ${tx('achieved','logrado')} ${cl.fired}×`:''}${cl.max-cl.seg===1?` <span class="hand" style="color:var(--red)">${tx('one more!','¡uno más!')}</span>`:''}</span><button class="mini" data-clk="${cl.id}" data-d="-1" aria-label="${tx('Set back','Retrasar')}">−</button><button class="mini" data-clk="${cl.id}" data-d="1" aria-label="${tx('Advance','Avanzar')}">+</button><button class="mini" data-clkdel="${cl.id}" aria-label="${tx('Delete','Borrar')}">×</button></div>`).join('')||`<p class="hand" style="color:var(--soft)">${tx('No clocks yet. They appear when you meet a faction.','Aún no hay relojes. Aparecen cuando conoces a una facción.')}</p>`}
  <form class="row" id="fClock" style="margin-top:8px"><input id="nClock" placeholder="${tx('Who','Quién')}" style="flex:1 1 120px"><input id="gClock" placeholder="${tx('Wants to…','Quiere…')}" style="flex:2 1 160px"><button class="btn">${tx('Add clock','Añadir reloj')}</button></form>
- <h3>${tx('Threads','Hilos')}</h3><p class="small">${tx('Open goals, mysteries and promises. Roll one when the story needs a push.','Objetivos, misterios y promesas abiertos. Tira uno cuando la historia necesite un empujón.')}</p>
- <ul class="list">${g.threads.map(t=>`<li class="${t.done?'done':''}"><span class="tx"><a href="#" class="lnk t" data-lk="t:${t.id}" style="text-align:left">${esc(t.text)}</a></span><button data-th="${t.id}" data-a="done">${t.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button><button data-th="${t.id}" data-a="del">${tx('Delete','Borrar')}</button></li>`).join('')||`<li class="none">${tx('No threads yet.','Aún no hay hilos.')}</li>`}</ul>
+ <h3>${tx('Threads','Hilos')}</h3><p class="small">${tx('Open goals, mysteries and promises. Leads, good rolls and #mentions fill their dots: at 3 the truth starts to come out, at 6 it all comes to a head.','Objetivos, misterios y promesas abiertos. Las pistas, las buenas tiradas y las #menciones llenan sus puntos: a 3 empieza a salir la verdad, a 6 todo llega a su punto crítico.')}</p>
+ <ul class="list">${g.threads.map(t=>`<li class="${t.done?'done':''}"><span class="tx"><a href="#" class="lnk t" data-lk="t:${t.id}" style="text-align:left">${esc(t.text)}</a>${t.done?'':pips6(t.p)}</span><button data-th="${t.id}" data-a="done">${t.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button><button data-th="${t.id}" data-a="del">${tx('Delete','Borrar')}</button></li>`).join('')||`<li class="none">${tx('No threads yet.','Aún no hay hilos.')}</li>`}</ul>
  <form class="row" id="fThread" style="margin-top:8px"><input id="nThread" placeholder="${tx('Find who sold the map','Descubrir quién vendió el mapa')}" style="flex:1"><button class="btn">${tx('Add','Añadir')}</button><button type="button" class="btn ghost" id="rThread">${tx('Roll','Tirar')}</button></form>
  <h3>${tx('Places I\'ve been','Lugares donde estuve')}</h3>
  <ul class="list">${(g.places||[]).map(x=>`<li><span class="tx"><b><a href="#" class="lnk p" data-lk="p:${x.id}">${esc(x.name)}</a></b>${x.visits?` <span class="small">×${x.visits}</span>`:''}${x.mem?.length?` <span class="hand">${esc(x.mem[x.mem.length-1].text)}</span>`:''}</span><button data-goto="${x.id}">${tx('Go','Ir')}</button></li>`).join('')||`<li class="none">${tx('None yet: tap “What now?” and go somewhere new.','Ninguno todavía: pulsa «¿Y ahora?» y ve a un lugar nuevo.')}</li>`}</ul>
@@ -1028,6 +1274,7 @@ function renderRules(){
  ['Callejones sin salida','Cuando un camino se hunde, deja de preguntar por él. Pregunta una vez si algo señala un nuevo camino. Cualquier Sí trae un elemento nuevo; No, pero… muestra por qué el camino está cerrado; si no, vuelve al objetivo y prueba otro ángulo.'],
  ['Inspiración','Cuando un sí o un no no basta, tira un adjetivo, un verbo y un sustantivo, e interprétalos con lo que ya hay en la escena.'],
  ['Preguntas abiertas','Empieza una pregunta por <b>quién, qué, dónde, por qué, cómo, cuándo, cuál</b> o <b>cuánto</b> y el oráculo responde con palabras: alguien que conoces o alguien nuevo, un lugar, un motivo, una manera, un momento. Interprétalo como con la Inspiración. <i>(Añadido de Pocket Loner.)</i>'],
+ ['El motor de la historia','<i>Añadidos de Pocket Loner.</i> Tras un «y…» o un «pero…», el oráculo propone <b>interpretaciones</b> concretas: elige una y el juego aplica el cambio (pierdes equipo, ganas un estado, avanza un reloj, alguien cambia de bando). Los <b>estados</b> son un dado de Riesgo hasta que descanses. Las escenas a menudo <b>recuperan</b> a quien ya conoces y lo que dejaste a medias. Cada persona tiene una <b>voz</b> y un <b>secreto</b>: pregunta «¿Qué dice…?» o descúbrelo con un «Sí, y…». La <b>tensión</b> sube con los fracasos y trae escenas más duras. Los hilos acumulan <b>avance</b>: a 3 llega una revelación, a 6 el clímax. Al volver tras un descanso, verás un <b>resumen</b>.'],
  ['Enlaces','Escribe <b>@</b> y un nombre para enlazar a una persona o un lugar: si es nuevo, se une al reparto, y recordará la escena. Escribe <b>#</b> para enlazar un hilo; uno nuevo se abre al escribirlo (termínalo con un punto). Toca un enlace para ver todo lo que sabes de él.'],
  ['El mundo vivo','Cada escena se te plantea: dónde, quién, qué pasa. Las personas y los lugares <b>recuerdan</b>: vence a alguien y volverá como enemigo; ayúdale y puede convertirse en aliado. Cada lugar recuerda cómo acabó tu última visita. <b>Las facciones tienen relojes</b> hacia sus objetivos; cuando uno se llena, el mundo cambia y se abre un hilo nuevo. Los packs pequeños <b>toman prestado</b> material de packs parecidos y de una capa común «cualquier lugar» (puedes desactivarlo en el menú). Las tablas se reparten como una baraja: nada se repite hasta agotar la tabla.'],
  ['Crear un Protagonista','Un nombre, un concepto en una línea, dos habilidades, una debilidad, dos piezas de equipo, un objetivo y un motivo, y si quieres una némesis. Suerte 6. El objetivo, el motivo y la némesis pueden surgir jugando.']]:[
@@ -1040,6 +1287,7 @@ function renderRules(){
  ['Dead ends','When a path collapses, stop asking about it. Ask once whether something points a new way. Any Yes brings a new element; No, but… shows why the way is closed; otherwise pull back to the goal and try another angle.'],
  ['Inspiration','When yes/no won\'t do, roll an adjective, a verb and a noun, and read them back into what is already in the scene.'],
  ['Open questions','Start a question with <b>who, what, where, why, how, when, which</b> or <b>how much</b> and the oracle answers in words: someone you know or someone new, a place, a reason, a manner, a moment. Read it in like Inspiration. <i>(A Pocket Loner addition.)</i>'],
+ ['The story engine','<i>Pocket Loner additions.</i> After an “and…” or a “but…”, the oracle offers concrete <b>readings</b>: pick one and the game makes the change (you lose gear, take a condition, a clock moves, someone changes sides). <b>Conditions</b> are a Risk die until you rest. Scenes often <b>call back</b> people you know and things you left unfinished. Everyone has a <b>voice</b> and a <b>secret</b>: ask “What does… say?” or uncover it with a “Yes, and…”. <b>Tension</b> rises with failures and brings harder scenes. Threads build <b>progress</b>: at 3 a revelation, at 6 the climax. Come back after a break and you get a <b>recap</b>.'],
  ['Links','Type <b>@</b> and a name to link a person or place: someone new joins the cast, and everyone named remembers the scene. Type <b>#</b> to link a thread; a new one opens as you write it (end it with a full stop). Tap a link to see everything you know about it.'],
  ['The living world','Each scene is framed for you: where, who, what\'s happening. People and places <b>remember</b>: beat someone and they come back as an enemy; help them and they may become an ally. Each place remembers how your last visit ended. <b>Factions run clocks</b> toward their goals; when one fills, the world changes and a new thread opens. Small packs <b>borrow</b> scene material from similar packs and from a shared “anywhere” layer (switch it off in the menu). Tables deal like a deck, so nothing repeats until a table is used up.'],
  ['Making a Protagonist','A name, a one-line concept, two skills, a frailty, two pieces of gear, a goal and motive, and optionally a nemesis. Luck 6. The goal, motive and nemesis can come out of play.']];
@@ -1067,6 +1315,8 @@ function journalMD(g){
  return [`# ${g.name}`,p?`*${p.name}*`:'', `**${h.name||tx('Protagonist','Protagonista')}**${h.concept?' — '+h.concept:''}`,'',...g.log.map(e=>{
   if(e.k==='note')return plain(e.text)+'\n';
   if(e.k==='open')return `> ${e.q?e.q+' ':''}**${e.a}**${e.sub?' — '+e.sub:''}\n`;
+  if(e.k==='talk')return `> **${e.who}** (${e.style}): “${e.line}”\n`;
+  if(e.k==='offer')return '';
   if(e.k==='ask')return `> ${e.q?e.q+' ':''}**${O[e.out][0]}** (${tx('Chance','Suerte')} ${e.C.join('/')} · ${tx('Risk','Riesgo')} ${e.R.join('/')})${e.hm?' — '+harmText(e.hm):e.harm?' — '+e.harm:''}\n`;
   if(e.k==='twist')return `> **${tx('Twist','Giro')}:** ${e.text}\n`;
   if(e.k==='clock')return `> **${tx(`${e.name} achieves their goal:`,`${e.name} logra su objetivo:`)}** ${e.goal}. ${e.text}\n`;
@@ -1082,12 +1332,13 @@ function lonelog(g,only){
  const p=PK[g.pack],h=g.hero,O=OUT(),q=v=>JSON.stringify(String(v||'')),day=t=>new Date(t||Date.now()).toISOString().slice(0,10);
  const tg=(k,name,...v)=>`[${k}:${String(name).replace(/[\[\]|]/g,'')}${v.filter(Boolean).map(x=>'|'+String(x).replace(/[\[\]|]/g,'').replace(/\s+/g,' ').trim()).join('')}]`;
  const pcName=h.name||tx('Protagonist','Protagonista');
- const pc=tg('PC',pcName,h.concept,h.skills&&tx('skills:','habilidades:')+h.skills,h.frailty&&tx('frailty:','debilidad:')+h.frailty,h.gear&&tx('gear:','equipo:')+h.gear,`${tx('Luck','Suerte')} ${h.luck??6}`);
+ const pc=tg('PC',pcName,h.concept,h.skills&&tx('skills:','habilidades:')+h.skills,h.frailty&&tx('frailty:','debilidad:')+h.frailty,h.gear&&tx('gear:','equipo:')+h.gear,`${tx('Luck','Suerte')} ${h.luck??6}`,(g.conds||[]).length&&tx('conditions:','estados:')+g.conds.map(c=>c.text).join(', '));
  const ATT={enemy:tx('enemy','enemigo'),ally:tx('ally','aliado'),neutral:''};
  const out=[];let blk=[];const flush=()=>{if(blk.length){out.push('```',...blk,'```','');blk=[]}};
  const one=t=>String(t||'').replace(/\s*\n\s*/g,'; ').trim();
- let on=!only,sn=0;
+ let on=!only,sn=0,sess=1,prevTs=0;
  for(const e of g.log){
+  if(!only&&prevTs&&(e.ts||0)-prevTs>GAP){flush();sess++;out.push(`## Session ${sess}`,`*${tx('Date','Fecha')}: ${day(e.ts)}*`,'')}prevTs=e.ts||prevTs;
   if(e.k==='scene'){if(only){if(on&&e.n!==only)break;on=e.n===only}if(!on)continue;
    flush();sn=e.n;const ttl=e.kind==='meanwhile'?SCENE().meanwhile[0]:e.place||SCENE()[e.kind][0];
    out.push(`### S${e.n} *${one(ttl).replace(/\*/g,'')}*`,'');
@@ -1101,11 +1352,14 @@ function lonelog(g,only){
    continue}
   if(!on)continue;
   if(e.k==='note'){flush();out.push(plain(e.text),'');continue}
+  if(e.k==='talk'){blk.push(`${tg('N',e.who,e.style)} "${one(e.line)}"`);continue}
+  if(e.k==='offer')continue;
   if(e.k==='open'){if(e.q)blk.push(`? ${one(e.q)}`);blk.push(`tbl: ${tx('Open question','Pregunta abierta')} (${OQL(e.kind)}) -> ${one(e.a)}${e.sub?'; '+one(e.sub):''}`);continue}
   if(e.k==='ask'){
    const mod=e.st?`${e.st>0?'+':'-'}[${e.tag||(e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja'))}] `:'';
    if(e.q)blk.push(`? ${one(plain(e.q))}`);
    blk.push(`d: ${mod}${tx('Chance','Suerte')} ${e.C.join(',')} vs ${tx('Risk','Riesgo')} ${e.R.join(',')} -> ${O[e.out][0].replace(/…/g,'...')}`);
+   if(e.read)blk.push(`=> ${one(e.read)}`);if(e.sec)blk.push(`=> ${tx('Secret','Secreto')}: ${one(e.sec)}`);if(e.tpv)blk.push(`=> ${one(e.tpv)}`);
    if(e.tw)blk.push(`=> ${tg('Track',`${tx('Twist','Giro')} ${e.tw}/3`)}`);
    if(e.hm)blk.push(`=> ${e.hm.foe?tg('N',e.hm.foe,`${tx('Luck','Suerte')} ${e.hm.left}`):tg('PC',pcName,`${tx('Luck','Suerte')} ${e.hm.left}`)}`);
    else if(e.harm)blk.push(`=> ${one(e.harm)}`);
@@ -1120,11 +1374,11 @@ function lonelog(g,only){
  flush();
  const body=out.join('\n').replace(/\n{3,}/g,'\n\n').trim();
  if(only)return body+'\n';
- const cl=(g.clocks||[]).map(c=>tg('Clock',`${c.name} ${c.seg}/${c.max}`,c.goal)),th=(g.threads||[]).map(t=>tg('Thread',t.text,t.done?'Closed':'Open'));
- const cast=g.cast.map(c=>tg('N',c.name,ATT[c.att]||'')),pl=(g.places||[]).map(x=>tg('L',x.name)),trk=(g.tracks||[]).map(t=>tg('Track',`${t.name} ${t.v}${t.max?'/'+t.max:''}`));
+ const cl=(g.clocks||[]).map(c=>tg('Clock',`${c.name} ${c.seg}/${c.max}`,c.goal)),th=(g.threads||[]).map(t=>tg('Thread',t.text,t.done?'Closed':`Open ${t.p||0}/${TMAX}`));
+ const cast=g.cast.map(c=>tg('N',c.name,ATT[c.att]||'')),tens=tg('Track',`${tx('Tension','Tensión')} ${g.tension??4}/9`),pl=(g.places||[]).map(x=>tg('L',x.name)),trk=(g.tracks||[]).map(t=>tg('Track',`${t.name} ${t.v}${t.max?'/'+t.max:''}`));
  return ['---',`title: ${q(g.name)}`,`ruleset: "Loner 4e"`,p?`pack: ${q(p.name)}`:'',`pcs: ${q(pcName+' '+pc)}`,`start_date: ${day(g.made)}`,`last_update: ${day()}`,'notation: Lonelog','lonelog: "1.7"','---','',`# ${g.name}`,'',
   `## Session 1`,`*${tx('Date','Fecha')}: ${day(g.made)}*`,'',body,'',
-  ...(cast.length||cl.length||th.length||pl.length||trk.length?[`## ${tx('Where things stand','Estado actual')}`,'','```',pc,...trk,...cast,...pl,...cl,...th,'```','']:[])].filter((x,i,a)=>x!==''||a[i-1]!=='').join('\n');
+  ...(cast.length||cl.length||th.length||pl.length||trk.length?[`## ${tx('Where things stand','Estado actual')}`,'','```',pc,tens,...trk,...cast,...pl,...cl,...th,'```','']:[])].filter((x,i,a)=>x!==''||a[i-1]!=='').join('\n');
 }
 function exportText(g){return ui.jfmt==='lone'?lonelog(g,+ui.jscope||0):journalMD(g)}
 function journalSheet(keep=false){
@@ -1168,7 +1422,7 @@ function menu(keep=false){ui.back=null;
  <div class="list2 stories">${Object.values(S.games).sort((a,b)=>b.made-a.made).map(x=>`<button data-go="${x.id}" ${x.id===g.id?'aria-current="true"':''}><span class="k">${esc(x.name)}<small>${esc(PK[x.pack]?packTitle(PK[x.pack]):tx('Core rules','Reglas básicas'))} · ${tx(`scene ${x.scene||0}`,`escena ${x.scene||0}`)}</small></span><span class="v">${x.id===g.id?tx('playing','en juego'):''}</span></button>`).join('')}</div>
  <button class="btn" data-m="new" style="margin-top:10px;width:100%">+ ${tx('New story','Nueva historia')}</button>
  <h3>${tx('This story','Esta historia')}</h3>
- <div class="list2">${row('rename',tx('Title','Título'),g.name)}${row('pack',tx('Adventure pack','Pack de aventura'),PK[g.pack]?packTitle(PK[g.pack]):tx('Core rules only','Solo reglas básicas'))}${row('borrow',tx('Borrowing','Préstamo'),bl)}${row('journal',tx('Export journal','Exportar diario'),'Markdown · Lonelog')}${row('del',tx('Delete this story','Borrar esta historia'),'','danger')}</div>
+ <div class="list2">${row('rename',tx('Title','Título'),g.name)}${row('pack',tx('Adventure pack','Pack de aventura'),PK[g.pack]?packTitle(PK[g.pack]):tx('Core rules only','Solo reglas básicas'))}${row('borrow',tx('Borrowing','Préstamo'),bl)}${row('recap',tx('Previously on…','Anteriormente…'),'')}${row('journal',tx('Export journal','Exportar diario'),'Markdown · Lonelog')}${row('del',tx('Delete this story','Borrar esta historia'),'','danger')}</div>
  <h3>${tx('Settings','Ajustes')}</h3>
  <div class="setrow"><span class="lab">Language · Idioma</span>${seg('lang',[['en','English',LANG()==='en'],['es','Español',LANG()==='es']])}<p class="small">${tx('Changes the app, the rules and the pack tables. What you already wrote stays as it is.','Cambia la app, las reglas y las tablas de los packs. Lo que ya escribiste se queda como está.')}</p></div>
  <div class="setrow"><span class="lab">${tx('After you ask','Al preguntar')}</span>${seg('trayset',[['1',tx('Show the roll','Mostrar la tirada'),S.tray!==false],['0',tx('Just stamp it','Solo el sello'),S.tray===false]])}</div>
@@ -1224,6 +1478,14 @@ document.addEventListener('click',e=>{
  if(d.addnpc!==undefined){const e=G().log[+d.addnpc];if(!e?.npc)return;return act(tx(`${e.npc.name} joins the cast`,`${e.npc.name} se une al reparto`),g=>meet(g,e.npc,g.scene),{scroll:false})}
  if(d.moremv!==undefined){const i=+d.moremv,e=G().log[i];ui.moreMv=e.id;const li=b.closest('li');if(li)li.outerHTML=entryHTML(e,i);return}
  if(d.oq)return doOpen('',d.oq);
+ if(d.ro){const[i,j]=d.ro.split(':'),e=G().log[+i];if(!e)return;if(j==='x'){e.skip=1;save();return renderLog()}
+  const o=e.opts[+j];return act('',g=>{const en=g.log[+i];en.read=o.t;toastMsg=applyFx(g,o.fx,en)||o.t},{scroll:false})}
+ if(d.of){const[i,j]=d.of.split(':');return act('',g=>{const en=g.log[+i];en.shown=1;if(j==='x'){en.opts.forEach(o=>{if(!o.done)o.no=1});toastMsg=tx('Left as written','Se queda como está');return}const o=en.opts[+j];o.done=1;toastMsg=applyFx(g,o.fx,en)||o.t},{scroll:false})}
+ if(d.talk)return doTalk(d.talk);
+ if(d.cond){const g=G();g.conds=(g.conds||[]).filter(x=>x.id!==d.cond);save();return render()}
+ if(d.condadd){const g=G();(g.conds??=[]).push({id:uid(),text:d.condadd});save();return render()}
+ if(d.tn){const g=G();g.tension=Math.max(1,Math.min(9,(g.tension??4)+ +d.tn));save();return render()}
+ if(d.m==='recap'){ui.back=null;return recapSheet()}
  if(d.myt){const t=(S.myt||[]).find(x=>x.id===d.myt);if(!t?.rows.length)return toast(tx('This table is empty','Esta tabla está vacía'));return addRoll(t.name,'',draw(G(),MINE,myAsT(t)))}
  if(d.myte!==undefined||d.mytnew!==undefined)return mySheet(d.myte);
  if(d.mytdel){S.myt=(S.myt||[]).filter(x=>x.id!==d.mytdel);save();closeSheet();render();return toast(tx('Table deleted','Tabla borrada'))}
@@ -1253,12 +1515,14 @@ document.addEventListener('click',e=>{
   if(m==='now')return whatNow();
   if(m==='fight'){closeSheet();return act('',g=>{g.conf={name:x,foe:6,cid:o.who};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${x}. Both sides at 6 Luck.`,`Conflicto con ${art(x)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side: “Do I land it?”','¡Conflicto! Pregunta desde tu lado: «¿Lo acierto?»')})}
   if(m==='ask')return prefill(x,o);
+  if(m==='talk')return doTalk(x);
+  if(m==='resolve'){closeSheet();return resolveThread(x)}
   closeSheet();
   if(m==='scene')return doScene();
   if(m==='travel')return act('',g=>{g.scene++;const e=push(g,frame(g,{place:newPlace(g)}));toastMsg=tx(`Scene ${g.scene}: on to ${e.place}`,`Escena ${g.scene}: rumbo a ${e.place}`)});
   if(m==='inspire')return addRoll(tx('Inspiration','Inspiración'),'',inspire());
   if(m==='explore'){addRoll(tx('Inspiration','Inspiración'),'',inspire());return prefill(tx('Do I find something useful here?','¿Encuentro algo útil aquí?'))}
-  if(m==='rest')return act('',g=>{g.hero.luck=6;push(g,{k:'sys',text:tx('You rest. Luck is back to 6.','Descansas. La Suerte vuelve a 6.')});toastMsg=tx('Rested','Descansado')});
+  if(m==='rest')return act('',g=>{g.hero.luck=6;const n=(g.conds||[]).length;g.conds=[];g.tension=Math.max(1,(g.tension??4)-1);push(g,{k:'sys',text:tx(`You rest. Luck is back to 6${n?', and your conditions clear':''}.`,`Descansas. La Suerte vuelve a 6${n?' y tus estados desaparecen':''}.`)});toastMsg=tx('Rested','Descansado')});
   if(m==='shake')return addRoll(tx('Twist','Giro'),'',twistText());
  }
  if(d.goto){const pl=(G().places||[]).find(x=>x.id===d.goto);closeSheet();ui.tab='story';return doScene({place:pl})}
@@ -1271,7 +1535,7 @@ document.addEventListener('click',e=>{
   if(g.conf)return act(tx('Conflict over','Conflicto terminado'),g=>{push(g,{k:'sys',text:tx(`The conflict with ${g.conf.name} ends. Luck resets to 6.`,`El conflicto con ${art(g.conf.name)} termina. La Suerte vuelve a 6.`)});endConflict(g,null)});
   return sheet(`<h2>${tx('Start a conflict','Empezar un conflicto')}</h2><p class="small">${tx('Both sides start at 6 Luck. Ask from your side; results move Luck.','Ambos bandos empiezan con 6 de Suerte. Pregunta desde tu lado; los resultados mueven la Suerte.')}</p><form id="fConf" class="stack"><input id="cName" placeholder="${tx('Who or what opposes you?','¿Quién o qué se te opone?')}" list="castNames"><datalist id="castNames">${g.cast.map(c=>`<option value="${esc(c.name)}">`).join('')}</datalist><button class="btn red">${tx('Fight','Luchar')}</button></form>`);}
  if(d.s!==undefined&&b.closest('.seg')){ui.stance=+d.s;ui.tag=null;return renderDock()}
- if(d.tag!==undefined){const on=ui.tag===d.tag;ui.tag=on?null:d.tag;ui.stance=on?0:d.c==='h'?1:-1;return renderDock()}
+ if(d.tag!==undefined){const on=ui.tag===d.tag;ui.tagAuto=false;ui.tag=on?null:d.tag;ui.stance=on?0:d.c==='h'?1:-1;return renderDock()}
  if(d.l){const [who,dl]=[d.l.slice(0,-2),+d.l.slice(-2)];return act('',g=>{if(who==='me')g.hero.luck=Math.max(0,Math.min(6,g.hero.luck+dl));else g.conf.foe=Math.max(0,Math.min(6,g.conf.foe+dl))},{scroll:false})}
  // hero
  if(d.rh){const p=pack(),tr=p.traits,h=G().hero,R=n=>{const t=findT(p,tr[n]);return t?rollTable(t).text:''};
@@ -1302,7 +1566,7 @@ document.addEventListener('click',e=>{
  }
  if(d.pt){const t=pack().tables[+d.pt],r=rollTable(t);return addRoll(t.name,r.roll,r.text)}
  // menu
- if(d.go){S.cur=d.go;hist=[];save();closeSheet();ui.tab='story';render();return scrollLog()}
+ if(d.go){S.cur=d.go;hist=[];save();closeSheet();ui.tab='story';render();scrollLog();return maybeRecap()}
  if(d.m==='new')return newStorySheet();
  if(d.m==='borrow')return borrowSheet();
  if(d.m==='rename')return sheet(`<h2>${tx('Rename','Renombrar')}</h2><form id="fRen" class="stack"><input id="rn" value="${esc(G().name)}"><button class="btn blue">${tx('Save','Guardar')}</button></form>`);
@@ -1320,7 +1584,7 @@ document.addEventListener('click',e=>{
  // journal entry
  const li=e.target.closest('#log>li[data-i]');
  if(li){const i=+li.dataset.i,en=G().log[i];
-  const KH={note:tx('Your note','Tu nota'),ask:tx('Oracle answer','Respuesta del oráculo'),scene:`${tx('Scene','Escena')} ${roman(en.n||0)}`,twist:tx('Twist','Giro'),clock:tx('A plan comes to pass','Un plan se cumple'),roll:en.title||tx('Table roll','Tirada de tabla'),sys:tx('Note from the game','Nota del juego'),open:tx('Open question','Pregunta abierta')};
+  const KH={note:tx('Your note','Tu nota'),ask:tx('Oracle answer','Respuesta del oráculo'),scene:`${tx('Scene','Escena')} ${roman(en.n||0)}`,twist:tx('Twist','Giro'),clock:tx('A plan comes to pass','Un plan se cumple'),roll:en.title||tx('Table roll','Tirada de tabla'),sys:tx('Note from the game','Nota del juego'),open:tx('Open question','Pregunta abierta'),talk:en.who||'',offer:tx('From what you wrote','Por lo que escribiste')};
   const prev=en.k==='ask'?`${en.q?`<p style="font-style:italic;margin:0 0 4px">${esc(en.q)}</p>`:''}<p style="margin:0"><b>${OUT()[en.out][0]}</b> — ${tx('Chance','Suerte')} ${en.C.join(', ')} · ${tx('Risk','Riesgo')} ${en.R.join(', ')}</p>`:en.k==='open'?`${en.q?`<p style="font-style:italic;margin:0 0 4px">${esc(en.q)}</p>`:''}<p style="margin:0"><b>${esc(en.a)}</b>${en.sub?' — '+esc(en.sub):''}</p>`:en.k==='scene'?`<p style="margin:0">${esc([en.place,en.who,en.hook].filter(Boolean).join(' · '))}</p>`:`<p style="margin:0">${esc(en.text||'')}</p>`;
   sheet(`<h2>${KH[en.k]||tx('Entry','Entrada')}</h2>${en.k==='note'?`<form id="fEdit" class="stack" data-i="${i}"><textarea id="ed" rows="6" style="font-family:var(--serif)">${esc(en.text)}</textarea><button class="btn blue">${tx('Save','Guardar')}</button></form>`:`<div class="card" style="padding:12px 14px">${prev}</div>`}<p class="small" style="margin-top:10px">${en.ts?new Date(en.ts).toLocaleString(LANG(),{dateStyle:'medium',timeStyle:'short'}):''}</p><div class="list2" style="margin-top:6px"><button class="danger" data-del="${i}"><span class="k">${tx('Delete this entry','Borrar esta entrada')}</span><span class="v">${tx('you can undo','se puede deshacer')}</span></button></div>`,false);}
  if(d.del){closeSheet();return act(tx('Entry deleted','Entrada borrada'),g=>g.log.splice(+d.del,1),{scroll:false})}
@@ -1351,7 +1615,7 @@ document.addEventListener('submit',e=>{
 document.addEventListener('input',e=>{
  const t=e.target;
  if(t.dataset.h){G().hero[t.dataset.h]=t.value;save();renderDock();if(t.dataset.h==='name'){const h=$('#heroName');if(h)h.textContent=t.value||tx('Your Protagonist','Tu Protagonista')}}
- if(t.id==='txt'){fit();oqMode();suggest()}
+ if(t.id==='txt'){fit();oqMode();suggest();autoTag()}
  if(t.classList.contains('grow'))grow(t);
  if(t.id==='tFilter'){ui.filter=t.value;const pos=t.selectionStart;renderTables();const n=$('#tFilter');n.focus();n.setSelectionRange(pos,pos)}
 });
@@ -1419,6 +1683,7 @@ function start(data){
  S.lang??=lang;setPacks();
  if(!S.games[S.cur])S.cur=Object.keys(S.games)[0];
  renderShell();render();scrollLog();fit();
+ setTimeout(maybeRecap,300);
 }
 try{window.claude?.hot?.snapshot?.(()=>S)}catch{}
 function boot(d){if(d&&d.games)return start(d);
