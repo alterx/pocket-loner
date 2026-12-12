@@ -1,0 +1,12 @@
+{
+  "secret": [
+    {"en": "carries Thornless Pact blood and knows it", "es": "lleva sangre del Pacto sin Espinas y lo sabe"},
+    {"en": "sells memories to the Vault of Echoes", "es": "vende recuerdos a la Cámara de Ecos"},
+    {"en": "cannot get through a week without wyrm blood", "es": "no aguanta una semana sin sangre de wyrm"},
+    {"en": "was expelled from the Severed Circle for a spell that went wrong", "es": "tuvo que dejar el Círculo Cortado por un hechizo que salió mal"},
+    {"en": "hid a Hollow Flame relic when the monasteries burned", "es": "escondió una reliquia de la Llama Hueca cuando ardieron los monasterios"},
+    {"en": "once stole a coin from a dragon's hoard and still hears it calling", "es": "robó una vez una moneda del tesoro de un dragón y aún la oye llamar"},
+    {"en": "carries messages for the Briar Assembly", "es": "lleva mensajes para la Asamblea de Zarzas"},
+    {"en": "has a twin turned to stone in the Matron's garden", "es": "tiene un gemelo convertido en piedra en el jardín de la Matrona"}
+  ]
+}

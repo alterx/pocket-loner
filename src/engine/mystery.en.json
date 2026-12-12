@@ -1,0 +1,296 @@
+{
+  "tables": {
+    "place": [
+      "A pawnshop off Seven Dials, its window crowded with mourning rings",
+      "The reading room of a private subscription library",
+      "A Thames-side warehouse smelling of tar and tea",
+      "The back pew of a soot-black Southwark church",
+      "A Turkish bath, the steam thick as fog",
+      "A pathologist's cellar lit by a single hissing lamp",
+      "The smoking room of a gentleman's club, silent as a tomb",
+      "A music hall dressing room strewn with greasepaint",
+      "A railway arrivals hall under a vault of iron and glass",
+      "A rookery lodging house with a dozen beds to a room",
+      "A printing works where the presses run all night",
+      "A séance parlour with velvet drapes and a cracked planchette",
+      "A hansom cab rattling through the fog",
+      "A chemist's shop with jars of coloured water in the window",
+      "A dockside opium den behind a ship's chandler",
+      "A Mayfair drawing room after the guests have gone",
+      "An asylum corridor painted a calming green",
+      "A cemetery chapel on the edge of Highgate",
+      "The vaults beneath a bank, stacked with ledgers",
+      "A rooftop above Fleet Street, a forest of chimney pots",
+      "A tailor's fitting room with a mirror facing the street",
+      "A police station front desk, crowded and shouting",
+      "A ruined orangery at a shut-up country house",
+      "An auction room with one lot hidden under a sheet",
+      "A coffee house where journalists trade gossip",
+      "A steam laundry, all hiss and scalding linen",
+      "A bookbinder's attic stacked with unclaimed manuscripts",
+      "A coroner's court on a wet Monday morning",
+      "A canal lock at midnight, the keeper's lamp swinging",
+      "A conservatory at a charity ball, all orchids and whispers"
+    ],
+    "trouble": [
+      "The only witness has been committed to an asylum, and the doctors won't allow visitors.",
+      "A constable you've never met arrests you on a warrant signed this very morning.",
+      "The letter you needed has been burnt; only the corner with the seal survives.",
+      "The morning edition prints your name beside the word suspect.",
+      "The fog thickens until you can't see your own hand, and footsteps close in.",
+      "Someone has switched the phials, and you've already drunk from one.",
+      "A polite gentleman of the Silent Service suggests, very gently, that you drop the case.",
+      "The body in the morgue has been released to a family that doesn't exist.",
+      "Your alibi witness swears never to have met you.",
+      "The gaslight goes out, and someone else in the room is breathing.",
+      "A brick comes through the window, wrapped in a page of your own notes.",
+      "The Black Ledger has bought the debt on your lodgings, and the bailiffs are at the door.",
+      "A forged confession bearing your signature turns up at Scotland Yard.",
+      "The suspect slips into a crowd of mourners all dressed alike in black.",
+      "Fire breaks out in the records office minutes after you arrive.",
+      "Someone at the Ashgrove Club has put it about that you can be bought.",
+      "The cab driver takes a wrong turn on purpose and the doors won't open.",
+      "The medium at the séance speaks in the victim's voice, and names you.",
+      "The key witness is found dead, a calling card tucked into one cold hand.",
+      "A Rookery Pact lookout whistles, and every door in the alley slams shut at once.",
+      "The poison was in the ink, and you've been licking your thumb to turn the pages.",
+      "The evidence locker at the station has been emptied overnight.",
+      "A carriage mounts the pavement, aimed squarely at you.",
+      "Your informant suddenly wants twice the price, and the clock is running.",
+      "The figure you've been tailing turns, and tips a hat to you.",
+      "A trapdoor gives way in the warehouse floor, over black water.",
+      "The Church of Saint Elvan claims the body for burial before the autopsy.",
+      "A pickpocket lifts your notebook, with every name you've gathered in it.",
+      "The room is locked from the inside, and you are inside it.",
+      "A respected magistrate vouches for the suspect, and no one will hear a word against them."
+    ],
+    "quiet": [
+      "A crossing sweeper mentions a lady's glove left on the bridge at dawn.",
+      "The tobacconist remembers exactly which blend the victim bought, and when.",
+      "A scrap of blotting paper shows an address in reverse, legible in a mirror.",
+      "An Ink & Ash pamphlet under your door names three directors of a failing bank.",
+      "Rain washes the soot from a gravestone, revealing a date a week in the future.",
+      "A child selling matches tells you who paid for the funeral wreath.",
+      "The pawnbroker's ledger lists the same watch pawned twice, under two names.",
+      "A pot of strong tea and an hour's quiet bring a forgotten detail back.",
+      "The landlady keeps a book of every visitor, down to their boot sizes.",
+      "A railway timetable has one departure circled in red ink.",
+      "A dog at the scene will only go near one particular coat.",
+      "The coroner's clerk lets slip that the report was rewritten.",
+      "A music hall singer hums a tune the victim used to whistle.",
+      "Under the floorboards: a tin box of letters tied with black ribbon.",
+      "A photograph of a garden party shows a face that shouldn't be there.",
+      "A bookseller recognises the binding of your mysterious volume.",
+      "The fog lifts for a moment, and you see who is standing across the square.",
+      "An old constable remembers a case very like this one, twenty years ago.",
+      "Someone has left a sprig of rosemary on the victim's doorstep.",
+      "A chemist identifies the stain: oil of almonds, and something else.",
+      "The telegraph boy remembers a message sent at a very odd hour.",
+      "A Rookery Pact runner presses a message knot into your hand and vanishes.",
+      "A sermon at Saint Elvan's quotes the same verse as the anonymous note.",
+      "A housemaid mentions that every clock in the house stopped at ten past four.",
+      "A playbill pasted over another reveals a performer who vanished last spring.",
+      "A scuff on the windowsill matches a boot with a mended heel.",
+      "A mourner at the cemetery tells you who never came to the burial.",
+      "The bank clerk will talk, provided it's over oysters and out of sight.",
+      "A barge crew saw a lamp signalling from the warehouse roof.",
+      "In the margin of a library book, someone has written a name and crossed it out."
+    ],
+    "weather": [
+      "Yellow fog thick enough to taste",
+      "Drizzle that turns the soot to black paste",
+      "A raw east wind off the river",
+      "Gaslight haloed in wet mist",
+      "Sleet hissing on the cobbles",
+      "A brief, sickly sun through the smoke",
+      "Frost on the inside of the windows",
+      "Rain drumming on cab roofs all evening",
+      "A still, choking pall over the rooftops",
+      "Thunder over the river, and no rain yet",
+      "Snow that turns grey before it lands",
+      "A clear, bitter night, every chimney smoking"
+    ]
+  },
+  "cast": {
+    "Captain Augustus Blackwood": [
+      "I wore a badge for twenty years. I still know which doors to kick.",
+      "Hale made that evidence vanish. I watched it happen.",
+      "Gin helps me think. Don't look at me like that.",
+      "Every case leaves a fingerprint, {hero}. Even the ones they close."
+    ],
+    "Miss Prudence Fairfax": [
+      "One name connects three deaths. I intend to print it.",
+      "Darling, every drawing room in London has a secret. I've been invited to most of them.",
+      "Lord Wyndham taught me how scandals are made. I'm returning the favour.",
+      "Give me one quote, {hero}. Just one, and I'll make you famous."
+    ],
+    "Dr. Theodore Marlowe": [
+      "Arsenic leaves a signature, if you know how to read the fingernails.",
+      "My assistants think I'm mad. My assistants are probably lying.",
+      "The Royal Medical Society calls me unfit. The dead disagree.",
+      "I couldn't save that patient. I can still name the poisoner."
+    ],
+    "Ivy Addams": [
+      "I hear everything in the Rookeries. Most of it costs extra.",
+      "One last score, then I'm gone. Nobody finds me twice.",
+      "Ormsey calls me an informant. Ormsey means bait.",
+      "The one who framed me is about to do it again. Not this time."
+    ],
+    "Mr. Jeremy Bentley": [
+      "Charity is a wonderful thing, {hero}. It opens every door.",
+      "Everyone has a price. Mine is simply higher.",
+      "Cousin Gregory has an unfortunate memory. And no price at all.",
+      "Do come to the gala. Everyone who matters will be there, and some who won't matter for long."
+    ],
+    "Miss Margaret Sterling": [
+      "One name at a time. That's how you cut out rot.",
+      "My sister died in an asylum that never officially existed.",
+      "Sir Alder Brackley holds shares in misery. I mean to read them out in public.",
+      "My gut has never lied to me. People have."
+    ],
+    "The Confidence Man": [
+      "Trust me. Everyone does, eventually.",
+      "My references are many, and every one of them glowing.",
+      "A fool and their money are soon parted. I merely provide the venue.",
+      "You've an honest face, {hero}. We can do something about that."
+    ],
+    "The Smuggler": [
+      "If it fits in a trunk, it can cross a border.",
+      "I don't ask what's in the crate. You shouldn't either.",
+      "There's a customs officer who'd dearly love to meet me. Let's keep it that way.",
+      "I lost a cargo once. I'm still paying for it."
+    ],
+    "The Second-Story Artist": [
+      "Locks are only suggestions.",
+      "If they wanted it to stay locked up, they shouldn't have made it so beautiful.",
+      "Someone caught me once, and let me go. I still wonder why.",
+      "Leave a window open tonight, {hero}. I'll bring the rest."
+    ],
+    "The Forger": [
+      "Nothing is original. Everything is a very good copy.",
+      "Your signature wobbles on the T. I could fix that for you.",
+      "Give me a week and some cold tea, and I'll give you a royal charter.",
+      "There's a curator who knows my hand. I stay away from museums."
+    ],
+    "The Blackmailer": [
+      "I don't threaten, {hero}. I simply remember.",
+      "Every sealed envelope is a promise. I keep mine.",
+      "Fear is cheaper than force, and it lasts longer.",
+      "I have a file on everyone in this room. Yours is the thinnest. For now."
+    ],
+    "The Counterfeiter": [
+      "The Bank's own engravers are amateurs. Look at that line work.",
+      "My notes are better than theirs. That's the whole trouble.",
+      "Feel the paper. Go on, feel it. That's craftsmanship.",
+      "There's a banker somewhere who'd hang me twice. I think of that fondly."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} with a letter sealed in black wax, and won't say who sent it.",
+      "A constable hammers on your door: {who} has been pulled from the river, alive, {#mood}.",
+      "{foe} sends a funeral wreath to your lodgings. The card has your name on it.",
+      "The fog at {place} swallows a scream, then a running figure, then silence.",
+      "{faction} arranges your arrest, quietly and entirely by the book: {goal}.",
+      "Your {lost} has been entered as evidence in a murder you know nothing about.",
+      "A newsboy shouts a headline about {thread}. It names you.",
+      "{nemesis} leaves a calling card on your pillow while you sleep.",
+      "{who} goes white at the sight of you, then swears you have never met.",
+      "A second body turns up at {place}, posed exactly like the first.",
+      "{ally} is charged with the crime, and the evidence is very convincing.",
+      "Someone has forged your hand on a confession about {thread}.",
+      "A carriage stops beside you {#when}. The door swings open. Nobody gets out.",
+      "{faction} buys the newspaper that was about to print the truth.",
+      "The gas lamps along the street go out one by one, ending at your door: {trouble}"
+    ],
+    "quiet": [
+      "{who} sends a note: tea at four, and come alone.",
+      "A boy delivers a parcel about {thread}: one glove, one key, one ticket.",
+      "Over a glass of sherry, {who} recalls a small detail about {place}.",
+      "Rain keeps you indoors with your notes on {thread}, and a pattern begins to show.",
+      "{ally} has been asking around the Rookeries on your behalf, and has a name.",
+      "You find {#sign} pressed between the pages of a hymnal.",
+      "{who} wants to confess something, but only in the dark of a church.",
+      "A quiet hour at {place}. At the next table, someone can't keep a secret: {rumour}",
+      "The post brings an anonymous letter about {thread}, smelling faintly of violets.",
+      "{who} asks you to look into a small matter. It is not small.",
+      "An old case file arrives from Scotland Yard, with pages missing.",
+      "{who} slips a pawn ticket under your door, with no explanation."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "They're saying at the coffee house that {x}.",
+      "The servants' hall knows everything: {x}.",
+      "Not a word to the papers, mind. {X}.",
+      "The cabmen were talking about it: {x}.",
+      "I had it from a maid who had it from a footman: {x}.",
+      "Fleet Street would pay good money for this: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Everyone in London is lying about something. The trick is learning what.",
+      "A clue is a coin, and I've spent enough of them already.",
+      "Mind the fog. It hides worse than pickpockets.",
+      "The truth costs money, and I'm short this week.",
+      "I didn't see anything. I never see anything. That's why I'm still breathing.",
+      "{#weather} Not a night for asking questions.",
+      "There's always a letter. Find the letter."
+    ],
+    "enemy": [
+      "I'd stop asking questions, if I were you. They're bad for the health.",
+      "You'll find nothing, {hero}. I've made quite sure of that.",
+      "Good evening. Do mind the stairs on your way out. They're very steep.",
+      "The river is full of clever people."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a half-burnt letter in the grate",
+      "a smear of greasepaint on a doorframe",
+      "a pawn ticket with the number torn off",
+      "the scent of bitter almonds",
+      "a boot print with a mended heel"
+    ],
+    "danger": [
+      "a cutthroat in the fog",
+      "a cab with its blinds drawn",
+      "a cup of tea poured by a stranger",
+      "a constable who has been paid"
+    ],
+    "offer": [
+      "a name whispered in confidence",
+      "a forged letter of introduction",
+      "an invitation to the Ashgrove Club",
+      "a seat at the séance"
+    ],
+    "oath": [
+      "Good heavens",
+      "By Saint Elvan's bones",
+      "Merciful saints",
+      "Great heavens and little fishes"
+    ],
+    "saying": [
+      "Every clue is a coin spent in doubt.",
+      "Fog hides nothing forever.",
+      "The quietest house keeps the loudest secret.",
+      "Follow the money, and mind the stairs."
+    ],
+    "weather": [
+      "Pea-souper tonight. You'll not see your own boots.",
+      "Rain again. The river will be high, and what's in it.",
+      "Fog's coming up from the docks. Keep to the lamps."
+    ],
+    "word": [
+      "The servants say",
+      "In the coffee houses they whisper that",
+      "The cabmen swear",
+      "Fleet Street has it that"
+    ]
+  },
+  "twist": [
+    "{X} was at the scene that night, under another name.",
+    "The letters all point to {x}, and they were written to be found.",
+    "{X} has been paying someone's rent for years, and nobody knows why."
+  ]
+}

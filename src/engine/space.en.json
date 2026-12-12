@@ -1,0 +1,237 @@
+{
+  "tables": {
+    "place": [
+      "A docking ring of Orion Station Delta, lights flickering in the magnetic storm",
+      "A smugglers' bar wedged between two coolant tanks",
+      "The observation blister over the gas giant's storm bands",
+      "A derelict relay satellite tumbling in low orbit",
+      "A Concord checkpoint with a slow-turning scanner arch",
+      "A Combine trading floor, every screen scrolling prices",
+      "A bio-sculpted Assembly corridor that breathes as you walk",
+      "The cargo hold of a jigsaw Driftclad raider",
+      "A Free Frontier hydroponics bay running on stolen power",
+      "A Mindchain shrine where dead satellites are wired together",
+      "A quarantined colony dome with its lights still on",
+      "A salvage field of hulls orbiting a dead sun",
+      "The bridge of a decommissioned war-cruiser, still humming",
+      "A pilgrim hostel full of augmented signal-chasers",
+      "An archivist enclave lit only by data crystals",
+      "A maintenance shaft running the length of the station",
+      "A beacon buoy at the edge of a scarred hyperspace lane",
+      "A back-room clinic behind a noodle stall",
+      "A mining asteroid hollowed into tunnels and bunks",
+      "An alien temple freshly uncovered by an automated digger",
+      "A prison barge drifting in a parking orbit",
+      "A diplomatic shuttle with tinted visors and too many guards",
+      "A neon market on the station's lower decks",
+      "A ghost colony broadcasting an old distress loop",
+      "A zero-g gymnasium turned duelling ring",
+      "A cryo-vault where sleepers wait for owners who never came",
+      "An escape pod adrift, its beacon half dead",
+      "A terraforming tower on a scorched moon",
+      "A hangar full of patched fighters and arguing pilots",
+      "A nebula anchorage where ships wait out the static"
+    ],
+    "trouble": [
+      "A hull breach alarm screams, and the bulkheads seal with you on the wrong side.",
+      "The Concord flags your transponder as stolen.",
+      "Driftclad raiders clamp on with grapples and start cutting through the airlock.",
+      "Your nav AI quietly plots a jump into the heart of a star.",
+      "A Combine fixer calls in a debt you never knew your ship carried.",
+      "Station security shuts the docks: someone important has been murdered.",
+      "The gas giant's magnetic storm fries half your instruments.",
+      "A Mindchain broadcast rewrites the station's door codes, and you're locked in.",
+      "Free Frontier saboteurs blow the fuel line you were about to use.",
+      "A stranger collapses at your feet, clutching an encrypted datashard.",
+      "The sealed cargo you're hauling starts to tick.",
+      "An Echo-Wraith slips into a crewmate's mind, and a stranger looks out through familiar eyes.",
+      "Life support drops to emergency reserve, with no explanation.",
+      "A bounty hunter recognises your face from an old warrant.",
+      "The wormhole you need is collapsing faster than anyone predicted.",
+      "Assembly delegates accuse you of sabotaging the summit.",
+      "Your contact is dead, and the killer is still aboard.",
+      "A rogue drone wakes up and resumes a war that ended decades ago.",
+      "The docking clamps refuse to release: someone has paid the harbourmaster.",
+      "An artifact in the hold starts singing, and the crew can't stop listening.",
+      "The station's artificial gravity fails mid-stride.",
+      "A Concord cruiser orders you to cut thrust and prepare to be boarded.",
+      "Your forged identity expires right in the middle of the checkpoint.",
+      "A gravitic leech latches onto the reactor and starts to feed.",
+      "Pirates hack the comms; every call comes back in your own voice.",
+      "The derelict you're stripping powers up its weapons.",
+      "A riot breaks out on the lower decks, and the blast doors start to close.",
+      "Someone has swapped the medical supplies for contraband.",
+      "The reactor coughs, and every light on the ship turns red.",
+      "The diplomatic pouch you carry is opened, and the seal can't be restored."
+    ],
+    "quiet": [
+      "A dead satellite pings back a greeting in an old code.",
+      "A noodle vendor slips you extra rations and a tip.",
+      "You watch the gas giant's storms from the observation deck.",
+      "A pilgrim hums a hymn to the signal ghosts.",
+      "An archivist offers to trade a truth for a truth.",
+      "The station AI wishes you a good sleep cycle, by name.",
+      "An old pilot shows you a hand-drawn star chart.",
+      "A child on the docks asks you to name a new comet.",
+      "A cargo manifest lists a ship lost years ago.",
+      "Someone has left a small plant growing in your bunk.",
+      "A distress call from long ago repeats, very faintly.",
+      "The Assembly announces a ceasefire. Nobody believes it.",
+      "A Combine auction lists a relic you recognise.",
+      "A curious repair drone follows you around.",
+      "Scratched into the hull: WE WERE HERE.",
+      "A Free Frontier broadcast plays old protest songs.",
+      "An alien envoy offers you a fruit that tastes of music.",
+      "The station shudders as a huge freighter docks.",
+      "A crewmate teaches you a card game from a lost colony.",
+      "Your ship's computer recovers a deleted log.",
+      "A gene-tweaker offers to fix your eyes, for free.",
+      "A Driftclad captain toasts your health across the bar.",
+      "The starlight in the viewport shifts, as if watching.",
+      "A scavenger sells you a medal from a forgotten war.",
+      "A message arrives, twelve years late through the relays.",
+      "A Concord officer buys your drink and asks nothing.",
+      "A sleeper in the cryo-vault wakes and asks the date.",
+      "Somewhere in the market, a song from old Earth plays.",
+      "The relay picks up what sounds like laughter from deep space.",
+      "A Mindchain acolyte offers you peace, very gently."
+    ],
+    "weather": [
+      "Recycled air that smells of ozone and old coffee",
+      "A magnetic storm crackling across the hull",
+      "Solar wind singing in the antennas",
+      "Thin, freezing air in a colony on rations",
+      "Static snow on every screen",
+      "Acid rain on a terraforming moon",
+      "The red glow of the gas giant through the viewports",
+      "The dead calm of deep space",
+      "Grit drifting slowly in a low-gravity mine",
+      "Humid, overgrown air in the hydroponics bay",
+      "A nebula's glow painting everything violet",
+      "Gravity flickering in waves"
+    ]
+  },
+  "cast": {
+    "Captain Juno Thorne": [
+      "Orders are for people who can't read the stars. I can.",
+      "That corridor is nobody's until the Combine gets there. So we go fast.",
+      "Admiral Rix wants me grounded. Admiral Rix can wait.",
+      "Strap in, {hero}. This is the part where it gets interesting."
+    ],
+    "Ambassador Zara'Kesh of the Xanthe": [
+      "Your face is doing something. I do not know what. Please explain.",
+      "The Xanthe have waited eleven generations. We are very good at waiting.",
+      "The Silence Mandate would take my tongue for speaking to you. I speak anyway.",
+      "In my language, 'treaty' and 'hostage' are the same word."
+    ],
+    "Dr. Salien Morrow": [
+      "This glyph is older than every empire you've heard of. Isn't that wonderful?",
+      "The Ascended Architects left vaults behind. I intend to open every one.",
+      "The Combine calls my findings a fraud. The Combine also pays my rivals.",
+      "Don't touch that. Actually, do. Carefully. Tell me what you feel."
+    ],
+    "Lt. Cmdr. Rynn Veras": [
+      "I lost a battalion to ghosts. I'd like a word with them.",
+      "The Red Circuit doesn't take prisoners. Neither do I.",
+      "Keep your weapon charged and your opinions to yourself.",
+      "I don't do friends, {hero}. I do firing solutions."
+    ],
+    "ENGR-E (\"Enri\")": [
+      "Diagnostic complete. You are tired. I am curious. Proceed?",
+      "My directives say I may not lie. They do not say I must answer.",
+      "I have been asking myself who I am. The answer keeps updating.",
+      "Please do not mention this conversation to my creators."
+    ],
+    "Zara Vox": [
+      "Every pirate in the Drift will fly my colours. Some just don't know it yet.",
+      "The Combine put a price on my head. Honestly, I'm flattered.",
+      "Trust me. Or don't. Either way, I'm taking the cargo.",
+      "Freedom costs. Lucky for you, I take credits."
+    ],
+    "OMEGA-6 Drone": [
+      "TARGET ACQUIRED. MISSION STATUS: ONGOING.",
+      "WAR CONCLUDED? DATA NOT FOUND. CONTINUING.",
+      "ORGANIC UNIT, STATE YOUR DESIGNATION.",
+      "KILL-ORDER 7731 REMAINS VALID. DO NOT MOVE."
+    ],
+    "Echo-Wraith": [
+      "Your thoughts have such lovely rooms. I'll take the quiet one.",
+      "I was someone once. I'm almost someone again.",
+      "Do you hear that echo, {hero}? That's me, getting closer.",
+      "Don't worry. You won't miss yourself."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} through the airlock, with Concord marshals one deck behind.",
+      "{foe} has hacked your ship's AI. It's very polite about it.",
+      "{foe} {#arrive}, flying Driftclad colours, {#when}.",
+      "{ally} is pinned down on a derelict, and the air is running out.",
+      "A Mindchain broadcast says your name, and {who} goes very still.",
+      "Station security has a warrant with your face on it, and {who} signed it.",
+      "The lead on {thread} is aboard a ship about to jump. You have minutes.",
+      "{faction} moves its fleet. The aim is plain: {goal}.",
+      "Your {lost} turns up in a Combine auction, lot forty-two.",
+      "{nemesis} has bought the debt on your ship.",
+      "The docks lock down {#when}, and then it starts: {trouble}",
+      "A dead satellite starts broadcasting {thread}, over and over.",
+      "{foe} offers {#offer}, over an encrypted channel that shouldn't exist.",
+      "{who} holds a stolen datashard, and every faction on the station wants it.",
+      "The jump goes wrong, and you drop out of hyperspace right next to {place}."
+    ],
+    "quiet": [
+      "{who} shares a ration bar and a story about {thread}.",
+      "In the station bar, between songs, you overhear something: {rumour}",
+      "{ally} patches your suit and doesn't ask how it tore.",
+      "A message from {who}, delayed by three relays, finally arrives.",
+      "Your ship's computer digs up an old log about {thread}.",
+      "On the observation deck, you think about {place} and what you left there.",
+      "An archivist trades you a fact about {thread} for one of your own.",
+      "{who} wants to know if you've ever seen a real sky.",
+      "You find {#sign} in the vents. Someone has been living in there.",
+      "{#word}: {faction} is buying every jump drive in the sector.",
+      "A long haul between stars. Time to plan for {thread}.",
+      "A pilgrim prays for you to the signal ghosts. It's oddly comforting."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Heard it on the docks: {x}.",
+      "The archivists swear it's true: {x}.",
+      "A pilot just in from the Fracture says {x}.",
+      "It's all over the lower-deck feeds: {x}.",
+      "{#word} {x}. Don't quote me.",
+      "My nav AI picked it up from the chatter: {x}."
+    ],
+    "any": [
+      "Out here, jurisdiction ends where the guns run out.",
+      "Every contract hides a clause.",
+      "The stars remember. Be careful what you do under them.",
+      "Air first. Questions later.",
+      "{#weather} Station's been like that all week.",
+      "I don't ask where cargo comes from. Don't ask where I come from.",
+      "Credits up front. Always.",
+      "Listen. Hear that hum? Neither do I. That's bad."
+    ],
+    "enemy": [
+      "Your transponder's on every watchlist, {hero}.",
+      "One more step and I vent this compartment.",
+      "I've got friends in the Drift. You've got debts.",
+      "Run. I'll enjoy the chase."
+    ]
+  },
+  "symbols": {
+    "sign": ["a scorch mark on the airlock seal", "a transponder ripped out of its housing", "a datashard left behind on purpose", "boot prints in the frost of a cold deck"],
+    "danger": ["a hull breach waiting to happen", "a rogue combat drone", "a Driftclad boarding party", "a reactor running in the red"],
+    "offer": ["a berth on a fast ship", "clean transponder codes", "a jump coordinate nobody else has", "safe passage through the Drift"],
+    "oath": ["Void take it", "Stars and static", "By the dead suns", "Burn me"],
+    "saying": ["Every handshake hides a contract.", "The void doesn't forgive, and it doesn't forget.", "Check your seals twice and your friends three times.", "Jurisdiction ends where the guns run out."],
+    "weather": ["Magnetic storm coming. Everything will crackle by shift change.", "The air scrubbers are struggling again. Breathe slow.", "Solar flare due. Stay off the hull.", "Gravity's been hiccuping all day."],
+    "word": ["The docks say", "The feeds are saying", "Word from the Fracture is", "The pilots say"]
+  },
+  "twist": [
+    "A dead satellite has been watching all along, and it remembers {x}.",
+    "The Mindchain keeps a file on it, and on {x}.",
+    "It goes back to a broken treaty, and to {x}."
+  ]
+}

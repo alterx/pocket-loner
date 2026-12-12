@@ -1,0 +1,269 @@
+{
+  "tables": {
+    "place": [
+      "A motel off the interstate where the vacancy sign never switches off",
+      "A 24-hour laundromat at 3 a.m., one dryer still turning",
+      "A dead-end road that ends at a chapel nobody remembers building",
+      "A hospital wing closed for renovation for twenty years",
+      "The library's basement archive, smelling of damp paper",
+      "A petrol station where the clerk never looks up",
+      "A playground at dusk, the swings moving without wind",
+      "A lakeside cabin with every mirror covered by a sheet",
+      "The police evidence room after midnight",
+      "A diner where the jukebox plays the same song all night",
+      "The corridor of the Hollow Hotel that is longer on the way back",
+      "A clearing in the Grieving Woods where the birds never sing",
+      "A bus shelter on a route that was cancelled years ago",
+      "The attic of a house that belonged to a missing family",
+      "A parking garage where the lights go out one floor behind you",
+      "A radio station broadcasting from a town with no residents",
+      "A flooded quarry where something floats just below the surface",
+      "A grief support group meeting in a church hall",
+      "The cellar at Ashridge Manor, behind doors nobody has keys to",
+      "A care home where every resident faces the same window",
+      "A carnival packed up and abandoned in a muddy field",
+      "A quiet cul-de-sac where every house has the same curtains drawn",
+      "A subway platform where the next train is always delayed",
+      "Gravelight Cemetery, where fresh flowers appear on forgotten graves",
+      "A storage unit rented in your name, though you never rented it",
+      "A server room in the Deep Verge Facility, humming as if it were thinking",
+      "A school after hours, where chalk is still squeaking somewhere",
+      "A ferry crossing in fog, with one more passenger than tickets sold",
+      "The records room at St. Arda's Asylum, where ink fades if you read it twice",
+      "A farmhouse kitchen with the table set for someone who never comes"
+    ],
+    "trouble": [
+      "Your phone shows a missed call from your own number.",
+      "The streetlights go out one by one, coming toward you.",
+      "Someone you spoke to yesterday has no memory of ever meeting you.",
+      "The door you came through is gone, and the wall is cold to the touch.",
+      "A child on the street knows your full name and won't say how.",
+      "The only road out of town is closed for maintenance, indefinitely.",
+      "Your reflection moves a fraction of a second late.",
+      "The officer taking your statement writes down things you didn't say.",
+      "Every clock in the building stops at 3:17.",
+      "A voice on the baby monitor answers your questions.",
+      "Your car won't start, and the fuel gauge reads full.",
+      "The photo you just took shows a figure standing right behind you.",
+      "Someone has rewritten your notes in your own handwriting.",
+      "The Occult Incident Response Unit arrives, smiling, and asks you to come quietly.",
+      "Someone has been sleeping in your bed while you were out.",
+      "The whole congregation turns to look at you at exactly the same moment.",
+      "A trusted voice calls you from the woods, but its owner is standing right beside you.",
+      "The hotel corridor keeps getting longer as you run.",
+      "Static on the radio forms words, and they're the words you spoke last night.",
+      "The town hall denies that the building you just left ever existed.",
+      "A whisper in your ear tells you to stop looking, and nobody is there.",
+      "The power fails, and in the dark something breathes in time with you.",
+      "The map you're following now shows a street that wasn't there an hour ago.",
+      "A Chimera Syndicate car has been parked outside your motel for three days.",
+      "Your hands smell of turned earth, and you don't remember digging.",
+      "The children's choir stops in the middle of a note, all at once.",
+      "You lose an hour, and your shoes are wet.",
+      "Someone in the crowd is wearing your face, and smiles when you notice.",
+      "The house you're searching has one more room inside than outside.",
+      "The thing you trapped is gone, and the salt line is unbroken."
+    ],
+    "quiet": [
+      "A neighbour brings you a casserole and says the town used to be nice.",
+      "You find an old newspaper clipping that mentions your motel room number.",
+      "A dog follows you home and sleeps across your doorway all night.",
+      "The rain stops, and for once the woods sound normal.",
+      "The librarian slides you a book nobody has borrowed since 1962.",
+      "You share coffee with a night-shift nurse who has seen things too.",
+      "A stranger in the diner pays for your pie and leaves without a word.",
+      "The church bells ring for a wedding, and the whole town smiles.",
+      "You sleep through the night without dreams, for the first time in weeks.",
+      "An old woman shows you how to hang iron above a doorway.",
+      "A child's drawing on the community board shows the thing you're hunting, labelled \"friend\".",
+      "The motel owner tells you about the last guest who asked your kind of questions.",
+      "You find a Warden's Lantern sigil scratched inside a phone booth.",
+      "A late-night call-in show discusses the same lights you saw yesterday.",
+      "You call home, and a familiar voice steadies your hands.",
+      "A gravedigger tells you which graves get visitors, and which ones shouldn't.",
+      "The sun finally breaks through, and the fog burns off the lake.",
+      "A box of old photographs shows the town's founders, and one face you recognise.",
+      "A cat sits on your notes and purrs until you stop reading.",
+      "A local band plays at the bar, badly and joyfully.",
+      "You find a voicemail from someone who died years ago, wishing you luck.",
+      "The sheriff, off duty, admits there are cases nobody files.",
+      "You light a candle in the chapel, and the flame stands perfectly still.",
+      "Someone from the Lost Hand leaves a list of names on your windscreen.",
+      "You walk through town at dawn, and everyone is simply going to work.",
+      "A retired teacher recites the old rhyme every child here learns.",
+      "The power comes back on, and the fridge hums like an old friend.",
+      "Someone has left fresh flowers at the door of your motel room.",
+      "You find a page in your diary you don't remember writing, and it's kind.",
+      "A night of soft rain, and nothing knocks."
+    ],
+    "weather": [
+      "Fog that swallows the streetlights",
+      "A long autumn drizzle that soaks into everything",
+      "Wind that sounds like someone calling your name",
+      "A heat that won't break, even at midnight",
+      "First frost, and footprints in it that aren't yours",
+      "A grey sky that never quite becomes day",
+      "Thunder with no lightning",
+      "Snow falling straight down, perfectly silent",
+      "Damp air that smells of lilies",
+      "A dead calm, not a leaf moving",
+      "A storm that only circles the town",
+      "Low clouds resting on the rooftops"
+    ]
+  },
+  "cast": {
+    "Dr. Lenora Voss": [
+      "Fear is just data with a pulse. I'd like to measure yours.",
+      "Every anomaly needs a host. I simply keep the records.",
+      "My former students say I changed. I prefer to say I progressed.",
+      "Sit down, {hero}. You won't feel a thing. You'll barely remember."
+    ],
+    "Detective Wade Riker": [
+      "Twelve cold cases. Same pattern. Nobody upstairs wants to hear it.",
+      "Something out there knows my name. I'd like to return the favour.",
+      "I don't drink on duty. I'm just never off duty.",
+      "You see it too, don't you, {hero}? Good. Then I haven't lost my mind."
+    ],
+    "Harlow Briggs": [
+      "Keep your voice down. It listens for voices.",
+      "I made a promise in a burning house. I keep it every day.",
+      "Never sleep with your back to a door. Trust me.",
+      "I've seen what's coming, {hero}. I'm here so you won't have to."
+    ],
+    "Sister Mireille": [
+      "Shh. Can you hear it? The beautiful silence.",
+      "Surrender isn't losing, child. It's arriving.",
+      "My prayerbook has missing pages. I know what they said.",
+      "You look so tired, {hero}. Let go. Everyone does, in the end."
+    ],
+    "Mayor Ellis Blackthorne": [
+      "This town has no problem I can't fit into a footnote.",
+      "There's nothing in the woods. The council voted on it.",
+      "Let's not cause a panic. Panic is bad for property values.",
+      "I'd leave town before the weekend, {hero}. For your own comfort."
+    ],
+    "Milo \"Knuckle\" Carr": [
+      "You're on the list. I don't write the list. I just finish it.",
+      "The voice in my ear says you've been asking questions.",
+      "I'm calm. Very calm. Ask me again and see.",
+      "Someone fought back once. I'm still looking for them."
+    ],
+    "The Murmuring": [
+      "They don't believe you. They never will.",
+      "Listen closer. Closer. There. Now you belong to me.",
+      "{o} talks about you when you leave the room.",
+      "Stay awake, {hero}. I have so much to tell you."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, and won't say where the last three days went.",
+      "The Occult Incident Response Unit has sealed off {place}. {who} is still inside.",
+      "{foe} knocks on your motel door at exactly 3:17.",
+      "{faction} moves in the dark {#when}. At last someone says it aloud: {goal}.",
+      "{faction} calls a town meeting, and every hand goes up at once: {goal}.",
+      "{who} calls you, whispering. In the background, someone is humming your song.",
+      "{nemesis} has been in your room. Everything is where you left it, turned to face the wall.",
+      "The Murmuring has found {who}. The whispers started last night.",
+      "{ally} walks into the Grieving Woods and doesn't come out: {trouble}",
+      "Your {lost} is waiting on your pillow, though it vanished miles from here.",
+      "Someone at {place} has been writing about {thread}, in your handwriting.",
+      "Missing posters go up all over town. The face on them belongs to {who}.",
+      "The Binding Faith invites {who} to its final sermon.",
+      "Fog rolls into {place} {#when}, and with it: {trouble}",
+      "A voice on the radio reads out your name, then {who}'s, then falls silent."
+    ],
+    "quiet": [
+      "A local hands you a clipping about {thread}, yellowed and folded small.",
+      "{who} slips a note under your door: three words, underlined twice.",
+      "Someone at the diner remembers {place}, and changes the subject.",
+      "{faction} pins a flyer to the church noticeboard: {goal}.",
+      "Today the town talks of nothing else: {rumour}",
+      "Your {lost} is in the library's lost-and-found box, tagged with your name.",
+      "You dream of {place}, and wake with its smell still in the room.",
+      "An old woman has known {who} since childhood, and won't say what happened.",
+      "A photograph of {who} turns up in an album from 1931.",
+      "The radio plays a song that {who} hums. Nobody else seems to hear it.",
+      "Your notes on {thread} have a new line in them, in pencil, very faint.",
+      "A candle burns in the window at {place}. Nobody lives there."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. But you didn't hear it from me.",
+      "My cousin works nights at the hospital. Swears that {x}.",
+      "Nobody here talks about it, but {x}.",
+      "It was on the late-night call-in show: {x}.",
+      "{X}. The sheriff says it's kids. It's never kids.",
+      "Lock your door tonight. {X}."
+    ],
+    "any": [
+      "{#saying}",
+      "Don't go into the woods after dark. Don't go in before dark either.",
+      "We don't talk about that house.",
+      "Help is a long way off out here.",
+      "{#weather} Stay in tonight.",
+      "Everyone here has lost someone. Some of us know where.",
+      "If you hear your name from the trees, don't answer.",
+      "{#oath}, the lights are flickering again."
+    ],
+    "enemy": [
+      "You should have left town when you had the chance, {hero}.",
+      "Nobody will believe you. Nobody ever does.",
+      "We know where you're staying. We know which room.",
+      "Keep digging. You'll find your own grave."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a child's shoe on the church steps",
+      "fingerprints on the inside of a window",
+      "a spiral drawn on the back of a receipt",
+      "a radio left on, tuned to static",
+      "dead moths arranged in a circle"
+    ],
+    "danger": [
+      "a car that has followed you for miles",
+      "a voice that sounds like someone you lost",
+      "a cellar door standing open",
+      "a town that has stopped answering the phone",
+      "a figure at the edge of the trees"
+    ],
+    "offer": [
+      "a key to the condemned wing",
+      "a cassette nobody should hear",
+      "a name from the old case files",
+      "a night's shelter behind iron and salt",
+      "the truth about what happened in 1931"
+    ],
+    "oath": [
+      "God help us",
+      "Lord, not again",
+      "Saints preserve us",
+      "Heaven help me"
+    ],
+    "saying": [
+      "What the dark takes, it keeps.",
+      "Never invite in what knocks twice.",
+      "The woods remember every name.",
+      "Salt the door and don't look back."
+    ],
+    "weather": [
+      "Fog's coming off the lake. Stay inside.",
+      "Too quiet for a storm. Something's wrong.",
+      "Feels like snow. Smells like lilies.",
+      "The wind's calling again tonight."
+    ],
+    "word": [
+      "The old folks say",
+      "The late-night radio says",
+      "The story in town goes",
+      "The night-shift nurses whisper"
+    ]
+  },
+  "twist": [
+    "{X} was already in the town records, back in 1931.",
+    "The Occult Incident Response Unit has been erasing every trace of {x}.",
+    "The Murmuring has been whispering about {x} for weeks."
+  ]
+}

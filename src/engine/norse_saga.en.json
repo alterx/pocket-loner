@@ -1,0 +1,117 @@
+{
+  "tables": {
+    "place": [
+      "A turf-roofed longhouse with smoke hanging in the rafters",
+      "A boathouse where an unfinished keel waits for spring",
+      "The shingle beach below a burnt-out steading",
+      "A runestone at a ford, its names freshly painted red",
+      "A shieling hut high in the summer pastures",
+      "The bow of a longship, oars shipped, in a grey swell",
+      "A steaming hot spring where the household bathes",
+      "A barrow ringed with standing stones, its turf cut open"
+    ],
+    "trouble": [
+      "A kinsman of the one you killed walks into the hall, and every voice stops.",
+      "The ice on the fjord cracks under the weight of the sled.",
+      "Someone has raised a níð-pole with your name carved on it, facing your door.",
+      "The steersman swears the sun-stone has gone dark, and nobody knows the way home.",
+      "Your host's thralls have run off in the night, and you were the last to see them.",
+      "The weregild is paid at last, in silver that turns out to be clipped and false.",
+      "A draugr's barrow has been opened, and by morning the cattle in the byre are dead.",
+      "The jarl's son accuses you of cheating at hnefatafl, and draws steel."
+    ],
+    "quiet": [
+      "A skald asks to hear your deeds from your own mouth.",
+      "Seals bask on the skerry, unafraid of you.",
+      "An old woman offers you skyr and a story about your grandfather.",
+      "A trader back from Miklagard shows silk and strange coins.",
+      "You find a rune-stick wedged into the door frame.",
+      "The household gathers to hear the lawspeaker recite.",
+      "A ship's dragon-head washes up on the shingle.",
+      "Children play at holmgang with sticks and a cloak."
+    ],
+    "weather": [
+      "Sleet driven sideways off the sea",
+      "A still, white cold that makes the rafters crack",
+      "Endless summer daylight, the sun barely dipping",
+      "Low cloud clinging to the fells",
+      "A warm wind that melts the snow overnight",
+      "Northern lights over a frozen fjord"
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} and claims the guest-right. Kin of the dead are a day behind.",
+      "{who} challenges you to holmgang before the whole Thing. Refusing would be shame.",
+      "{foe} has paid a skald to sing of your cowardice. The verse is already spreading.",
+      "{foe} {#arrive} at the head of a dozen oars, {#when}.",
+      "An oath {ally} swore over the bragarfull binds you too. Can you keep it?",
+      "Someone sets fire to the hall {#when}. The doors are barred from outside.",
+      "A völva points at you across the feast and speaks of {thread}. Everyone heard.",
+      "{who} lays a gold ring at your feet: payment or bait? It concerns {thread}.",
+      "The ice breaks and the road to {place} opens. It opens for {foe} too.",
+      "Your {lost} hangs in {foe}'s hall as a trophy.",
+      "{faction} is gathering spears. Everyone knows the aim: {goal}.",
+      "Ravens circle the roof at noon, and by evening it begins: {trouble}",
+      "{nemesis} has paid your weregild, and now owns your debt.",
+      "{who} names you oath-breaker in front of the jarl. Is it true?",
+      "The barrow on the headland opens {#when}, and something comes looking for {who}.",
+      "{#word}: {foe} has married into a rich clan and gained forty spears."
+    ],
+    "quiet": [
+      "A skald sings of {thread}, but gets the ending wrong. On purpose?",
+      "{who} sends a gift: a silver arm-ring, and no message.",
+      "Snow shuts the passes. Around the long fire, talk turns to {thread}.",
+      "You carve a rune-stick for {who}. The words are harder to find than you thought.",
+      "A trader just back from {place} has news, if you buy a round.",
+      "{ally} mends your shield by the hearth and says nothing for a long while.",
+      "At the Thing, between lawsuits, you overhear something: {rumour}",
+      "A child asks if you are in the sagas yet. You think about {thread}.",
+      "Someone left {#sign} on your threshold. A message from {who}?",
+      "The ship rests on rollers until spring. Time enough to plan for {thread}.",
+      "{who} asks your oath on something small. Small oaths grow.",
+      "You pour ale on the mound of your forebears and ask about {thread}.",
+      "{#word}: {faction} is closer to its aim than anyone thought: {goal}."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "The skalds already have a verse about it: {x}.",
+      "At the last Thing nobody talked of anything else: {x}.",
+      "I heard it at the well: {x}.",
+      "The völva said it would happen, and it has: {x}.",
+      "The seal-hunters brought the news: {x}.",
+      "{#word} {x}. And I believe it."
+    ],
+    "any": [
+      "Cattle die, kin die. Only a good name outlives them.",
+      "Sit and drink. The sea won't get any warmer while you stand there.",
+      "I don't owe you an answer. I might give you one anyway.",
+      "Ask the ravens. They see more than I do.",
+      "Winter is long, and memory is longer.",
+      "My oath is to my jarl, not to you.",
+      "{#weather} The boats stay ashore today.",
+      "Eat first. Questions after, as a guest should."
+    ],
+    "enemy": [
+      "I'll see you in the holmgang ring, {hero}.",
+      "My kin have long memories and sharp axes.",
+      "By spring your name will be a curse word.",
+      "Leave my hall before I forget the guest-right."
+    ]
+  },
+  "symbols": {
+    "sign": ["a rune cut fresh into a doorpost", "a raven feather tied with red thread", "a horse skull set on a pole", "frost melted in the shape of a hand"],
+    "danger": ["a berserkr working into a fury", "rotten ice", "a draugr that walks at dusk", "outlaws with nothing left to lose"],
+    "offer": ["a seat on the high bench", "a place at the oars", "weregild in good silver", "a marriage alliance"],
+    "oath": ["By Thor's hammer", "Odin's ravens", "By the Allfather's eye", "Frey and Njord"],
+    "saying": ["Cattle die, kin die; a good name never dies.", "Praise the day at evening, and the ice once you've crossed it.", "A guest who stays three nights starts to smell like the fish.", "A sharp axe settles what long talk cannot."],
+    "weather": ["The sea's too calm. Something is holding its breath.", "Wind's backing north. No boat leaves today.", "Snow on the fells already. A hard winter, mark me.", "Fog at noon. The hidden folk are out."],
+    "word": ["The skalds say", "At the Thing they say", "The seal-hunters say", "Word from the fjords is"]
+  },
+  "twist": [
+    "The völva saw it in the smoke long ago: {x}.",
+    "A blood-feud ties it to {x}.",
+    "The runes on the old stone speak of {x}."
+  ]
+}

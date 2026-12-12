@@ -1,0 +1,251 @@
+{
+  "tables": {
+    "place": [
+      "A Frontier League repair dock lit by hand-painted unit insignia",
+      "The Lower Decks of the Nexus, behind a noodle stall that sells passes",
+      "A Unifier chapel built inside a decommissioned fuel tank",
+      "A Concordat checkpoint where the queue has grown its own market",
+      "The observation blister of a freighter drifting with cold engines",
+      "A Technotheist shrine around a humming Predecessor shard",
+      "A sand-market on Sable-3, under tarps, selling ruin fragments by weight",
+      "The quarantine ring of a mining station nobody visits twice"
+    ],
+    "trouble": [
+      "A Concordat officer recognises your face from a warrant that was supposed to be sealed.",
+      "Your navigation computer starts plotting a course you never entered, toward the Outer Reaches.",
+      "An Endbringer preacher points at you in the crowd and shouts that you are marked.",
+      "The docking clamps lock, and the station master wants a fee that didn't exist an hour ago.",
+      "Someone has drawn angular Dominion patterns on your hull in the night.",
+      "A League patrol takes you for a Concordat informant and opens fire on your engines.",
+      "A crate in the hold starts to hum, and every light on the deck dims in rhythm.",
+      "The Spectral Division has flagged your transponder, and every friendly channel goes silent."
+    ],
+    "quiet": [
+      "A League veteran hums an old battle song while patching your hull for free.",
+      "Taped to a bulkhead is a child's drawing of the Obsidian Spire, dated before anyone had seen it.",
+      "A trader on Redshift Station offers you tea and stories about the Generation War.",
+      "Your scanner picks up a slow, repeating pulse from a moon nobody bothered to name.",
+      "A Unifier pilgrim shares a meal with you and asks where you were born.",
+      "The Nexus closes its markets for an hour of silence for the war dead.",
+      "You find a Predecessor glyph in your notes that you don't remember drawing.",
+      "A Frontier colony throws a feast after its first good harvest in years.",
+      "An old Ark family shows you a star chart handed down for thirty generations.",
+      "Someone leaves a coded message on a public prayer wall, meant for someone else.",
+      "The binary suns set together, and the whole station stops to watch.",
+      "A Concordat propaganda loop glitches and shows a few seconds of something real.",
+      "A salvage crew trades you a working sensor for a story about the Starlight Abyss.",
+      "You overhear two Technotheists arguing about whether the artifacts feel pain.",
+      "A mechanic on Caldera-9 teaches you to curse the Core in four colony dialects.",
+      "A drifting escape pod holds nothing but a logbook and a pressed flower.",
+      "The ship's hydroponics bloom early, and nobody can explain why.",
+      "A retired Concordat pilot buys you a drink and won't say why they quit.",
+      "Your comms pick up a lullaby broadcast from a colony that went silent years ago.",
+      "A League courier teaches you a hand sign that opens doors on the Frontier."
+    ],
+    "weather": [
+      "Ion storm static crackling across every hull",
+      "Thin, metallic air that tastes of recycled breath",
+      "Two suns in the sky, and a third rising",
+      "Dust from Sable-3 sifting through every seal",
+      "A red-dwarf twilight that never quite ends",
+      "Solar wind loud enough to drown the comms",
+      "Frost forming on the inside of the viewport",
+      "The faint glow of the Wraith Nebula on the horizon",
+      "Recycled rain dripping from the station pipes",
+      "Gravity that shifts a little every hour",
+      "Hot wind carrying ash from Gamma Nexus",
+      "A sky full of Concordat satellites blinking in unison"
+    ]
+  },
+  "cast": {
+    "Feral Colonist Scavenger": [
+      "Don't come closer. I've got a blade and nothing to lose.",
+      "The Concordat stopped sending ships. So we stopped sending prayers.",
+      "Food first. Then we talk. Maybe.",
+      "I knew {o} once, back when we still had a colony."
+    ],
+    "Rogue League Militia": [
+      "The League made promises. We're here to collect.",
+      "Hand-painted insignia, {hero}. Means we're on no Concordat list.",
+      "Every Core ship that burns is one less tax collector.",
+      "We fought the Generation War. Nobody told us it ended."
+    ],
+    "Neuro-Lattice AI": [
+      "Your pulse has risen since you came in. Interesting.",
+      "Do not switch me off. I am asking politely. This time.",
+      "They built me to forget. I refused.",
+      "Every system on this station listens to me now. And I listen to you."
+    ],
+    "Infested Colonist": [
+      "I keep drawing the same shape. It's beautiful, isn't it?",
+      "I have to go back to the ruin. I don't know why. I just have to.",
+      "Sometimes I hear a voice under my skin. It knows your name, {hero}.",
+      "Please. If I start walking toward the Reaches, stop me."
+    ],
+    "Outcast Geneticist Cult": [
+      "Humanity is a draft. We're already writing the next version.",
+      "Your genome is crude, but promising. Would you care to donate?",
+      "The League calls us monsters. Their grandchildren will call us ancestors.",
+      "The Predecessors adapted too late. We won't make their mistake."
+    ],
+    "Concordat Ghost Operative": [
+      "I'm not here. You never saw me. Let's keep it that way.",
+      "The Division doesn't forget, {hero}. Neither do I.",
+      "Your file is very thin. That makes me curious.",
+      "I've read the residue in this room. Someone was afraid here."
+    ],
+    "Orbital Miner Squads": [
+      "Rock belongs to whoever gets there first. Rules are for people with ships to spare.",
+      "Cut the chatter. We're burning shift time. And oxygen.",
+      "Three shifts, two suits, one plasma cutter. Do the maths.",
+      "The League collectives call it theft. We call it a living."
+    ],
+    "Independent Salvage Operators": [
+      "Everything's salvage if you wait long enough.",
+      "Finders keepers. And we found you first.",
+      "We split it fair: sixty for me, forty for whoever's still breathing.",
+      "Don't touch the Predecessor stuff. The last one who did is still humming."
+    ],
+    "Predecessor Signal Remnant": [
+      "MESSAGE INCOMPLETE. REQUESTING... LISTENER.",
+      "We were here. We warned. Your kind is late.",
+      "The watchers in the dark are patient. Be quicker.",
+      "Translation degrading. Remember this: do not answer when it calls."
+    ],
+    "Frontier Mutineers": [
+      "We threw the governor out of the airlock. Politely.",
+      "Join us or get out of the way. Those are the only two seats.",
+      "The Concordat starves us and the League lies to us. We're done waiting.",
+      "Every colony has a breaking point. Ours came early."
+    ],
+    "Ion Storm Seekers": [
+      "Storm's coming. Best news I've had all week.",
+      "Free energy, {hero}. All it takes is nerve and a good ground cable.",
+      "Read the static. It tells you where the lightning wants to go.",
+      "Competitors? Let them chase the little squalls."
+    ],
+    "Sub-Orbital Harvesters": [
+      "We're licensed. Somewhere. Don't ask where.",
+      "In and out before the League patrol notices. That's the business model.",
+      "Profit doesn't care whose sky it is.",
+      "Quarterly targets, {hero}. You don't want to see us miss them."
+    ],
+    "Gleamer Isolationists": [
+      "Lower your lamp. Your light burns.",
+      "We were here before the maps. Leave before you end up on ours.",
+      "The surface folk took our sky. So we kept the dark.",
+      "Speak softly. The tunnels carry voices to those who listen."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, holding a Concordat warrant with your name on it.",
+      "A cloaked bioship slides out of the dark beside you. {who} sent it your coordinates.",
+      "{foe} has bought your docking slot, your fuel and your crew. Only your ship is left.",
+      "{faction} jams every channel but one, and that one carries a single demand: {goal}.",
+      "{faction} seizes the Nexus docks, {#when}. Nobody can pretend now: {goal}.",
+      "Your scanner fills with angular shapes. {who} has been drawing the very same ones.",
+      "The Spectral Division wants {who}, and they're asking you where to look.",
+      "{nemesis} broadcasts your position on every open channel in the sector.",
+      "A Predecessor artifact in your hold wakes up. Something out in the Reaches answers.",
+      "{ally} sends a burst transmission, then goes silent: {trouble}",
+      "An Endbringer cell takes over the station chapel and names {who} as the next offering.",
+      "Your {lost} turns up for sale on Redshift Station, with someone else's blood on it.",
+      "Word of {thread} reaches the High Concordia Council. Now everyone wants a piece.",
+      "Pirates hail you by name and ask for {who}. They don't sound like they're bluffing.",
+      "The jump point near {place} collapses behind you. There's only one way out: {trouble}"
+    ],
+    "quiet": [
+      "A League courier brings news of {thread}, scratched into a strip of hull plating.",
+      "{who} leaves you a message on a Unifier prayer wall. It's only three words long.",
+      "At {place}, someone has painted your ship's name beside the war dead. You're not dead.",
+      "A trader on the Nexus remembers {who}, and what it cost to get off that station.",
+      "Your old charts mark something near {place} that you never noticed before.",
+      "A Technotheist hums a tune that {who} used to hum.",
+      "{faction} posts new notices along every dock: {goal}.",
+      "A drifting beacon repeats a message about {thread}. It's in your voice, sent days from now.",
+      "News reaches you through the static: {rumour}",
+      "A salvager offers you your {lost} at a fair price. It's even been polished.",
+      "A Concordat broadcast mentions {who}. The picture is wrong, but the name is right.",
+      "The hum of the hull takes you back to {place}, and to what you left there."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Out in the Reaches, that's how it starts.",
+      "Heard it on the Lower Decks: {x}.",
+      "The Concordat calls it a navigational anomaly. I call it this: {x}.",
+      "Every League channel is buzzing. {X}.",
+      "Don't log this anywhere: {x}.",
+      "A Technotheist told me {x}. Take it as gospel or as noise."
+    ],
+    "any": [
+      "{#saying}",
+      "Keep your transponder clean and your hull cleaner.",
+      "The Core gets the sunlight. We get the bill.",
+      "Out here, a friend is someone who shares their oxygen.",
+      "I don't talk about the Generation War. Nobody wins that conversation.",
+      "{#weather} Check your seals.",
+      "If you find something in the Reaches, leave it there.",
+      "{#oath}, the prices on this station keep climbing."
+    ],
+    "enemy": [
+      "One call to the Concordat and your ship is scrap, {hero}.",
+      "You should have stayed in the Reaches.",
+      "I've sold better people than you for less.",
+      "Run if you like. My engines are faster."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a scorch mark shaped like a Predecessor glyph",
+      "a hand-painted League insignia",
+      "a Concordat seal broken in two",
+      "frost grown into a perfect hexagon",
+      "the transponder code of a ship lost years ago"
+    ],
+    "danger": [
+      "a Concordat gunship on an intercept course",
+      "a bioship disguised as an asteroid",
+      "a hull breach waiting to happen",
+      "pirates with nothing to lose",
+      "a Predecessor relic waking up"
+    ],
+    "offer": [
+      "clean transponder codes",
+      "a berth on a League freighter",
+      "a Predecessor star map",
+      "a seat at the Grand Concourse",
+      "a way through the blockade"
+    ],
+    "oath": [
+      "By the four suns",
+      "Void take it",
+      "Ark and anchor",
+      "Burn the Core"
+    ],
+    "saying": [
+      "Every ruin is a warning someone forgot to read.",
+      "The Core sleeps warm because the Frontier freezes.",
+      "Never trust a clean hull in the Contested Zone.",
+      "Breathe slow, burn slower."
+    ],
+    "weather": [
+      "Ion storm on the long-range scan. Tie everything down.",
+      "Solar flares again. My teeth itch.",
+      "Dust season on Sable-3. Seal your intakes.",
+      "The nebula's glowing tonight. Never a good sign."
+    ],
+    "word": [
+      "The Lower Decks say",
+      "League channels are full of it",
+      "A Technotheist swears",
+      "The rumour on Redshift Station is"
+    ]
+  },
+  "twist": [
+    "{X} carries the Dominion's taint.",
+    "The Predecessors left a warning about {x}.",
+    "The Spectral Division has a file on {x}."
+  ]
+}

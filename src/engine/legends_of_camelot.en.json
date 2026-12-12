@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "The tournament lists outside Camelot on a jousting morning",
+      "A hermit's chapel in the Forest Perilous",
+      "A ford guarded by a knight who will not give a name",
+      "A druid grove ringed by ancient oaks",
+      "The misty shore that faces Avalon",
+      "A Saxon longhouse burned down to its beams",
+      "The kitchens of Camelot at feast time",
+      "A Roman road overgrown with brambles"
+    ],
+    "trouble": [
+      "A herald accuses you of breaking the king's peace in front of the whole court.",
+      "Saxon raiders cross the river at dawn, and the beacon fires fail to light.",
+      "A knight in black armour blocks the bridge and challenges all who pass.",
+      "Mordred's agents plant a forged letter in your saddlebag.",
+      "Mist off the lake swallows the road, and something in it calls you by name.",
+      "A fairy ring closes around you, and the sun sets at noon.",
+      "A holy relic vanishes from the chapel, and you were the last to pray there.",
+      "A druid's curse falls on your horse, and it will not cross running water."
+    ],
+    "quiet": [
+      "A squire practises at the quintain and keeps falling off.",
+      "Pilgrims on the road to Glastonbury share their bread with travellers.",
+      "A minstrel sings of Tristan and Isolde by the inn fire.",
+      "The track of a white hart shows in the frost.",
+      "An old druid gathers sacred mistletoe with a golden sickle.",
+      "The bells of Camelot ring out for a wedding.",
+      "A hermit speaks of a knight who passed by in search of the Grail.",
+      "A hand rises from the lake, holds up something shining, and sinks again."
+    ],
+    "weather": [
+      "Mist rolling off the lake at dawn",
+      "Soft grey drizzle over the downs",
+      "Bright midsummer sun on the jousting field",
+      "Snow on the hills and wolves howling",
+      "A thunderstorm that seems to follow the Saxon host",
+      "A golden autumn evening, smoke from every chimney"
+    ]
+  },
+  "cast": {
+    "Baobhan Sith": [
+      "Dance with me, traveller. Just one dance. The night is so long.",
+      "My gown is green for the hills. The hem is red for other reasons.",
+      "Sunrise is unkind to me. Stay until then, won't you?",
+      "Iron at your belt? How rude, {hero}."
+    ],
+    "Black Knight": [
+      "None cross this bridge without crossing swords with me.",
+      "My armour is cursed. So is anyone who tries to take it from me.",
+      "Fear is a better servant than loyalty.",
+      "Yield, and I will only take your horse."
+    ],
+    "Brutal Knight": [
+      "Chivalry is for those who lose.",
+      "Gentle knights make gentle corpses.",
+      "I've broken a dozen shields this season. Yours will be the thirteenth.",
+      "Beg. I enjoy it."
+    ],
+    "Dark Sorcerer": [
+      "Merlin hoards knowledge like a miser. I simply take it.",
+      "The dead tell me such interesting things.",
+      "Power is the only honest thing in this kingdom.",
+      "Fetch me the grimoire from the drowned abbey, and I'll make you a lord."
+    ],
+    "Ghost of an Ancient King": [
+      "This was my hall before your Arthur was born. Kneel.",
+      "I cannot rest until my crown lies with my bones.",
+      "Treasure hunters dig at my tomb every spring. None leave.",
+      "Tell me, {hero}, does anyone still sing my name?"
+    ],
+    "Giant": [
+      "Little knight, little sword. Go home.",
+      "This hill is mine. The sheep are mine. You are standing on my dinner.",
+      "Throw a rock as big as mine and I'll let you pass.",
+      "Giant slayers come every year. I keep their helmets in a row."
+    ],
+    "Gnomes": [
+      "Mind your boots! That's our roof you're stamping on.",
+      "We'll mend your blade, but we keep the shavings. Fair's fair.",
+      "Tunnel raiders took our best hammer. You look like you could take it back.",
+      "We don't do business with the surface. Usually."
+    ],
+    "Green Knight": [
+      "Strike me once, and in a year and a day I will return the blow.",
+      "I care nothing for your skill. Show me your honour.",
+      "Many knights have accepted my game. Few kept the bargain.",
+      "Keep your word, {hero}, and you have nothing to fear from me. Probably."
+    ],
+    "Lake Elf": [
+      "Your people fish my lake empty and then wonder why the waters are angry.",
+      "Speak softly. The lake is listening.",
+      "I may heal you. I have not decided.",
+      "The Lady of the Lake keeps secrets. So do I."
+    ],
+    "Ogre": [
+      "Hungry. Always hungry.",
+      "Village has sheep. Village has bread. Village has you.",
+      "Small one talks too much.",
+      "Give me the cart and I go away. Maybe."
+    ],
+    "Pixies": [
+      "Hee! Your bootlaces are tied together. You didn't notice, did you?",
+      "We'll show you the way out of the wood. Probably the right way.",
+      "Got any cream? Honey? Shiny buttons?",
+      "Don't bring a cat. We hate cats."
+    ],
+    "Saxon Warrior": [
+      "Your king hides behind walls. We do not.",
+      "The land is ours by the sword, and the sword agrees.",
+      "I'll drink from your skull at the victory feast.",
+      "Fight well, Briton, and I'll remember your name."
+    ],
+    "Saxon Warlord": [
+      "Britain will kneel. The only question is how much burns first.",
+      "Arthur's knights ride well. They also die well.",
+      "Bring me the names of the castle guards and you'll keep your lands.",
+      "Make terms with me now, {hero}, while I'm still offering."
+    ],
+    "Swamp Hag": [
+      "Come closer, dearie. I don't bite. Often.",
+      "A pinch of misfortune for the village, a spoonful for the healer.",
+      "Iron! Put that away, nasty thing.",
+      "Everything in my cauldron was somebody's luck once."
+    ],
+    "Swamp Witch": [
+      "The swamp obeys me. So will you, in time.",
+      "I can be a heron, a toad, or a beggar at your door. Choose.",
+      "Witch hunters sink here. The swamp is hungry.",
+      "Bring me what lies beneath the old causeway, and I'll lift your curse."
+    ],
+    "Traitor Knight": [
+      "Loyalty pays poorly. I've seen the accounts.",
+      "I sat at the Round Table once. The view is better from Mordred's camp.",
+      "Trust me. Everyone else did.",
+      "One word from you and the gate opens. Think of the reward."
+    ],
+    "Troll King": [
+      "Trolls fight trolls. Me, I make them fight for me.",
+      "My crown is iron. My hammer is bigger. Bow.",
+      "Giant slayers? Send them. I like their boots.",
+      "Bring me tribute, little human, and your bridges stay standing."
+    ],
+    "Witch": [
+      "Curiosity is my only sin. That and the hexes. Two sins.",
+      "That potion? Don't touch it. Or do. I'm curious what it does.",
+      "Witch hunters burn the wrong people. I make sure of it.",
+      "Tell me a secret, {hero}, and I'll tell you a better one."
+    ],
+    "Witch of the Mists": [
+      "The mist shows me many things. You, I saw last week.",
+      "Some secrets protect the realm. Leave them be.",
+      "Ask your question. The crystal grows impatient.",
+      "When the mists lift, I will be gone. So will your way back."
+    ],
+    "Woodland Fairy": [
+      "Please don't trample the bluebells. They took all spring.",
+      "I can heal that cut. Hold still.",
+      "The despoilers are cutting down the old oaks. Help me stop them.",
+      "The forest likes you, {hero}. That doesn't happen often."
+    ],
+    "Goblin of the Swamps": [
+      "Shiny! Give it here. No? Then I'll take it later.",
+      "The hoard's not big enough. The hoard is never big enough.",
+      "No fire! Put it out, put it out!",
+      "The rangers set traps. I set better ones."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} at court and throws a gauntlet at your feet.",
+      "A Saxon war-band crosses the border near {place}, and {who} is on the wrong side of it.",
+      "{foe} has Mordred's ear, and lies about you are spreading through the court.",
+      "A knight in green is seen at {place}. A challenge has been issued, and {who} accepted it.",
+      "{faction} gathers in strength, and Camelot sends for every sword it can find.",
+      "The mists of Avalon spill over {place}, and when they lift, {who} is gone.",
+      "A forged royal decree names you an outlaw. {who} knows whose hand wrote it.",
+      "{nemesis} has found a way into the castle through the old Roman drains.",
+      "A red dragon is seen over the Welsh hills, and the king wants it dealt with before the feast.",
+      "Your {lost} turns up as a tournament prize, offered by a knight in black armour.",
+      "A druid stumbles to your fire, bleeding: {trouble}.",
+      "Merlin's tower goes dark, and {who} was the last to visit it.",
+      "The queen's ring is missing, and the court whispers that {who} has it.",
+      "Someone has poisoned the apples at the feast, and {who} is already feeling it.",
+      "A banshee wails over {place} three nights running. Someone there is about to die."
+    ],
+    "quiet": [
+      "{who} invites you to share a trencher at the lower end of the great hall.",
+      "A squire brings word from {ally}, and a small purse.",
+      "In the chapel, a priest tells you what is known about {thread}.",
+      "A minstrel has made a lay about {place}. It is mostly lies, and very popular.",
+      "{who} challenges you to a friendly bout with blunted swords.",
+      "A druid at the standing stones says {thread} was foretold long ago.",
+      "News comes from court: {rumour}.",
+      "{faction} is the talk of the court. Their aim, the gossips say: {goal}.",
+      "A fisher on the lake shore saw your {lost} wash up a week ago.",
+      "You keep a night vigil in the chapel, and {who} kneels beside you without a word.",
+      "{who} shows you a hidden garden behind the castle kitchens.",
+      "An old knight tells you how {place} looked before the Saxons came."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "They say at court that {x}.",
+      "A pilgrim told me {x}. Pilgrims hear everything on the road.",
+      "{X}. Mark me, it's an omen.",
+      "Don't let Mordred's people hear you ask, but {x}.",
+      "My cousin in the castle kitchens swears {x}.",
+      "{#word} {x}. Merlin will know what it means."
+    ],
+    "any": [
+      "The king is just. The court, less so.",
+      "Never eat anything the fair folk offer you. Never.",
+      "There's a knight at every crossroads these days, and every one wants a duel.",
+      "The Saxons burn churches. The druids say that's what happens when you forget the old ways.",
+      "{#oath}, the price of a good horse these days!",
+      "Some say the Grail is in Avalon. Some say it's in your heart. I say it's in a cellar somewhere.",
+      "{#weather} Good weather for a quest, if you like being wet.",
+      "If Merlin smiles at you, run. If Morgana smiles at you, run faster."
+    ],
+    "enemy": [
+      "You have no honour, and soon you'll have no head.",
+      "Camelot will fall, and you'll fall first.",
+      "I've unhorsed better knights than you before breakfast.",
+      "Go back to your Round Table and tell them you lost."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a broken lance by the roadside",
+      "a fairy ring of white mushrooms",
+      "a Saxon axe-mark on a church door",
+      "a single golden hair caught on a thorn"
+    ],
+    "danger": [
+      "a Saxon raiding party",
+      "a knight who wants a duel",
+      "a fairy ring underfoot",
+      "Mordred's spies"
+    ],
+    "offer": [
+      "a place at the Round Table",
+      "a blessing from the Lady of the Lake",
+      "a druid's charm",
+      "a horse from the king's stables"
+    ],
+    "oath": [
+      "By the Grail",
+      "By Saint Michael's sword",
+      "God and the king",
+      "By the old stones"
+    ],
+    "saying": [
+      "A knight without honour is just a man with a sword.",
+      "Never eat at the fair folk's table.",
+      "The Grail finds the pure, not the eager.",
+      "Where the mist is thick, Avalon is near."
+    ],
+    "weather": [
+      "Mist on the lake. Avalon is close tonight.",
+      "Red sky over the Saxon shore. Blood by morning.",
+      "Rain for the tournament again. The knights will be in a foul mood.",
+      "Thunder in midwinter. Merlin's up to something."
+    ],
+    "word": [
+      "The heralds say",
+      "Talk in the great hall is that",
+      "The druids whisper",
+      "A wandering knight swears"
+    ]
+  },
+  "twist": [
+    "Mordred's people have been watching {x} for a long time.",
+    "An old prophecy of Merlin's speaks of {x}.",
+    "The fair folk have a claim on {x}, and they mean to collect."
+  ]
+}

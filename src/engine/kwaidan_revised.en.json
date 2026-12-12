@@ -1,0 +1,312 @@
+{
+  "tables": {
+    "place": [
+      "A mountain shrine whose torii is bleached grey by the wind",
+      "A ferry landing where no one ever asks for the fare",
+      "A post-town inn on the spirit road, a lantern in every window",
+      "A bamboo grove where the stalks creak like doors",
+      "A ruined temple bell tower, the bell long gone",
+      "A fishing village drying its nets beneath a cliff of graves",
+      "An abandoned teahouse on a mountain pass",
+      "A paddy dyke under a sky full of herons",
+      "A burned castle keep, crows nesting in the beams",
+      "A crossroads jizō statue wearing a fresh red bib",
+      "A hot spring steaming among snowbound rocks",
+      "A pilgrims' lodging with paper walls too thin for secrets",
+      "An old battlefield of tall grass and rusted arrowheads",
+      "A lord's audience hall, its screens painted with tigers",
+      "A charcoal burner's hut deep in the cedar forest",
+      "A night market of paper lanterns at the autumn festival",
+      "A waterfall where ascetics stand beneath the cold torrent",
+      "A graveyard of mossy stones and weathered wooden tablets",
+      "A wayside fox shrine with rice cakes on the altar",
+      "A drowned village whose rooftops show at low water"
+    ],
+    "trouble": [
+      "Every lantern on the road goes out at once, and something walks between them.",
+      "A Sohei patrol blocks the bridge and demands to know which spirits travel with you.",
+      "The innkeeper's face slides away like water, leaving only smooth skin.",
+      "Your shadow stops following you at the edge of the village.",
+      "A Whispering Blade has been sent for someone you travel with.",
+      "The river rises in a single night, and the ford is gone.",
+      "A child's voice calls your name from inside the sealed well.",
+      "The talisman on the door is torn in half, and the tear is still wet.",
+      "One of the Shogun's onmyoji declares you cursed in front of the whole village.",
+      "Fox-fire lures you off the road, and when it fades you are somewhere else entirely.",
+      "A Dragon Clan retainer challenges you to a duel over an insult you never gave.",
+      "The offerings at the shrine have been eaten, and the kami is angry.",
+      "A procession of the dead crosses your path, and one of them turns to look at you.",
+      "Your blade will not leave its scabbard, as if something is holding it.",
+      "The elders bar the village gate at sunset, with you on the wrong side of it.",
+      "Snow begins to fall in summer, and a figure in white waits on the pass.",
+      "A temple bell tolls with no one to ring it, and every dog in the valley howls.",
+      "The ferry pushes off without you, and the next boat is rowed by no one.",
+      "A Silent Exorcist seals the door of your room with ink, from the outside.",
+      "Your reflection in the paddy keeps walking when you stop."
+    ],
+    "quiet": [
+      "An old monk shares tea and a story about a kappa who kept a promise.",
+      "A Silent Exorcist leaves a single brushstroke on your sleeve: patience.",
+      "A child at the inn has drawn a fox wearing your face.",
+      "Cherry petals settle on a grave nobody has tended in years.",
+      "A travelling storyteller tells a tale that ends exactly where you are headed.",
+      "The innkeeper's grandmother still remembers the name of the drowned village.",
+      "You find a red lacquered hairpin at the roadside, still warm.",
+      "A crane lands in the paddy and watches you for a long while.",
+      "The temple priest lets you read a scroll of local hauntings.",
+      "A merchant sells you a fan painted with a mountain you have never seen, until tonight.",
+      "A fox sits at the edge of the firelight, and does not leave.",
+      "Someone has left two fresh rice balls at the jizō statue, as if one were for you.",
+      "The hot spring loosens a memory you had long forgotten.",
+      "A pilgrim's map marks a shrine that appears on no other map.",
+      "A Fox Court messenger in a silk mask bows and leaves a folded letter.",
+      "The sound of a bamboo flute drifts across the valley at dusk.",
+      "Fireflies gather over the grave of a samurai with no name.",
+      "A woodcutter mentions, quite casually, the tengu who taught them to fight.",
+      "The village holds its bon dance, and paper lanterns float out onto the river.",
+      "An old soldier mends your sandals and refuses payment.",
+      "A sake brewer shows you a cask set aside for the mountain kami.",
+      "A crow drops a bronze coin at your feet, centuries old.",
+      "You sleep without dreams for the first time in a month.",
+      "A nun copies sutras by lamplight and lets you sit in the quiet.",
+      "The tide goes out and reveals stone steps leading down into the sea.",
+      "A potter shows you a bowl glazed the pale blue of a funeral kimono.",
+      "A bored onmyoji apprentice explains, unasked, how a seal is broken.",
+      "Someone is singing a lullaby in the empty house next door.",
+      "The festival masks hang drying in a row, and one of them is missing.",
+      "A Sohei monk, off duty, admits to leaving food out for the foxes too."
+    ],
+    "weather": [
+      "Mist rising from the paddies at dawn",
+      "A thin autumn rain that smells of cedar",
+      "Heavy summer heat and the drone of cicadas",
+      "First snow on the high passes",
+      "A pale moon behind racing cloud",
+      "Wind in the bamboo like whispering voices",
+      "Plum-blossom cold, bright and brittle",
+      "A typhoon gathering out at sea",
+      "Dusk the colour of ripe persimmons",
+      "Fog so thick the temple bell sounds close",
+      "Hail rattling on thatched roofs",
+      "A still, frozen night, every star sharp"
+    ]
+  },
+  "cast": {
+    "Amanojaku": [
+      "Don't go to the shrine tonight. Of course you will. Everyone does what I tell them not to.",
+      "Your companion trusts you completely. Ask. Watch their face.",
+      "I only ever say what's in your heart, {hero}. Backwards.",
+      "Peace? How dull. Let me help."
+    ],
+    "Jorogumo": [
+      "Rest here, traveller. The road is long and my house is warm.",
+      "What a pretty thread of fate you have. May I hold the end of it?",
+      "Play the biwa with me until dawn. Only until dawn.",
+      "Everyone who leaves my house leaves a little lighter."
+    ],
+    "Kappa": [
+      "A wrestling match! Win, and I'll tell you what the river knows.",
+      "Bow to me, traveller. Go on. Bow politely.",
+      "I keep my promises. Humans forget theirs. Cucumbers, I said.",
+      "The ford is mine. The toll is a cucumber, or a contest."
+    ],
+    "Kijo": [
+      "I was human once. Grief made me what I am.",
+      "Your words are sweet, {hero}. Others were sweet, before they left me here.",
+      "Come closer. I only want to be seen.",
+      "Every mountain path has a hut, and every hut has its host."
+    ],
+    "Kitsune": [
+      "A fox cannot lie, {hero}. So be careful what you ask me.",
+      "You owe me nothing yet. Shall we keep it that way?",
+      "The shrine is mine, and so is the rice left on it.",
+      "Shall I show you a palace? It will be gone by morning, but tonight it is very real."
+    ],
+    "Kawa-no-kami": [
+      "The river remembers every footprint on its banks.",
+      "Keep my waters clean, and I will carry you.",
+      "Someone upstream has thrown in what should have been buried.",
+      "Speak softly. The fish are listening, and they gossip."
+    ],
+    "Nukarumi": [
+      "Will you sit by the water and talk with me? No one ever stays.",
+      "I have waited in this pond since the last war.",
+      "Tell me about the world above. Is the sky still that colour?",
+      "Don't pull me out. Only stay a while."
+    ],
+    "Noppera-bo": [
+      "Was it... like this?",
+      "Lost your way? Here, let me show you my face.",
+      "Everyone is so eager to see a face. Why?",
+      "The noodle seller will tell you the same thing. Look closely."
+    ],
+    "Nurari": [
+      "Tea, please. And something sweet. I'm a guest, you know.",
+      "Whose house is this? Mine, as long as nobody asks.",
+      "The family went out. I'm minding the place.",
+      "Sit, sit. You look tired. Pour yourself some of your own sake."
+    ],
+    "Oni": [
+      "Little thing, you've walked into my mountain.",
+      "Bring me rice wine and I'll let you keep your arm.",
+      "Iron club, iron will. What do you have?",
+      "Hell threw me out for being too honest. Ask me something."
+    ],
+    "Rokurokubi": [
+      "Did you hear something in the night? Oh, it was nothing.",
+      "I see over every wall in this village. You'd be surprised.",
+      "If you see me sleeping, please don't wake me. Strange things happen.",
+      "I know exactly which window you sleep beside, {hero}."
+    ],
+    "Tengu": [
+      "Pride is a heavier sword than steel. Put it down.",
+      "Again. Your stance is wrong. Again.",
+      "The mountain has tested many like you. Few came down wiser.",
+      "Arrogant monks and arrogant samurai look the same in defeat."
+    ],
+    "Tesso": [
+      "I asked for so little. A temple. They gave me nothing.",
+      "Every scroll in their library I will take, page by page.",
+      "A promise broken by a lord is still a promise broken.",
+      "Make it right, {hero}, and I will rest."
+    ],
+    "Tanuki": [
+      "That teakettle? Never seen it before in my life.",
+      "I'm just an honest merchant. Ignore the tail.",
+      "A good trick deserves a good laugh. Didn't you laugh?",
+      "Leaves become coins, coins become leaves. Spend them quickly."
+    ],
+    "Yamabiko": [
+      "...{hero}? ...{hero}?",
+      "...who's there? ...who's there?",
+      "...go back... go back...",
+      "...I heard you... I heard you..."
+    ],
+    "Yuki-onna": [
+      "You are so warm. Come closer.",
+      "Never speak of what you saw tonight. Never.",
+      "The snow keeps everything, {hero}. Every step, every promise.",
+      "I spared someone once. I still wonder if they kept my secret."
+    ],
+    "Yurei": [
+      "I cannot leave until the truth is spoken.",
+      "Count the plates. One is missing. There is always one missing.",
+      "My grave has no name. Give it one.",
+      "Pray for me, traveller. No one else has."
+    ],
+    "Zashiki-warashi": [
+      "Play with me! Just one game.",
+      "This house was lucky, while there was still laughter in it.",
+      "If you leave, I'll come with you. Would you like that?",
+      "Shh. Grown-ups never see me unless I want them to."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, but casts no shadow in the lantern light.",
+      "A funeral procession passes {place}. The name on the memorial tablet is that of {who}.",
+      "{faction} sends a sealed scroll: {goal}. Your name is brushed at the bottom.",
+      "Your {lost} has been left on the shrine steps at {place}, wrapped in white funeral cloth.",
+      "{nemesis} has bargained with a spirit, and the spirit has come to collect from you.",
+      "Fox-fire burns on the road ahead, and {who} is walking straight toward it.",
+      "The temple bell tolls nine times {#when}. Nine is the number of the dead.",
+      "{foe} has bound a curse to {thread}. Black hair is found knotted around your door.",
+      "{ally} is sleepwalking toward the river, and will not wake.",
+      "A ghostly procession fills the road from {place}, and it is coming your way: {trouble}",
+      "{faction} burns a shrine in the night: {goal}.",
+      "{who} comes back down from the mountain pass, {#mood}, and speaks only of snow.",
+      "Every mirror in {place} shows the same stranger standing behind you.",
+      "A messenger from the Fox Court says you owe a favour. You don't remember the bargain.",
+      "Wet footprints lead from the well to your room, and stop at your pillow."
+    ],
+    "quiet": [
+      "{who} lights incense for someone you never knew, and asks you to stay a while.",
+      "News about {thread} arrives with a travelling monk, along with a warning.",
+      "Over cups of warm sake, {who} {#wants}.",
+      "At {place}, a fox watches you, then trots off as if leading the way.",
+      "You find {#sign} on the temple steps, beside a single cherry petal.",
+      "{ally} has written you a poem about {thread}. The last line is a clue.",
+      "An evening at {place}. By the hearth, an old storyteller recalls last spring: {rumour}",
+      "{who} asks you to carry an offering to a shrine up the mountain.",
+      "A Silent Exorcist leaves you a scroll about {thread}, in careful brushstrokes.",
+      "Rain keeps you at the inn, and {who} tells a story that sounds very like your own.",
+      "The innkeeper sets an extra bowl at dinner. For the guest who always comes, apparently.",
+      "{who} gives you a paper charm folded in the shape of a crane."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "The old ones in the village say {x}.",
+      "Don't tell the monks, but {x}.",
+      "The pilgrims were whispering about it: {x}.",
+      "My grandmother swore {x}. She was never wrong about such things.",
+      "At the bathhouse they say {x}.",
+      "Pray it isn't true, but {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Leave a little rice for the kami. It costs you nothing.",
+      "The dead are patient. The living should learn from them.",
+      "Don't whistle at night. You never know what answers.",
+      "Every road has its ghosts. This one has more than most.",
+      "Burn incense, keep salt close, and never look back on a bridge.",
+      "{#oath}, the lanterns are flickering again.",
+      "Some debts are paid in this life. The rest wait for the next."
+    ],
+    "enemy": [
+      "You walk where you are not welcome, outsider.",
+      "Your ancestors are ashamed of you, {hero}. I asked them.",
+      "The road home is long. I will make it longer.",
+      "Leave this valley before the bell tolls again."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a paper talisman torn in two",
+      "a red lacquered comb in the grass",
+      "wet footprints leading from the well",
+      "fox fur caught on the shrine gate",
+      "incense ash scattered in a perfect circle"
+    ],
+    "danger": [
+      "a lantern with no one holding it",
+      "a bridge that is longer at night",
+      "a stranger with a smooth, blank face",
+      "a Whispering Blade in the rafters"
+    ],
+    "offer": [
+      "a fox's favour",
+      "a blessed paper charm",
+      "a night's shelter at the temple",
+      "a name from the Scroll of Thousand Names"
+    ],
+    "oath": [
+      "By the Buddha's mercy",
+      "Spirits preserve us",
+      "Gods of the mountain",
+      "Ancestors watch over us"
+    ],
+    "saying": [
+      "Even monkeys fall from trees.",
+      "Fall seven times, rise eight.",
+      "Even a fox keeps its word.",
+      "The dead remember every slight."
+    ],
+    "weather": [
+      "Mist on the paddies. The spirits walk tonight.",
+      "Snow on the pass already. Someone won't come down.",
+      "Rain tonight. The kappa will be glad of it."
+    ],
+    "word": [
+      "The village elders say",
+      "At the shrine they whisper that",
+      "The pilgrims say",
+      "The old ferry hand swears"
+    ]
+  },
+  "twist": [
+    "{X} was part of a bargain with a spirit long ago, and the debt is coming due.",
+    "The curse began with {x}, generations back.",
+    "Behind {x} there is a fox's game, and it is not finished."
+  ]
+}

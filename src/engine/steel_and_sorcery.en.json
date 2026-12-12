@@ -1,0 +1,212 @@
+{
+  "tables": {
+    "place": [
+      "A burial mound on the Wailing Steppes, ringed with bone spears",
+      "A rope bridge over a gorge in the Spine of Kharn",
+      "A vine-choked ziggurat in the Verdant Abyss",
+      "A dry well in the Scorched Wastes, still smelling of water",
+      "A stilt village on a shifting channel of the Riverlands of Nurim",
+      "A storm shrine on a ridge of the Cloud Marches",
+      "A hollow under the roots of the Weeping Forest",
+      "The obsidian steps of a temple in Zhara",
+      "A canal-side opium den in Lunhai",
+      "A sunken ziggurat in Khemru, slick with algae",
+      "The camp of a mercenary company, all smoke and dice",
+      "A slave market under a sky full of vultures",
+      "A fighting pit cut into volcanic rock",
+      "The gutted hull of a river galley stranded on a sandbar",
+      "A Shadow Guild safehouse behind a tannery",
+      "The Chamber of Unspoken Deals, deep in Zhara's undercroft",
+      "A Titan's rib rising out of the snow",
+      "An oasis that only appears at dusk",
+      "A sorcerer's tower built from a single bone",
+      "A caravanserai where three kingdoms trade and nobody trusts anyone"
+    ],
+    "trouble": [
+      "The Black Talons arrive under contract, and the contract has your name on it.",
+      "A drowned acolyte of the Drowned God climbs out of the canal, still breathing water.",
+      "The volcano above Zhara rumbles, and the priests start choosing who to sacrifice.",
+      "Ember Wraiths rise from the fissures and the sand starts to burn.",
+      "The river shifts its course overnight and strands you on an island of crocodiles.",
+      "Someone from the Silk Veil slips a cursed trinket into your pack.",
+      "Your taster drops dead halfway through the feast.",
+      "A Charnel Pact necromancer raises the dead of the last battle around you."
+    ],
+    "quiet": [
+      "A Skycaller shaman reads the wind and keeps the answer secret.",
+      "A bronze spearhead from Kael's lost army lies half-buried in the mud.",
+      "A caravan from Lunhai shares spiced tea and the latest scandals.",
+      "The voices on the Wailing Steppes go quiet for one whole night.",
+      "An Ironleaf elder offers travellers a bed among the roots, under the Forest King's watch.",
+      "A mercenary veteran shows the young ones how the Black Talons tie their knots.",
+      "A pool of clean water lies in the Wastes with nothing guarding it.",
+      "A river spirit accepts a toll in song instead of blood.",
+      "A storyteller in the market tells the tale of Ashira and the Thunderbeast.",
+      "A trader offers a map of the Singing Peaks for a good knife.",
+      "A freed slave returns to the village with gifts of dried meat.",
+      "The Singing Peaks hum a tune that feels strangely familiar.",
+      "A Khemru grave-digger shares a jug of bitter beer and a warning.",
+      "A carved idol in a ruin turns out older than any known god.",
+      "A wounded thunderbeast lets strangers dress its wounds.",
+      "A blind priest of the storm gods blesses blades for free.",
+      "The fires of Zhara light the clouds red from a hundred miles away.",
+      "A hunting party of the steppes shares its kill with all who come.",
+      "Old Lunhai coins lie in a wrecked boat, still bright.",
+      "A rogue sorcerer's apprentice is asking, nervously, for the way out of town."
+    ],
+    "weather": [
+      "Hot wind off the Wastes, thick with grit",
+      "Jungle rain so heavy you can barely breathe",
+      "Supernatural lightning walking across the highlands",
+      "Sulphur haze drifting from the fissures",
+      "Silver mist on the inland sea",
+      "A dead calm on the steppes, and the grass not moving"
+    ]
+  },
+  "cast": {
+    "Crimson Marauder": [
+      "Kneel, or be the next head on my banner pole.",
+      "My axes are thirsty. Your blood or someone else's, I don't much care.",
+      "Kings call me a butcher. Their peasants call me the one who feeds them.",
+      "Fight me, {hero}. If you win, the warband is yours. Nobody has won yet."
+    ],
+    "Serpentcaller Mystic": [
+      "The snakes told me you were coming. The snakes never lie. People do.",
+      "Stay where you are. Every step closer, the serpents get more curious.",
+      "Who sent you? The priests? The sorcerers? Someone always sends someone.",
+      "Venom is just medicine in a hurry."
+    ],
+    "Wraithcaller Lich": [
+      "I have outlived three empires. I will outlive you without trying.",
+      "Death is a door. I simply hold it open for my servants.",
+      "Bring me the old tablets from Khemru, and I will spare one of your friends.",
+      "Your soul would look very fine in my cage, {hero}."
+    ],
+    "Doomscar Raider": [
+      "The runes won't let me die. They won't let me rest, either.",
+      "I was a farmer once. Now I'm what happens to farmers.",
+      "Find whoever carved these runes into me, and I'll follow you anywhere.",
+      "Go. Before the blade starts talking again."
+    ],
+    "Voidspinner Priestess": [
+      "The void is not empty. It is listening.",
+      "Kneel with us. The web has a place for everyone.",
+      "My faithful would die for me. Would yours?",
+      "Every thread you pull, {hero}, I feel it."
+    ],
+    "Nightseer Oracle": [
+      "I see your death. It's very far away. Or very close. The visions blur.",
+      "Don't ask me the future. Ask me which future.",
+      "The stars over Khor'Dara are moving. Nobody else seems to notice.",
+      "I saw you in a dream last night, {hero}. You were holding a crown."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, with a Black Talons contract that names you as the target.",
+      "The volcano above Zhara wakes, and {who} is chosen for the next sacrifice.",
+      "{foe} has paid the Shadow Guild for your head, and the Guild always collects.",
+      "A sandstorm rolls over {place}, and inside it something enormous is moving.",
+      "Cultists of the Drowned God have taken {who} to the sacred pools in Lunhai.",
+      "{nemesis} has found a relic from the Age of Heroes, and the sky darkens over {place}.",
+      "The Charnel Pact raids the graves near {place}, and your {lost} is among the loot.",
+      "An Ember Wolves war-party burns the road behind you. {who} is waiting ahead, sword drawn.",
+      "A curse you thought was broken comes back, and {thread} is the only cure.",
+      "The Ghosts of Nurim come out of the mist and take {who} without a sound.",
+      "A sorcerer-priest of Zhara offers you power, if you give up {thread}.",
+      "{ally} limps in from the Wastes, half-dead, and says only this: {trouble}.",
+      "The tribes of the steppes declare a blood feud on {who}, and you are guilty by company.",
+      "A Titan's bones shift under {place}. The ground is breathing.",
+      "The Mask sends a message: drop {thread}, or {who} pays."
+    ],
+    "quiet": [
+      "{who} shares a skin of fermented mare's milk and an old tale from the steppes.",
+      "In a Lunhai bathhouse, {who} lets slip a secret about {thread}.",
+      "A merchant has a blade from Zhara on display. Engraved on it is a name you know.",
+      "{ally} brings you hot food and gossip from the Riverlands.",
+      "Word comes from the caravan road: {rumour}.",
+      "The wind over the steppes carries a voice that sounds like {who}.",
+      "A shaman reads the bones and says {place} will matter again.",
+      "A fence in Zhara knows where your {lost} was sold.",
+      "{who} teaches you a war chant of the Cloud Marches.",
+      "You sit on a burial mound and watch the sun set over {place}.",
+      "A blind singer in the market sings about {nemesis}, and it is not a kind song.",
+      "Mercenaries at the next fire are arguing over {thread}. You listen."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "In the markets of Zhara they say {x}.",
+      "A Talon told me {x}. Talons don't lie for free.",
+      "{X}. Or so the steppe riders swear.",
+      "Keep it quiet: {x}.",
+      "The river folk say {x}. The river folk see everything.",
+      "{#word} {x}. Sounds like trouble to me."
+    ],
+    "any": [
+      "Steel you can trust. Sorcery, never.",
+      "In Zhara, never drink first. In Khemru, never sleep last.",
+      "The Wastes were wheat fields once. Ask the priests what they did.",
+      "Every relic has a dead man's fingerprints on it.",
+      "{#oath}, I'd kill for a cold drink.",
+      "A mercenary is loyal to coin. At least you know where you stand.",
+      "{#weather} The old ones say it means the Titans are dreaming.",
+      "If a sorcerer offers you help, count your fingers afterwards."
+    ],
+    "enemy": [
+      "I've gutted better than you for less coin.",
+      "Your bones will bleach in the Wastes.",
+      "The Pact will raise you, after I'm done.",
+      "Run, and I'll make a sport of it."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a bone spear driven into the sand",
+      "a Black Talons gauntlet mark",
+      "a translucent Silk Veil scarf",
+      "a necromancer's gold mask, cracked"
+    ],
+    "danger": [
+      "a pack of Ember Wraiths",
+      "Shadow Guild cutthroats",
+      "crocodiles bigger than boats",
+      "a sorcerer's curse half-cast"
+    ],
+    "offer": [
+      "a cut of the plunder",
+      "a sword from the Age of Heroes",
+      "a place in the warband",
+      "a vial of Lunhai poison"
+    ],
+    "oath": [
+      "By the Titans' bones",
+      "Blood and ash",
+      "Iron and thunder",
+      "By the Drowned God"
+    ],
+    "saying": [
+      "Steel never lies.",
+      "The dead remember who robbed them.",
+      "In the Wastes, a friend is someone who shares water.",
+      "Sorcery always sends a bill."
+    ],
+    "weather": [
+      "Wind from the steppes. The ancestors are talking again.",
+      "Smoke over Zhara. The priests will want blood tonight.",
+      "Lightning in the Marches. Stay off the ridges.",
+      "Heat like this drives men mad. And sorcerers madder."
+    ],
+    "word": [
+      "The sellswords say",
+      "In the bazaars of Zhara they whisper",
+      "The river folk say",
+      "A Shadow Guild cutpurse swears"
+    ]
+  },
+  "twist": [
+    "{X} is marked by a curse from Khemru, and the curse is waking.",
+    "There's an old relic tied to {x}, and three different sorcerers want it.",
+    "Someone has been paying the Black Talons to watch {x}."
+  ]
+}

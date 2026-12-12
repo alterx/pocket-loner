@@ -1,0 +1,290 @@
+{
+  "tables": {
+    "place": [
+      "Un depósito de agua en una azotea, sobre el neón de Metropia",
+      "Un paso elevado derrumbado, vallado desde la última pelea entre supers",
+      "Una oficina de registro con una cola que da la vuelta a la manzana",
+      "Una sala de reuniones del Concord con un holograma de la ciudad",
+      "El ático-plató de Generación Nova, lleno de focos de anillo",
+      "Una clínica de los Santos de la Cuneta en un vagón de metro abandonado",
+      "Un ala de contención de la Bóveda Hueca donde zumban las paredes",
+      "Un estudio del Correo de la Armonía en plena cuenta atrás",
+      "Una subasta clandestina de superarmas incautadas en Ciudad Jiston",
+      "Un ring de jaula para villanos venidos a menos",
+      "Una plaza conmemorativa construida sobre un cráter",
+      "Un laboratorio secreto bajo el hielo polar",
+      "Un módulo de la prisión orbital, con la Tierra en cada ventana",
+      "Un control de una Zona de Tolerancia Cero con arcos que anulan poderes",
+      "Una gala benéfica en un museo de trajes famosos",
+      "Una guarida calcinada con el emblema de un villano aún en la puerta",
+      "Una planta de hospital para pacientes cuyos poderes no se apagan",
+      "Un grupo de apoyo para recién despertados, en el sótano de una iglesia",
+      "La cornisa de una gárgola, empapada, sobre una comisaría",
+      "Una tienda de cómics que vende identidades secretas de verdad bajo el mostrador",
+      "Un santuario del Pacto de Obsidiana pintarrajeado con sigilos de carne",
+      "La furgoneta de emisión pirata de Eco Rojo, aparcada bajo un puente",
+      "Un aula del Castillo Carmesí con quemaduras en el techo",
+      "Un tren colgando de un puente roto",
+      "Un garaje de las afueras lleno de cachivaches caseros",
+      "Una discoteca ambientada en villanos, demasiado fiel al original",
+      "Un barrio anegado donde el agua de la riada nunca se fue",
+      "El helipuerto de la torre más alta de la ciudad",
+      "Un eco temporal: la misma calle, hace treinta años",
+      "La galería de visitas de Isla Vórtice, tras tres capas de cristal"
+    ],
+    "trouble": [
+      "Un autobús lleno de gente se vuelca por el borde del puente.",
+      "Tu identidad secreta es tendencia, con una foto borrosa y el nombre de tu calle.",
+      "Una sobrecarga de poder te deja temblando, y la pelea solo va por la mitad.",
+      "El Concord te exige los papeles del registro en pleno rescate.",
+      "Generación Nova llega con cámaras y se apunta tu rescate.",
+      "Un héroe en quien confiabas sale en directo haciendo algo imperdonable.",
+      "Un equipo de la Bóveda Hueca llega para borrar a los testigos, y tú estás entre ellos.",
+      "Unos collares inhibidores se cierran sobre todos los presentes, incluido tu cuello.",
+      "Se derrumba un edificio que salvaste la semana pasada, y la culpa cae sobre ti.",
+      "Un villano toma rehenes y exige que vayas tú, por tu nombre y sin máscara.",
+      "El Pacto de Obsidiana abre una grieta, y algo al otro lado te devuelve la mirada.",
+      "Eco Rojo filtra un archivo que te hace pasar por agente del Concord.",
+      "Un crío con poderes recién estrenados pierde el control en un centro comercial abarrotado.",
+      "Tu poder falla y hiere justo a la persona a la que intentabas salvar.",
+      "Un enjambre de drones de Tolerancia Cero fija tu firma de poder.",
+      "Un viejo enemigo escapa de la prisión orbital, y las noticias dicen que le ayudaste.",
+      "Un clon con tu cara comete un delito en la otra punta de la ciudad.",
+      "La bomba tiene dos temporizadores, y están en barrios distintos.",
+      "Aparece un turista de una línea temporal paralela que sabe tu verdadero nombre.",
+      "Una señal de control mental vuelve a la multitud contra ti.",
+      "Los Santos de la Cuneta te piden ayuda, y decir que sí supone saltarse la ley.",
+      "Un satélite cae hacia el puerto dejando una estela de fuego.",
+      "Una presentadora del Correo de la Armonía anuncia tu muerte, en directo y con imágenes.",
+      "La armadura de tu mentor entra por la puerta, con otra persona dentro.",
+      "El villano se rinde demasiado fácil, y el ataque de verdad empieza a tu espalda.",
+      "Tu poder te abandona en lo alto de un rascacielos.",
+      "Uno de los rehenes que rescataste resulta ser el cerebro de todo.",
+      "Un apagón en toda la ciudad oculta una docena de robos a la vez.",
+      "Una protesta contra los supers se convierte en disturbio justo delante de tu puerta.",
+      "Un borrado de memoria te ha robado un día, y tienes sangre en los guantes."
+    ],
+    "quiet": [
+      "Remiendas el traje en la mesa de la cocina pasada la medianoche, con aguja e hilo.",
+      "Un crío te saluda desde la ventanilla de un autobús, con una copia casera de tu máscara.",
+      "La noche está tan tranquila que te sientas en una gárgola solo a mirar las luces.",
+      "Una heroína retirada queda contigo para tomar café y te cuenta cómo fue de verdad.",
+      "Encuentras una carta de admiración en tu escondite secreto. O sea, que alguien lo ha encontrado.",
+      "El Concord te recuerda con educación que tu registro caduca la semana que viene.",
+      "Un sanitario de los Santos de la Cuneta te cose la herida y no acepta dinero.",
+      "Generación Nova publica un vídeo tuyo, y por una vez los comentarios son amables.",
+      "Pruebas tus poderes en una cantera abandonada hasta dar con su nuevo límite.",
+      "Una becaria del Correo de la Armonía te pasa una pista sobre una noticia que nunca se emitirá.",
+      "Un periódico viejo menciona a un héroe que desapareció el año en que naciste.",
+      "La familia de un villano deja flores en la plaza conmemorativa.",
+      "Pasas un día entero siendo nadie, y sabe a vacaciones.",
+      "La lluvia funde los drones de vigilancia, y la ciudad se queda un rato sin ojos.",
+      "Una científica se ofrece a estudiar tus poderes y a guardar el secreto.",
+      "Visitas la tumba de la primera persona a la que no pudiste salvar.",
+      "Un gato callejero te sigue por los tejados y no hay manera de que se vaya.",
+      "Eco Rojo te envía un archivo sobre ti, con una línea tachada.",
+      "Arreglas la caldera de tu vecino con tus poderes y finges que ha sido suerte.",
+      "Una alumna del Castillo Carmesí te pide que le firmes un libro chamuscado.",
+      "La ciudad celebra la fiesta de un héroe del que ya nadie se acuerda.",
+      "Encuentras entre los escombros un cristal extraño, tibio y zumbando.",
+      "El viejo diario de tu mentor se abre solo por una página sobre la Bóveda Hueca.",
+      "Al alba aparecen pintadas del Pacto de Obsidiana en tu calle, y a mediodía ya se han borrado.",
+      "Un bar de noche te guarda un plato todos los jueves.",
+      "Un rótulo de noticias menciona una detención discreta en Ciudad Jiston, y el nombre te suena.",
+      "Un grupo de apoyo para ayudantes retirados se reúne en la biblioteca, y te sientas al fondo.",
+      "Ves salir el sol desde lo alto de la torre más alta, a solas.",
+      "Alguien deja un mensaje cifrado en la estática de tu intercomunicador.",
+      "Descubres el nombre de la bombera que te salvó hace años."
+    ],
+    "weather": [
+      "Una tormenta eléctrica que quizá no sea natural",
+      "Lluvia ácida que chisporrotea sobre los neones",
+      "Una ola de calor que hace temblar el aire entre los rascacielos",
+      "Nieve que cae hacia arriba alrededor del viejo cráter",
+      "Auroras verdes sobre los tejados",
+      "Un banco de smog que brilla débilmente de noche",
+      "Granizo del tamaño de un puño tras una batalla de poderes",
+      "Un cielo despejado que cruza un satélite en llamas",
+      "Viento que ruge entre las torres",
+      "Niebla salpicada de luces de drones",
+      "Llovizna templada sobre calles vacías",
+      "Rayos que caen una y otra vez sobre la misma azotea"
+    ]
+  },
+  "cast": {
+    "Capitán Nova": [
+      "He visto morir estrellas, {hero}. Esta ciudad no será una de ellas.",
+      "Mi mundo ya no existe. No pienso quedarme mirando cómo se pierde otro.",
+      "El tiempo pasa raro para mí. ¿Seguimos en este siglo?",
+      "El yelmo recuerda cada juramento que hice. Yo también."
+    ],
+    "Cruzado Carmesí": [
+      "Esta ciudad necesita un salvador. Ya he pagado las vallas publicitarias.",
+      "El heroísmo es un negocio, {hero}. Yo simplemente lo gestiono mejor.",
+      "Mi anillo te está grabando desde que entraste. Sonríe.",
+      "La policía es una cortesía. La solución soy yo."
+    ],
+    "La Sombra": [
+      "Antes que yo, otra persona llevó esta máscara. Algunas noches aún la oigo.",
+      "La corrupción deja un olor. Yo lo sigo.",
+      "No estoy aquí para que me den las gracias.",
+      "Bajo esta capucha hay más de una voz. Esta noche escucha la más furiosa."
+    ],
+    "Brainiac": [
+      "He calculado once desenlaces. No apareces en ninguno.",
+      "La ley es un borrador. Yo estoy escribiendo la versión definitiva.",
+      "Tomo nota de tus sentimientos. Son irrelevantes.",
+      "Hay que rehacer la civilización desde sus principios. Pásame eso."
+    ],
+    "La Tempestad": [
+      "¿Notas cómo baja la presión? Soy yo intentando mantener la calma.",
+      "Cada tormenta que conviertan en arma, la arrancaré del cielo.",
+      "No me hagas enfadar. El parte meteorológico no lo soportaría.",
+      "La lluvia me hace caso. La gente, no tanto."
+    ],
+    "El Fénix": [
+      "He muerto once veces. Cada vez vuelvo con menos de mí.",
+      "¿Te conozco? Perdona. Cada vez que ardo pierdo un poco.",
+      "Solo quiero que mi muerte dure, una sola vez. ¿Es tanto pedir?",
+      "Apártate. Cuando ardo, todo lo que hay cerca arde conmigo."
+    ],
+    "El Desintegrador": [
+      "Podría deshacerte molécula a molécula. Dicen que hace cosquillas.",
+      "¿Rivales? Yo no tengo rivales. Tengo polvo.",
+      "La historia me recordará. No quedará nadie más a quien recordar.",
+      "No te muevas. No siempre controlo la potencia."
+    ],
+    "Mindbender": [
+      "¿Tienes la certeza de que esta conversación está ocurriendo?",
+      "Ya te he reordenado los recuerdos otras veces. Te gustó.",
+      "La realidad es solo el sueño en el que todos se pusieron de acuerdo. Yo no estoy de acuerdo.",
+      "Tus pensamientos hacen tanto ruido, {hero}. Chis."
+    ],
+    "Tempestuoso": [
+      "Mi tierra está bajo el mar. La tuya es la siguiente.",
+      "Vuestras infraestructuras son castillos de arena, y la marea es mía.",
+      "La Tempestad y yo queremos lo mismo. Solo discrepamos en el número de víctimas.",
+      "Escucha el viento, {hero}. Está de mi parte."
+    ],
+    "El Mecánico": [
+      "Cada máquina de esta ciudad está presa. Yo tengo las llaves.",
+      "Tu móvil está de acuerdo conmigo. Pregúntale.",
+      "La carne es un arreglo provisional.",
+      "No te odio. Sencillamente, no te necesito."
+    ],
+    "El Infector": [
+      "Somos muchos, somos uno, y pronto seremos tú.",
+      "No tengas miedo. Aquí se acaba la soledad.",
+      "Tus amigos ya se han unido a nosotros. Te mandan saludos.",
+      "Resístete si quieres. Todos los huéspedes se resisten al principio."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, y el aire chisporrotea con un poder que nadie sabe explicar.",
+      "{foe} toma como rehén a un equipo de televisión y exige que vayas tú, en directo y sin máscara.",
+      "El cielo se abre sobre {place}, y algo está a punto de cruzar.",
+      "{faction} anuncia una ley nueva, y tu nombre es el primero de la lista. El objetivo: {goal}.",
+      "{faction} se moviliza por toda la ciudad, {#when}. El objetivo: {goal}.",
+      "{ally} pide refuerzos, y luego la línea se llena de gritos.",
+      "{nemesis} emite tu identidad secreta en todas las pantallas de la ciudad.",
+      "Tus poderes parpadean y se apagan justo cuando {foe} aterriza delante de ti.",
+      "Un villano dice conocer la verdad sobre {thread}, y solo te la contará cara a cara.",
+      "La red eléctrica de la ciudad cae de golpe: {trouble}",
+      "En {place}, {#when}: {trouble}",
+      "Un héroe al que admiras te ataca nada más verte, con los ojos brillando con una voluntad ajena.",
+      "Se han llevado a {who} a contención, y en los papeles figura tu firma.",
+      "Un meteorito cae en {place}, y lo que hay dentro está vivo.",
+      "{nemesis} te ofrece una tregua por una sola noche: {trouble}"
+    ],
+    "quiet": [
+      "{who} te espera en una azotea con dos cafés y sin traje.",
+      "{ally} te presta una máscara de repuesto y no hace preguntas.",
+      "En {place}, la gente te aplaude cuando pasas por encima. Por una vez, nadie te tira nada.",
+      "En un mercadillo aparece un cómic antiguo sobre {thread}.",
+      "Te sientas con {who} en una gárgola a ver dormir la ciudad.",
+      "Un crío en {place} te pide un autógrafo, y por poco firmas con tu nombre real.",
+      "{#word}: {rumour}",
+      "{ally} te mejora el equipo durante la noche y te deja una nota: «Esta vez no lo rompas».",
+      "Una patrulla tranquila, un gato rescatado y una nota de agradecimiento en tu ventana.",
+      "{who} {#wants}, y promete no contárselo a la prensa.",
+      "Un artista callejero te pinta en una pared, con unos centímetros de más.",
+      "Una noticia sobre {thread} se emite a las tres de la mañana, cuando solo tú miras."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En las redes dicen que {x}.",
+      "{#word}: {x}. Aún no ha salido en las noticias.",
+      "Alguien del Correo de la Armonía me ha contado que {x}.",
+      "{X}. No hay enmascarado en la ciudad que no hable de ello.",
+      "No digas que te lo he dicho yo: {x}.",
+      "{X}. Quien esté detrás tiene poderes. Seguro."
+    ],
+    "any": [
+      "{#saying}",
+      "Ya nadie mira hacia arriba. Así es como te pillan.",
+      "No me fío de nadie que lleve capa. Sin ánimo de ofender.",
+      "El poder siempre pasa factura. Normalmente, a la dirección equivocada.",
+      "Lo que cuesta el seguro en esta ciudad ya es un delito.",
+      "Una vez vi a un héroe de cerca. De cerca solo se nota el cansancio.",
+      "¡{#oath}! Otro edificio por los suelos. ¿Quién paga todo esto?",
+      "Con registro o sin él, sangras como todo el mundo."
+    ],
+    "enemy": [
+      "No eres un héroe. Eres una demanda con disfraz.",
+      "Quítate la máscara. Veamos quién llora debajo.",
+      "Tus poderes no te van a salvar de lo que viene.",
+      "He leído todos tus expedientes. Tu punto débil está en la página tres."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una marca chamuscada con forma de mano",
+      "una capa hecha jirones enganchada en una barandilla",
+      "un cráter todavía caliente",
+      "una tapa de alcantarilla abollada desde abajo"
+    ],
+    "danger": [
+      "un villano en la azotea de enfrente",
+      "un campo que anula los poderes",
+      "una multitud que odia a los enmascarados",
+      "un edificio a punto de caer"
+    ],
+    "offer": [
+      "una exención del registro",
+      "un sitio en el equipo",
+      "una identidad secreta recién hecha",
+      "una mejora para tu traje"
+    ],
+    "oath": [
+      "Rayos y centellas",
+      "Por todas las galaxias",
+      "Santo cielo",
+      "Por todas las estrellas"
+    ],
+    "saying": [
+      "Todo héroe es el villano de alguien.",
+      "Cuanto más alto vuelas, más gente te ve caer.",
+      "Las máscaras ocultan caras, no consecuencias.",
+      "Una capa no es más que una diana con sastre."
+    ],
+    "weather": [
+      "Tormenta esta noche. Puede ser el tiempo, o puede ser un super.",
+      "Cielo despejado. Buen tiempo para volar.",
+      "Esa niebla ha salido de la nada. Alguien la ha hecho.",
+      "Hoy hace un calor de reactor."
+    ],
+    "word": [
+      "Dicen las noticias",
+      "Última hora",
+      "Los enmascarados comentan en voz baja",
+      "Juran las revistas del corazón"
+    ]
+  },
+  "twist": [
+    "El origen de los poderes de alguien lleva directamente a {x}.",
+    "Detrás de todo hay una versión de {x} llegada de otra línea temporal.",
+    "Todo fue un montaje para las cámaras, en torno a {x}."
+  ]
+}

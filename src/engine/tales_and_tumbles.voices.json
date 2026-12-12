@@ -1,0 +1,12 @@
+{
+  "secret": [
+    {"en": "is afraid of the dark, but won't say so", "es": "tiene miedo a la oscuridad, pero no lo dice"},
+    {"en": "keeps a pet dragon hidden in the barn", "es": "esconde un dragón de mascota en el granero"},
+    {"en": "ate the very last cookie", "es": "se comió la última galleta"},
+    {"en": "can talk to animals, but only on Tuesdays", "es": "habla con los animales, pero solo los martes"},
+    {"en": "is really a goblin in a very good disguise", "es": "en realidad es un duende con un disfraz muy bueno"},
+    {"en": "lost the golden key and is too shy to tell anyone", "es": "perdió la llave dorada y le da vergüenza contarlo"},
+    {"en": "knows where the treasure is buried", "es": "sabe dónde está enterrado el tesoro"},
+    {"en": "wrote the riddle on the castle gate", "es": "escribió el acertijo de la puerta del castillo"}
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "tables": {
+    "place": [
+      "A rooftop water tower above the neon of Metropia",
+      "A collapsed overpass still fenced off since the last super-brawl",
+      "A registration office with a queue round the block",
+      "A Concord briefing room with a holographic map of the city",
+      "A Generation Nova penthouse studio, ring lights everywhere",
+      "A Gutter Saints clinic in a disused subway car",
+      "A Hollow Vault containment wing where the walls hum",
+      "A Harmony Post studio counting down to broadcast",
+      "A black-market auction of seized superweapons in Jiston City",
+      "A cage-fight arena for washed-up villains",
+      "A memorial plaza built over a crater",
+      "A secret lab beneath the polar ice",
+      "An orbital prison block, every window full of Earth",
+      "A Zero Tolerance Zone checkpoint with power-dampening arches",
+      "A charity gala in a museum of famous costumes",
+      "A burned-out lair with a villain's sigil still on the door",
+      "A hospital ward for patients whose powers won't switch off",
+      "A support group for the newly powered, in a church basement",
+      "A rain-soaked gargoyle ledge above a police precinct",
+      "A comic shop that sells real secret identities under the counter",
+      "An Obsidian Pact shrine daubed with flesh sigils",
+      "A Red Echo pirate broadcast van parked under a bridge",
+      "A Crimson Castle classroom with scorch marks on the ceiling",
+      "A train dangling off a broken bridge",
+      "A suburban garage full of homemade gadgets",
+      "A villain-themed nightclub that is a little too accurate",
+      "A drowned district where the floodwater never left",
+      "A helipad on the tallest tower in the city",
+      "A timeline echo: the same street, thirty years ago",
+      "The Vortex Island visitors' gallery, behind three layers of glass"
+    ],
+    "trouble": [
+      "A bus full of commuters tips over the edge of the bridge.",
+      "Your secret identity is trending, with a blurry photo and the name of your street.",
+      "A power surge leaves you shaking, and the fight is only half over.",
+      "The Concord demands your registration papers in the middle of a rescue.",
+      "Generation Nova arrives with cameras and takes credit for your save.",
+      "A hero you trusted is caught on live TV doing something unforgivable.",
+      "A Hollow Vault team arrives to erase the witnesses, and you're one of them.",
+      "Power-dampening collars snap shut on everyone in the room, you included.",
+      "A building you saved last week collapses, and the blame lands on you.",
+      "A villain takes hostages and demands you, by name, unmasked.",
+      "The Obsidian Pact opens a rift, and something on the other side looks back.",
+      "Red Echo leaks a file that makes you look like a Concord agent.",
+      "A kid with brand-new powers loses control in a crowded mall.",
+      "Your power misfires and hurts the very person you were saving.",
+      "A Zero Tolerance drone swarm locks onto your power signature.",
+      "An old enemy breaks out of the orbital prison, and the news says you helped.",
+      "A clone with your face commits a crime across town.",
+      "The bomb has two timers, and they're in different districts.",
+      "A tourist from a parallel timeline drops in and knows your real name.",
+      "A mind-control signal turns the crowd against you.",
+      "The Gutter Saints ask for help, and saying yes means breaking the law.",
+      "A satellite falls toward the harbour, trailing fire.",
+      "A Harmony Post anchor announces your death, live, with footage.",
+      "Your mentor's armour walks in, with someone else inside it.",
+      "The villain surrenders too easily, and the real attack starts behind you.",
+      "Your power fails at the top of a skyscraper.",
+      "A rescued hostage turns out to be the mastermind.",
+      "A citywide blackout hides a dozen break-ins at once.",
+      "A protest against supers turns into a riot right outside your door.",
+      "A memory wipe has taken a day from you, and there's blood on your gloves."
+    ],
+    "quiet": [
+      "You patch your costume at the kitchen table after midnight, needle and thread.",
+      "A child waves from a bus window, wearing a homemade copy of your mask.",
+      "The night is calm enough to sit on a gargoyle and just watch the lights.",
+      "A retired hero meets you for coffee and tells you how it really was.",
+      "You find a fan letter in your secret hideout, which means someone found it.",
+      "The Concord sends a polite reminder that your registration expires next week.",
+      "A Gutter Saints medic stitches your cut and refuses payment.",
+      "Generation Nova posts a video of you, and for once the comments are kind.",
+      "You test your powers in an abandoned quarry until you find their new limit.",
+      "A Harmony Post intern slips you a tip about a story that will never air.",
+      "An old newspaper names a hero who vanished the year you were born.",
+      "A villain's family leaves flowers at the memorial plaza.",
+      "You spend a whole day being nobody, and it feels like a holiday.",
+      "Rain shorts out the surveillance drones, and the city is briefly unwatched.",
+      "A scientist offers to study your powers and keep the results secret.",
+      "You visit the grave of the first person you couldn't save.",
+      "A stray cat follows you across the rooftops and refuses to leave.",
+      "Red Echo sends you a file on yourself, with one line blacked out.",
+      "You fix a neighbour's boiler with your powers and pretend it was luck.",
+      "A Crimson Castle student asks you to sign a scorched textbook.",
+      "The city holds a holiday for a hero nobody remembers.",
+      "You find a strange crystal in the rubble, warm and humming.",
+      "Your mentor's old journal falls open at a page about the Hollow Vault.",
+      "Obsidian Pact graffiti appears on your street at dawn and fades by noon.",
+      "A late-night diner keeps a plate aside for you every Thursday.",
+      "A news ticker mentions a quiet arrest in Jiston City, and the name is familiar.",
+      "A support group for retired sidekicks meets at the library, and you sit at the back.",
+      "You watch the sun rise from the top of the tallest tower, alone.",
+      "Someone leaves an encrypted message in the static of your comm.",
+      "You learn the name of the firefighter who saved you, years ago."
+    ],
+    "weather": [
+      "A thunderstorm that might not be natural",
+      "Acid rain hissing on the neon signs",
+      "A heatwave shimmering off the skyscrapers",
+      "Snow falling upward around the old crater",
+      "Green auroras over the skyline",
+      "A smog bank that glows faintly at night",
+      "Fist-sized hail after a power battle",
+      "A clear sky with a satellite burning across it",
+      "Wind roaring between the towers",
+      "Fog thick with drone lights",
+      "Warm drizzle over empty streets",
+      "Lightning striking the same rooftop again and again"
+    ]
+  },
+  "cast": {
+    "Captain Nova": [
+      "I've seen stars die, {hero}. This city will not be one of them.",
+      "My world is gone. I will not stand by and lose another.",
+      "Time moves strangely for me. Is it still this century?",
+      "The helm remembers every oath I swore. So do I."
+    ],
+    "Crimson Crusader": [
+      "This city needs a saviour. I've already paid for the billboards.",
+      "Heroism is a business, {hero}. I simply run it better.",
+      "My ring has been recording you since you walked in. Smile.",
+      "The police are a courtesy. I am the solution."
+    ],
+    "The Shadow": [
+      "Someone wore this mask before me. Some nights I still hear them.",
+      "Corruption leaves a smell. I follow it.",
+      "I'm not here to be thanked.",
+      "There's more than one voice under this hood. Tonight, the angry one is listening."
+    ],
+    "Brainiac": [
+      "I have calculated eleven ways this ends. You are in none of them.",
+      "Law is a rough draft. I am writing the final version.",
+      "Your feelings are noted, and irrelevant.",
+      "Civilisation needs rebuilding from first principles. Hand me that."
+    ],
+    "The Tempest": [
+      "Feel the pressure dropping? That's me trying to stay calm.",
+      "Every storm they turn into a weapon, I will tear out of the sky.",
+      "Don't make me angry. The forecast can't take it.",
+      "The rain listens to me. People, less so."
+    ],
+    "The Phoenix": [
+      "I've died eleven times. Each time I come back with less of me.",
+      "Do I know you? Forgive me. I lose a little every time I burn.",
+      "All I want is to stay dead, just once. Is that so much?",
+      "Stand back. When I go up, everything nearby goes with me."
+    ],
+    "The Disintegrator": [
+      "I could unmake you a molecule at a time. I'm told it tickles.",
+      "Rivals? I don't have rivals. I have dust.",
+      "History will remember me. There won't be anyone else left to remember.",
+      "Don't move. I can't always control the output."
+    ],
+    "Mindbender": [
+      "Are you certain this conversation is happening?",
+      "I've rearranged your memories before. You liked it.",
+      "Reality is just the dream everyone agreed on. I disagree.",
+      "Your thoughts are so loud, {hero}. Shh."
+    ],
+    "Tempestuous": [
+      "My homeland is under the sea. Yours is next.",
+      "Your infrastructure is a sandcastle, and the tide is mine.",
+      "The Tempest and I want the same thing. We just disagree on the body count.",
+      "Listen to the wind, {hero}. It's on my side."
+    ],
+    "The Mechanic": [
+      "Every machine in this city is a prisoner. I hold the keys.",
+      "Your phone agrees with me. Ask it.",
+      "Flesh is a temporary arrangement.",
+      "I do not hate you. I simply do not need you."
+    ],
+    "The Infector": [
+      "We are many, and we are one, and soon we will be you.",
+      "Do not be afraid. Loneliness ends here.",
+      "Your friends have already joined us. They say hello.",
+      "Struggle, if you like. Every host struggles at first."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, and the air around crackles with a power nobody can explain.",
+      "{foe} takes a news crew hostage and demands you, live and unmasked.",
+      "The sky splits open above {place}, and something is coming through.",
+      "{faction} goes public with a new law, and your name is the first on it. The aim: {goal}.",
+      "{faction} mobilises across the city, {#when}. The aim: {goal}.",
+      "{ally} calls for backup, then the line fills with screaming.",
+      "{nemesis} broadcasts your secret identity on every screen in the city.",
+      "Your powers flicker and die just as {foe} lands in front of you.",
+      "A villain claims to know the truth behind {thread}, and will only tell you face to face.",
+      "The city's power grid fails all at once: {trouble}",
+      "At {place}, {#when}: {trouble}",
+      "A hero you admire attacks you on sight, eyes glowing with someone else's will.",
+      "{who} has been taken into containment, and the paperwork says you signed it.",
+      "A meteor strikes near {place}, and something inside it is alive.",
+      "{nemesis} offers a truce for one night only: {trouble}"
+    ],
+    "quiet": [
+      "{who} meets you on a rooftop with two coffees and no costume.",
+      "{ally} lends you a spare mask and asks no questions.",
+      "The crowd at {place} cheers when you pass overhead. For once, nobody throws anything.",
+      "An old comic book about {thread} turns up at a flea market.",
+      "You sit with {who} on a gargoyle and watch the city sleep.",
+      "A kid at {place} asks for an autograph, and you nearly sign your real name.",
+      "{#word}: {rumour}",
+      "{ally} upgrades your gear overnight and leaves a note: don't break it this time.",
+      "A quiet patrol, a rescued cat, and a thank-you note on your window.",
+      "{who} {#wants}, and promises not to tell the press.",
+      "A street artist paints you on a wall, a little taller than in real life.",
+      "A story about {thread} airs at three in the morning, when only you are watching."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "The feeds are saying {x}.",
+      "{#word}: {x}. It's not on the news yet.",
+      "Someone at the Harmony Post told me {x}.",
+      "{X}. Every cape in town is talking about it.",
+      "Don't quote me: {x}.",
+      "{X}. Whoever's behind it has powers. Has to."
+    ],
+    "any": [
+      "{#saying}",
+      "Nobody looks up anymore. That's how they get you.",
+      "I don't trust anyone in a cape. No offence.",
+      "Power always sends a bill. Usually to the wrong address.",
+      "The city's insurance premiums are a crime all by themselves.",
+      "I met a hero once. Up close, they're just tired.",
+      "{#oath}, another building down. Who pays for all this?",
+      "Registered or not, you still bleed like the rest of us."
+    ],
+    "enemy": [
+      "You're not a hero. You're a lawsuit in a costume.",
+      "Take off the mask. Let's see who's crying underneath.",
+      "Your powers won't save you from what's coming.",
+      "I've read every file on you. Your weakness is right there on page three."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a scorch mark shaped like a handprint",
+      "a shredded cape caught on a railing",
+      "a crater still warm to the touch",
+      "a manhole cover dented from below"
+    ],
+    "danger": [
+      "a villain on the rooftop opposite",
+      "a power-dampening field",
+      "a crowd that hates capes",
+      "a building about to fall"
+    ],
+    "offer": [
+      "a registration waiver",
+      "a place on the team",
+      "a secret identity, freshly made",
+      "an upgrade for your suit"
+    ],
+    "oath": [
+      "Holy smokes",
+      "Great galaxies",
+      "By all the stars",
+      "Sweet thunder"
+    ],
+    "saying": [
+      "Every hero is somebody's villain.",
+      "The higher you fly, the more people watch you fall.",
+      "Masks hide faces, not consequences.",
+      "A cape is just a target with a tailor."
+    ],
+    "weather": [
+      "Storm tonight. Could be weather, could be a super.",
+      "Clear skies. Good flying weather.",
+      "That fog came out of nowhere. Somebody made it.",
+      "Hot as a reactor today."
+    ],
+    "word": [
+      "The feeds say",
+      "Breaking news",
+      "The capes are whispering",
+      "The tabloids swear"
+    ]
+  },
+  "twist": [
+    "The origin of someone's powers leads straight back to {x}.",
+    "A version of {x} from another timeline is behind it.",
+    "The whole thing was staged for the cameras, around {x}."
+  ]
+}

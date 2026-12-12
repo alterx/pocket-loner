@@ -1,0 +1,263 @@
+{
+  "tables": {
+    "place": [
+      "Un silo de grano convertido en fortín de trueque, con la escalera recogida por la noche",
+      "Un depósito ferroviario donde las vagonetas se cambian como caballos",
+      "Las aguas termales del Mercado del Pantano Luminoso, humeando bajo las celosías de enredaderas",
+      "Un paso elevado hundido donde los Arrabaleros cobran peaje",
+      "Una red de cuevas forrada de papel solar",
+      "El cascarón de un centro comercial medio tragado por las enredaderas",
+      "El cauce seco de un río, sembrado de barcas y huesos",
+      "Una capilla de los Santos del Óxido hecha con puertas de coche soldadas",
+      "Una arboleda de la Verdura donde las setas crecen más altas que la gente",
+      "Un control del Enclave con banderas que nadie lava desde hace cincuenta años",
+      "Un campamento de la Marcha Ampollada, con motos de chatarra en círculo alrededor del fuego",
+      "Un depósito de agua que tres asentamientos reclaman como suyo",
+      "Una emisora de radio donde alguien sigue dando el parte del tiempo",
+      "Las puertas del Bastión del Poste de Espino, erizadas de paneles solares",
+      "Un autocine donde los mercaderes se reúnen bajo la pantalla muerta",
+      "El límite de la Extensión Pálida, donde la ceniza se vuelve dunas blancas como el hueso",
+      "Un sótano inundado bajo la Madriguera de la Deriva Subterránea, iluminado por hongos",
+      "Una granja con todas las ventanas tapiadas menos una",
+      "Un avión de ayuda humanitaria que se estrelló el año en que se acabó el mundo",
+      "Un terreno de mítines del Frente Radiante pintado con consignas luminosas",
+      "Un área de descanso de autopista convertida en clínica",
+      "Un bosque ahogado en ceniza donde los árboles siguen en pie, negros y callados",
+      "Una puerta sellada en la Bóveda Theta-7 con un teclado que aún brilla",
+      "Un parque eólico donde solo gira un aerogenerador",
+      "El gimnasio de una escuela convertido en dormitorio de huérfanos",
+      "Un puente de ferrocarril sobre un desfiladero, al que le falta una de cada tres traviesas",
+      "Un laberinto de chatarra patrullado por ratas hojalateras",
+      "El Borde Carmesí, donde los árboles de corteza roja se inclinan sobre el camino",
+      "Una iglesia cuya campana solo suena cuando vienen saqueadores",
+      "Un invernadero de antes del Colapso donde algo sigue creciendo"
+    ],
+    "trouble": [
+      "El contador Geiger empieza a chasquear más deprisa, y el viento acaba de cambiar.",
+      "Una tormenta radiactiva llega antes de tiempo, y no hay refugio en kilómetros.",
+      "Tu odre pierde agua, y el próximo pozo está a un día de camino.",
+      "Una partida de guerra de la Marcha Ampollada ve tu hoguera desde la loma.",
+      "El puente cruje, se comba y empieza a ceder bajo tus pies.",
+      "Una manada de coyotes lomo brillante rodea tu campamento, resplandeciendo en la oscuridad.",
+      "El filtro de tu máscara se atasca en plena nube de esporas.",
+      "El agua limpia del mercader resulta estar contaminada.",
+      "Una patrulla del Enclave exige unos papeles que nadie lleva desde hace cincuenta años.",
+      "Tu mutación se aviva y los guardias del asentamiento levantan los rifles.",
+      "Los Santos del Óxido declaran reliquia sagrada tu equipo y vienen a llevárselo.",
+      "Unas Fauces del Fango surgen del sumidero justo donde ibas a beber.",
+      "El freno de la vagoneta se parte en plena bajada.",
+      "Un predicador del Frente Radiante le inyecta suero luminoso a un desconocido delante de ti.",
+      "Los saqueadores se llevan a los niños del asentamiento, y los ancianos te ruegan que vayas tras ellos.",
+      "Tu última bengala se apaga, y algo grande sigue moviéndose en la oscuridad.",
+      "Un Rencor de Flor abre los pétalos y su olor dulce te afloja las piernas.",
+      "La puerta de la bóveda se sella a tu espalda y los drones de seguridad despiertan.",
+      "Un trato con los Arrabaleros se tuerce y se apagan las luces del túnel.",
+      "Una enfermedad se extiende por el campamento, y todas las miradas van hacia quien acaba de llegar: tú.",
+      "El suelo se hunde en una vieja cloaca llena de agua negra.",
+      "Una tormenta de polvo en la Extensión Pálida hace saltar el tiempo y pierdes medio día.",
+      "Tu guía cobró por llevarte a una emboscada.",
+      "Una caravana del diezmo del agua corta el camino y exige su parte.",
+      "Los Talladores de Zarzas salen en tropel de la chatarra, atraídos por el metal que llevas.",
+      "El rifle se te encasquilla de arena en el peor momento.",
+      "El ungüento de una sanadora de la Verdura empieza a echar raíces en tu herida.",
+      "El asentamiento vota desterrarte antes de la puesta de sol.",
+      "Una rata hojalatera te roba el mapa y desaparece entre los escombros.",
+      "La fiebre te golpea en mitad del páramo, y empiezan las voces."
+    ],
+    "quiet": [
+      "Un mercader comparte contigo una lata de melocotones de antes del Colapso.",
+      "Encuentras una bicicleta infantil, oxidada pero todavía útil.",
+      "El cielo está despejado, y las enredaderas luminosas encienden el valle como estrellas.",
+      "Una anciana te enseña a encontrar agua observando a los escarabajos.",
+      "Una radio de manivela capta música de algún lugar lejano.",
+      "El asentamiento celebra su primer pozo limpio en años.",
+      "Un Santo del Óxido pule un viejo emblema de coche y te explica qué significaba.",
+      "Encuentras un álbum de fotos en una casa en ruinas, y en todas sale gente sonriendo.",
+      "Un peregrino de la Verdura te ofrece una infusión de setas que sabe a verano.",
+      "Llueve, limpio por una vez, y todo el mundo sale a la calle con la boca abierta.",
+      "Intercambias historias con una chatarrera junto a una hoguera en el cruce.",
+      "Una cría de coyote lomo brillante te observa desde las rocas y no ataca.",
+      "Un desertor del Enclave te enseña a leer mapas de antes del Colapso.",
+      "Los críos del Bastión juegan a escapar de las tormentas radiactivas.",
+      "Remiendas las botas con caucho de neumático, y aguantan.",
+      "Una vieja biblioteca conserva una sala seca, llena de libros que ya nadie sabe leer.",
+      "Alguien ha plantado girasoles alrededor de un aviso de radiación.",
+      "Un contrabandista de los Arrabaleros tararea una nana mientras cuenta balas.",
+      "Duermes una noche entera en un silo, tras una puerta con cerrojo.",
+      "Una médica ambulante te revisa los dientes y dice que vivirás.",
+      "El amanecer sobre la Extensión Pálida tiñe la ceniza de rosa.",
+      "Encuentras un mechero que funciona en el bolsillo de un esqueleto.",
+      "Una nómada del ferrocarril te deja subir gratis si ayudas a empujar cuesta arriba.",
+      "Un asentamiento celebra una boda con flores secas y tarta de verdad.",
+      "Oyes ladrar a un perro, y suena como un perro normal.",
+      "Una grabadora vieja reproduce una voz de antes: alguien leyendo las noticias.",
+      "Unas luciérnagas, sin mutar, flotan sobre una charca.",
+      "Un fortín de trueque te deja dormir dentro de sus muros a cambio de un día de trabajo.",
+      "Una cría del Frente Radiante te enseña un tatuaje luminoso que se mueve cada vez que ríe.",
+      "Encuentras un tarro de semillas etiquetado con letra pulcra, todavía cerrado."
+    ],
+    "weather": [
+      "Ceniza cayendo como nieve gris",
+      "Un atardecer verde y enfermizo sobre los campos muertos",
+      "Nubes radiactivas amontonándose en el horizonte",
+      "Un calor seco que agrieta los labios",
+      "Neblina de esporas flotando entre los árboles",
+      "Lluvia ácida que pica los tejados de chapa",
+      "Una tormenta de polvo con relámpagos dentro",
+      "Viento frío que huele a plástico quemado",
+      "Niebla luminosa que sube de las marismas",
+      "Un cielo del color del óxido",
+      "Aire caliente y quieto que hace temblar las ruinas",
+      "Lluvia limpia, rara como el oro"
+    ]
+  },
+  "cast": {
+    "Hermana Kembra": [
+      "No te muevas. Las esporas saben dónde duele.",
+      "Puedo curar casi cualquier cosa. Casi.",
+      "Algunas mañanas me despierto y el musgo ha avanzado un poco más. No me importa. Mucho.",
+      "Si te cruzas con el Cirujano-Coronel Brannick, {hero}, no dejes que el Enclave se lleve tu sangre."
+    ],
+    "Rigs «Cinder» Malhoon": [
+      "El fuego es el único predicador honrado que queda.",
+      "La Presa acapara el agua mientras los niños beben barro. Arderá. Me encargo yo.",
+      "Cada mecha es una oración, {hero}. Y yo rezo mucho.",
+      "El Archidiácono Reese vende el agua por vasos. Yo le pagaré en humo."
+    ],
+    "«Barter» Vex": [
+      "Todo tiene un precio. Hasta tú. Sobre todo tú.",
+      "¿Una apuestita, {hero}? Tus botas contra mi mapa.",
+      "Un mercado neutral: ese es mi sueño. Neutral, y mío.",
+      "Si Bleed Malraux pregunta, no me has visto. Diez balas a que no me has visto."
+    ],
+    "Issa Vorn": [
+      "Las huellas no mienten. La gente, sí.",
+      "El Lobo Desollado mató a mi cuadrilla. Lo encontraré aunque tenga que recorrer el páramo entero.",
+      "Cuando esto acabe, quiero una casa tranquila y ni una huella más.",
+      "No te quedes atrás, {hero}. El rastro se enfría antes de lo que crees."
+    ],
+    "«Glass» Marlo": [
+      "Las ruinas nos vigilan. No las mires de frente.",
+      "Hay una cámara Edén sellada ahí fuera. La oigo respirar.",
+      "El Custodio del Archivo sabe mi nombre. Y yo nunca se lo dije.",
+      "Sujeta firme el prisma. Si se pone rojo, corre."
+    ],
+    "Brakk «Husk» Juno": [
+      "Olvidé por qué empecé. No olvidé cómo se dispara.",
+      "El Bastión paga. El Bastión sigue en pie. Así de simple.",
+      "La Hueste Destellante viene de noche. Aquí estaré. Siempre estoy aquí.",
+      "¿Nos conocemos, {hero}? Perdona. Se me escapan cosas."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, tosiendo y gris de polvo radiactivo.",
+      "Se acerca una tormenta radiactiva, y {who} sigue ahí fuera, en la Extensión Pálida.",
+      "{foe} ha envenenado el pozo de {place}, y todo el mundo cree que has sido tú.",
+      "{faction} irrumpe en el asentamiento {#when}. Quiere una sola cosa: {goal}.",
+      "{faction} se apodera de la caravana del diezmo del agua. Su precio por soltarla: {goal}.",
+      "Unos saqueadores piden rescate por {who}: agua limpia, o una vida.",
+      "{nemesis} ha puesto tu nombre en un pergamino de sentencia en la Madriguera de la Deriva Subterránea.",
+      "La puerta sellada de {place} se abre sola. Algo ahí dentro conoce tu voz.",
+      "{ally} entra en el campamento dando tumbos, con un leve resplandor: {trouble}",
+      "Tu {lost} cuelga como trofeo de una moto de guerra de la Marcha Ampollada.",
+      "Una tormenta de esporas se traga el camino a {place}. {who} se ha quedado al otro lado.",
+      "La noticia de {thread} llega a los Santos del Óxido, y quieren convertirla en algo sagrado.",
+      "{who} muestra los primeros signos de mutación, y el asentamiento quiere una decisión antes del alba.",
+      "El Frente Radiante le ofrece a {who} el suero luminoso. Negarse no es una opción.",
+      "Tu contador Geiger chilla al llegar a {place}: {trouble}"
+    ],
+    "quiet": [
+      "Un nómada del ferrocarril trae noticias de {thread}, rayadas en una tira de hojalata.",
+      "{who} te deja un hatillo en el cruce: carne seca y una advertencia.",
+      "Los mercaderes de {place} todavía hablan de ti.",
+      "Una radio de manivela crepita con un mensaje de {who}.",
+      "{faction} pinta marcas nuevas en todas las señales de la carretera: {goal}.",
+      "Junto al fuego solo se habla de una cosa: {rumour}",
+      "Un buhonero de los Arrabaleros vende tu {lost}. El precio es un favor.",
+      "Encuentras una nota con la letra de {who}, metida en una lata vieja.",
+      "Las enredaderas luminosas de {place} han crecido con forma de puerta.",
+      "Un mapa viejo marca un silo cerca de {place} que no sabías que existía.",
+      "En el fortín de trueque, una cría canta una canción sobre {who}.",
+      "Sueñas con {thread} y te despiertas con esporas en la almohada."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Me lo contó un nómada del ferrocarril.",
+      "Lo que se decía anoche junto al fuego: {x}.",
+      "Los Arrabaleros lo venden como noticia: {x}.",
+      "No bebas agua de por aquí hasta oír esto: {x}.",
+      "{X}. O eso dice la radio, entre la estática.",
+      "Una chatarrera juró por su contador Geiger que {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Primero, agua limpia. Lo demás puede esperar.",
+      "Nunca te fíes de quien lleva la cantimplora llena.",
+      "El viejo mundo lo tenía todo, y aun así lo rompió.",
+      "{#weather} No te quites la máscara.",
+      "Balas, baterías y agua. Esa es toda la economía.",
+      "Si brilla, no te lo comas. Normalmente.",
+      "{#oath}, ya está chasqueando otra vez el contador."
+    ],
+    "enemy": [
+      "Bonitas botas, {hero}. Quítatelas.",
+      "El páramo se come a gente como tú.",
+      "Tu agua o tu sangre. Elige rápido.",
+      "Dejaremos lo justo de ti para los coyotes."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "huellas de neumático recientes en la ceniza",
+      "un icono de los Santos del Óxido soldado a un poste",
+      "un círculo de hierba muerta alrededor de una piedra que brilla",
+      "máscaras de hueso colgadas a lo largo de una valla",
+      "la huella de una mano hecha de esporas luminosas"
+    ],
+    "danger": [
+      "una tormenta radiactiva en el horizonte",
+      "una partida de guerra de la Marcha Ampollada",
+      "un pozo envenenado",
+      "una manada de coyotes lomo brillante",
+      "una nube de esporas que se acerca"
+    ],
+    "offer": [
+      "una cantimplora de agua limpia",
+      "un contador Geiger que funciona",
+      "un sitio en una vagoneta",
+      "un mapa hasta una bóveda sellada",
+      "una cura que quizá hasta sea de verdad"
+    ],
+    "oath": [
+      "Óxido y ceniza",
+      "Por el último pozo limpio",
+      "Maldito sea el Edén",
+      "Por todos los huesos del páramo"
+    ],
+    "saying": [
+      "Si brilla, déjalo estar.",
+      "El agua vale más que el oro, y cuesta más robarla.",
+      "El viejo mundo nos dejó su basura y sus fantasmas.",
+      "Pisa ligero, bebe poco y no te fíes de nadie."
+    ],
+    "weather": [
+      "La lluvia radiactiva viene con el viento del oeste. Tápate.",
+      "Temporada de esporas. No respires por la boca.",
+      "Tormenta de ceniza al anochecer, o que me salga un tercer brazo.",
+      "Mañana llueve. Reza para que sea limpia."
+    ],
+    "word": [
+      "Los nómadas del ferrocarril dicen",
+      "La radio crepita que",
+      "Junto al fuego se cuenta",
+      "Los Arrabaleros susurran"
+    ]
+  },
+  "twist": [
+    "{X} tiene algo que ver con el Protocolo Edén.",
+    "{X} ya aparecía en un archivo de antes del Colapso.",
+    "Algo en lo más hondo de la Bóveda Theta-7 guarda memoria de {x}."
+  ]
+}

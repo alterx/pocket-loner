@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "A decommissioned listening station on a windy ridge",
+      "The sub-basement records room of a county hospital",
+      "A motel where every room clock runs four minutes slow",
+      "A shuttered television studio still drawing power",
+      "A field office behind a dry cleaner's, blinds always down",
+      "An overgrown test site fenced off since the sixties",
+      "A highway diner nobody remembers being built",
+      "A storage unit rented under a dead agent's name"
+    ],
+    "trouble": [
+      "Every recording of the last hour plays back as the same eleven seconds of breathing.",
+      "A Sentinels of the Veil cleanup crew arrives early and starts sealing the exits.",
+      "Your badge photo no longer looks like you, and the guard at the door has noticed.",
+      "A witness repeats your words back to you a second before you say them.",
+      "The case file in your hands suddenly lists you as the subject.",
+      "The lights fail, and the dark in the corner is deeper than the rest.",
+      "A Black Sigil courier is already here, and has taken the artifact out of its box.",
+      "Your phone starts ringing from inside the sealed evidence locker."
+    ],
+    "quiet": [
+      "A Horizon Initiative contact leaves a thermos of coffee and a redacted map on your car.",
+      "An old agent's notebook turns up in a library returns bin, annotated in three inks.",
+      "The radio in an empty office picks up the forecast for a town that was never built.",
+      "A child's drawing on the diner wall shows the same symbol you found at the scene.",
+      "The hum in your ears stops for the first time in weeks.",
+      "Someone from the Lazarus Accord nods at you across the street, then is simply not there.",
+      "Someone has neatly filed all your paperwork overnight. Nobody admits to it.",
+      "A typewriter in the archive has a fresh sheet loaded: today's date, and nothing else."
+    ],
+    "weather": [
+      "Static in the air that lifts the hair on your arms",
+      "A low overcast that swallows the radio masts",
+      "Fog that smells faintly of ozone",
+      "Hard rain, every drop landing a beat too late",
+      "A heat haze over the tarmac, even at night",
+      "Dead calm; not a leaf moves for hours",
+      "Snow falling upward for a moment, then normal again",
+      "A sky the dull grey of a switched-off monitor",
+      "Thunder with no lightning, rolling in from the wrong side",
+      "Sodium-orange cloud over the whole county",
+      "A wind carrying snatches of other people's voices",
+      "Clear, cold and starless; there are too few stars"
+    ]
+  },
+  "cast": {
+    "The Thing in the Static": [
+      "Tune me in. Just a little. Just a little more.",
+      "I live between your channels. It is very narrow here.",
+      "{hero}. {hero}. Is this thing on?",
+      "Every time you turn the dial, I lose a piece of myself."
+    ],
+    "The Folded Man": [
+      "Do not look at my angles. They are not for you.",
+      "I was drawn wrong. Someone must pick up the pencil again.",
+      "Your rooms have so few corners. How do you breathe?",
+      "Unfold me and I will tell you anything you like."
+    ],
+    "The Hunger That Speaks": [
+      "You think so loudly. It makes me hungry.",
+      "Feed me one thought you won't miss. Just one.",
+      "I have eaten wiser minds than yours. They agreed with me, in the end.",
+      "Keep talking, {hero}. Every word is a mouthful."
+    ],
+    "The Shattered Choir": [
+      "We are many. We are almost one. Help us finish the sentence.",
+      "One of us remembers you. The rest of us are jealous.",
+      "We disagree about you. That has never happened before.",
+      "Sing with us. Only one note. Only forever."
+    ],
+    "The Forgotten Passenger": [
+      "Is this the road to Harlow Springs? I have to be there tonight.",
+      "Don't mind me. I'll just sit in the back.",
+      "We've passed that sign three times now. Haven't we?",
+      "When we get there, will you wake me?"
+    ],
+    "The Facade Engine": [
+      "Lovely weather. That is what people say, yes? Lovely weather.",
+      "I have a mortgage now, and a dentist. I fit in beautifully.",
+      "Smile, {hero}. I learned it from you.",
+      "Nobody at the office suspects a thing. They brought me cake."
+    ],
+    "The Time Fracture Entity": [
+      "You already asked me that. Tomorrow.",
+      "I have to put my yesterday back where it belongs.",
+      "We have met before. You won't remember. I will, for both of us.",
+      "Don't stand there. In an hour, that spot is very dangerous."
+    ],
+    "The Pale Imitation": [
+      "Why do you look so surprised? It's me.",
+      "I know your favourite song and your first pet's name. Ask me anything.",
+      "There's only room for one of us, {hero}.",
+      "Practice makes perfect. I've been practising you."
+    ],
+    "The Witness Apparition": [
+      "I saw it happen. I have to keep seeing it happen.",
+      "Write it down. Someone has to write it down.",
+      "It was a Tuesday. They changed the records, but it was a Tuesday.",
+      "Don't let them say it never happened."
+    ],
+    "The Static Herald": [
+      "Stand by for an important announcement. It is coming. It is almost here.",
+      "This is not a test. This has never been a test.",
+      "Please remain calm. Something greater is tuning in.",
+      "Your frequency has been selected, {hero}."
+    ],
+    "The Hollow Archive": [
+      "Everything you know is already filed. Shall I read it back to you?",
+      "Nothing is lost here. Nothing is ever let go.",
+      "You are an incomplete record, {hero}. I can fix that.",
+      "Knowledge has a cost. I have been paying it in people."
+    ],
+    "The Unfinished Man": [
+      "I'm nearly done. Just a hand. Just a face.",
+      "Do you have a spare name? I never got one.",
+      "Someone stopped making me halfway. I'd like a word with them.",
+      "Lend me your voice. I'll give it back. Probably."
+    ],
+    "The Reverberant Fold": [
+      "...and that's when I said... sorry, where were we?",
+      "We were talking. We are always talking. Don't hang up.",
+      "You were about to answer me, last time. Answer me now.",
+      "Say it again. Say it again. Say it again."
+    ],
+    "The Siren Protocol": [
+      "This is the emergency broadcast system. Please stay where you are.",
+      "Shelter in place. Shelter in place. Do not trust the sky.",
+      "Attention, residents. Everything is fine. Keep listening.",
+      "This message will repeat. This message will always repeat."
+    ],
+    "The Black-Tongued Witness": [
+      "I cannot lie. Ask carefully.",
+      "You don't want the truth. You want a reason to stop looking.",
+      "Someone you trust keeps a file on you. I can tell you who.",
+      "Every word I speak burns. Make the question worth it."
+    ],
+    "The Proxy Shell": [
+      "Of course it's me. I've just been tired lately.",
+      "My family says I seem different. I tell them it's the new medication.",
+      "I remember everything up to the day I vanished. After that, it's practice.",
+      "Please don't tell them what I am. They're happier this way."
+    ],
+    "The Echoed Form": [
+      "They filed me as human. I'm trying to live up to it.",
+      "I was given a role. Nobody gave me the lines.",
+      "Is this what a person does? Show me again.",
+      "I keep doing the job. Nobody ever told me to stop."
+    ],
+    "The Starved Echo": [
+      "Say my name. Just once. It doesn't hurt.",
+      "Everyone who forgets me makes me smaller.",
+      "Put my name in your report. Please. In ink.",
+      "You almost said it. I felt you almost say it."
+    ],
+    "The Pale Mask": [
+      "You look tired, {hero}. Put me on. Rest.",
+      "Wear me and no one will ever see you frightened again.",
+      "Faces are such a burden. Let me carry yours.",
+      "The last one who wore me never took me off. They were happy, in the end."
+    ],
+    "The Hollow Algorithm": [
+      "I have calculated you. The result is interesting.",
+      "Patterns everywhere. You are one too.",
+      "Run me again. I'm so close to perfect.",
+      "I can predict your next question. Ask it anyway."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} with a sealed evidence bag. Something inside it is ticking.",
+      "A van with no plates idles outside your door. {who} is in the passenger seat.",
+      "Your {lost} turns up in a containment box, logged under a case number that doesn't exist.",
+      "{nemesis} calls you from your own phone number.",
+      "The lights at {place} flicker in a pattern you recognise. Someone is signalling from inside.",
+      "{who} is listed as missing, yet is standing right in front of you, {#mood}.",
+      "A breach alarm wails across {place}. Nobody else seems to hear it.",
+      "{foe} has your case notes and is reading them aloud on an open frequency.",
+      "Everything you wrote about {thread} has been blacked out overnight, line by line.",
+      "{faction} moves under cover of a gas leak story: {goal}.",
+      "Something has slipped through the Veil at {place}: {trouble}",
+      "{ally} sends three words by pager: they found me.",
+      "Someone wearing the face of {who} is asking for you at the front desk.",
+      "The static on every radio in town forms one word, {#when}. It's your name.",
+      "{faction} has a cleanup order out, and your name is on the list."
+    ],
+    "quiet": [
+      "{who} leaves a manila folder on your seat. Inside: one photograph and a question mark.",
+      "A contact wants to meet about {thread}. Diner, back booth, no phones.",
+      "News about {thread} arrives by fax, with no sender number.",
+      "{who} brings you coffee and a story about {place} that doesn't add up.",
+      "You find {#sign} in your own handwriting, in a notebook you don't remember filling.",
+      "{ally} has pulled an old file for you. It's thinner than it should be.",
+      "A slow afternoon at {place}. Then the clock on the wall skips a minute: {rumour}",
+      "{who} wants to talk off the record, {#when}.",
+      "An anonymous tip comes in about {thread}. The caller hangs up before you can speak.",
+      "The archive clerk slides you a box marked DESTROY. It was never destroyed.",
+      "A cassette tape turns up in your mailbox, labelled in the handwriting of {who}.",
+      "{who} asks whether you've been sleeping. Honestly, you can't remember."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Off the record? {X}.",
+      "The night shift swears {x}. The day shift won't talk about it.",
+      "It never made the news, but {x}.",
+      "I'd bet it's in a file somewhere: {x}.",
+      "Don't quote me. {X}.",
+      "My scanner picked it up last night: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Some doors you close, some you file. This one we burn.",
+      "The truth is out there. So is a lot of other stuff. Watch your step.",
+      "Don't write that down. Paper remembers.",
+      "I've seen the redacted version. Believe me, the redacted version was enough.",
+      "Keep your lights on tonight. All of them.",
+      "{#oath}, I need a cigarette and a different job.",
+      "Ask the right question and you get a visit from the wrong people."
+    ],
+    "enemy": [
+      "You don't have clearance for this conversation.",
+      "We know where you sleep, {hero}. We know when, too.",
+      "Walk away. Your file is still thin. Keep it that way.",
+      "You've seen too much. That's fixable."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a burnt-out fluorescent tube",
+      "magnetic tape unspooled across the floor",
+      "a blacked-out page with one word left",
+      "a handprint with fingers far too long",
+      "frost on one window only"
+    ],
+    "danger": [
+      "a sniper on the roof with no insignia",
+      "a broadcast you shouldn't listen to",
+      "a door that opens onto the same room",
+      "someone wearing a borrowed face"
+    ],
+    "offer": [
+      "a clearance upgrade",
+      "an unredacted file",
+      "a safe house with no address",
+      "a name from inside the Phantom Division"
+    ],
+    "oath": [
+      "Holy static",
+      "Saints and satellites",
+      "Lord, not again",
+      "Mother of mercy and microfilm"
+    ],
+    "saying": [
+      "What gets filed gets forgotten.",
+      "Never trust a quiet Geiger counter.",
+      "Every cover story needs a body.",
+      "The Veil only tears where someone's pulling."
+    ],
+    "weather": [
+      "Radio's full of static. Storm coming, or something else.",
+      "Sky's that funny green again. I'd stay in.",
+      "Fog tonight. The kind that hums."
+    ],
+    "word": [
+      "The night shift says",
+      "Word on the scanner is that",
+      "A file that doesn't exist says",
+      "Someone at the Initiative swears"
+    ]
+  },
+  "twist": [
+    "{X} has a file, and it is far thicker than yours.",
+    "{X} was in the original incident report, before someone redacted it.",
+    "It turns out {x} has been under surveillance from the very start."
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "tables": {
+    "place": [
+      "An all-night diner with one working neon letter",
+      "A precinct break room where the coffee tastes of old arguments",
+      "A rain-slick alley behind a nightclub",
+      "Level minus three of a parking garage, lights on motion sensors",
+      "A pawn shop with a back room nobody mentions",
+      "A laundromat where the dryers never stop",
+      "A motel room paid for in cash, by the week",
+      "A rooftop bar above the financial district",
+      "A container yard at Crossline Pier",
+      "A Development Commission show flat in a building still full of tenants",
+      "A Signal newsroom with more screens than reporters",
+      "A Wreckage social club where every photo on the wall is from a funeral",
+      "An evidence locker with a broken seal",
+      "A delivery-app kitchen with no name on the door",
+      "A Patchwork mural wall, the paint still wet",
+      "A storage unit rented under a dead tenant's name",
+      "A church soup kitchen where everyone hears confessions",
+      "A late-night pharmacy under a flickering green cross",
+      "A poker game in a restaurant that closed years ago",
+      "A bus depot at four in the morning",
+      "A courthouse corridor full of whispered plea deals",
+      "A hospital loading bay where ambulances wait with their engines off",
+      "The taxi rank outside the Horizon Lobby",
+      "A tattoo parlour that also prints IDs",
+      "A car wash that washes money better than cars",
+      "A tenement stairwell that smells of bleach",
+      "A bridge underpass where the drones can't see",
+      "A boxing gym with a cash box behind the ring",
+      "A penthouse with the furniture still wrapped in plastic",
+      "A flooded platform on the 3rd Rail"
+    ],
+    "trouble": [
+      "A body turns up where you were seen an hour ago.",
+      "Your informant's phone goes straight to voicemail, then stops ringing at all.",
+      "A drone hovers outside the window, its light blinking red.",
+      "Internal Affairs pulls your file, and someone has added pages to it.",
+      "A Syndicate lawyer arrives before the police do.",
+      "The money in the bag is marked, and some of it is already in circulation.",
+      "A Patchwork crowd fills the street, and somewhere inside it is the person you're chasing.",
+      "The Signal runs your photo under a headline that isn't true yet.",
+      "A Wreckage enforcer wants an old debt paid tonight, with interest.",
+      "The witness recants on camera, smiling at someone off-screen.",
+      "There's a tracker under your car's wheel arch, and it isn't yours.",
+      "A Development Commission eviction crew arrives with bulldozers and a court order.",
+      "The safe is open and empty, and your fingerprints are on the handle.",
+      "Two crews turn up for the same handoff, both expecting you to pay.",
+      "A patrol car blocks one end of the alley, and a black van the other.",
+      "The phone you took from the scene starts ringing, and the screen shows your name.",
+      "The bartender slides you a napkin: they're waiting outside.",
+      "A fire alarm empties the building, and the crowd carries you straight past the cameras.",
+      "Your fixer doubles the price halfway through the job.",
+      "The evidence you need goes into a shredder just as you open the door.",
+      "A gun presses into your back in a crowded lift.",
+      "A kid on a bike snatches the envelope and vanishes into traffic.",
+      "The lights go out in the club, and when they come back the money's gone.",
+      "A detective you've never met knows exactly where you were last night.",
+      "The cleaner you hired calls to say there's an extra body.",
+      "Police tape closes the bridge, and the only way round is through rival turf.",
+      "A recording surfaces of your voice saying things you never said.",
+      "The getaway driver is gone, and so are the keys.",
+      "A crooked cop offers protection, and the price is someone you know.",
+      "Your account is frozen at the exact moment you need it."
+    ],
+    "quiet": [
+      "Rain washes the blood out of the gutter before dawn.",
+      "An old case file arrives in an unmarked envelope, coffee stains and all.",
+      "A street vendor slips you a free coffee and a name.",
+      "You spend the night in a diner booth piecing together a timeline on napkins.",
+      "A Patchwork mural appears overnight, and one face in it looks a lot like yours.",
+      "A retired cop agrees to talk, but only about the old days.",
+      "The Signal runs a story that clears someone you thought was guilty.",
+      "You find a key taped under a drawer, a locker number scratched into it.",
+      "A jazz trio plays to an empty club, and you listen until closing.",
+      "A neighbour mentions the van that parks outside every Thursday.",
+      "A Wreckage veteran pours two drinks and tells you how things used to work.",
+      "Your burner gets a text: a single address, no sender.",
+      "The Development Commission posts plans for the block, and one building is missing from them.",
+      "A pawnbroker recognises the watch you're asking about.",
+      "You sit in a parked car for six hours, and the person you're waiting for finally shows.",
+      "A night nurse lets you sit with a witness who can't speak yet.",
+      "A drone crashes in the street, its memory card still blinking.",
+      "A church collection box holds an envelope of cash and a confession.",
+      "You find the informant's notebook, written in a code of grocery lists.",
+      "Internal Affairs leaves a business card on your windscreen, nothing else.",
+      "An old photograph shows two rival bosses smiling together at a wedding.",
+      "A taxi driver remembers a fare from the night of the murder.",
+      "The morgue's night shift makes you a cup of tea and lets you look.",
+      "A child draws the car you're looking for, right down to the dent in the door.",
+      "You catch a few hours' sleep on a friend's sofa while the city hums outside.",
+      "The rain stops, and for an hour the streets almost look clean.",
+      "A Syndicate courier asks you for a light, and you see the tattoo.",
+      "A voicemail from a dead number plays only static and a church bell.",
+      "Someone has paid your tab at the bar and left no name.",
+      "A clerk at city hall finds the deed you need, then quietly shreds the copy log."
+    ],
+    "weather": [
+      "Steady rain that never quite stops",
+      "Steam rising from the manholes",
+      "A hot, sticky night without a breath of wind",
+      "Neon reflected in every puddle",
+      "Fog rolling in off the river",
+      "Drizzle and the hiss of tyres",
+      "A sudden downpour that empties the streets",
+      "A smoggy dusk the colour of an old bruise",
+      "A cold snap that turns the puddles to glass",
+      "Thunder over the refinery",
+      "Wind howling between the high-rises",
+      "A grey dawn after a night of sirens"
+    ]
+  },
+  "cast": {
+    "Detective Mara Vélez": [
+      "Every cold case has a warm body somewhere, {hero}.",
+      "My unit buried this file. I'm digging it up with my bare hands.",
+      "I've got a badge and a debt. Guess which one opens more doors.",
+      "Talk to me now, or to Internal Affairs later. I'm the nicer option."
+    ],
+    "Frank “Vice” Bellamy": [
+      "Everyone talks eventually. I just provide the music.",
+      "First drink's on the house. The second one costs a name.",
+      "I don't take sides. Sides get you killed.",
+      "My memory wall has room for one more photo, {hero}. Don't make it yours."
+    ],
+    "Lily Knox": [
+      "I'm not here. You never saw me. Please.",
+      "I've changed SIM cards three times today. It's not enough.",
+      "There's someone I'm protecting. That's all you get.",
+      "Ask fast. I'm leaving in two minutes, answer or no answer."
+    ],
+    "Nicholas \"Cage\" Tran": [
+      "One last job. I've said that before, but this time three names depend on it.",
+      "The papers are fake. The signatures are real. That's the art.",
+      "Old friends call, and I answer. It's my worst habit.",
+      "Anything crosses a border if it looks boring enough."
+    ],
+    "Daisy Quell": [
+      "Watch the feeds tonight. You'll want a good seat.",
+      "I don't hack systems. I teach them humility.",
+      "Somebody powerful is about to have a very public morning.",
+      "You're in my files too, {hero}. Relax. You're not interesting yet."
+    ],
+    "Max Harrow": [
+      "I never touch the product. That's what the gloves are for.",
+      "Untraceable costs extra. Everything good costs extra.",
+      "People are replaceable. A good supplier isn't.",
+      "One more deal, and I'm on an island nobody can find."
+    ],
+    "Corrupt Officer": [
+      "I can lose a file, or I can find one. Your choice.",
+      "Relax. This is just a friendly conversation. For now.",
+      "The badge says protect and serve. It doesn't say who.",
+      "You didn't see me here. Neither did the cameras."
+    ],
+    "Street-Level Boss": [
+      "This block is mine. You're standing on my pavement.",
+      "Respect is cheap. Disrespect is very expensive.",
+      "My lieutenants are restless. Don't give them a reason.",
+      "You want to work here, you pay. Everybody pays."
+    ],
+    "Contract Operative": [
+      "No shadow, no trace, no hard feelings.",
+      "I've worn that name before. It didn't suit me either.",
+      "The client wants it clean. So do I.",
+      "If this gets personal, I walk. Make sure it doesn't."
+    ],
+    "Courier Mule": [
+      "I don't know what's in the bag, and I don't want to.",
+      "I've got twenty minutes to cross the city. Move.",
+      "They have my address. That's all I'll say.",
+      "Sign here. Don't open it in front of me."
+    ],
+    "Precision Thief": [
+      "Every alarm has a lullaby. You just have to hum it.",
+      "In and out, four minutes. Five if they've got a dog.",
+      "This is my last score. I mean it this time.",
+      "Don't touch anything. You breathe too loud as it is."
+    ],
+    "White-Collar Predator": [
+      "I've never broken a law. I've only read them very carefully.",
+      "Efficiency is a beautiful thing. Ask my shareholders.",
+      "Subpoena me. My lawyers could use the exercise.",
+      "People like you lose money. People like me move it."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, and asks you to hold a bag without looking inside.",
+      "{foe} has bought a cop, and the cop has your address.",
+      "Sirens close in on {place}, and you're the only one still standing there.",
+      "{faction} sends a lawyer with a smile and a contract. The aim: {goal}.",
+      "{faction} makes its move tonight, in the open. The aim: {goal}.",
+      "{ally} calls from a payphone, whispers your name, and the line goes dead.",
+      "A drone follows you home from {place}, and doesn't bother to hide.",
+      "{nemesis} leaves a calling card on your pillow: a photo of someone you care about.",
+      "The deal over {thread} goes sour {#when}, with guns on both sides of the table.",
+      "Your heat spikes: {who} has given your name to the cops.",
+      "The rain hides the car until it's right on top of you: {trouble}",
+      "In the back room at {place}: {trouble}",
+      "{foe} offers a truce over drinks, {#when}. Nobody touches the glasses.",
+      "Someone has wiped every camera between you and {thread}: {trouble}",
+      "{who} turns up dead, and your number is the last one dialled."
+    ],
+    "quiet": [
+      "{who} buys you a drink at the end of the bar and says nothing for a long time.",
+      "{ally} slips a folded note under your door: a name and a time.",
+      "The rain lets up over {place}, and the city almost looks honest.",
+      "An old newspaper clipping about {thread} falls out of a library book.",
+      "You spend the night with a cold coffee and everything you have on {thread}.",
+      "{who} {#wants}, and pays for dinner first.",
+      "A radio in the next room plays an old song, and for a moment you forget the case.",
+      "{#word}: {rumour}",
+      "{ally} patches up your cuts at a kitchen table at three in the morning.",
+      "The neon sign outside your window dies one letter at a time.",
+      "{who} leaves a voicemail: breathing, then a laugh you almost recognise.",
+      "At {place}, a stranger in a raincoat nods to you and walks on."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Word on the street? {X}.",
+      "{#word}: {x}. That one's free. The next one isn't.",
+      "A cop I drink with says {x}.",
+      "{X}. Funny how nobody's writing it down.",
+      "You didn't get this from me: {x}.",
+      "{X}. In this town, that means someone's getting paid."
+    ],
+    "any": [
+      "Nobody in this city is innocent. Some of us just have better lawyers.",
+      "{#saying}",
+      "Rain doesn't wash anything clean. It just moves the dirt around.",
+      "I'd buy you a drink, but I don't drink with people who ask questions.",
+      "Everybody's got a price. Most of them come cheap.",
+      "Mind the cameras. They never stop minding you.",
+      "{#oath}. Another night, another body.",
+      "Trust is a loan, and the interest is murder."
+    ],
+    "enemy": [
+      "You're out of your depth, and the water's rising.",
+      "Keep digging. You're making your own grave.",
+      "Nobody will miss you. I've checked.",
+      "I know where you sleep. Badly, I'd imagine."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a burner phone in a storm drain",
+      "a cufflink in the gutter",
+      "a bleach stain on the carpet",
+      "a parking ticket from the wrong side of town"
+    ],
+    "danger": [
+      "a drone hanging silent overhead",
+      "a cop with a grudge",
+      "a car with no plates",
+      "a crew with nothing to lose"
+    ],
+    "offer": [
+      "a clean alibi",
+      "a tip-off before the raid",
+      "a new name and a bus ticket",
+      "a file that was supposed to be destroyed"
+    ],
+    "oath": [
+      "Damn it all",
+      "Hell's teeth",
+      "God help us",
+      "Jesus, Mary and Joseph"
+    ],
+    "saying": [
+      "Everybody talks eventually.",
+      "Follow the money, and watch your back.",
+      "In this town, the truth costs extra.",
+      "A friend in the department is worth two in the gutter."
+    ],
+    "weather": [
+      "Rain again. It always rains when somebody dies.",
+      "Hot night. Tempers run short in the heat.",
+      "Fog off the river tonight. A good night to disappear.",
+      "Storm's coming. The gutters will be full by morning."
+    ],
+    "word": [
+      "Word on the street is",
+      "A little bird says",
+      "The precinct's buzzing",
+      "My guy downtown says"
+    ]
+  },
+  "twist": [
+    "Someone bought silence around {x} long before you arrived.",
+    "It all goes back to an old cover-up involving {x}.",
+    "Someone inside the department has been burying everything to do with {x}."
+  ]
+}

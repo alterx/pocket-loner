@@ -1,0 +1,212 @@
+{
+  "tables": {
+    "place": [
+      "Un túmulo de las Estepas Gemebundas rodeado de lanzas de hueso",
+      "Un puente de cuerdas sobre un desfiladero de la Espina de Kharn",
+      "Un zigurat ahogado en lianas en el Abismo Verdeante",
+      "Un pozo seco en los Yermos Abrasados que todavía huele a agua",
+      "Una aldea de palafitos en un canal cambiante de las Tierras Fluviales de Nurim",
+      "Un santuario de la tormenta en una cresta de las Marcas de las Nubes",
+      "Un hueco bajo las raíces del Bosque Llorón",
+      "Las escalinatas de obsidiana de un templo de Zhara",
+      "Un fumadero de opio junto a un canal de Lunhai",
+      "Un zigurat medio hundido en Khemru, resbaladizo de algas",
+      "El campamento de una compañía mercenaria, todo humo y dados",
+      "Un mercado de esclavos bajo un cielo lleno de buitres",
+      "Un foso de lucha excavado en roca volcánica",
+      "El casco destripado de una galera varada en un banco de arena",
+      "Una casa franca del Gremio de las Sombras detrás de una curtiduría",
+      "La Cámara de los Tratos Silenciosos, en las entrañas de Zhara",
+      "Una costilla de titán que asoma entre la nieve",
+      "Un oasis que solo aparece al caer la tarde",
+      "La torre de un hechicero construida con un único hueso",
+      "Un caravasar donde comercian tres reinos y nadie se fía de nadie"
+    ],
+    "trouble": [
+      "Llegan las Garras Negras con un contrato, y en el contrato pone tu nombre.",
+      "Un acólito del Dios Ahogado sale del canal todavía respirando agua.",
+      "El volcán de Zhara retumba y los sacerdotes empiezan a elegir a quién sacrificar.",
+      "Los Espectros de Brasa surgen de las grietas y la arena empieza a arder.",
+      "El río cambia de cauce durante la noche y te deja en una isla llena de cocodrilos.",
+      "Alguien del Velo de Seda te mete un abalorio maldito en el zurrón.",
+      "Tu catador cae muerto a mitad del banquete.",
+      "Un nigromante del Pacto del Osario levanta a tu alrededor a los muertos de la última batalla."
+    ],
+    "quiet": [
+      "Un chamán de los Skycallers lee el viento y se guarda la respuesta.",
+      "Una punta de lanza de bronce del ejército perdido de Kael asoma del barro.",
+      "Una caravana de Lunhai comparte té especiado y los últimos escándalos.",
+      "Las voces de las Estepas Gemebundas callan durante una noche entera.",
+      "Una anciana de los Clanes Ironleaf ofrece a los viajeros un lecho entre las raíces.",
+      "Un mercenario veterano enseña a los jóvenes cómo atan sus nudos las Garras Negras.",
+      "En los Yermos aparece una charca de agua limpia y nada que la vigile.",
+      "Un espíritu del río acepta el peaje en canciones en vez de en sangre.",
+      "Un cuentacuentos del mercado narra la historia de Ashira y la bestia del trueno.",
+      "Un mercader ofrece un mapa de los Picos Cantores a cambio de un buen cuchillo.",
+      "Un esclavo liberado vuelve a la aldea con regalos de carne seca.",
+      "Los Picos Cantores tararean una melodía extrañamente familiar.",
+      "Un sepulturero de Khemru comparte una jarra de cerveza amarga y un aviso.",
+      "Un ídolo tallado en unas ruinas resulta más antiguo que cualquier dios conocido.",
+      "Una bestia del trueno herida se deja curar por desconocidos.",
+      "Un sacerdote ciego de los dioses de la tormenta bendice las hojas sin cobrar.",
+      "Los fuegos de Zhara tiñen de rojo las nubes a cien leguas de distancia.",
+      "Una partida de caza de la estepa comparte su presa con quien se acerque.",
+      "En una barca naufragada hay monedas viejas de Lunhai que todavía brillan.",
+      "Un aprendiz de hechicero renegado pregunta con voz temblorosa cómo salir de la ciudad."
+    ],
+    "weather": [
+      "Viento caliente de los Yermos, cargado de arenilla",
+      "Lluvia de selva tan espesa que cuesta respirar",
+      "Relámpagos sobrenaturales que caminan por las tierras altas",
+      "Bruma de azufre que sale de las grietas",
+      "Niebla plateada sobre el mar interior",
+      "Calma muerta en la estepa, y la hierba sin moverse"
+    ]
+  },
+  "cast": {
+    "Merodeador carmesí": [
+      "Arrodíllate, o serás la próxima cabeza en el asta de mi estandarte.",
+      "Mis hachas tienen sed. Tu sangre o la de otro, me da bastante igual.",
+      "Los reyes me llaman carnicero. Sus campesinos me llaman el que les da de comer.",
+      "Pelea conmigo, {hero}. Si ganas, la horda es tuya. Nadie ha ganado todavía."
+    ],
+    "Místico invocador de serpientes": [
+      "Las serpientes me avisaron de que venías. Las serpientes nunca mienten. La gente sí.",
+      "Quédate donde estás. A cada paso que das, las serpientes sienten más curiosidad.",
+      "¿Quién te envía? ¿Los sacerdotes? ¿Los hechiceros? Siempre hay alguien que envía a alguien.",
+      "El veneno no es más que medicina con prisa."
+    ],
+    "Liche invocador de espectros": [
+      "He sobrevivido a tres imperios. A ti te sobreviviré sin esforzarme.",
+      "La muerte es una puerta. Yo solo la sostengo abierta para mis sirvientes.",
+      "Tráeme las tablillas antiguas de Khemru y perdonaré la vida a uno de los tuyos.",
+      "Tu alma quedaría preciosa en mi jaula, {hero}."
+    ],
+    "Saqueador de cicatriz de perdición": [
+      "Las runas no me dejan morir. Tampoco me dejan descansar.",
+      "Antes trabajaba la tierra. Ahora soy lo que les pasa a quienes trabajan la tierra.",
+      "Encuentra a quien me grabó estas runas y te seguiré adonde sea.",
+      "Vete. Antes de que la espada vuelva a hablar."
+    ],
+    "Sacerdotisa hiladora del vacío": [
+      "El vacío no está vacío. Está escuchando.",
+      "Arrodíllate con nosotros. La telaraña tiene sitio para todo el mundo.",
+      "Mis fieles morirían por mí. ¿Los tuyos harían lo mismo?",
+      "Cada hilo del que tiras, {hero}, lo siento."
+    ],
+    "Oráculo vidente nocturno": [
+      "Veo tu muerte. Está muy lejos. O muy cerca. Las visiones se emborronan.",
+      "No me preguntes por el futuro. Pregúntame por cuál de ellos.",
+      "Las estrellas de Khor’Dara se están moviendo. Nadie más parece notarlo.",
+      "Anoche soñé contigo, {hero}. Sostenías una corona."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} con un contrato de las Garras Negras, y el objetivo eres tú.",
+      "El volcán de Zhara despierta, y eligen a {who} para el próximo sacrificio.",
+      "{foe} ha pagado al Gremio de las Sombras por tu cabeza, y el Gremio siempre cobra.",
+      "Una tormenta de arena cae sobre {place}, y dentro se mueve algo enorme.",
+      "Los cultistas del Dios Ahogado se han llevado a {who} a los estanques sagrados de Lunhai.",
+      "{nemesis} ha encontrado una reliquia de la Era de los Héroes, y el cielo se oscurece sobre {place}.",
+      "El Pacto del Osario saquea las tumbas cerca de {place}, y tu {lost} está entre el botín.",
+      "Una partida de los Lobos de Brasa quema el camino a tu espalda. Delante te espera {who}, espada en mano.",
+      "Una maldición que creías rota vuelve, y la única cura pasa por {thread}.",
+      "Los Fantasmas de Nurim salen de la niebla y se llevan a {who} sin hacer ruido.",
+      "Un sacerdote hechicero de Zhara te ofrece poder si renuncias a {thread}.",
+      "{ally} llega de los Yermos cojeando y sin fuerzas, y solo dice esto: {trouble}.",
+      "Las tribus de la estepa declaran una venganza de sangre contra {who}, y a ti te culpan por ir en su compañía.",
+      "Los huesos de un titán se mueven bajo {place}. La tierra respira.",
+      "La Máscara te manda un mensaje: olvida {thread}, o lo pagará {who}."
+    ],
+    "quiet": [
+      "{who} comparte un odre de leche de yegua fermentada y una historia vieja de la estepa.",
+      "En unos baños de Lunhai, a {who} se le escapa un secreto sobre {thread}.",
+      "Un mercader exhibe una hoja de Zhara. Lleva grabado un nombre que conoces.",
+      "{ally} te trae comida caliente y chismes de las Tierras Fluviales.",
+      "Llegan noticias por la ruta de las caravanas: {rumour}.",
+      "El viento de la estepa trae una voz que suena igual que la de {who}.",
+      "Un chamán lee los huesos y dice que {place} volverá a importar.",
+      "Un perista de Zhara sabe dónde se vendió tu {lost}.",
+      "{who} te enseña un canto de guerra de las Marcas de las Nubes.",
+      "Te sientas en un túmulo a ver cómo se pone el sol sobre {place}.",
+      "Una cantora ciega del mercado canta sobre {nemesis}, y no es una canción amable.",
+      "Los mercenarios de la hoguera de al lado discuten sobre {thread}. Escuchas."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En los mercados de Zhara dicen que {x}.",
+      "Me lo dijo alguien de las Garras: {x}. Y las Garras no mienten gratis.",
+      "{X}. O eso juran los jinetes de la estepa.",
+      "Que quede entre nosotros: {x}.",
+      "La gente del río dice que {x}. La gente del río lo ve todo.",
+      "{#word} {x}. A mí me huele a problemas."
+    ],
+    "any": [
+      "Del acero te puedes fiar. De la hechicería, nunca.",
+      "En Zhara, nunca bebas el primero. En Khemru, nunca te duermas el último.",
+      "Los Yermos eran trigales. Pregunta a los sacerdotes qué hicieron.",
+      "Toda reliquia tiene las huellas de algún muerto.",
+      "{#oath}, mataría por algo frío que beber.",
+      "Un mercenario es fiel al oro. Por lo menos sabes a qué atenerte.",
+      "{#weather} Los viejos dicen que es que los titanes sueñan.",
+      "Si un hechicero te ofrece ayuda, después cuéntate los dedos."
+    ],
+    "enemy": [
+      "He destripado a gente mejor que tú por menos oro.",
+      "Tus huesos se blanquearán en los Yermos.",
+      "El Pacto te levantará cuando acabe contigo.",
+      "Corre, y lo convertiré en un deporte."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una lanza de hueso clavada en la arena",
+      "la marca del guantelete de las Garras Negras",
+      "un pañuelo translúcido del Velo de Seda",
+      "una máscara funeraria de oro, rajada"
+    ],
+    "danger": [
+      "una partida de Espectros de Brasa",
+      "matones del Gremio de las Sombras",
+      "cocodrilos más grandes que una barca",
+      "una maldición a medio lanzar"
+    ],
+    "offer": [
+      "una parte del botín",
+      "una espada de la Era de los Héroes",
+      "un sitio en la horda",
+      "un frasco de veneno de Lunhai"
+    ],
+    "oath": [
+      "Por los huesos de los titanes",
+      "Sangre y ceniza",
+      "Hierro y trueno",
+      "Por el Dios Ahogado"
+    ],
+    "saying": [
+      "El acero no miente.",
+      "Los muertos recuerdan quién les robó.",
+      "En los Yermos, amigo es quien comparte el agua.",
+      "La hechicería siempre pasa factura."
+    ],
+    "weather": [
+      "Viento de la estepa. Los antepasados vuelven a hablar.",
+      "Humo sobre Zhara. Esta noche los sacerdotes querrán sangre.",
+      "Relámpagos en las Marcas. Aléjate de las crestas.",
+      "Este calor vuelve loco a cualquiera. A los hechiceros, más."
+    ],
+    "word": [
+      "Los mercenarios dicen que",
+      "En los bazares de Zhara se susurra que",
+      "La gente del río cuenta que",
+      "Un cortabolsas del Gremio de las Sombras jura que"
+    ]
+  },
+  "twist": [
+    "{X} arrastra una maldición de Khemru, y la maldición está despertando.",
+    "Hay una reliquia antigua ligada a {x}, y tres hechiceros distintos la quieren.",
+    "Las Garras Negras cobran desde hace tiempo por vigilar todo lo que tiene que ver con {x}."
+  ]
+}

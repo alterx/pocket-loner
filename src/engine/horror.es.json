@@ -1,0 +1,269 @@
+{
+  "tables": {
+    "place": [
+      "Un motel junto a la interestatal donde el letrero de «Hay habitaciones» nunca se apaga",
+      "Una lavandería abierta 24 horas a las tres de la madrugada, con una secadora todavía girando",
+      "Un camino sin salida que acaba en una capilla que nadie recuerda haber construido",
+      "Un ala de hospital cerrada por reformas desde hace veinte años",
+      "El archivo del sótano de la biblioteca, que huele a papel húmedo",
+      "Una gasolinera donde el dependiente nunca levanta la vista",
+      "Un parque infantil al anochecer, con los columpios moviéndose sin viento",
+      "Una cabaña junto al lago con todos los espejos tapados con sábanas",
+      "La sala de pruebas de la comisaría pasada la medianoche",
+      "Una cafetería donde la gramola repite la misma canción toda la noche",
+      "El pasillo del Hotel Hueco que es más largo a la vuelta",
+      "Un claro en los Bosques del Duelo donde nunca cantan los pájaros",
+      "Una parada de autobús de una línea que se suprimió hace años",
+      "El desván de una casa que perteneció a una familia desaparecida",
+      "Un aparcamiento subterráneo donde las luces se apagan una planta detrás de ti",
+      "Una emisora de radio que emite desde un pueblo sin habitantes",
+      "Una cantera inundada donde algo flota justo bajo la superficie",
+      "Un grupo de apoyo al duelo reunido en el salón parroquial",
+      "El sótano de la Mansión Ashridge, tras puertas de las que nadie tiene llave",
+      "Una residencia de ancianos donde todos miran hacia la misma ventana",
+      "Una feria recogida y abandonada en un campo embarrado",
+      "Una calle sin salida donde todas las casas tienen las mismas cortinas echadas",
+      "Un andén de metro donde el próximo tren siempre va con retraso",
+      "El cementerio Gravlight, donde aparecen flores frescas en tumbas olvidadas",
+      "Un trastero alquilado a tu nombre, aunque nunca lo alquilaste",
+      "Una sala de servidores de la Instalación del Borde Profundo, que zumba como si pensara",
+      "Un colegio fuera de horario, donde una tiza sigue chirriando en algún sitio",
+      "Un ferry que cruza entre la niebla con un pasajero más que billetes vendidos",
+      "La sala de archivos del asilo de St. Arda, donde la tinta se borra si la lees dos veces",
+      "La cocina de una granja con la mesa puesta para alguien que nunca llega"
+    ],
+    "trouble": [
+      "Tu móvil muestra una llamada perdida de tu propio número.",
+      "Las farolas se apagan una a una, acercándose a ti.",
+      "Alguien con quien hablaste ayer no recuerda haberte visto nunca.",
+      "La puerta por la que entraste ya no está, y la pared está fría al tacto.",
+      "Un niño en la calle sabe tu nombre completo y no quiere decir cómo.",
+      "La única carretera que sale del pueblo está cortada por obras, sin fecha de reapertura.",
+      "Tu reflejo se mueve con una fracción de segundo de retraso.",
+      "El agente que te toma declaración apunta cosas que no has dicho.",
+      "Todos los relojes del edificio se paran a las 3:17.",
+      "Una voz en el vigilabebés responde a tus preguntas.",
+      "El coche no arranca, y el indicador marca el depósito lleno.",
+      "En la foto que acabas de hacer hay una figura justo detrás de ti.",
+      "Alguien ha reescrito tus notas con tu propia letra.",
+      "Llega la Unidad de respuesta a incidentes ocultos, con una sonrisa, y te pide que la acompañes sin hacer ruido.",
+      "Alguien ha dormido en tu cama mientras no estabas.",
+      "Toda la congregación se vuelve a mirarte exactamente en el mismo instante.",
+      "Una voz de confianza te llama desde el bosque, pero quien la tiene está a tu lado.",
+      "El pasillo del hotel se alarga mientras corres.",
+      "La estática de la radio forma palabras, y son las que dijiste anoche.",
+      "El ayuntamiento niega que haya existido nunca el edificio del que acabas de salir.",
+      "Un susurro al oído te dice que dejes de buscar, y no hay nadie.",
+      "Se va la luz y, en la oscuridad, algo respira al mismo ritmo que tú.",
+      "El mapa que sigues muestra ahora una calle que hace una hora no estaba.",
+      "Un coche del Sindicato Quimera lleva tres días aparcado frente a tu motel.",
+      "Te huelen las manos a tierra removida, y no recuerdas haber cavado.",
+      "El coro infantil se calla a mitad de una nota, todos a la vez.",
+      "Pierdes una hora, y tienes los zapatos mojados.",
+      "Alguien entre la multitud lleva tu cara, y sonríe cuando te das cuenta.",
+      "La casa que registras tiene una habitación más por dentro que por fuera.",
+      "Lo que atrapaste ha desaparecido, y la línea de sal sigue intacta."
+    ],
+    "quiet": [
+      "Una vecina te trae un guiso y te cuenta que antes el pueblo era agradable.",
+      "Encuentras un recorte de periódico antiguo que menciona el número de tu habitación del motel.",
+      "Un perro te sigue hasta casa y duerme toda la noche atravesado en tu puerta.",
+      "Deja de llover y, por una vez, el bosque suena normal.",
+      "La bibliotecaria te pasa un libro que nadie ha sacado desde 1962.",
+      "Compartes un café con una enfermera del turno de noche que también ha visto cosas.",
+      "Un desconocido en la cafetería te paga la tarta y se va sin decir nada.",
+      "Las campanas de la iglesia tocan por una boda y todo el pueblo sonríe.",
+      "Duermes toda la noche sin sueños, por primera vez en semanas.",
+      "Una anciana te enseña a colgar hierro sobre el dintel de la puerta.",
+      "En el tablón del barrio, un dibujo infantil muestra lo que estás cazando, con la palabra «amigo».",
+      "El dueño del motel te habla del último huésped que hizo tus mismas preguntas.",
+      "Encuentras el emblema de la Linterna del Guardián rayado dentro de una cabina telefónica.",
+      "Un programa de radio nocturno habla de las mismas luces que viste ayer.",
+      "Llamas a casa, y una voz conocida te templa las manos.",
+      "Un sepulturero te cuenta qué tumbas reciben visitas, y cuáles no deberían.",
+      "Por fin sale el sol y la niebla se levanta del lago.",
+      "Una caja de fotos antiguas muestra a los fundadores del pueblo, y una cara que reconoces.",
+      "Un gato se sienta sobre tus notas y ronronea hasta que dejas de leer.",
+      "Un grupo del pueblo toca en el bar, mal y con muchísima alegría.",
+      "Encuentras un mensaje de voz de alguien que murió hace años, deseándote suerte.",
+      "El sheriff, fuera de servicio, admite que hay casos que nadie archiva.",
+      "Enciendes una vela en la capilla y la llama se queda completamente quieta.",
+      "Alguien de la Mano Perdida deja una lista de nombres en tu parabrisas.",
+      "Recorres el pueblo al amanecer, y la gente simplemente va a trabajar.",
+      "Un maestro jubilado te recita la vieja canción que aprenden todos los niños de aquí.",
+      "Vuelve la luz y la nevera zumba como una vieja amiga.",
+      "Alguien ha dejado flores frescas en la puerta de tu habitación del motel.",
+      "Encuentras una página de tu diario que no recuerdas haber escrito, y es amable.",
+      "Una noche de lluvia mansa, y nada llama a la puerta."
+    ],
+    "weather": [
+      "Niebla que se traga las farolas",
+      "Una llovizna larga de otoño que lo empapa todo",
+      "Viento que suena como si alguien dijera tu nombre",
+      "Un calor que no cede ni a medianoche",
+      "La primera helada, y en ella unas huellas que no son tuyas",
+      "Un cielo gris que nunca termina de hacerse de día",
+      "Truenos sin relámpagos",
+      "Nieve cayendo en vertical, en un silencio perfecto",
+      "Aire húmedo que huele a lirios",
+      "Calma chicha, sin que se mueva una hoja",
+      "Una tormenta que solo da vueltas alrededor del pueblo",
+      "Nubes bajas posadas sobre los tejados"
+    ]
+  },
+  "cast": {
+    "Dra. Lenora Voss": [
+      "El miedo no es más que datos con pulso. Me gustaría medir el tuyo.",
+      "Toda anomalía necesita un huésped. Yo solo llevo el registro.",
+      "Mis antiguos alumnos dicen que cambié. Prefiero decir que progresé.",
+      "Siéntate, {hero}. No notarás nada. Apenas lo recordarás."
+    ],
+    "Detective Wade Riker": [
+      "Doce casos sin resolver. El mismo patrón. Arriba nadie quiere oírlo.",
+      "Algo ahí fuera sabe mi nombre. Me gustaría devolverle el favor.",
+      "No bebo de servicio. Lo que pasa es que nunca estoy fuera de servicio.",
+      "Tú también lo ves, ¿verdad, {hero}? Bien. Entonces no he perdido la cabeza."
+    ],
+    "Harlow Briggs": [
+      "Baja la voz. Eso escucha las voces.",
+      "Hice una promesa en una casa en llamas. La cumplo cada día.",
+      "Nunca duermas de espaldas a una puerta. Hazme caso.",
+      "He visto lo que viene, {hero}. Estoy aquí para que tú no tengas que verlo."
+    ],
+    "Hermana Mireille": [
+      "Chist. ¿Lo oyes? El hermoso silencio.",
+      "Rendirse no es perder, criatura. Es llegar.",
+      "A mi libro de oraciones le faltan páginas. Yo sé lo que decían.",
+      "Se te ve el cansancio, {hero}. Suelta. Al final, todo el mundo suelta."
+    ],
+    "Alcalde Ellis Blackthorne": [
+      "Este pueblo no tiene ningún problema que no quepa en una nota a pie de página.",
+      "En el bosque no hay nada. Lo votó el pleno.",
+      "No sembremos el pánico. El pánico es malo para el precio de la vivienda.",
+      "Yo me iría del pueblo antes del fin de semana, {hero}. Por tu comodidad."
+    ],
+    "Milo \"Nudillos\" Carr": [
+      "Estás en la lista. Yo no escribo la lista. Solo la termino.",
+      "La voz que tengo en el oído dice que has estado haciendo preguntas.",
+      "Mantengo la calma. Mucha calma. Vuelve a preguntar y verás.",
+      "Una vez alguien se defendió. Todavía sigo buscando a esa persona."
+    ],
+    "El murmullo": [
+      "No te creen. No te creerán nunca.",
+      "Escucha más cerca. Más. Ahí. Ahora me perteneces.",
+      "{o} habla de ti cuando sales de la habitación.",
+      "No te duermas, {hero}. Tengo tantas cosas que contarte."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, y no quiere decir dónde ha pasado los últimos tres días.",
+      "La Unidad de respuesta a incidentes ocultos ha acordonado {place}. {who} sigue dentro.",
+      "{foe} llama a la puerta de tu motel a las 3:17 en punto.",
+      "{faction} se mueve en la oscuridad {#when}. Por fin alguien lo dice en voz alta: {goal}.",
+      "{faction} convoca una reunión vecinal, y todas las manos se alzan a la vez: {goal}.",
+      "{who} te llama en susurros. De fondo, alguien tararea tu canción.",
+      "{nemesis} ha estado en tu habitación. Todo sigue donde lo dejaste, pero mirando a la pared.",
+      "El Murmullo ha encontrado a {who}. Los susurros empezaron anoche.",
+      "{ally} entra en los Bosques del Duelo y no sale: {trouble}",
+      "Tu {lost} te espera sobre la almohada, aunque desapareció a kilómetros de aquí.",
+      "Alguien en {place} ha estado escribiendo sobre {thread}, con tu letra.",
+      "El pueblo se llena de carteles de desaparición. La cara que sale en ellos es la de {who}.",
+      "La Fe Vinculante invita a {who} a su sermón final.",
+      "La niebla entra en {place} {#when}, y con ella: {trouble}",
+      "Una voz en la radio lee tu nombre, luego el de {who}, y se calla."
+    ],
+    "quiet": [
+      "Alguien del pueblo te da un recorte sobre {thread}, amarillento y muy doblado.",
+      "{who} te desliza una nota bajo la puerta: tres palabras, subrayadas dos veces.",
+      "Alguien en la cafetería se acuerda de {place}, y cambia de tema.",
+      "{faction} clava un folleto en el tablón de la iglesia: {goal}.",
+      "Hoy el pueblo no habla de otra cosa: {rumour}",
+      "Tu {lost} está en la caja de objetos perdidos de la biblioteca, con una etiqueta con tu nombre.",
+      "Sueñas con {place} y te despiertas con su olor todavía en la habitación.",
+      "Una anciana conoce a {who} desde la infancia, y no quiere contar qué pasó.",
+      "Una fotografía de {who} aparece en un álbum de 1931.",
+      "La radio pone una canción que {who} tararea. Nadie más parece oírla.",
+      "Tus notas sobre {thread} tienen una línea nueva, a lápiz, muy tenue.",
+      "Arde una vela en la ventana de {place}. Allí no vive nadie."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Pero no lo has oído de mí.",
+      "Mi prima trabaja de noche en el hospital. Jura que {x}.",
+      "Aquí nadie habla de ello, pero {x}.",
+      "Lo dijeron en el programa de radio de madrugada: {x}.",
+      "{X}. El sheriff dice que son críos. Nunca son críos.",
+      "Cierra la puerta con llave esta noche. {X}."
+    ],
+    "any": [
+      "{#saying}",
+      "No entres en el bosque de noche. Ni de día, ya puestos.",
+      "De esa casa no se habla.",
+      "Aquí la ayuda queda muy lejos.",
+      "{#weather} Quédate en casa esta noche.",
+      "Aquí todo el mundo ha perdido a alguien. Hay quien sabe dónde.",
+      "Si oyes tu nombre entre los árboles, no contestes.",
+      "{#oath}, otra vez parpadean las luces."
+    ],
+    "enemy": [
+      "Tendrías que haberte ido del pueblo cuando podías, {hero}.",
+      "Nadie te va a creer. Nunca nadie cree.",
+      "Sabemos dónde te alojas. Sabemos qué habitación.",
+      "Sigue cavando. Encontrarás tu propia tumba."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un zapato de niño en la escalinata de la iglesia",
+      "huellas de dedos por dentro de una ventana",
+      "una espiral dibujada en el dorso de un tique",
+      "una radio encendida, sintonizada en la estática",
+      "polillas muertas colocadas en círculo"
+    ],
+    "danger": [
+      "un coche que te sigue desde hace kilómetros",
+      "una voz que suena como alguien que perdiste",
+      "la puerta de un sótano abierta de par en par",
+      "un pueblo que ha dejado de coger el teléfono",
+      "una figura en el linde de los árboles"
+    ],
+    "offer": [
+      "una llave del ala clausurada",
+      "una cinta que nadie debería escuchar",
+      "un nombre de los expedientes antiguos",
+      "una noche de refugio tras hierro y sal",
+      "la verdad sobre lo que pasó en 1931"
+    ],
+    "oath": [
+      "Que Dios nos ayude",
+      "Señor, otra vez no",
+      "Santos benditos",
+      "Virgen santa"
+    ],
+    "saying": [
+      "Lo que la oscuridad se lleva, se lo queda.",
+      "Nunca invites a entrar a lo que llama dos veces.",
+      "El bosque recuerda todos los nombres.",
+      "Echa sal en la puerta y no mires atrás."
+    ],
+    "weather": [
+      "Viene niebla del lago. Quédate dentro.",
+      "Demasiado silencio para una tormenta. Algo va mal.",
+      "Parece que va a nevar. Huele a lirios.",
+      "Esta noche el viento vuelve a llamar."
+    ],
+    "word": [
+      "Los viejos dicen",
+      "En la radio de madrugada dicen",
+      "En el pueblo se cuenta",
+      "Las enfermeras del turno de noche susurran"
+    ]
+  },
+  "twist": [
+    "{X} ya figuraba en los registros del pueblo, en 1931.",
+    "La Unidad de respuesta a incidentes ocultos lleva tiempo borrando todo rastro de {x}.",
+    "El Murmullo lleva semanas susurrando sobre {x}."
+  ]
+}

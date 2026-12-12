@@ -1,0 +1,20 @@
+{
+  "secret": [
+    {"en": "carries the blood of a fallen royal house", "es": "lleva la sangre de una casa real caída"},
+    {"en": "made a bargain with the fair folk and has not paid", "es": "hizo un trato con las hadas y aún no ha pagado"},
+    {"en": "is under a curse that wakes with the full moon", "es": "carga con una maldición que despierta con la luna llena"},
+    {"en": "broke a sacred oath to save a life", "es": "rompió un juramento sagrado para salvar una vida"},
+    {"en": "hides a dragon's egg in the cellar", "es": "esconde un huevo de dragón en la bodega"},
+    {"en": "fled a holy order with the key to its treasury", "es": "huyó de una orden sagrada con la llave del tesoro"},
+    {"en": "can hear the dead when it rains", "es": "oye a los muertos cuando llueve"},
+    {"en": "was a wizard's apprentice once, and burned the tower down", "es": "fue aprendiz de un mago, y le quemó la torre"},
+    {"en": "knows the true name of a demon", "es": "conoce el verdadero nombre de un demonio"},
+    {"en": "showed the raiders the way to the village", "es": "enseñó a los saqueadores el camino hasta la aldea"},
+    {"en": "is bound to serve a djinn for a year and a day", "es": "debe servir a un genio durante un año y un día"},
+    {"en": "has a forged writ of nobility", "es": "tiene una carta de nobleza falsificada"},
+    {"en": "carries a stolen sword that whispers at night", "es": "lleva una espada robada que susurra de noche"},
+    {"en": "is running from the king's justice under another name", "es": "huye de la justicia del rey con otro nombre"},
+    {"en": "poisoned the old lord's cup", "es": "envenenó la copa del viejo señor"},
+    {"en": "once walked out of a dungeon nobody escapes", "es": "salió una vez de una mazmorra de la que nadie escapa"}
+  ]
+}

@@ -1,0 +1,265 @@
+{
+ "tables": {
+  "place": [
+   "Un bosque de setas cuyos sombreros brillan suavecito",
+   "Un pueblo de casas en los árboles unidas por puentes de cuerda",
+   "Un barco pirata que flota entre las nubes",
+   "Un castillo hecho de cuentos apilados",
+   "El fondo de un lago simpático, lleno de burbujas",
+   "Un mercadillo de duendes debajo de un gran puente de piedra",
+   "Un faro de rayas de caramelo en una isla diminuta",
+   "La cueva de un dragón, calentita y llena de botones brillantes",
+   "Un prado donde las flores tararean",
+   "Un desván lleno de juguetes viejos que cuchichean",
+   "La cocina de un gigante, con cucharas más grandes que tú",
+   "Una colina nevada con una pastelería dentro de un iglú",
+   "Una selva donde las lianas son columpios perfectos",
+   "Una ciudad en el cielo con casas de globo",
+   "Un puente que se tambalea sobre un río de gelatina",
+   "El interior de un árbol hueco, lleno de puertecitas",
+   "Un barco pirata hundido cubierto de estrellas de mar",
+   "La torre de un mago con escaleras que van al revés",
+   "Una carpa de circo donde la música nunca para",
+   "Una estación lunar pequeñita con el suelo que rebota",
+   "Un laberinto de jardín con setos que hablan",
+   "Un tren que corre por una vía de estrellas",
+   "Una playa donde las conchas cantan si las coges",
+   "El puente de un trol, muy ordenado, con felpudo de bienvenida",
+   "Una biblioteca donde los libros vuelan como pájaros",
+   "Un desierto de arena de canela calentita",
+   "Un volcán que echa pompas en vez de humo",
+   "Un valle escondido lleno de dinosaurios dormilones",
+   "La oficina de correos de los búhos, en el árbol más alto",
+   "Una habitación secreta detrás de la estantería"
+  ],
+  "trouble": [
+   "¡El puente se convierte en gelatina temblorosa a mitad de camino!",
+   "Un duende travieso te quita tu objeto especial y sale corriendo entre risitas.",
+   "Una ráfaga de viento te arranca el mapa de las manos.",
+   "Un trol gruñón dice que nadie pasa sin contarle un chiste.",
+   "De repente, el suelo se llena de pompas de jabón resbaladizas.",
+   "¡Un dragoncito estornuda y saltan chispas por todas partes!",
+   "La puerta está cerrada, y el ojo de la cerradura tiene forma de estrella.",
+   "Una nube de luciérnagas risueñas tapa el camino.",
+   "Tus botas se quedan pegadas en un barro de caramelo.",
+   "El loro parlanchín le cuenta a todo el mundo tu plan secreto.",
+   "Una nubecita de lluvia te sigue a todas partes y solo llueve encima de ti.",
+   "Las escaleras empiezan a moverse al revés.",
+   "Un gigante dormilón se da la vuelta y tapa el camino.",
+   "¡Al cofre del tesoro le salen patas y se escapa!",
+   "La verja no se abre hasta que alguien resuelva su acertijo.",
+   "El río corre demasiado para cruzarlo, y la balsa tiene un agujero.",
+   "¡Puf! ¡Encoges hasta el tamaño de un ratón!",
+   "Una oca gruñona te persigue graznando todo lo fuerte que puede.",
+   "Se apagan las luces, y algo chilla en la oscuridad.",
+   "Un hechizo sale mal y todo se llena de lunares.",
+   "Un loro pirata roba el último trozo del mapa.",
+   "El hielo empieza a crujir bajo tus pies.",
+   "Alguien ha atado todas las barcas juntas en un nudo enorme.",
+   "La trampa del duende te atrapa en una red colgada de un árbol.",
+   "El gato de la bruja se sienta en la puerta y no hay quien lo mueva.",
+   "Las pompas en las que viajas empiezan a explotar, una a una.",
+   "El puente levadizo del castillo se cierra de golpe: ¡PUM!",
+   "Se oye un gruñido, ¡y cada vez está más cerca!",
+   "Un hechizo de sueño deja a todo el pueblo roncando, menos a ti.",
+   "Tus zapatos se ponen a bailar solos y no paran."
+  ],
+  "quiet": [
+   "Una ardilla parlanchina te ofrece una llavecita dorada.",
+   "Un búho sabio te ulula una pista desde una rama.",
+   "Encuentras una cesta de merienda con tu nombre.",
+   "Una rana simpática te enseña un atajo.",
+   "Aparece un arcoíris que señala el camino.",
+   "Un dragoncito tímido quiere ser tu amigo.",
+   "Encuentras una baya brillante que te devuelve un corazón.",
+   "Un hada diminuta ha perdido un zapato y te pide ayuda.",
+   "Las estrellas forman una palabra secreta.",
+   "Una tortuga tranquila te lleva al otro lado del estanque.",
+   "Se oye música que sale de debajo de la tierra.",
+   "Un robot simpático quiere aprender a reírse.",
+   "Un conejito deja huellas que brillan en la oscuridad.",
+   "Encuentras una botella con un mensaje dentro.",
+   "Un gigante bondadoso comparte una galleta enorme.",
+   "Los árboles susurran el nombre del próximo sitio que visitar.",
+   "Un perrito perdido te sigue moviendo la cola.",
+   "Hay una merienda preparada en el bosque, con una silla vacía.",
+   "Encuentras un dibujo tuyo en un libro antiguo.",
+   "Una nube toma la forma de una flecha enorme.",
+   "El duende pide perdón y te devuelve un botón.",
+   "Un pozo de los deseos te pide un cuento en vez de una moneda.",
+   "Las luciérnagas iluminan un camino escondido.",
+   "Un fantasma simpático solo quiere jugar al escondite.",
+   "El pueblo hornea una tarta en tu honor.",
+   "Una gaviota deja caer una concha brillante a tus pies.",
+   "Un ratón caballero hace una reverencia y se ofrece a ayudar.",
+   "Tu mochila te susurra un buen consejo.",
+   "Un caracol te trae una carta muy, muy lenta.",
+   "Todo el mundo se para a mirar una estrella fugaz."
+  ],
+  "weather": [
+   "Sol y unas cuantas nubes esponjosas",
+   "Una lluvia suave que huele a fresa",
+   "Copos de nieve grandes como galletas",
+   "Un día de brisa, perfecto para las cometas",
+   "Niebla espesa como la nata montada",
+   "Un arcoíris justo después de la lluvia",
+   "Sol calentito y abejas zumbando",
+   "Un cielo lleno de estrellas que parpadean",
+   "Un viento bromista que roba sombreros",
+   "Charcos por todas partes, perfectos para saltar",
+   "Una tormenta que ruge como una tripa con hambre",
+   "Hojas doradas de otoño cayendo en espiral"
+  ]
+ },
+ "hooks": {
+  "dramatic": [
+   "{who} llega corriendo y sin aliento: ¡el duende se ha llevado {#tumble_thing}!",
+   "{foe} ha hecho un muro de almohadas en el único camino. ¿Cómo lo cruzas?",
+   "{foe} te reta a una carrera. ¡Quien pierda tiene que hacer un baile tonto!",
+   "¡{ally} se ha quedado en lo alto de un árbol altísimo y no puede bajar!",
+   "Un hechizo ha salido mal y {who} se ha convertido en rana. ¿Puedes ayudar?",
+   "La tierra tiembla. Algo grande se acerca, ¡y busca a {who}!",
+   "Tu {lost} está al otro lado de un río de gelatina burbujeante.",
+   "¡{foe} {#arrive}, y esta vez trae a tres amigos!",
+   "La pista de {thread} está dentro de una cueva, pero la cueva está roncando.",
+   "¡Una sombra traviesa agarra el mapa de {thread} y se mete corriendo en el bosque!",
+   "{who} necesita ayuda ahora mismo: {trouble}",
+   "¡{nemesis} ha pegado carteles por todas partes diciendo que cuentas trolas!",
+   "Justo al llegar a {place}, se apagan todas las luces. ¡Algo chilla!",
+   "{foe} te devolverá tu {lost}, pero solo si aciertas un acertijo.",
+   "¡{#tumble_critter} aparece de un salto y dice que {thread} está en un buen lío!"
+  ],
+  "quiet": [
+   "{who} comparte su merienda y te cuenta una historia sobre {thread}.",
+   "Un búho sabio sabe algo de {thread}. Cuesta un buen chiste.",
+   "{ally} te dibuja un mapa. Está un poco torcido, ¡pero ayuda!",
+   "Descansas bajo un árbol grande y recuperas un corazón. Entonces oyes algo: {rumour}",
+   "{#tumble_critter} quiere acompañarte en tu aventura.",
+   "{who} ha hecho una tarta, ¡y dentro hay una pista!",
+   "De vuelta en {place}, todo el mundo quiere saber de {thread}.",
+   "Encuentras {#tumble_sign} en el camino. ¡Alguien pequeñito pasó por aquí!",
+   "{who} te enseña una canción que abre puertas secretas.",
+   "Las estrellas parpadean siguiendo un dibujo. Parece una pista de {thread}.",
+   "{foe} te manda una carta que dice PERDÓN. ¿Será una trampa?",
+   "Alguien ha dejado {#tumble_thing} junto a tu puerta, con una nota que dice GRACIAS."
+  ]
+ },
+ "lines": {
+  "rumour": [
+   "¿A que no sabes qué? ¡{X}!",
+   "Las ardillas no paran de hablar de eso: {x}.",
+   "Chis, es un secreto: {x}.",
+   "Me lo dijo el búho, y el búho lo sabe todo: {x}.",
+   "Mi abuela dice que {x}. Las abuelas siempre tienen razón.",
+   "¡Pss! {X}. ¡Pásalo!"
+  ],
+  "any": [
+   "¿Qué le dijo un dragón a otro? ¡Qué calor hace en esta cueva!",
+   "¡Los héroes siempre encuentran otro camino!",
+   "Me da un poquito de miedo. ¿A ti también te da un poquito de miedo?",
+   "Tranquilidad. Todos los buenos cuentos tienen una parte difícil en el medio.",
+   "¿Quieres compartir mi merienda?",
+   "{#weather} Eso dice mi nariz.",
+   "Ten valor, sé amable y mira siempre debajo de las piedras.",
+   "Si alguna vez te pierdes, sigue a las luciérnagas."
+  ],
+  "enemy": [
+   "¡Chincha rabiña! ¡No me pillas, {hero}!",
+   "Este puente es MÍO. ¡Paga con un chiste o da la vuelta!",
+   "Hmpf. Otra vez tú.",
+   "¿Gruñir, yo? ¡Aquí quien gruñe eres tú!"
+  ]
+ },
+ "symbols": {
+  "sign": [
+   "unas huellecitas de barro",
+   "un rastro de migas de galleta",
+   "una pluma que brilla",
+   "un botón que se le cayó a alguien"
+  ],
+  "danger": [
+   "un gigante dormilón que puede despertarse",
+   "un puente que se tambalea mucho",
+   "una oca gruñona",
+   "un charco de gelatina resbaladiza"
+  ],
+  "offer": [
+   "un paseo a lomos de un dragón",
+   "un mapa mágico",
+   "un tarro de luciérnagas amigas",
+   "una bolsa de canicas brillantes"
+  ],
+  "oath": [
+   "Rayos y gominolas",
+   "Por mis bigotes",
+   "Chispas y fideos",
+   "Recórcholis"
+  ],
+  "saying": [
+   "Los héroes siempre encuentran otro camino.",
+   "Más vale un amigo en el bosque que dos mapas.",
+   "Hasta los dragones fueron pequeños una vez.",
+   "No cuentes las galletas antes de hornearlas."
+  ],
+  "weather": [
+   "Me pica la nariz. ¡Va a llover!",
+   "Hoy las nubes parecen ovejitas. ¡Buena señal!",
+   "El viento se está riendo. Agárrate el sombrero.",
+   "Hace tanto sol que las ranas llevan gafas de sol."
+  ],
+  "word": [
+   "Las ardillas dicen que",
+   "Todo el mundo cuchichea que",
+   "El búho dice que",
+   "Me ha dicho un pajarito que"
+  ],
+  "tumble_thing": [
+   "la llave dorada",
+   "la última galleta",
+   "el mapa mágico",
+   "la corona del rey",
+   "la mantita del dragoncito"
+  ],
+  "tumble_critter": [
+   "Una ardilla parlanchina",
+   "Un dragoncito diminuto",
+   "Una rana muy educada",
+   "Un búho sabio",
+   "Un duende con mocos"
+  ],
+  "tumble_sign": [
+   "unas huellecitas de barro",
+   "un rastro de migas de galleta",
+   "una pluma que brilla",
+   "una manopla perdida"
+  ],
+  "mood": [
+   "con harina en la nariz",
+   "tarareando una cancioncilla",
+   "con una cesta de algo calentito",
+   "con las botas llenas de barro y una gran sonrisa",
+   "bostezando, pero con ganas de verte",
+   "con un lazo mal atado",
+   "con el bolsillo lleno de bellotas",
+   "sin aliento de tanto correr",
+   "con una lista muy importante en la mano",
+   "con un gato dormido al hombro"
+  ]
+ },
+ "twist": [
+  "El duende lo sabía desde el principio, y también tiene que ver con {x}.",
+  "Todo viene de un lío muy tonto relacionado con {x}.",
+  "Un mapa secreto señala el camino hasta {x}."
+ ],
+ "gentle": true,
+ "own": [
+  "hooks",
+  "twist",
+  "lines.enemy",
+  "symbols.sign",
+  "symbols.danger",
+  "symbols.mood",
+  "symbols.oath",
+  "symbols.saying"
+ ]
+}

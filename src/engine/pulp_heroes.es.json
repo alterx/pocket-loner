@@ -1,0 +1,386 @@
+{
+  "tables": {
+    "place": [
+      "Un bar clandestino que nunca cerró, detrás de la cámara frigorífica de una floristería",
+      "La torre de radio en lo alto del edificio de la Gaceta, con su luz roja parpadeando",
+      "Una playa de vías a las tres de la madrugada, con los vagones precintados con plomo",
+      "Un callejón lleno de ropa tendida detrás de la lonja",
+      "El entresuelo de un cine palacio cerrado a cal y canto",
+      "La plataforma de amarre de un zepelín, con el viento aullando entre las vigas",
+      "Un comedor social en el sótano de una iglesia, con los cristales empañados",
+      "El anexo de archivos del ayuntamiento, cuando ya se ha ido el personal de limpieza"
+    ],
+    "trouble": [
+      "Una ametralladora escupe fuego desde un sedán que pasa, y la calle se vacía.",
+      "Llega la policía, y la gente del comisario tiene orden de disparar a la máscara en cuanto la vea.",
+      "Sacan del río a tu informante con una moneda de cinco centavos en la boca.",
+      "Una emisión de radio le cuenta a toda la ciudad dónde está tu escondite.",
+      "El rehén está conectado a una bomba con esfera de reloj, y las agujas avanzan.",
+      "Aparece de un salto otro vigilante enmascarado, detrás de la misma presa.",
+      "El edificio está en ruina, y la escalera de incendios se suelta bajo tus pies.",
+      "Alguien te ha cargado el atraco al banco, con tu tarjeta de visita en la escena.",
+      "Una multitud hipnotizada se vuelve hacia ti a la vez.",
+      "El puente levadizo se está alzando, y el coche de la huida acelera hacia el hueco.",
+      "Te han cortado los frenos, y la calle baja en línea recta hasta los muelles.",
+      "Quien presenció el crimen reconoce tu voz de tu vida de día.",
+      "Un bote de gas rueda por el suelo, silbando en verde.",
+      "Estallan los flashes de los reporteros, y la máscara se te escurre.",
+      "El juez suelta a quien sospechabas por un tecnicismo, y te dice adiós con la mano al salir.",
+      "Los estibadores cierran las verjas, y llevan garfios y trozos de tubería.",
+      "El zepelín suelta amarras contigo todavía en la pasarela.",
+      "La caja fuerte que abriste estaba vacía, y la alarma era silenciosa.",
+      "Se declara un incendio en la casa de vecinos, y la banda ha clavado las puertas.",
+      "El coche de tu aliado está aparcado frente a la guarida del villano."
+    ],
+    "quiet": [
+      "Un limpiabotas te cuenta qué coches han estado aparcados frente a la casa del juez.",
+      "La última edición de la Gaceta trae un anuncio por palabras escrito en tu código.",
+      "La camarera del bar abierto toda la noche te mantiene el café caliente y no pregunta nada.",
+      "Deja de llover, y por una vez la ciudad parece casi limpia.",
+      "Un guardia de ronda te pasa la copia en papel carbón de un informe que nunca se archivó.",
+      "Una banda de jazz toca una pieza lenta por los muertos, y todo el club se queda en silencio.",
+      "Un sobre anónimo contiene la llave de una taquilla de la estación central.",
+      "Una paloma en tu alféizar lleva un tubito con un mensaje dentro."
+    ],
+    "weather": [
+      "Lluvia que hace brillar el asfalto bajo el neón",
+      "Una niebla tóxica que convierte las farolas en manchurrones",
+      "Una ola de frío que congela las alcantarillas",
+      "Calor de agosto; todas las ventanas abiertas y todas las radios encendidas",
+      "Vapor que borbotea de las alcantarillas",
+      "Aguanieve que llega del río",
+      "Una tormenta que hace vibrar los cristales de los rascacielos",
+      "Humo de carbón suspendido sobre las casas de vecinos",
+      "Niebla que sube reptando desde los muelles",
+      "Una noche bochornosa sin un soplo de viento",
+      "La primera nieve, ya gris de hollín",
+      "Viento que aúlla entre las torres"
+    ]
+  },
+  "cast": {
+    "Mente criminal": [
+      "Todas las piezas del tablero son mías. Tú también, si quisieras verlo.",
+      "Desbarataste un plan. Yo tenía nueve.",
+      "Esta ciudad necesita mano firme, {hero}. La mía.",
+      "Mis guardaespaldas son leales, mis abogados son mejores, y mi paciencia se ha acabado."
+    ],
+    "Comisario de policía corrupto": [
+      "Aquí las pruebas tienen la extraña costumbre de perderse.",
+      "Dirijo un departamento limpio. Exactamente lo limpio que me conviene.",
+      "Una hazaña más de las tuyas y te cuelgo un asesinato.",
+      "En esta comisaría todo el mundo me debe algo."
+    ],
+    "Sumo sacerdote de culto": [
+      "Las estrellas se alinean sobre la ciudad. ¿No lo sientes?",
+      "Arrodíllate, y el Oscuro recordará tu cara con cariño.",
+      "Tus pistolas son juguetes ante lo que se avecina.",
+      "Cada alma de esta ciudad es una vela. Pienso encenderlas todas."
+    ],
+    "Científico loco": [
+      "La humanidad es un borrador. Yo estoy escribiendo la edición definitiva.",
+      "No te muevas. Solo te dolerá el resto de tu vida.",
+      "El suero funciona. Los efectos secundarios están en estudio.",
+      "Me llamaron poco ético. Yo lo llamo progreso."
+    ],
+    "Matón del jefe criminal": [
+      "No es nada personal. El jefe paga y yo cumplo.",
+      "Tengo cien balas y toda la noche.",
+      "Un profesional no falla dos veces.",
+      "Lárgate, {hero}. Me sabría mal gastar una bala en tanto heroísmo."
+    ],
+    "Juez corrupto": [
+      "Orden en mi sala. Mi sala, mis órdenes.",
+      "La justicia es ciega, {hero}. Yo solo le indico por dónde ir.",
+      "Estudiaré el caso con detenimiento. Y el sobre también.",
+      "La fianza queda fijada en lo que no puedas pagar."
+    ],
+    "Espía extranjero": [
+      "Los secretos de tu país están mal guardados. Casi resulta ofensivo.",
+      "Yo sirvo a mi nación. Tú, a la tuya. No lo convirtamos en algo personal.",
+      "La radio de mi maleta lo oye todo.",
+      "Tengo seis pasaportes, {hero}. Ninguno es mío."
+    ],
+    "Magnate industrial": [
+      "Sindicatos, vigilantes, periodistas. Gastos del negocio.",
+      "Soy dueño de la fábrica, del periódico y del senador. ¿Y tú de qué eres dueño?",
+      "El progreso tiene un precio, y siempre lo paga otro.",
+      "Mi seguridad privada va mejor armada que la Guardia Nacional."
+    ],
+    "Fugado del manicomio": [
+      "Los médicos decían que nunca saldría. Los médicos decían muchas cosas.",
+      "Recuerdo cada nombre de cada historial. Todos y cada uno.",
+      "Responderán por lo que hicieron en aquel sótano.",
+      "No me mandes de vuelta. Por favor. Cualquier cosa menos eso."
+    ],
+    "Contrabandista del mercado negro": [
+      "Si lo quieres, te lo consigo. Lo que no preguntas es de dónde.",
+      "Los guardacostas cobran de mí. El capitán del puerto, también.",
+      "¿Quién es ese de detrás de ti? Nada, nada. Son los nervios.",
+      "Solo efectivo, {hero}. La confianza sale demasiado cara."
+    ],
+    "Asesino ocultista": [
+      "La profecía lleva tu nombre. Lo siento.",
+      "Camino por donde van las sombras. No puedes seguirme.",
+      "Me atan reglas más antiguas que esta ciudad. Agradécelo.",
+      "Saca un símbolo sagrado si quieres. Solo te dará un minuto."
+    ],
+    "Reportero corrupto": [
+      "¿La verdad? La verdad no vende periódicos.",
+      "Dame una declaración, o me la invento por ti.",
+      "A mis patrocinadores les vienes mejor como mala noticia, {hero}. Así que eso eres.",
+      "Invítame a una copa y te cuento el titular de mañana."
+    ],
+    "Teniente de banda": [
+      "Esta manzana es nuestra. Estás invadiendo.",
+      "El jefe dice que soy el siguiente en la línea. Y tú estorbas.",
+      "Repítelo. Atrévete.",
+      "Respeto, {hero}. Es lo único que quiero. Eso y tu cartera."
+    ],
+    "Inventor demente": [
+      "Te doy la bienvenida a mi taller. Cuidado con el cable trampa. No, con el otro.",
+      "La máquina perfecta mata con elegancia. Mira.",
+      "¿Crees que tus cachivaches son ingeniosos? Qué ternura.",
+      "Toda trampa mortal necesita a alguien que la pruebe, {hero}."
+    ],
+    "Villano hipnotizador": [
+      "Mira el reloj. Adelante y atrás. Adelante y atrás.",
+      "El alcalde baila cada vez que chasqueo los dedos.",
+      "Tienes una voluntad fuerte, {hero}. Así es más divertido doblegarla.",
+      "No apartes la mirada. ¿Por qué ibas a querer apartarla?"
+    ],
+    "Espía de la alta sociedad": [
+      "Cariño, los secretos son las únicas joyas que nunca pasan de moda.",
+      "Cada fiesta es un campo de batalla. Yo solo me visto mejor para la ocasión.",
+      "Medio gabinete me contó sus secretos. Entre cóctel y cóctel.",
+      "Las perlas son preciosas, {hero}. Estas, además, están envenenadas."
+    ],
+    "Detective renegado": [
+      "Llevo placa. Eso me da la razón.",
+      "En mi pasado hay cosas que me llevarían a la horca. No escarbes.",
+      "Siembro pruebas como un jardinero. Con cuidado, y en su temporada.",
+      "Asuntos Internos no puede tocarme. Tú tampoco."
+    ],
+    "Asesino de culto": [
+      "Los fieles te han juzgado, hereje.",
+      "Mi hoja está bendecida. La tuya solo está afilada.",
+      "No te odio. Obedezco.",
+      "Reza, {hero}. No cambia nada, pero reza."
+    ],
+    "Arreglador político": [
+      "Las elecciones se ganan antes de que se emita el primer voto.",
+      "Tengo un expediente de cada concejal de esta ciudad.",
+      "¿Un permiso? ¿Un indulto? ¿Un nombre limpio? Todo está en venta.",
+      "¿Demasiados enemigos? Eso no existe. Solo existen pocos expedientes."
+    ],
+    "Luchador clandestino": [
+      "El ring está libre. ¿Te apetece un asalto?",
+      "No peleo por dinero. El dinero es solo cómo llevan la cuenta.",
+      "Pégame. Venga. Lo aguanto.",
+      "Una pelea más, {hero}, y lo dejo. Eso digo siempre."
+    ],
+    "Perista y falsificador": [
+      "No te conozco. Nunca te he conocido. Bueno, ¿qué necesitas?",
+      "Papeles, pasaportes, escrituras. Lo que te deje dormir en paz.",
+      "La mercancía caliente se enfría muy bien en mi trastienda.",
+      "Mantén a la poli lejos de mí y no te faltarán papeles."
+    ],
+    "Sacerdote corrupto": [
+      "El confesionario es sagrado, {hero}. Y muy rentable.",
+      "Dios perdona. El consejo parroquial necesita algo más de convencimiento.",
+      "Algunas noches me pregunto si alguien ahí arriba escucha siquiera.",
+      "Los donativos mantienen las luces encendidas. Y los secretos dentro."
+    ],
+    "Sujeto experimental": [
+      "Duele. Siempre duele. Ayúdame a salir.",
+      "Me hicieron más fuerte. Nunca hicieron que parara.",
+      "Oigo las agujas acercándose por el pasillo.",
+      "No dejes que me lleven otra vez al laboratorio."
+    ],
+    "Dueño de club nocturno": [
+      "Todo el mundo viene a mi club. Hasta la gente que no debería.",
+      "La orquesta toca hasta que yo diga basta.",
+      "Mis porteros no hacen preguntas. Las contestan.",
+      "Tómate una copa, invita la casa, {hero}. Y luego fuera de mi casa."
+    ],
+    "Terrorista internacional": [
+      "Esta ciudad está podrida. Yo solo saco la podredumbre a la luz.",
+      "La revolución no negocia.",
+      "Todo piso franco tiene una puerta trasera. La mía no la encontrarás.",
+      "La historia me llamará héroe. Tú serás una nota a pie de página."
+    ],
+    "Matriarca de familia criminal": [
+      "Primero la familia. Luego la familia. Luego lo que sobre.",
+      "Siéntate. Come. Después hablamos de negocios.",
+      "Toca a mis hijos y el río será tu cama.",
+      "He enterrado a tres rivales y he sobrevivido a otros cuatro, {hero}. Cuida esos modales."
+    ],
+    "Bibliotecario ocultista": [
+      "Algunos libros muerden. Ese es el que más fuerte muerde.",
+      "Los quemalibros vienen a por mis estanterías. No pienso permitirlo.",
+      "Yo estudio la oscuridad, {hero}. No la adoro. Casi nunca.",
+      "Este tomo no sale de la sala de lectura. O la sala de lectura podría irse con él."
+    ],
+    "Villano de la radio": [
+      "Buenas noches, ciudad. No se muevan del dial. Y obedezcan.",
+      "Esta noche mi voz está en cada cocina y en cada dormitorio.",
+      "¿Contraemisiones? Qué monada. La frecuencia es mía.",
+      "¿Oyes ese zumbido, {hero}? Es toda la ciudad dándome la razón."
+    ],
+    "Artista de circo": [
+      "Damas y caballeros, niños de todas las edades... y tú.",
+      "El espectáculo debe continuar. Aunque tú no continúes.",
+      "Mis leones tienen hambre, y tú hueles a serrín.",
+      "Todo número necesita voluntarios. Pasen y vean."
+    ],
+    "Agente del gobierno": [
+      "Asunto federal. Apártate.",
+      "Tengo órdenes, papeleo y muy poca paciencia con las máscaras.",
+      "Sabemos quién eres, {hero}. Solo nos falta decidir qué hacemos al respecto.",
+      "Primero los políticos corruptos. Luego los vigilantes. Estás en la lista."
+    ],
+    "Operador de fumadero de opio": [
+      "Quédate un rato. Olvida tus penas. La primera pipa es gratis.",
+      "Mi clientela es muy fiel. No le queda otra.",
+      "Los cruzados de la moral vienen y van. El humo se queda.",
+      "Se te ve el cansancio, {hero}. A todo el mundo se le ve antes de entrar."
+    ],
+    "Vigilante rival": [
+      "Esta es mi ciudad. Fuera de mis tejados.",
+      "Tu código es blando. El mío da resultados.",
+      "Queremos lo mismo. No me obligues a demostrar que lo quiero más.",
+      "La próxima vez, {hero}, no te los dejaré atados."
+    ],
+    "Médico del manicomio": [
+      "Fascinante. Túmbate y háblame de tus pesadillas.",
+      "Una mente no es más que una cerradura. Y yo tengo muchísimas llaves.",
+      "Mis pacientes nunca se quejan. Ya no.",
+      "Cada historial de este manicomio dice exactamente lo que yo quiero."
+    ],
+    "Falsificador de arte": [
+      "¿La obra maestra del museo? La pinté el martes pasado.",
+      "Un experto no es más que alguien a quien aún no he engañado.",
+      "La perfección no es delito, {hero}. Venderla, sí.",
+      "Las pinceladas son mías. La firma es de la historia."
+    ],
+    "Jefe de los trabajadores del muelle": [
+      "Aquí no se descarga nada de un barco sin mi permiso.",
+      "Mis cuadrillas trabajan duro. La carga desaparece. Es un misterio.",
+      "Crúzate en mi camino y cada caja de este puerto llevará tu nombre.",
+      "La huelga se acaba cuando yo diga que se acaba."
+    ],
+    "Chantajista de la alta sociedad": [
+      "Una fotografía, {hero}. No hace falta más para acabar con una carrera.",
+      "Yo no acepto dinero. Acepto favores. Valen más.",
+      "En mi caja de seguridad guardo la dignidad de media ciudad.",
+      "Sonríe. Estás en la lista de alguien. Puede que en la mía."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} por la claraboya, sangrando, con un libro de cuentas capaz de tumbar el ayuntamiento.",
+      "Un reflector pinta tu símbolo en las nubes. Alguien te llama, y no es gente amiga.",
+      "{foe} toma rehenes en {place} y pide por radio que vayas tú, con nombre y todo.",
+      "Tu {lost} aparece en la escena de un crimen, colocado justo al lado del cadáver.",
+      "{nemesis} ha comprado la última edición. El titular de mañana es tu verdadero nombre.",
+      "Un sedán negro sigue a {who} desde {place}. Luego se le une otro.",
+      "Las sirenas aúllan por toda la ciudad {#when}. Algo grande está ardiendo: {trouble}",
+      "Han detenido a {ally}, y el comisario se lo está tomando como algo personal.",
+      "Un cuerpo cae desde el tejado de {place} y aterriza sobre el capó de tu coche.",
+      "Todas las radios del bar cambian a la misma emisora. Una voz habla de {thread}.",
+      "{who} te apunta con una pistola, con las manos temblando, {#mood}.",
+      "Se va la luz en todo el distrito, y empiezan los disparos en la oscuridad.",
+      "{foe} ha minado {place} y te ha dejado un acertijo en vez de una mecha.",
+      "Un zepelín sobrevuela la ciudad a baja altura, soltando octavillas con tu cara.",
+      "Alguien ha puesto una bomba en el periódico que iba a publicar la verdad sobre {thread}."
+    ],
+    "quiet": [
+      "{who} se sienta en tu reservado del bar y pide dos cafés, uno para ti.",
+      "Un limpiabotas tiene noticias sobre {thread}, y quiere veinticinco centavos por ellas.",
+      "{ally} te ha cosido el abrigo y te ha dejado una nota en el bolsillo.",
+      "En {place} el jazz suena bajito, y {who} tiene ganas de hablar.",
+      "Encuentras {#sign} en el callejón de detrás de la comisaría.",
+      "Un serial radiofónico de madrugada cuenta una historia sospechosamente parecida a {thread}.",
+      "Lluvia en la ventana, la ciudad en calma por una vez, y una llamada de {who}.",
+      "Una noche tranquila en {place}. Quien sirve en la barra se inclina hacia ti: {rumour}",
+      "{who} {#wants}, y propone un sitio para verse: el embarcadero, a medianoche.",
+      "Una copia en papel carbón de un informe policial sobre {thread} aparece en tu buzón.",
+      "{who} te trae un bocadillo y un rumor de los muelles.",
+      "Llega una fotografía antigua sin ninguna nota: eres tú, sin máscara, hace años."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En la calle se dice que {x}.",
+      "Todos los taxistas lo comentan: {x}.",
+      "No lo publiques, pero {x}.",
+      "Lo oí en el puesto del limpiabotas: {x}.",
+      "En la comisaría lo saben, pero nadie habla: {x}.",
+      "Anoche lo oí en un bar clandestino: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Esta ciudad se come a la gente. Que no te coma a ti.",
+      "Aquí todo el mundo cobra bajo cuerda. El truco es saber quién cobra qué.",
+      "El sombrero bien calado y la voz aún más baja.",
+      "Una noche como esta, alguien acaba en el río.",
+      "{#weather} Mala noche para el trabajo honrado.",
+      "Los periódicos mienten. La radio miente más alto.",
+      "En esta ciudad no hago preguntas. Las preguntas traen respuestas, y las respuestas te matan."
+    ],
+    "enemy": [
+      "Bonita máscara. La colgaré en mi pared.",
+      "No puedes salvar a todo el mundo, {hero}. Ni siquiera a ti.",
+      "Esta ciudad es nuestra. Tú solo eres un rumor.",
+      "La próxima vez no fallaré."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un cargador de tambor vacío en la cuneta",
+      "una tarjeta de visita con una huella roja",
+      "carmín en una colilla",
+      "marcas de neumáticos que terminan en el río",
+      "una caja de cerillas de un bar clandestino"
+    ],
+    "danger": [
+      "un sedán con las luces apagadas",
+      "un francotirador en el depósito de agua",
+      "un poli comprado",
+      "un paquete que hace tictac"
+    ],
+    "offer": [
+      "un soplo desde dentro",
+      "unos papeles limpios",
+      "un nombre del libro de cuentas del comisario",
+      "un viaje lejos de la ciudad"
+    ],
+    "oath": [
+      "Santo cielo",
+      "Recontra",
+      "Por el amor de Dios",
+      "Madre mía de mi vida"
+    ],
+    "saying": [
+      "En esta ciudad, la ley es quien empuña la pistola.",
+      "Todo callejón tiene dos salidas. Encuentra la segunda.",
+      "El dinero habla, y el plomo discute.",
+      "Los muertos no pagan deudas, así que los vivos pagan el doble."
+    ],
+    "weather": [
+      "Otra vez lluvia. Al menos lava la sangre de las calles.",
+      "Esta noche la niebla es tan espesa que no se ven ni los reflectores.",
+      "Hace frío como para helar el río. Eso no frenará a los cadáveres."
+    ],
+    "word": [
+      "En la calle se dice que",
+      "Los taxistas dicen que",
+      "En los muelles cuentan que",
+      "La última edición dice que"
+    ]
+  },
+  "twist": [
+    "{X} cobra del mismo jefe al que persigues.",
+    "{X} sale en el noticiario, justo detrás del alcalde.",
+    "{X} sabe exactamente quién eres bajo la máscara."
+  ]
+}

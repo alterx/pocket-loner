@@ -1,0 +1,237 @@
+{
+  "tables": {
+    "place": [
+      "Una azotea sobre el barrio de los tintoreros, con telas mojadas restallando al viento",
+      "El patio de un caravasar abarrotado de camellos y de riñas",
+      "Una sala de copistas de la Pluma del escriba, con tinta secándose en cada mesa",
+      "Un hammam donde el vapor esconde las caras y suelta las lenguas",
+      "Un pozo seco al borde de una salina",
+      "La cubierta de un dhow fondeado frente a una isla sin nombre",
+      "El puesto de un perfumista en lo más hondo del zoco cubierto",
+      "El jardín del visir, todo fuentes y setos que escuchan"
+    ],
+    "trouble": [
+      "Los agentes del Velo susurrante han vendido tu descripción a tres compradores a la vez.",
+      "Alguien te deja en la mano una pluma negra de las Sombras del desierto: han pagado por una muerte.",
+      "La Media luna dorada dobla el precio del agua en el oasis, y la caravana te echa la culpa.",
+      "La lámpara que compraste en el zoco está tibia al tacto, y algo se ríe dentro.",
+      "Los mercenarios del Puño de hierro cierran las puertas de la ciudad y exigen un peaje en oro o en sangre.",
+      "Un ritual del Círculo místico sale mal, y la calle se llena de un humo que recuerda caras.",
+      "El guía jura que las estrellas se han movido, y la caravana está a dos días del agua más cercana.",
+      "Un guardia de palacio encuentra en tu bolsa el sello robado del sultán."
+    ],
+    "quiet": [
+      "Un cuentacuentos de la plaza empieza un relato sobre ti.",
+      "Un escriba de la Pluma del escriba te pide copiar tu mapa.",
+      "Te sirven dátiles y té con menta sin decir palabra.",
+      "Una criatura te vende un amuleto azul contra el mal de ojo.",
+      "Llega una caravana de Samarcanda con sedas y chismes.",
+      "La llamada a la oración flota sobre los tejados al atardecer.",
+      "Un cetrero te deja sostener un halcón con caperuza enjoyada.",
+      "Encuentras un verso grabado en la pared de un pozo."
+    ],
+    "weather": [
+      "Calor que hace temblar el aire sobre las dunas",
+      "Una noche fría de desierto bajo un cielo atestado de estrellas",
+      "Un viento caliente del sur cargado de arena",
+      "Bruma marina entrando en el puerto al amanecer",
+      "Aire quieto y espeso de jazmín",
+      "Un chaparrón repentino que inunda el uadi",
+      "Un sol rojo de polvo que nunca acaba de salir",
+      "Brisa de mar que sacude las celosías",
+      "Una calima tan densa que desaparecen los minaretes",
+      "Una luna creciente muy fina y escarcha en la arena",
+      "Nubarrones sobre las montañas y ni una gota abajo",
+      "Mediodía sofocante; hasta las moscas descansan"
+    ]
+  },
+  "cast": {
+    "Culto de asesinos": [
+      "Ya estamos dentro de tu casa. Siempre lo hemos estado.",
+      "Se escribe un nombre. Se tacha un nombre. Eso es todo lo que hacemos.",
+      "No bebas nada que no hayas servido tú, {hero}.",
+      "El maestro de la montaña te manda saludos. La respuesta no te va a gustar."
+    ],
+    "Cíclope": [
+      "Con un ojo me basta. Y te estoy viendo.",
+      "Esa hoja la forjé yo. Todo lo que vale la pena robar aquí es mío.",
+      "Primero el oro. Luego hablamos. Luego, a lo mejor, te vas.",
+      "¿Cómo te llamas? Tu nombre de verdad. A mí no me engañan dos veces."
+    ],
+    "Djinn (genio)": [
+      "Lo de los tres deseos es un cuento para críos. Uno, y bien formulado. Piénsalo.",
+      "Diez mil años en una lámpara, ¿y me pides oro? Qué poca cosa.",
+      "Libérame, {hero}, y te deberé algo que ningún sultán puede pagar.",
+      "Cuidado. Oigo también el deseo que no dices en voz alta."
+    ],
+    "Sultán efreet": [
+      "Arrodíllate en el suelo de bronce. Solo quema un poco.",
+      "Mi ciudad de fuego tiene sitio para un sirviente más.",
+      "Los espíritus del agua suplican. Los del fuego ordenan. Aprende la diferencia.",
+      "Tráeme la perla del marid y dejaré pasar tu caravana sin quemarla."
+    ],
+    "Ghul": [
+      "¡Eh, tú! Por aquí hay agua. Sigue mi voz.",
+      "Llevé la cara de tu guía durante tres días. Ni te diste cuenta.",
+      "El desierto es generoso. Siempre me manda a alguien.",
+      "No me mires los pies. Mira el oasis. ¿A que es precioso?"
+    ],
+    "Hashshashin": [
+      "Me ordenaron vigilarte, no matarte. Todavía.",
+      "A mí me prometieron el paraíso. Tú solo eres un recado.",
+      "Puedo esperar tres noches en una viga. ¿Aguantas tú tanto sin dormir?",
+      "¿Quién me envía? Pregúntaselo a la última persona a la que hiciste enfadar."
+    ],
+    "Ifrit": [
+      "¿Lo hueles? Algo tuyo ya está ardiendo.",
+      "Me encantan las ciudades de noche. Tantas lámparas. Tantas cortinas.",
+      "Átame con palabras, si conoces las adecuadas. No las conoces.",
+      "Cada fuego que enciendes, {hero}, es una puerta por la que puedo pasar."
+    ],
+    "Jinn-vampiro": [
+      "Mírame a los ojos. Solo un momento. Así.",
+      "El alba queda tan lejos, y te pesa tanto el sueño.",
+      "Bailé en la boda del viejo sultán. Hace doscientos años.",
+      "Invítame a entrar. Son palabras sencillas. Dilas."
+    ],
+    "Lamia": [
+      "Qué joyas tan bonitas. ¿Quieres probártelas? Al final, todo el mundo quiere.",
+      "Acércate. De cerca mi voz suena más suave.",
+      "Los sacerdotes han intentado echarme. Guardo sus cuentas de oración en una caja.",
+      "Quien sale de mi jardín vuelve. Siempre."
+    ],
+    "Marid": [
+      "Cada pozo de esta tierra bebe con mi permiso.",
+      "Bebiste de mi manantial sin pedir permiso. Eso es una deuda.",
+      "Los nómadas maldicen mi nombre y luego rezan para que llueva. Qué gracia.",
+      "Tráeme un regalo digno del mar y cruzarás sin mojarte los pies."
+    ],
+    "Señor momia": [
+      "Yo ya reinaba cuando tu lengua no tenía palabra para «rey».",
+      "La lámpara de tus ladrones me despertó. Dales las gracias antes de que mueran.",
+      "Cada grano de arena de esta tumba está contado. Has movido tres.",
+      "Arrodíllate, y quizá tus huesos me sirvan bien."
+    ],
+    "Naga": [
+      "Este templo tiene una sola puerta, y la custodio yo. Responde o da media vuelta.",
+      "El agua recuerda quién la envenenó. Yo también.",
+      "He velado este lugar durante nueve generaciones de los tuyos.",
+      "Descálzate. Pisas piedra sagrada."
+    ],
+    "Nephilim": [
+      "Soy el juicio del que te advirtieron tus mayores.",
+      "Mi sangre cayó del cielo. Pienso volver a subir.",
+      "De rodillas o de pie, para mí tienes la misma altura.",
+      "Tus pecados son pequeños, {hero}. Eso es lo peor de ellos."
+    ],
+    "Peri": [
+      "Descansa. Aquí las rosas no dejan pasar las pesadillas.",
+      "Puedo curar la herida, pero no lo que la causó.",
+      "En el desierto, una buena obra se oye más que cualquier rezo.",
+      "El hechicero oscuro anda cerca. Esconde la lámpara y mantén limpio el corazón."
+    ],
+    "Qareen": [
+      "Sé lo que ibas a decir. Yo iba a decirlo también.",
+      "Nacimos la misma noche, {hero}. ¿No lo sabías?",
+      "Cada mentira que cuentas, yo la cuento mejor.",
+      "Levanta la mano izquierda. ¿Ves? Yo también."
+    ],
+    "Rakshasa": [
+      "Qué cara tan encantadora. Creo que me la quedo un rato.",
+      "La persona santa que me enviaste sigue de visita en mi casa. Y seguirá.",
+      "¿Plata? Qué grosería. Con la educación que te estaba mostrando.",
+      "En cada corte hay uno de los nuestros, con la túnica de otra persona."
+    ],
+    "Shaitan (demonio)": [
+      "Yo nunca te obligo a nada. Solo susurro primero.",
+      "La ira es una buena lámpara. Déjame que le arregle la mecha.",
+      "Ya me lo agradecerás. Todo el mundo lo hace, al final del todo.",
+      "Enséñame un símbolo sagrado. He visto tantos que ya me aburren."
+    ],
+    "Simurgh": [
+      "He visto acabarse este mundo tres veces. Siéntate, criatura.",
+      "Toma una pluma. Quémala si me necesitas.",
+      "Una vez vinieron treinta pájaros en busca de un rey. Lo que importaba era la búsqueda.",
+      "Lo que buscas, {hero}, también te está buscando."
+    ],
+    "Esfinge": [
+      "Responde y pasarás. Falla y te quedarás. Para siempre es mucho tiempo.",
+      "¿Qué tiene boca y no habla, tiene cama y no duerme? Piensa.",
+      "Guardo lo que los sabios codician. Al principio siempre son muy educados.",
+      "Las respuestas ingeniosas me aburren. Dame una verdadera."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} con una lámpara de latón envuelta en trapos, y te suplica que no la toques.",
+      "Una daga de las Sombras del desierto clava una nota en tu puerta. En ella aparece {who}.",
+      "{foe} ha comprado al jefe de la caravana. Te enteras a mitad de las dunas.",
+      "{foe} {#arrive} con el sello del sultán, {#when}. Los guardias obedecen.",
+      "{ally} pidió un deseo en tu nombre. El jinn ha venido a cobrar.",
+      "Una tormenta de arena se traga el camino a {place}, y de ella sale el problema: {trouble}",
+      "En el zoco acusan de robo a {who}, y el cadí te mira a ti.",
+      "{faction} te ofrece un sitio en su mesa. Lo que busca no es ningún secreto: {goal}.",
+      "Tu {lost} aparece a la venta en el bazar, y el vendedor sabe cómo te llamas.",
+      "{nemesis} le ha susurrado tu nombre a un jinn.",
+      "Un cuentacuentos de la plaza narra tu historia, y termina con tu muerte. ¿Quién ha pagado?",
+      "El visir te hace llamar {#when}. El asunto es {thread}.",
+      "{who} {#wants}, y lo jura sobre una lámpara. Los jinn se toman muy en serio esos juramentos.",
+      "El Velo susurrante vende {thread} al mejor postor. Y no eres tú.",
+      "{foe} te ofrece {#offer}, sellado con lacre y perfumado con veneno."
+    ],
+    "quiet": [
+      "Con un té dulce, un anciano nómada te cuenta cómo empezó {thread}, hace mucho.",
+      "{who} te manda una cesta de higos. Debajo de los higos, una nota doblada.",
+      "Un escriba de la Pluma del escriba anota todo lo que sabes de {thread}.",
+      "En el hammam, entre el vapor y los chismes: {rumour}",
+      "{ally} te enseña unas palabras de la lengua del desierto. Te servirán más adelante.",
+      "Duermes bajo las estrellas junto al oasis y sueñas con {place}.",
+      "Un poeta del café recita un verso sobre {thread}. ¿Casualidad?",
+      "{who} te enseña un mapa hecho jirones. Le falta una esquina.",
+      "Llega una caravana de {place} con sedas, especias y noticias de {who}.",
+      "El mercado nocturno está en calma. Un vendedor de amuletos te ofrece {#offer}.",
+      "Encuentras {#sign} en el polvo del patio. Alguien llegó antes que tú.",
+      "{#word} {faction} está comprando todos los camellos de la ciudad. ¿Para qué?"
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En el bazar dicen que {x}.",
+      "Me lo juró un camellero: {x}.",
+      "En el café no se habla de otra cosa: {x}.",
+      "Mi primo lo oyó del cocinero del visir: {x}.",
+      "Esto me lo vendió barato el Velo susurrante: {x}.",
+      "{#word} {x}. Ojalá sea verdad."
+    ],
+    "any": [
+      "Siéntate. En esta casa, el huésped come antes de preguntar.",
+      "El desierto no guarda secretos. Solo los entierra para más tarde.",
+      "Cada cuento lleva otro cuento dentro. ¿Cuál quieres?",
+      "El oro abre puertas. La bondad abre más, aunque más despacio.",
+      "{#weather} Los camellos lo sabían antes que nosotros.",
+      "Para eso tengo un primo. Tengo un primo para todo.",
+      "Aquí no. Las paredes de esta ciudad tienen oídos, y los oídos tienen dueño.",
+      "Pregúntamelo otra vez después del tercer té."
+    ],
+    "enemy": [
+      "El desierto es muy grande, {hero}, y nadie va a buscarte en él.",
+      "Mis espadas están pagadas. Las tuyas no.",
+      "Sal de la ciudad antes del alba, o saldrás dentro de un saco.",
+      "Sé en qué caravasar duermes."
+    ]
+  },
+  "symbols": {
+    "sign": ["un escorpión clavado en una puerta", "henna fresca en la mano de un guardia dormido", "olor a sándalo donde no debería haberlo", "una cuenta azul partida en dos"],
+    "danger": ["el trato de un jinn", "las espadas a sueldo del Puño de hierro", "arenas movedizas bajo una costra lisa", "una copa envenenada en un banquete"],
+    "offer": ["un viaje en alfombra voladora", "un sitio en la mesa del visir", "un mapa hasta una ciudad bajo la arena", "agua, la moneda más cara"],
+    "oath": ["Por las siete arenas", "Por las barbas de mi padre", "Lámpara y anillo", "Por el sello de Salomón"],
+    "saying": ["Confía en tu suerte, pero ata tu camello.", "Los perros ladran y la caravana pasa.", "Un cuento nunca acaba; solo espera a la noche siguiente.", "La paciencia es la llave de todas las cerraduras."],
+    "weather": ["El viento está hablando. Tormenta de arena al anochecer.", "Hace calor para cocer pan en las piedras.", "Nubes en las montañas. Esta noche correrán los uadis.", "Las estrellas brillan mucho. Noche fría."],
+    "word": ["En el bazar dicen que", "Cuentan los narradores que", "Los camelleros dicen que", "En palacio se rumorea que"]
+  },
+  "twist": [
+    "Lo anunciaba un cuento que nadie terminó: {x}.",
+    "Hay un jinn metido en esto, y tiene que ver con {x}.",
+    "El hilo lleva de vuelta al bazar, y a {x}."
+  ]
+}

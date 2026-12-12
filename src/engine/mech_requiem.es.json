@@ -1,0 +1,219 @@
+{
+  "tables": {
+    "place": [
+      "Un cementerio de mechs donde los armazones oxidados forman filas como lápidas",
+      "Un taller de campaña lleno de lonas y actuadores colgando",
+      "La cabina de un mech derribado, todavía caliente",
+      "Una línea de metro inundada que sirve de túnel de suministros",
+      "Un hotel de alto el fuego en una ciudad neutral, lleno de delegados y espías",
+      "Un hospital de campaña en una galería comercial destripada",
+      "Un campo de refugiados levantado entre las piernas de un mech muerto",
+      "Un puesto de escucha ártico medio enterrado en la nieve",
+      "Una llanura de cráteres que la gente de la zona llama los Campos Lunares",
+      "Un mercado negro de piezas de mech bajo una autopista elevada",
+      "Un puesto de observación en una azotea, sobre un horizonte en ruinas",
+      "Una cúpula climática que protege el último huerto de la región",
+      "Un paso de montaña erizado de viejas fortificaciones",
+      "Una playa de vías donde cargan mechs bajo redes de camuflaje",
+      "Una plataforma de investigación flotante de la Alianza Pan-Pacífico",
+      "Un bar de pilotos decorado con escotillas de unidades caídas",
+      "Un bosque regenerado que se está tragando una base aérea abandonada",
+      "Un erial tóxico salpicado de banderas de peligro descoloridas",
+      "Un búnker de mando subterráneo donde zumban servidores viejos",
+      "Una cooperativa agrícola de la Coalición del Sur con un mech de guardia en la puerta",
+      "Un pueblo minero del Frente Africano Unido rodeado de torres de vigilancia",
+      "Un depósito de suministros del Dominio Euroasiático tras tres vallas",
+      "Una carpa de prensa de la Federación Atlántica cerca del frente",
+      "Un puente que ha cambiado de manos cinco veces este año",
+      "Una ciudad costera anegada donde solo asoman las torres",
+      "Un patio de desfiles de mechs en una capital lejos de la guerra",
+      "Una desalinizadora que ambos bandos han acordado no bombardear",
+      "Un paso fronterizo en una carretera que ningún camión usa desde hace años",
+      "Una aldea quemada donde un mech cayó a través de una casa",
+      "Un hangar de mantenimiento que huele a refrigerante y a café frío"
+    ],
+    "trouble": [
+      "El reactor tose, se cala y no quiere volver a arrancar.",
+      "Un mech fantasma sale de la niebla sin piloto y con las armas calientes.",
+      "Un pulso EMP apaga tus pantallas y te deja a ciegas dentro de la cabina.",
+      "La vigilancia por satélite capta tu firma térmica en una zona donde oficialmente no estás.",
+      "El alto el fuego se rompe cuando estás a medio cruzar la tierra de nadie.",
+      "Quien te paga cambia de bando durante la noche, y ahora tus órdenes apuntan a tus antiguos aliados.",
+      "Una banda de chatarreros con mechs soldados a trozos corta la carretera y exige peaje.",
+      "El suelo del edificio en ruinas cede bajo el peso de tu mech.",
+      "Un proyectil sin estallar bloquea el único camino posible.",
+      "Un enjambre de drones fija tu posición y empieza a dar vueltas.",
+      "Alguien de la prensa emite en directo a tu mech disparando cerca de civiles, y las imágenes ya circulan.",
+      "Han manipulado tu caja negra, y los registros dicen que hiciste algo que no hiciste.",
+      "Un actuador se agarrota a media zancada y el mech se inclina hacia el río.",
+      "Un piloto rival te reta delante de todos, y negarte te costaría tu unidad.",
+      "Tu convoy diplomático cae en una emboscada de gente con los colores de tu propio bando.",
+      "Llega un inspector del tratado justo cuando están descargando las armas prohibidas.",
+      "Una IA rebelde secuestra tu sistema de puntería y empieza a elegir sus propios blancos.",
+      "La milicia local toma como rehén a tu equipo de mantenimiento.",
+      "La lluvia tóxica se come una junta y la alarma de la cabina empieza a chillar.",
+      "Tu lanzamiento de suministros cae en territorio enemigo, bien marcado con la insignia de tu unidad.",
+      "Revienta un conducto de refrigerante y tu mech empieza a sobrecalentarse en pleno combate.",
+      "Un informante vende tu ruta de patrulla al otro bando.",
+      "El puente que necesitas está minado, y quien colocó las cargas ha desaparecido.",
+      "Aparece un mech de asalto pesado donde inteligencia juraba que no había ninguno.",
+      "El canal de mando enmudece, y la última orden era resistir a toda costa.",
+      "Un crío cruza corriendo delante de tu mech en pleno tiroteo.",
+      "El enlace neural da un pico y, por un instante, los daños del mech te duelen en el cuerpo.",
+      "Los refugiados que escoltas se niegan a seguir, convencidos de que los llevas a una trampa.",
+      "Una tormenta de arena se traga a tu escuadra y los sensores muestran fantasmas por todas partes.",
+      "Alguien ha robado los códigos de arranque de tu mech."
+    ],
+    "quiet": [
+      "Un mecánico tararea mientras aprieta los pernos de la rodilla de tu mech.",
+      "Encuentras clavado en la pared del hangar un dibujo infantil de tu mech.",
+      "El alto el fuego dura lo justo para que los dos bandos entierren a sus muertos.",
+      "Una vieja piloto te enseña una cicatriz del primer batallón de mechs y te cuenta su historia.",
+      "La gente del pueblo trae pan al hangar y no acepta dinero.",
+      "Encuentras un mech dado de baja cubierto de enredaderas en flor.",
+      "La caja negra de una unidad caída reproduce la última canción de su piloto.",
+      "Un ingeniero de la Alianza Pan-Pacífico te explica cómo los nuevos drones limpian la tierra envenenada.",
+      "Alguien ha pintado un nombre en el costado de tu mech, en un idioma que no hablas.",
+      "La escuadra comparte una lata de café de verdad, guardada para una ocasión especial.",
+      "Una radio capta una emisión de una ciudad donde la guerra ya ha terminado.",
+      "Pasas la tarde arreglando la bomba de agua de una granja con las herramientas del mech.",
+      "Un mensajero entrega cartas que llevaban tres meses retenidas.",
+      "Al amanecer, unos ciervos cruzan el viejo campo de batalla sin miedo a los mechs callados.",
+      "Una diplomática de la Coalición del Sur pide sentarse en tu cabina, solo una vez.",
+      "Durante la tregua, un piloto enemigo te saluda desde la otra orilla del río.",
+      "En un mercadillo venden juguetes con forma de mechs famosos de ambos bandos.",
+      "Unos informes viejos del búnker hablan de una instalación de antes de la guerra bajo el hielo.",
+      "El enlace neural zumba en calma y, por un momento, el mech parece un hogar.",
+      "Una médica enseña a los niños del campo a contar en tres idiomas.",
+      "Deja de llover y toda la ciudad en ruinas huele a piedra mojada.",
+      "Encuentras una caja de fotografías en un piso derrumbado y te quedas con una.",
+      "Una patrulla del Frente Africano Unido comparte su agua y sus rumores.",
+      "Los ingenieros prueban una semilla de regeneración y en una noche brota una mancha de hierba.",
+      "Los pilotos celebran una ceremonia discreta por un mech desguazado tras veinte años de servicio.",
+      "En el comedor, una pantalla rota emite el desfile de mechs de la capital.",
+      "Un perro callejero adopta tu hangar y duerme bajo el pie de tu mech.",
+      "Un veterano con un brazo protésico te arregla la radio a cambio de una historia.",
+      "La nieve cae sobre el cementerio de mechs y tapa el óxido.",
+      "Llega una carta de casa, algo manchada de agua pero todavía legible."
+    ],
+    "weather": [
+      "Llovizna ácida que raya el cristal de la cabina",
+      "Niebla tan espesa que esconde un mech pesado",
+      "Ceniza que cae de una refinería en llamas",
+      "Calima temblando sobre los campos de cráteres",
+      "Viento helado sobre la plataforma de hielo ártica",
+      "Una tormenta de estática en todas las pantallas de radar"
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, a los mandos de un mech pintado con los colores del otro bando.",
+      "Un mech fantasma avanza hacia {place}, y solo {who} sabe cómo detenerlo.",
+      "{foe} tiene los códigos de arranque de tu mech. Cada segundo cuenta: {trouble}",
+      "{faction} rompe el alto el fuego {#when}. Su objetivo ya no es ningún secreto: {goal}.",
+      "{faction} envía una lanza de asalto pesada a tu sector. Las órdenes son claras: {goal}.",
+      "Las Grandes Potencias cambian de alianzas en una noche, y de repente {who} está en el bando enemigo.",
+      "Unas imágenes de satélite te sitúan en {place}. Alguien quiere culparte de lo que pasó allí.",
+      "{nemesis} te reta a un duelo en campo abierto, con los dos bandos mirando.",
+      "Aparece una caja negra con la verdad sobre {thread}, y todo el mundo va a por ella.",
+      "{ally} pide evacuación desde un edificio que se derrumba: {trouble}",
+      "Tu {lost} aparece en el estante de trofeos de un pirata de mechs.",
+      "{who} te pide que saques esta noche de la ciudad un prototipo biomecánico prohibido.",
+      "El canal de mando te ordena abrir fuego sobre {place}. {who} sigue allí.",
+      "Llega un inspector del Acuerdo de IA preguntando por {who}, con una orden y una escolta.",
+      "Las sirenas empiezan a sonar {#when}: {trouble}"
+    ],
+    "quiet": [
+      "Una corresponsal de guerra pregunta por {thread} y te ofrece intercambiar grabaciones.",
+      "{who} te manda un mensaje cifrado escondido en la lista de lavandería del hospital de campaña.",
+      "Los mecánicos de {place} han guardado tu viejo asiento de cabina. Quieren que te lo quedes.",
+      "Un dron deja caer un paquete de parte de {who}: una pieza de repuesto y una nota breve.",
+      "{faction} empapela el pueblo de propaganda: {goal}.",
+      "En el bar de pilotos alguien se acuerda de {who} y paga una ronda en su nombre.",
+      "Por el campo de refugiados corren rumores: {rumour}",
+      "Un chatarrero te ofrece recuperar tu {lost}. El precio es una historia sobre {place}.",
+      "Un mapa viejo del búnker marca algo cerca de {place} que no sale en ninguna imagen de satélite.",
+      "La radio pone una canción que {who} cantaba por el canal de la escuadra.",
+      "Un granjero de la Coalición del Sur te pide, con educación, que saques tu mech de los campos.",
+      "La noche está tranquila, y piensas en {thread} hasta que el zumbido del reactor te duerme."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Eso es lo que dicen los pilotos.",
+      "Lo oí en el hangar: {x}.",
+      "No lo pongas en el informe: {x}.",
+      "El canal de propaganda no lo dirá, pero {x}.",
+      "{X}. Las imágenes de satélite no mienten. Casi nunca.",
+      "Los refugiados lo vieron con sus propios ojos: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Revisa el refrigerante antes que las armas.",
+      "Toda guerra es una guerra por poderes para alguien que vive lejos.",
+      "Las Grandes Potencias firman los tratados. Aquí ponemos los cráteres.",
+      "Un mech vale lo que vale el equipo que lo repara.",
+      "{#weather} Malo para los sensores.",
+      "He estado en cuatro bandos de esta guerra. En todos sirven el mismo café.",
+      "{#oath}, otro alto el fuego, otro funeral."
+    ],
+    "enemy": [
+      "Sal de esa cabina despacio, {hero}.",
+      "Tu mech quedará precioso en nuestro cementerio.",
+      "He leído tu expediente. Sé dónde fallan tus actuadores.",
+      "Nadie recordará tu nombre cuando acabe contigo."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una línea de quemadura reciente en el asfalto",
+      "huellas gigantes llenas de agua de lluvia",
+      "una escotilla de cabina arrancada de sus bisagras",
+      "casquillos de cañón de riel todavía calientes",
+      "una insignia de unidad rascada a cuchillo"
+    ],
+    "danger": [
+      "un mech fantasma de patrulla",
+      "un proyectil de racimo sin estallar",
+      "un mech francotirador en la cresta",
+      "un enjambre de drones sobrevolando",
+      "un campo de minas que nadie cartografió"
+    ],
+    "offer": [
+      "un mech dado de baja que todavía funciona",
+      "códigos de arranque limpios",
+      "un asiento en las conversaciones de paz",
+      "una caja de actuadores de repuesto",
+      "paso seguro por las líneas de la Federación"
+    ],
+    "oath": [
+      "Por todo el hierro del mundo",
+      "Óxido y ruina",
+      "Que se lo lleve el reactor",
+      "Por el Protocolo de Ginebra"
+    ],
+    "saying": [
+      "Cuanto más grande el mech, más ruido hace al caer.",
+      "Los generales trazan las líneas; los pilotos mueren en ellas.",
+      "Nunca te fíes de un frente tranquilo.",
+      "El hierro olvida; la gente, no."
+    ],
+    "weather": [
+      "Entra niebla. Tiempo perfecto para una emboscada.",
+      "Esta noche cae lluvia ácida. Sella las juntas.",
+      "Mañana habrá tormenta de arena. Los sensores no servirán de nada.",
+      "Viene una ola de frío. Se van a congelar los hidráulicos."
+    ],
+    "word": [
+      "En el bar de pilotos dicen",
+      "Según las escuchas de satélite",
+      "Abajo, en el hangar, cuentan",
+      "Los refugiados susurran"
+    ]
+  },
+  "twist": [
+    "{X} aparece en una caja negra que nadie debía escuchar.",
+    "Una de las Grandes Potencias está detrás de {x} desde el principio.",
+    "Todo lo de {x} se remonta a la Guerra Silenciosa, mucho antes de los tratados."
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "tables": {
+    "place": [
+      "Un santuario de montaña con el torii descolorido por el viento",
+      "Un embarcadero donde nadie cobra nunca el pasaje",
+      "Una posada de posta en el camino de los espíritus, con un farol en cada ventana",
+      "Un bosque de bambú donde las cañas crujen como puertas",
+      "El campanario en ruinas de un templo, sin campana desde hace mucho",
+      "Una aldea de pescadores que tiende las redes al pie de un acantilado de tumbas",
+      "Una casa de té abandonada en un paso de montaña",
+      "Un caballón entre arrozales bajo un cielo lleno de garzas",
+      "La torre quemada de un castillo, con cuervos anidando en las vigas",
+      "Un jizō de encrucijada con un babero rojo recién puesto",
+      "Unas aguas termales humeando entre rocas nevadas",
+      "Un albergue de peregrinos con paredes de papel demasiado finas para guardar secretos",
+      "Un antiguo campo de batalla de hierba alta y puntas de flecha oxidadas",
+      "La sala de audiencias de un señor, con biombos pintados de tigres",
+      "La choza de un carbonero en lo hondo del bosque de cedros",
+      "Un mercado nocturno de farolillos de papel en la fiesta de otoño",
+      "Una cascada donde los ascetas aguantan bajo el agua helada",
+      "Un cementerio de piedras con musgo y tablillas de madera gastadas",
+      "Un altar del zorro junto al camino, con pastelillos de arroz como ofrenda",
+      "Una aldea anegada cuyos tejados asoman con la marea baja"
+    ],
+    "trouble": [
+      "Todos los faroles del camino se apagan a la vez, y algo camina entre ellos.",
+      "Una patrulla de la Hermandad Sohei corta el puente y exige saber qué espíritus viajan contigo.",
+      "La cara de quien regenta la posada se desliza como agua y deja solo piel lisa.",
+      "Tu sombra deja de seguirte al llegar al límite de la aldea.",
+      "Las hojas susurrantes han enviado a alguien a por una persona que viaja contigo.",
+      "El río crece en una sola noche, y el vado desaparece.",
+      "Una voz infantil te llama por tu nombre desde el fondo del pozo sellado.",
+      "El talismán de la puerta está partido en dos, y el desgarro todavía está húmedo.",
+      "Un onmyoji del shogun te declara víctima de una maldición delante de toda la aldea, y nadie se atreve a contradecirlo.",
+      "Un fuego fatuo de zorro te aparta del camino, y cuando se apaga estás en otro lugar.",
+      "Un vasallo del clan del dragón te reta a duelo por un insulto que nunca dijiste.",
+      "Alguien se ha comido las ofrendas del santuario, y el kami está furioso.",
+      "Una procesión de difuntos te corta el paso, y uno de ellos se vuelve a mirarte.",
+      "Tu espada no sale de la vaina, como si algo la sujetara.",
+      "Los ancianos atrancan la puerta de la aldea al ponerse el sol, y te quedas fuera.",
+      "Empieza a nevar en pleno verano, y una figura de blanco espera en el paso.",
+      "Una campana de templo tañe sin que nadie la toque, y aúllan todos los perros del valle.",
+      "La barca zarpa sin ti, y la siguiente la rema nadie.",
+      "Uno de los exorcistas silenciosos sella con tinta la puerta de tu cuarto, desde fuera.",
+      "Tu reflejo en el arrozal sigue caminando cuando tú te paras."
+    ],
+    "quiet": [
+      "Un viejo monje comparte su té y la historia de un kappa que cumplió una promesa.",
+      "Uno de los exorcistas silenciosos te deja una sola pincelada en la manga: paciencia.",
+      "Una criatura de la posada ha dibujado un zorro con tu cara.",
+      "Caen pétalos de cerezo sobre una tumba que nadie cuida desde hace años.",
+      "Un cuentacuentos ambulante narra una historia que termina justo adonde te diriges.",
+      "La abuela de la posada todavía recuerda el nombre de la aldea anegada.",
+      "Encuentras en la cuneta una horquilla lacada en rojo, todavía tibia.",
+      "Una grulla se posa en el arrozal y te observa largo rato.",
+      "El sacerdote del templo te deja leer un rollo con las apariciones de la comarca.",
+      "Un mercader te vende un abanico pintado con una montaña que nunca has visto, hasta esta noche.",
+      "Un zorro se sienta al borde de la luz de la hoguera, y no se va.",
+      "Alguien ha dejado dos bolas de arroz recién hechas ante el jizō, como si una fuera para ti.",
+      "Las aguas termales te devuelven un recuerdo que creías perdido.",
+      "El mapa de un peregrino señala un santuario que no aparece en ningún otro mapa.",
+      "Un mensajero de la Corte del Zorro, con máscara de seda, hace una reverencia y deja una carta plegada.",
+      "El sonido de una flauta de bambú cruza el valle al anochecer.",
+      "Las luciérnagas se reúnen sobre la tumba de un samurái sin nombre.",
+      "Alguien que corta leña comenta, como si nada, que aprendió a luchar con un tengu.",
+      "La aldea celebra el baile de bon, y los farolillos de papel se alejan río abajo.",
+      "Un viejo soldado te remienda las sandalias y no acepta que le pagues.",
+      "Un maestro sakero te enseña un barril reservado para el kami de la montaña.",
+      "Un cuervo deja caer a tus pies una moneda de bronce de hace siglos.",
+      "Duermes sin soñar por primera vez en un mes.",
+      "Una monja copia sutras a la luz del candil y te deja sentarte en silencio.",
+      "La marea baja y deja al descubierto unos escalones de piedra que se hunden en el mar.",
+      "Un alfarero te muestra un cuenco vidriado del azul pálido de un kimono funerario.",
+      "Un aprendiz de onmyoji, aburrido, te explica sin que se lo pidas cómo se rompe un sello.",
+      "Alguien canta una nana en la casa vacía de al lado.",
+      "Las máscaras de la fiesta cuelgan en fila para secarse, y falta una.",
+      "Un monje sohei, fuera de servicio, admite que también deja comida a los zorros."
+    ],
+    "weather": [
+      "Bruma que sube de los arrozales al amanecer",
+      "Una lluvia fina de otoño que huele a cedro",
+      "Calor pesado de verano y el zumbido de las cigarras",
+      "Primeras nieves en los pasos altos",
+      "Una luna pálida tras nubes que corren",
+      "Viento en el bambú, como voces que susurran",
+      "Frío de flor de ciruelo, claro y quebradizo",
+      "Un tifón que se forma mar adentro",
+      "Un atardecer color caqui maduro",
+      "Niebla tan espesa que la campana del templo suena cerca",
+      "Granizo que repiquetea en los tejados de paja",
+      "Una noche quieta y helada, con todas las estrellas afiladas"
+    ]
+  },
+  "cast": {
+    "Amanojaku": [
+      "Esta noche no vayas al santuario. Claro que irás. Todo el mundo hace lo que le digo que no haga.",
+      "Quien viaja contigo se fía de ti por completo. Pregúntaselo. Mírale la cara.",
+      "Yo solo digo lo que llevas en el corazón, {hero}. Del revés.",
+      "¿Paz? Qué aburrimiento. Deja que te ayude."
+    ],
+    "Jorogumo": [
+      "Descansa aquí, caminante. El camino es largo y mi casa es cálida.",
+      "Qué hilo del destino tan bonito tienes. ¿Me dejas sostener la punta?",
+      "Toca el biwa conmigo hasta el alba. Solo hasta el alba.",
+      "Todo el que sale de mi casa sale un poco más ligero."
+    ],
+    "Kappa": [
+      "¡Un combate de lucha! Si ganas, te cuento lo que sabe el río.",
+      "Inclínate ante mí, caminante. Venga. Una reverencia como es debido.",
+      "Yo cumplo mis promesas. Los humanos olvidan las suyas. Pepinos, dije.",
+      "El vado es mío. El peaje es un pepino, o un desafío."
+    ],
+    "Kijo": [
+      "Una vez fui persona. El dolor me convirtió en esto.",
+      "Tus palabras son dulces, {hero}. Otras también lo fueron, antes de dejarme aquí.",
+      "Acércate. Solo quiero que alguien me vea.",
+      "Cada sendero de montaña tiene una choza, y cada choza tiene quien la habita."
+    ],
+    "Kitsune": [
+      "Un zorro no puede mentir, {hero}. Así que cuidado con lo que me preguntas.",
+      "Todavía no me debes nada. ¿Lo dejamos así?",
+      "El santuario es mío, y el arroz que dejan en él también.",
+      "¿Te enseño un palacio? Mañana ya no estará, pero esta noche es muy real."
+    ],
+    "Kawa-no-kami": [
+      "El río recuerda cada pisada de sus orillas.",
+      "Mantén limpias mis aguas, y yo te llevaré.",
+      "Alguien, río arriba, ha tirado al agua lo que debería haberse enterrado.",
+      "Habla bajo. Los peces escuchan, y son muy chismosos."
+    ],
+    "Nukarumi": [
+      "¿Te sientas junto al agua a hablar conmigo? Nadie se queda nunca.",
+      "Llevo esperando en este estanque desde la última guerra.",
+      "Háblame del mundo de arriba. ¿El cielo sigue teniendo ese color?",
+      "No me saques del agua. Solo quédate un rato."
+    ],
+    "Noppera-bo": [
+      "¿Era... así?",
+      "¿Te has perdido? Ven, deja que te enseñe mi cara.",
+      "Todo el mundo tiene tantas ganas de ver una cara... ¿Por qué?",
+      "El vendedor de fideos te dirá lo mismo. Mira bien."
+    ],
+    "Nurari": [
+      "Té, por favor. Y algo dulce. Que soy visita, ¿eh?",
+      "¿De quién es esta casa? Mía, mientras nadie pregunte.",
+      "La familia ha salido. Yo les cuido la casa.",
+      "Siéntate, siéntate. Se te ve cansancio en la cara. Sírvete un poco de tu propio sake."
+    ],
+    "Oni": [
+      "Cosita, te has metido en mi montaña.",
+      "Tráeme vino de arroz y te dejo conservar el brazo.",
+      "Maza de hierro, voluntad de hierro. ¿Y tú qué tienes?",
+      "Me echaron del infierno por decir demasiadas verdades. Pregúntame algo."
+    ],
+    "Rokurokubi": [
+      "¿Has oído algo esta noche? Ah, no era nada.",
+      "Veo por encima de todas las tapias de la aldea. Te sorprendería.",
+      "Si me ves durmiendo, no me despiertes, por favor. Pasan cosas raras.",
+      "Sé exactamente junto a qué ventana duermes, {hero}."
+    ],
+    "Tengu": [
+      "El orgullo pesa más que el acero. Suéltalo.",
+      "Otra vez. Esa postura está mal. Otra vez.",
+      "La montaña ha puesto a prueba a muchos como tú. Pocos bajaron con más juicio.",
+      "Monjes soberbios y samuráis soberbios se parecen mucho en la derrota."
+    ],
+    "Tesso": [
+      "Pedí muy poco. Un templo. No me dieron nada.",
+      "Me llevaré cada rollo de su biblioteca, página a página.",
+      "Una promesa rota por un señor sigue siendo una promesa rota.",
+      "Repara el agravio, {hero}, y descansaré."
+    ],
+    "Tanuki": [
+      "¿Esa tetera? No la había visto en mi vida.",
+      "Solo soy un mercader honrado. No mires la cola.",
+      "Una buena broma se merece una buena carcajada. ¿No te has reído?",
+      "Las hojas se vuelven monedas y las monedas, hojas. Gástalas deprisa."
+    ],
+    "Yamabiko": [
+      "...¿{hero}? ...¿{hero}?",
+      "...¿quién anda ahí? ...¿quién anda ahí?",
+      "...vuélvete... vuélvete...",
+      "...te he oído... te he oído..."
+    ],
+    "Yuki-onna": [
+      "Qué calor das. Acércate.",
+      "No hables nunca de lo que has visto esta noche. Nunca.",
+      "La nieve lo guarda todo, {hero}. Cada paso, cada promesa.",
+      "Una vez perdoné una vida. Todavía me pregunto si guardó mi secreto."
+    ],
+    "Yurei": [
+      "No puedo marcharme hasta que se diga la verdad.",
+      "Cuenta los platos. Falta uno. Siempre falta uno.",
+      "Mi tumba no tiene nombre. Dale uno.",
+      "Reza por mí, caminante. Nadie más lo ha hecho."
+    ],
+    "Zashiki-warashi": [
+      "¡Juega conmigo! Solo una partida.",
+      "Esta casa tenía suerte, mientras todavía se oían risas.",
+      "Si te vas, me voy contigo. ¿Te gustaría?",
+      "Chist. Los mayores nunca me ven, a menos que yo quiera."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, pero no proyecta sombra a la luz de los faroles.",
+      "Un cortejo fúnebre pasa por {place}. El nombre de la tablilla funeraria es el de {who}.",
+      "{faction} te envía un rollo sellado: {goal}. Tu nombre está escrito a pincel al pie.",
+      "Alguien ha dejado tu {lost} en las escaleras del santuario de {place}, envuelto en tela blanca de mortaja.",
+      "{nemesis} ha hecho un trato con un espíritu, y el espíritu viene a cobrártelo a ti.",
+      "Arde un fuego fatuo en el camino, y {who} va derecho hacia él.",
+      "La campana del templo tañe nueve veces {#when}. El nueve es el número de los muertos.",
+      "{foe} ha atado una maldición a {thread}. Aparece pelo negro anudado alrededor de tu puerta.",
+      "{ally} camina en sueños hacia el río, y no hay forma de despertarle.",
+      "Una procesión fantasmal llena el camino desde {place}, y viene hacia ti: {trouble}",
+      "{faction} quema un santuario durante la noche: {goal}.",
+      "{who} baja del paso de montaña, {#mood}, y solo habla de la nieve.",
+      "Todos los espejos de {place} muestran a la misma figura desconocida detrás de ti.",
+      "Un mensajero de la Corte del Zorro dice que les debes un favor. No recuerdas el trato.",
+      "Unas huellas mojadas van del pozo a tu cuarto, y se detienen en tu almohada."
+    ],
+    "quiet": [
+      "{who} enciende incienso por alguien a quien nunca conociste, y te pide que te quedes un rato.",
+      "Las noticias sobre {thread} llegan con un monje ambulante, junto con una advertencia.",
+      "Con unas tazas de sake tibio delante, {who} {#wants}.",
+      "En {place}, un zorro te observa y luego echa a trotar como si te enseñara el camino.",
+      "Encuentras {#sign} en las escaleras del templo, junto a un pétalo de cerezo.",
+      "{ally} te ha escrito un poema sobre {thread}. El último verso es una pista.",
+      "Una tarde en {place}. Junto al hogar, alguien muy anciano recuerda la primavera pasada: {rumour}",
+      "{who} te pide que lleves una ofrenda a un santuario monte arriba.",
+      "Uno de los exorcistas silenciosos te deja un rollo sobre {thread}, con pinceladas cuidadosas.",
+      "La lluvia te retiene en la posada, y {who} cuenta una historia que se parece mucho a la tuya.",
+      "En la posada ponen un cuenco de más en la cena. Para el huésped que siempre viene, al parecer.",
+      "{who} te regala un amuleto de papel doblado en forma de grulla."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Los viejos de la aldea dicen que {x}.",
+      "No se lo digas a los monjes, pero {x}.",
+      "Los peregrinos lo susurraban: {x}.",
+      "Mi abuela juraba que {x}. Nunca se equivocaba en estas cosas.",
+      "En los baños dicen que {x}.",
+      "Ojalá no sea verdad, pero {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Deja un poco de arroz para el kami. No te cuesta nada.",
+      "Los muertos tienen paciencia. Los vivos deberían aprender de ellos.",
+      "No silbes de noche. Nunca se sabe qué contesta.",
+      "Todo camino tiene sus fantasmas. Este, más que ninguno.",
+      "Quema incienso, ten la sal a mano y no mires nunca atrás en un puente.",
+      "{#oath}, los faroles vuelven a parpadear.",
+      "Algunas deudas se pagan en esta vida. Las demás esperan a la siguiente."
+    ],
+    "enemy": [
+      "Aquí no se te ha perdido nada. Pisas donde no se te quiere.",
+      "Tus antepasados se avergüenzan de ti, {hero}. Se lo he preguntado.",
+      "El camino a casa es largo. Yo lo haré más largo.",
+      "Vete de este valle antes de que la campana vuelva a sonar."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un talismán de papel partido en dos",
+      "una peineta lacada en rojo entre la hierba",
+      "huellas mojadas que salen del pozo",
+      "pelo de zorro enganchado en la puerta del santuario",
+      "ceniza de incienso esparcida en un círculo perfecto"
+    ],
+    "danger": [
+      "un farol que no sostiene nadie",
+      "un puente que de noche es más largo",
+      "alguien con la cara lisa, sin rasgos",
+      "una de las hojas susurrantes entre las vigas"
+    ],
+    "offer": [
+      "el favor de un zorro",
+      "un amuleto de papel bendecido",
+      "una noche de cobijo en el templo",
+      "un nombre del Rollo de los Mil Nombres"
+    ],
+    "oath": [
+      "Por la misericordia de Buda",
+      "Que los espíritus nos guarden",
+      "Dioses de la montaña",
+      "Que los antepasados velen por nosotros"
+    ],
+    "saying": [
+      "Hasta los monos se caen de los árboles.",
+      "Cae siete veces, levántate ocho.",
+      "Hasta un zorro cumple su palabra.",
+      "Los muertos recuerdan cada ofensa."
+    ],
+    "weather": [
+      "Bruma en los arrozales. Esta noche caminan los espíritus.",
+      "Ya hay nieve en el paso. Alguien no bajará.",
+      "Esta noche llueve. El kappa estará contento."
+    ],
+    "word": [
+      "Los ancianos de la aldea dicen que",
+      "En el santuario se susurra que",
+      "Los peregrinos cuentan que",
+      "El viejo barquero jura que"
+    ]
+  },
+  "twist": [
+    "{X} formó parte de un trato con un espíritu hace mucho, y la deuda está a punto de vencer.",
+    "La maldición empezó con {x}, hace generaciones.",
+    "Detrás de {x} hay un juego de zorros, y todavía no ha terminado."
+  ]
+}

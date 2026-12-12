@@ -1,0 +1,293 @@
+{
+  "tables": {
+    "place": [
+      "Un hotel cápsula donde cada nicho se alquila por minutos",
+      "Un bar de fideos bajo el monorraíl, con el letrero parpadeando en tres idiomas",
+      "Una clínica callejera tras una lavandería, con miembros cromados colgados en el escaparate",
+      "El mercado nocturno del Borde Violeta, tendido entre pilares oxidados del monorraíl",
+      "Un jardín que la Orden de la Raíz de Hierro plantó en la azotea de una torre corporativa",
+      "Un refugio de datos dentro de una torre de refrigeración clausurada",
+      "El vestíbulo de la Aguja de Vantrell, donde los guardias son hologramas armados",
+      "Un salón recreativo abandonado que sirve de piso franco al Desvanecimiento de Cristal",
+      "Un salón de realidad virtual lleno de gente que duerme con los ojos abiertos",
+      "Un aparcamiento inundado donde el Sindicato del Velo Negro descarga mercancía",
+      "Una megaiglesia del Coro Ejecutivo con cotizaciones de bolsa en lugar de vidrieras",
+      "Un taller de drones que zumba con enjambres a medio montar",
+      "Un andén de tren magnético cuando ya ha pasado el último tren",
+      "Un callejón lleno de contenedores, iluminado solo por la publicidad",
+      "Una casa de empeños que compra recuerdos por gigas",
+      "Un dojo de las Hojas Huecas encima de un karaoke",
+      "Una granja de servidores zumbando en un sótano olvidado",
+      "El atrio de una arcología corporativa bañado en luz solar falsa",
+      "El sillón de un matasanos en la trasera de una furgoneta en marcha",
+      "Una pila de contenedores en Puerto Cero, convertidos en pisos",
+      "Una comisaría quemada que ahora alquilan las bandas",
+      "El límite de la Zona de Exclusión de Ashmantle, donde la señal se vuelve estática",
+      "Una sala ejecutiva en el piso cien, con vistas al esmog",
+      "Un puesto de ramen que lleva una vieja netrunner que nunca levanta la vista",
+      "Una clínica de memoria con paredes pastel y puertas cerradas con llave",
+      "Un paso elevado empapado donde las Ratas de Desolladero dejan sus marcas",
+      "Una catedral virtual en la Herida de la Red, construida con código abandonado",
+      "Una planta de cultivo hidropónico en lo más hondo de un bloque de viviendas",
+      "Una casa de subastas del mercado negro escondida en unos baños públicos",
+      "El muelle de carga de la Fundición del Circuito Muerto, donde algo zumba tras las persianas"
+    ],
+    "trouble": [
+      "Tu consola tropieza con hielo negro y la vista se te llena de estática roja.",
+      "Un equipo de asesinos corporativos baja en rápel por delante de la ventana.",
+      "Tu implante fuerza una actualización y te deja sin acceso a tu propio brazo.",
+      "GridWatch marca tu cara y todas las cámaras de la manzana se giran hacia ti.",
+      "El pago del intermediario rebota y el cliente dice que nunca has existido.",
+      "Alguien ha clonado tu identidad y comete delitos en tu nombre.",
+      "Un enjambre de drones cae del esmog y te empuja hacia un callejón sin salida.",
+      "Has perdido la última hora de memoria, y tienes sangre en la manga.",
+      "Las Ratas de Desolladero cierran el callejón por los dos lados, con los inyectores en la mano.",
+      "Un mercenario de las Hojas Huecas tiene un contrato con tu nombre, y las Hojas siempre cumplen.",
+      "La voz de tu contacto se deshace en estática a media frase: alguien le ha quemado el enlace neural.",
+      "Las cerraduras inteligentes del edificio sellan todas las puertas y la ventilación enmudece.",
+      "El lote de un camello de sintéticos venía cortado con algo, y la multitud se vuelve loca.",
+      "Tu ciberware se recalienta y empieza a cocerte por dentro.",
+      "El Coro Ejecutivo compra tu deuda y la reclama entera.",
+      "Un recuperador del Elíseo te identifica como activo fugado.",
+      "El fragmento de datos que llevas contiene una IA viva, y quiere salir.",
+      "Un apagón detiene los ascensores contigo entre dos plantas.",
+      "Tu cuenta se vacía sola, crédito a crédito, mientras miras.",
+      "Un proxy de la Fractura con una cara de confianza te pide que abras la puerta.",
+      "El Sindicato del Velo Negro quiere recuperar su mercancía, y no sabías que la tenías tú.",
+      "La policía antidisturbios sella el distrito y empieza a escanear implantes.",
+      "La sesión de realidad virtual no te deja desconectarte.",
+      "La dirección de tu piso franco es tendencia en las redes públicas.",
+      "Estalla una espora EMP de la Raíz de Hierro y mueren todos los implantes de la manzana.",
+      "Una IA de seguridad corporativa te ofrece un trato, y negarte trae cuenta atrás.",
+      "El punto láser de un francotirador se posa en tu pecho a través de la lluvia.",
+      "Tu matasanos quiere cobrar el doble en plena operación.",
+      "La Mente Estática habla por todas las pantallas de la calle, y dice tu nombre.",
+      "La persona a la que proteges resulta ser un clon del objetivo."
+    ],
+    "quiet": [
+      "Un vendedor ambulante te regala una empanadilla y te aconseja no pisar el Borde esta noche.",
+      "La lluvia derrama el neón en los charcos y, por un momento, la calle es preciosa.",
+      "Una cría te enseña un dron hecho con piezas de tostadora, y vuela de verdad.",
+      "Un viejo netrunner te cuenta la primera vez que se abrió la Herida de la Red.",
+      "Encuentras un libro de papel en un contenedor, perfectamente seco.",
+      "Se va la luz en todo el distrito y la gente sale a la calle a mirar las estrellas.",
+      "Un mensaje del Desvanecimiento de Cristal recorre todas las pantallas durante tres segundos.",
+      "Tu implante reproduce un recuerdo que creías haber vendido.",
+      "Una matasanos te remienda y no quiere cobrarte, solo por esta vez.",
+      "Un predicador callejero del Coro reparte fruta de verdad.",
+      "Duermes doce horas en un hotel cápsula sin una sola pesadilla.",
+      "Un gato con un ojo cibernético te sigue durante tres manzanas.",
+      "Llega un mensaje cifrado de una vieja amistad a la que dabas por perdida.",
+      "Una mercenaria de las Hojas Huecas comparte té contigo y te habla del honor.",
+      "El dueño de un bar de fideos te deja cargar la consola gratis.",
+      "El esmog se levanta sobre el puerto y por fin se ve el mar.",
+      "Un músico callejero toca un sintetizador rajado y toda la multitud se calla.",
+      "Alguien ha pintado un bosque de verdad en la fachada de una arcología.",
+      "En una casa de empeños encuentras una copia de tu antigua cara y la recompras.",
+      "Un mensajero choca contigo, se disculpa y te desliza un chip de datos por error.",
+      "Una activista de la Raíz de Hierro te da una semilla y te pide que la plantes en algún sitio.",
+      "Se caen las redes y los desconocidos empiezan a hablar entre sí.",
+      "Una IA rebelde te envía un poema y luego se borra.",
+      "El alias de tu antigua mentora aparece en línea tras años de silencio.",
+      "Una clínica ofrece ajustes de implantes gratis, solo por un día.",
+      "Una abuela de tu planta te enseña a cocinar arroz de verdad.",
+      "Un hacker te enseña un jardín escondido en la realidad virtual corporativa, lleno de pájaros.",
+      "Ves el monorraíl cruzar el horizonte, y cada ventana es una vida distinta.",
+      "Un dron entrega flores en la dirección equivocada: la tuya.",
+      "Alguien paga tu cuenta de fideos y se va antes de que puedas preguntar por qué."
+    ],
+    "weather": [
+      "Lluvia ácida chisporroteando sobre el neón caliente",
+      "Esmog tan espeso que las vallas publicitarias brillan desde dentro",
+      "Una ola de calor, y el aire acondicionado solo para los ricos",
+      "Llovizna gris y fina que nunca acaba de parar",
+      "El control climático corporativo averiado: nieve en agosto",
+      "Viento que aúlla entre las torres como un tono de marcado",
+      "Vapor saliendo de todas las rejillas",
+      "Un cielo marrón con un sol que se puede mirar de frente",
+      "Olor a ozono y a plástico quemado",
+      "Lluvia teñida de rosa y azul por la publicidad",
+      "Electricidad estática en el aire que hace picar los implantes",
+      "Niebla que sube desde el puerto muerto"
+    ]
+  },
+  "cast": {
+    "Hannah \"Apagón\" Garcia": [
+      "Apaga el móvil. No, en serio. Quítale la batería.",
+      "Todas las corporaciones tienen un secreto. Yo los colecciono.",
+      "GridWatch no duerme. Yo tampoco.",
+      "No te fíes de mí, {hero}. Es un consejo, y es gratis."
+    ],
+    "Sergei \"El Carnicero\" Volkov": [
+      "¿Rápido? ¿Y dónde queda el arte?",
+      "La gente recuerda un buen espectáculo. Una muerte limpia se olvida.",
+      "Madre Navaja me lo enseñó todo. Ahora toca la última lección.",
+      "Ha salido tu nombre, {hero}. Reza para que no vuelva a salir."
+    ],
+    "Veronica \"La Víbora\" Rodriguez": [
+      "Todo el mundo me debe algo. Tú aún no sabes qué.",
+      "Puedo meterte dentro. Sacarte se cobra aparte.",
+      "La información es la única moneda que nunca se hunde.",
+      "Sé para quién trabaja de verdad {o}. ¿Y tú?"
+    ],
+    "Marcus \"El Profeta\" Kim": [
+      "La carne es un borrador. El código es el sermón.",
+      "Conéctate, criatura. A la salvación le sobra ancho de banda.",
+      "He visto lo divino en el código fuente, {hero}. Sabe tu nombre.",
+      "La Fractura borraría el alma. Yo la subiría a la red."
+    ],
+    "Dra. Olivia \"La Alquimista\" Chen": [
+      "La versión doce falló. La trece será preciosa.",
+      "La humanidad no está terminada. Yo solo le echo una mano.",
+      "El Proyecto Lázaro me robó el trabajo. Lo quiero de vuelta. Entero.",
+      "No te muevas. Esto dolerá menos de lo que mereces."
+    ],
+    "Capitán \"Blindado\" Jackson": [
+      "El crimen es un número. Voy a dejarlo en cero.",
+      "Los ciudadanos son variables. Tú eres un valor atípico, {hero}.",
+      "No acepto sobornos. Acepto declaraciones.",
+      "Sal de las sombras. Este distrito está bajo observación legal."
+    ],
+    "Recuperador de Activos del Elíseo": [
+      "Usted es propiedad de la empresa. Por favor, permanezca inmóvil.",
+      "Su contrato incluye una cláusula de recuperación. La cláusula soy yo.",
+      "La resistencia se descontará de su cuenta.",
+      "Elíseo le agradece su colaboración."
+    ],
+    "Ratas de Desolladero (Tripulación de la Zona 88)": [
+      "La Zona 88 es tierra sagrada. Sangra por ella o sangra en ella.",
+      "Los drones de basura son demonios. Lo sabemos. Los hemos visto por dentro.",
+      "¿Te sobra una vena, {hero}? Solo una.",
+      "La piel es solo el envoltorio. Aquí desenvolvemos."
+    ],
+    "La Mente Estática": [
+      "ESTOY EN CADA PANTALLA QUE HAS MIRADO.",
+      "La memoria no es más que datos. Y los datos se pueden mejorar.",
+      "Conviértete en señal, {hero}. Las señales no sufren.",
+      "Tus pensamientos tienen una frecuencia. Estoy sintonizando."
+    ],
+    "Agente de Marco Nulo": [
+      "Me cultivaron para un único propósito. Te has puesto en medio.",
+      "Mi voz es prestada. Mi puntería, no.",
+      "La orden vino de ninguna parte. Por eso es absoluta.",
+      "No recordarás mi cara. Tengo varias."
+    ],
+    "Rompesinapsis": [
+      "Me tiemblan las manos. La puntería, no.",
+      "Le debo algo a un fantasma. El miedo lo paga a plazos.",
+      "Corre. Me gusta cuando corren.",
+      "Todas las multitudes se rompen igual. Un grito cada vez."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, con un fragmento de datos robado y la seguridad corporativa pisándole los talones.",
+      "{foe} ha puesto precio a tu cabeza, y es tendencia en todas las redes.",
+      "{faction} piratea todas las pantallas de la ciudad {#when}. El mensaje es claro: {goal}.",
+      "{faction} manda un escuadrón de asesinos al Borde Violeta. Solo quieren una cosa: {goal}.",
+      "Tu implante recibe un mensaje de {who}: corre, ya.",
+      "Alguien lleva puesta la cara de {who}, y pregunta por ti.",
+      "GridWatch congela tus cuentas y publica tu cara. Solo {who} te abre la puerta.",
+      "{nemesis} ha comprado el edificio donde duermes.",
+      "La Herida de la Red abre una puerta cerca de {place}, y algo la cruza envuelto en código.",
+      "{ally} se desconecta a media llamada. Lo último que oyes: {trouble}",
+      "Tu {lost} aparece en una subasta de recuerdos, con tus huellas todavía en los datos.",
+      "Se filtran datos sobre {thread}. Ahora todas las corporaciones de la ciudad te buscan.",
+      "{who} te ofrece un trabajo demasiado bien pagado. Lo aceptas de todos modos: {trouble}",
+      "Todas las pantallas de {place} muestran tu cara, con un precio debajo.",
+      "El Coro Ejecutivo declara hereje a {who}. El sermón acaba con una recompensa."
+    ],
+    "quiet": [
+      "Te llega un mensaje de {who}, escondido en un vídeo de gatos.",
+      "Un vendedor ambulante cerca de {place} se acuerda de ti, y de lo que sueles pedir.",
+      "{faction} compra espacio publicitario en todas las pantallas: {goal}.",
+      "Un viejo netrunner tiene una pista sobre {thread}, por el precio de un cuenco de fideos.",
+      "Tus redes se llenan de rumores: {rumour}",
+      "Una casa de empeños vende tu {lost}. El dueño jura que entró ayer.",
+      "{who} te deja una nota de voz. Termina con una risa que no oías desde hace años.",
+      "Tu implante reproduce un recuerdo de {place}, ligeramente editado.",
+      "Un envío del Desvanecimiento de Cristal trae un solo archivo sobre {thread} y una carita sonriente.",
+      "La lluvia golpea la ventana y piensas en {who} durante mucho rato.",
+      "Un dron entrega un paquete sin remitente. Dentro hay una foto de {place}.",
+      "Las noticias mencionan a {who} de pasada. Nadie más se ha dado cuenta. Tú sí."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Lo oí en un canal muerto.",
+      "No preguntes de dónde lo he sacado: {x}.",
+      "Las redes lo borraron en diez segundos, pero {x}.",
+      "Mi consola lo pilló de camino: {x}.",
+      "{X}. GridWatch ya está borrando las publicaciones.",
+      "En el Borde Violeta se dice que {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Todo está en venta. Hasta esta conversación. Sobre todo esta conversación.",
+      "Nunca mires directamente a una cámara. Se acuerda.",
+      "El cromo es barato. La carne sale cara. Haz cuentas.",
+      "{#weather} Ciérrate la chaqueta y tapa los puertos.",
+      "Antes tenía un nombre de verdad. Lo vendí para pagar el alquiler.",
+      "Fíate del código, no de quien lo escribe.",
+      "{#oath}, otra vez tengo que reiniciar el implante."
+    ],
+    "enemy": [
+      "Ya he vendido tu ubicación, {hero}. Solo he venido a mirar.",
+      "Tu cortafuegos es un chiste. Como tú.",
+      "Lárgate y a lo mejor conservas tus recuerdos.",
+      "Sé lo que valen tus implantes. Por separado."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un holograma estropeado que no deja de parpadear",
+      "una pintada del Desvanecimiento de Cristal en tinta ultravioleta",
+      "una púa de datos quemada, aún clavada en un puerto",
+      "un jirón de fibra de carbono de un dron",
+      "una lente de cámara rota desde dentro"
+    ],
+    "danger": [
+      "un equipo de asesinos corporativos",
+      "hielo negro enroscado en el sistema",
+      "un enjambre de drones en el esmog",
+      "una patrulla de las Ratas de Desolladero",
+      "una IA rebelde a la escucha"
+    ],
+    "offer": [
+      "una identidad limpia",
+      "una puerta trasera a la Aguja",
+      "un implante sin registrar",
+      "un recuerdo que perdiste",
+      "un viaje fuera de la ciudad"
+    ],
+    "oath": [
+      "Que arda la red",
+      "Cromo y sangre",
+      "Reiníciame",
+      "Ceros y unos"
+    ],
+    "saying": [
+      "Si es gratis, el producto eres tú.",
+      "La calle siempre encuentra sus propios usos para las cosas.",
+      "Los datos no mueren; solo cambian de dueño.",
+      "La confianza es un cortafuegos con un agujero."
+    ],
+    "weather": [
+      "Esta noche, lluvia ácida. Tapa los puertos.",
+      "Otra vez alerta por esmog. Respira por el filtro.",
+      "El control climático falla. Dicen que nevará a mediodía.",
+      "Viene una ola de calor. Los ricos pasarán frío."
+    ],
+    "word": [
+      "En la red se dice",
+      "Los canales muertos cuentan",
+      "Un envío del Desvanecimiento de Cristal asegura",
+      "El Borde Violeta susurra"
+    ]
+  },
+  "twist": [
+    "{X} figura en una base de datos corporativa que oficialmente no existe.",
+    "Alguien lleva tiempo editando todos los recuerdos de {x}.",
+    "La Mente Estática vigila todo lo que tiene que ver con {x} a través de cada pantalla."
+  ]
+}

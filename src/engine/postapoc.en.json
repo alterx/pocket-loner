@@ -1,0 +1,263 @@
+{
+  "tables": {
+    "place": [
+      "A grain silo turned barter fort, its ladder pulled up at night",
+      "A rail depot where handcars are traded like horses",
+      "The hot springs of Glowfen Market, steaming under the glowing vine-lattices",
+      "A collapsed overpass where the Gutterkin keep a toll booth",
+      "A cave network lined with solar foil",
+      "The shell of a shopping mall, half swallowed by creeping vines",
+      "A dry riverbed scattered with boats and bones",
+      "A Rust Saints chapel built from welded car doors",
+      "A Verdancy grove where the mushrooms grow taller than people",
+      "An Enclave checkpoint flying flags nobody has washed in fifty years",
+      "A Blister March camp, scrap bikes circled around a fire",
+      "A water tower that three settlements claim as their own",
+      "A radio station where someone still reads out the weather",
+      "The gates of Thornepost Bastion, bristling with solar arrays",
+      "A drive-in cinema where traders meet under the dead screen",
+      "The edge of the Pale Expanse, where the ash turns into bone-white dunes",
+      "A flooded cellar under Underdrift Warren, lit by fungal glow",
+      "A farmhouse with every window boarded up but one",
+      "A relief plane that crashed the year the world ended",
+      "A Radiant Front rally ground painted with glowing slogans",
+      "A highway rest stop turned into a clinic",
+      "An ash-choked forest where the trees still stand, black and silent",
+      "A sealed door in Vault Theta-7 with a keypad that still glows",
+      "A wind farm where only one turbine still turns",
+      "A school gym turned into a dormitory for orphans",
+      "A railway bridge over a gorge, missing every third sleeper",
+      "A scrapyard maze patrolled by tinker-rats",
+      "The Crimson Verge, where red-barked trees lean over the path",
+      "A church whose bell only rings when raiders are coming",
+      "A pre-Collapse greenhouse where something is still growing"
+    ],
+    "trouble": [
+      "Your Geiger counter starts clicking faster, and the wind has just changed.",
+      "A fallout storm rolls in early, and there's no shelter for miles.",
+      "Your waterskin is leaking, and the next well is a day away.",
+      "A Blister March war-band spots your fire from the ridge.",
+      "The bridge creaks, sags and starts to give way beneath you.",
+      "A pack of Glowback Coyotes circles your camp, glowing in the dark.",
+      "Your gas mask filter clogs in the middle of a spore cloud.",
+      "The trader's clean water turns out to be tainted.",
+      "An Enclave patrol demands papers nobody has carried for fifty years.",
+      "Your mutation flares up, and the settlement guards raise their rifles.",
+      "The Rust Saints declare your gear a holy relic and come to take it.",
+      "A Miremaw surges out of the sump right where you were about to drink.",
+      "The handcar's brake snaps on a long downhill stretch.",
+      "A Radiant Front preacher injects a stranger with glow-serum right in front of you.",
+      "Raiders carry off the settlement's children, and the elders beg you to follow.",
+      "Your last flare fizzles out, and something big keeps moving in the dark.",
+      "A Bloomspite opens its petals, and the sweet smell turns your legs to water.",
+      "The vault door seals behind you, and the security drones wake up.",
+      "A Gutterkin deal goes sour, and the tunnel lights go out.",
+      "A sickness spreads through camp, and every eye turns to the newcomer: you.",
+      "The ground collapses into an old sewer full of black water.",
+      "A dust storm on the Pale Expanse makes time skip, and you lose half a day.",
+      "Your guide was paid to lead you into an ambush.",
+      "A water tithe caravan blocks the road and demands its cut.",
+      "Bramblecarvers swarm out of the scrap, drawn by the metal you carry.",
+      "Your rifle jams with grit at the worst possible moment.",
+      "A Verdancy healer's salve starts putting down roots in your wound.",
+      "The settlement votes to banish you by sundown.",
+      "A tinker-rat steals your map and vanishes into the rubble.",
+      "Fever hits you in the middle of the wastes, and the voices start."
+    ],
+    "quiet": [
+      "A trader shares a can of peaches from before the Collapse.",
+      "You find a child's bicycle, rusted but still rideable.",
+      "The night sky is clear, and the glowing vines light the valley like stars.",
+      "An old woman teaches you to find water by watching the beetles.",
+      "A hand-crank radio picks up music from somewhere far away.",
+      "The settlement celebrates its first clean well in years.",
+      "A Rust Saint polishes an old car badge and tells you what it once meant.",
+      "You find a photo album in a ruined house, and every face in it is smiling.",
+      "A Verdancy pilgrim offers you a mushroom tea that tastes like summer.",
+      "Rain falls, clean for once, and everyone stands outside with open mouths.",
+      "You trade stories with a scavenger beside a crossroads fire.",
+      "A Glowback Coyote cub watches you from the rocks and doesn't attack.",
+      "An Enclave deserter shows you how to read pre-Collapse maps.",
+      "Kids at Thornepost play a game about outrunning fallout storms.",
+      "You patch your boots with tyre rubber, and they hold.",
+      "An old library has one room still dry, full of books nobody can read anymore.",
+      "Someone has planted sunflowers around a radiation marker.",
+      "A Gutterkin smuggler hums a lullaby while counting bullets.",
+      "You sleep a whole night in a silo, behind a door that locks.",
+      "A wandering doctor checks your teeth and says you'll live.",
+      "Sunrise over the Pale Expanse turns the ash pink.",
+      "You find a working lighter in a skeleton's pocket.",
+      "A railcar nomad lets you ride for free if you help push uphill.",
+      "A settlement holds a wedding with dried flowers and real cake.",
+      "You hear a dog bark, and it sounds like an ordinary dog.",
+      "An old recorder plays a voice from before: someone reading the news.",
+      "Fireflies, unmutated, drift over a pond.",
+      "A barter fort lets you sleep inside its walls in exchange for a day's work.",
+      "A Radiant Front kid shows you a glowing tattoo that moves with every laugh.",
+      "You find a jar of seeds labelled in neat handwriting, still sealed."
+    ],
+    "weather": [
+      "Ash falling like grey snow",
+      "A sickly green sunset over the dead fields",
+      "Fallout clouds piling up on the horizon",
+      "Dry heat that cracks your lips",
+      "Spore haze drifting through the trees",
+      "Acid rain pitting the tin roofs",
+      "A dust storm with lightning inside it",
+      "Cold wind that smells of burnt plastic",
+      "Glowing fog rising from the marshes",
+      "A sky the colour of rust",
+      "Hot, still air that makes the ruins shimmer",
+      "Clean rain, rare as gold"
+    ]
+  },
+  "cast": {
+    "Sister Kembra": [
+      "Hold still. The spores know where it hurts.",
+      "I can heal almost anything. Almost.",
+      "Some mornings I wake and the moss has spread a little further. I don't mind. Much.",
+      "If you meet Surgeon-Colonel Brannick, {hero}, don't let the Enclave take your blood."
+    ],
+    "Rigs “Cinder” Malhoon": [
+      "Fire is the only honest preacher left.",
+      "The Dam hoards water while children drink mud. It will burn. I'll see to it.",
+      "Every fuse is a prayer, {hero}. I pray a lot.",
+      "Archdeacon Reese sells water by the cup. I'll pay in smoke."
+    ],
+    "“Barter” Vex": [
+      "Everything has a price. Even you. Especially you.",
+      "Fancy a little wager, {hero}? Your boots against my map.",
+      "A neutral market, that's my dream. Neutral, and mine.",
+      "If Bleed Malraux asks, you never saw me. Ten bullets says you didn't."
+    ],
+    "Issa Vorn": [
+      "Tracks don't lie. People do.",
+      "The Flayed Wolf killed my crew. I'll find the Wolf if I have to walk the whole wasteland.",
+      "When this is over, I want a quiet house and no more footprints.",
+      "Keep up, {hero}. A trail goes cold faster than you think."
+    ],
+    "“Glass” Marlo": [
+      "The ruins are watching us. Don't look straight at them.",
+      "There's a sealed Eden chamber out there. I can hear it breathing.",
+      "The Archive Custodian knows my name. I never told it.",
+      "Hold the prism steady. If it turns red, run."
+    ],
+    "Brakk “Husk” Juno": [
+      "I forgot why I started. I didn't forget how to shoot.",
+      "Thornepost pays. Thornepost stays standing. Simple.",
+      "The Glimmer Host comes at night. I'll be here. I'm always here.",
+      "Have we met, {hero}? Sorry. Things leak out."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, coughing, dusted grey with fallout.",
+      "A fallout storm is coming, and {who} is still out on the Pale Expanse.",
+      "{foe} has poisoned the well at {place}, and everyone thinks it was you.",
+      "{faction} rides into the settlement {#when}. They want one thing: {goal}.",
+      "{faction} seizes the water tithe caravan. Their price for letting it go: {goal}.",
+      "Raiders hold {who} for ransom: clean water, or a life.",
+      "{nemesis} has put your name on a kill-order scroll in Underdrift Warren.",
+      "The sealed door at {place} opens by itself. Something inside knows your voice.",
+      "{ally} staggers into camp, glowing faintly: {trouble}",
+      "Your {lost} hangs from a Blister March war-bike as a trophy.",
+      "A spore-storm swallows the road to {place}. {who} is trapped on the other side.",
+      "Word of {thread} reaches the Rust Saints, and they want to make it holy.",
+      "{who} shows the first signs of mutation, and the settlement wants a decision by dawn.",
+      "The Radiant Front offers {who} the glow-serum. Refusing isn't on the table.",
+      "Your Geiger counter screams as you reach {place}: {trouble}"
+    ],
+    "quiet": [
+      "A railcar nomad brings news of {thread}, scratched on a strip of tin.",
+      "{who} leaves you a bundle at the crossroads: dried meat and a warning.",
+      "The traders at {place} still talk about you.",
+      "A hand-crank radio crackles with a message from {who}.",
+      "{faction} paints new marks on every road sign: {goal}.",
+      "Around the fire, the talk is all about one thing: {rumour}",
+      "A Gutterkin peddler is selling your {lost}. The price is a favour.",
+      "You find a note in {who}'s handwriting, tucked inside an old tin can.",
+      "The glowing vines at {place} have grown into the shape of a door.",
+      "An old map marks a silo near {place} that you never knew existed.",
+      "A child at the barter fort sings a song about {who}.",
+      "You dream of {thread}, and wake with spores on your pillow."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Heard it from a railcar nomad.",
+      "Fire-talk last night: {x}.",
+      "The Gutterkin are selling it as news: {x}.",
+      "Don't drink the water round here till you've heard this: {x}.",
+      "{X}. Or so the radio says, between the static.",
+      "A scavenger swore on a Geiger counter that {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Clean water first. Everything else can wait.",
+      "Never trust anyone with a full canteen.",
+      "The old world had everything, and still broke it.",
+      "{#weather} Keep your mask on.",
+      "Bullets, batteries, water. That's the whole economy.",
+      "If it glows, don't eat it. Usually.",
+      "{#oath}, my Geiger counter's clicking again."
+    ],
+    "enemy": [
+      "Nice boots, {hero}. Take them off.",
+      "The wasteland eats people like you.",
+      "Your water or your blood. Choose fast.",
+      "We'll leave enough of you for the coyotes."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "fresh tyre tracks in the ash",
+      "a Rust Saints icon welded to a post",
+      "a ring of dead grass around a glowing stone",
+      "bone-masks hung along a fence",
+      "a handprint of glowing spores"
+    ],
+    "danger": [
+      "a fallout storm on the horizon",
+      "a Blister March war-band",
+      "a poisoned well",
+      "a pack of Glowback Coyotes",
+      "a spore cloud drifting closer"
+    ],
+    "offer": [
+      "a canteen of clean water",
+      "a working Geiger counter",
+      "a seat on a railcar",
+      "a map to a sealed vault",
+      "a cure that might even be real"
+    ],
+    "oath": [
+      "Rust and ashes",
+      "By the last clean well",
+      "Eden curse it",
+      "By every bone in the wastes"
+    ],
+    "saying": [
+      "If it glows, let it go.",
+      "Water is worth more than gold, and it's harder to steal.",
+      "The old world left us its garbage and its ghosts.",
+      "Walk light, drink little, trust nobody."
+    ],
+    "weather": [
+      "Fallout's coming in on the west wind. Cover up.",
+      "Spore season. Don't breathe through your mouth.",
+      "Ash storm by nightfall, or I'll grow a third arm.",
+      "Rain tomorrow. Pray it's clean."
+    ],
+    "word": [
+      "Railcar nomads say",
+      "The radio crackles that",
+      "Fire-talk has it",
+      "The Gutterkin whisper"
+    ]
+  },
+  "twist": [
+    "{X} has something to do with the Eden Protocol.",
+    "{X} turns up in a file from before the Collapse.",
+    "Something deep in Vault Theta-7 remembers {x}."
+  ]
+}

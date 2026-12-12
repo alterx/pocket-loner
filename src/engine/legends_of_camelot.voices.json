@@ -1,0 +1,12 @@
+{
+  "secret": [
+    {"en": "carries letters for Mordred's followers", "es": "lleva cartas para los seguidores de Mordred"},
+    {"en": "once ate at the fair folk's table and can never refuse them", "es": "comió una vez a la mesa de las hadas y ya nunca puede negarles nada"},
+    {"en": "has Saxon kin across the border", "es": "tiene parientes sajones al otro lado de la frontera"},
+    {"en": "saw the Grail in a dream and has told no one", "es": "vio el Grial en sueños y no se lo ha contado a nadie"},
+    {"en": "lost a duel and swore never to lift a sword again", "es": "perdió un duelo y juró no volver a empuñar una espada"},
+    {"en": "keeps the old druid rites in secret", "es": "guarda en secreto los viejos ritos druídicos"},
+    {"en": "owes Merlin a favour that has not been called in yet", "es": "le debe a Merlín un favor que aún no le ha reclamado"},
+    {"en": "knows where a sword from Avalon lies hidden", "es": "sabe dónde está escondida una espada de Avalon"}
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "tables": {
+    "place": [
+      "Una casa larga con techo de turba y el humo colgando de las vigas",
+      "Un cobertizo de barcos donde una quilla a medio hacer espera la primavera",
+      "La playa de guijarros bajo una granja quemada",
+      "Una piedra rúnica junto a un vado, con los nombres repintados de rojo",
+      "Una cabaña de pastores en los prados altos de verano",
+      "La proa de un drakkar, con los remos recogidos, sobre una marejada gris",
+      "Una fuente termal humeante donde se baña toda la casa",
+      "Un túmulo rodeado de piedras alzadas, con la turba abierta"
+    ],
+    "trouble": [
+      "Un pariente de aquel a quien mataste entra en el salón, y se apagan todas las voces.",
+      "El hielo del fiordo cruje bajo el peso del trineo.",
+      "Alguien ha alzado un poste de infamia con tu nombre tallado, mirando a tu puerta.",
+      "El timonel jura que la piedra solar se ha apagado, y nadie sabe el rumbo de vuelta.",
+      "Los esclavos de tu anfitrión han huido de noche, y nadie los vio después que tú.",
+      "Por fin se paga el weregild, en plata recortada y falsa.",
+      "Alguien ha abierto el túmulo de un draugr, y al amanecer el ganado del establo está muerto.",
+      "El hijo del jarl te acusa de hacer trampa al hnefatafl, y desenvaina."
+    ],
+    "quiet": [
+      "Un escaldo quiere oír tus hazañas de tu propia boca.",
+      "Las focas toman el sol en el arrecife, sin ningún miedo.",
+      "Una anciana te ofrece skyr y una historia sobre tu abuelo.",
+      "Un mercader recién llegado de Miklagard enseña sedas y monedas raras.",
+      "Encuentras un palo rúnico encajado en el marco de la puerta.",
+      "La casa entera se reúne para oír recitar la ley.",
+      "La cabeza de dragón de un barco aparece en la playa.",
+      "Unos críos juegan al holmgang con palos y una capa."
+    ],
+    "weather": [
+      "Aguanieve que llega de lado desde el mar",
+      "Un frío blanco y quieto que hace crujir las vigas",
+      "Luz de verano sin fin; el sol apenas se pone",
+      "Nubes bajas pegadas a los montes",
+      "Un viento templado que derrite la nieve en una noche",
+      "Auroras sobre un fiordo helado"
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} y reclama el derecho de huésped. Los parientes del muerto vienen a un día de camino.",
+      "{who} te reta a holmgang delante de todo el Thing. Negarte sería una vergüenza.",
+      "{foe} ha pagado a un escaldo para que cante tu cobardía. Los versos ya corren.",
+      "{foe} {#arrive} al frente de una docena de remos, {#when}.",
+      "Un juramento de {ally} sobre la copa del bragarfull te ata también a ti. ¿Podrás cumplirlo?",
+      "Alguien prende fuego al salón {#when}. Las puertas están atrancadas por fuera.",
+      "Una völva te señala en pleno banquete y habla de {thread}. Lo ha oído todo el mundo.",
+      "{who} deja un anillo de oro a tus pies: ¿pago o cebo? Tiene que ver con {thread}.",
+      "El hielo se rompe y queda abierto el camino a {place}. También para {foe}.",
+      "Tu {lost} cuelga en el salón de {foe} como un trofeo.",
+      "{faction} reúne lanzas. Todo el mundo sabe para qué: {goal}.",
+      "Los cuervos rondan el tejado a mediodía, y al caer la tarde empieza: {trouble}",
+      "{nemesis} ha pagado tu weregild, y ahora tu deuda tiene dueño.",
+      "{who} te acusa de perjurio delante del jarl. ¿Es verdad?",
+      "El túmulo del cabo se abre {#when}, y algo sale en busca de {who}.",
+      "{#word} {foe} ha emparentado con un clan rico y ha ganado cuarenta lanzas."
+    ],
+    "quiet": [
+      "Un escaldo canta sobre {thread}, pero se equivoca en el final. ¿Adrede?",
+      "{who} te envía un regalo: un brazalete de plata, sin mensaje.",
+      "La nieve cierra los pasos. Junto al fuego largo, se acaba hablando de {thread}.",
+      "Tallas un palo rúnico para {who}. Cuesta más de lo que creías dar con las palabras.",
+      "Un mercader recién llegado de {place} trae noticias, si pagas una ronda.",
+      "{ally} te arregla el escudo junto al hogar y pasa un buen rato sin decir nada.",
+      "En el Thing, entre pleito y pleito, oyes algo: {rumour}",
+      "Un crío te pregunta si ya sales en las sagas. Piensas en {thread}.",
+      "Alguien ha dejado {#sign} en tu umbral. ¿Un mensaje de {who}?",
+      "El barco descansa sobre rodillos hasta la primavera. Hay tiempo de sobra para preparar {thread}.",
+      "{who} te pide un juramento por algo pequeño. Los juramentos pequeños crecen.",
+      "Viertes cerveza sobre el túmulo de tus antepasados y les preguntas por {thread}.",
+      "{#word} {faction} está más cerca de lo que nadie creía: {goal}."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Los escaldos ya tienen un verso sobre eso: {x}.",
+      "En el último Thing no se hablaba de otra cosa: {x}.",
+      "Lo oí en el pozo: {x}.",
+      "La völva dijo que pasaría, y ha pasado: {x}.",
+      "La noticia la trajeron los cazadores de focas: {x}.",
+      "{#word} {x}. Y yo me lo creo."
+    ],
+    "any": [
+      "Muere el ganado, mueren los parientes. Solo el buen nombre sobrevive.",
+      "Siéntate y bebe. El mar no se va a calentar porque te quedes de pie.",
+      "No te debo una respuesta. Puede que te la dé de todos modos.",
+      "Pregunta a los cuervos. Ven más que yo.",
+      "El invierno es largo, y la memoria más.",
+      "Mi juramento es con mi jarl, no contigo.",
+      "{#weather} Hoy los barcos no salen.",
+      "Primero se come. Las preguntas, después, como manda la hospitalidad."
+    ],
+    "enemy": [
+      "Nos veremos en el círculo del holmgang, {hero}.",
+      "Mis parientes tienen buena memoria y hachas afiladas.",
+      "Para la primavera, tu nombre será un insulto.",
+      "Sal de mi salón antes de que olvide el derecho de huésped."
+    ]
+  },
+  "symbols": {
+    "sign": ["una runa recién tallada en una jamba", "una pluma de cuervo atada con hilo rojo", "una calavera de caballo clavada en un poste", "escarcha derretida con forma de mano"],
+    "danger": ["un berserkr entrando en furia", "hielo podrido", "un draugr que camina al anochecer", "proscritos sin nada que perder"],
+    "offer": ["un sitio en el banco alto", "un puesto en los remos", "un weregild en buena plata", "una alianza por matrimonio"],
+    "oath": ["Por el martillo de Thor", "Cuervos de Odín", "Por el ojo del Padre de Todos", "Por Frey y Njord"],
+    "saying": ["Muere el ganado, muere la parentela; el buen nombre no muere nunca.", "Alaba el día al caer la tarde, y el hielo cuando lo hayas cruzado.", "Huésped de tres noches, huele como el pescado.", "Un hacha afilada zanja lo que no zanjan mil palabras."],
+    "weather": ["El mar está demasiado quieto. Algo contiene el aliento.", "El viento gira al norte. Hoy no sale ningún barco.", "Ya hay nieve en los montes. Invierno duro, ya verás.", "Niebla a mediodía. La gente oculta anda suelta."],
+    "word": ["Cuentan los escaldos que", "En el Thing se dice que", "Los cazadores de focas dicen que", "Llega la noticia de que"]
+  },
+  "twist": [
+    "La völva ya lo vio en el humo hace mucho: {x}.",
+    "Una enemistad de sangre lo ata a {x}.",
+    "En las runas de la piedra vieja aparece {x}."
+  ]
+}

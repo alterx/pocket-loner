@@ -1,0 +1,259 @@
+{
+ "tables": {
+  "place": [
+   "The floating herbal market of Mossmere at dawn",
+   "A lantern-lit orchard in the valley of Cindergrove",
+   "A clockmaker's attic in Willowbend, ticking with a hundred clocks",
+   "A moonflower garden on a Brindlewick rooftop",
+   "A bookbinder's caravan parked under an old oak",
+   "A tea stall at the end of a fog-soft bridge",
+   "A village washing line strung across a stream",
+   "A little chapel of bells where none of the bells ring"
+  ],
+  "trouble": [
+   "The bakery oven has gone cold, and the harvest pies are due tonight.",
+   "A lantern goes out on the old road, and a traveller is still out there in the Silent Fog.",
+   "Two neighbours stop speaking over a fence that keeps moving by itself.",
+   "A whole shelf of library books has wandered off and is hiding somewhere in town.",
+   "The Hollow Hours have stolen the afternoon, and everyone is suddenly late.",
+   "A runaway teapot rolls down the hill, splashing calming brew on everything.",
+   "The festival bunting has unravelled overnight, and a frayed thread leads off into the woods.",
+   "A gentle spirit is upset because someone moved its favourite chair.",
+   "A potion meant for hiccups gives the mayor a voice like a goose.",
+   "The bridge to the market has decided it would rather be somewhere else today.",
+   "A kite has carried a precious letter up into the old willow.",
+   "The Root-Takers have dug up the moonflowers the night before they bloom.",
+   "The clock tower strikes thirteen, and nobody can remember what comes next.",
+   "A grumbling raincloud follows one unlucky villager everywhere.",
+   "A misunderstanding over tea leaves an old friend feeling hurt.",
+   "The Vanishing Mile has swallowed the road home, and the signposts disagree.",
+   "A recipe card goes missing, and the oldest baker in town cannot remember the secret ingredient.",
+   "An enchanted scarf has knitted itself around a sleeping cat and won't let go.",
+   "A page torn from a beloved storybook has left the whole tale in a muddle.",
+   "The first frost comes too early, and the late roses aren't ready."
+  ],
+  "quiet": [
+   "A Lantern-Keeper lights a lamp in an empty window and moves on, smiling.",
+   "A scarf appears on a doorstep on the first cold night.",
+   "The bakery hands out warm cinnamon buns to anyone who stops to chat.",
+   "A bookbinder reads a lost story aloud in the square.",
+   "A garden gnome has moved a little closer to the gate each night.",
+   "A clockmaker fixes a stopped clock, and an old couple hears their wedding song again.",
+   "Fireflies spell out a word above the pond, then scatter.",
+   "The Moonwake Gardeners leave a single silver flower on the well.",
+   "A letter arrives addressed to whoever needs it most.",
+   "Neighbours gather to patch the roof of the oldest cottage.",
+   "A traveller from far away teaches the village a new card game.",
+   "The teahouse names a new blend after a kind deed done last week.",
+   "An old map in the inn shows a path that appears only at twilight.",
+   "A silent bell rings once at dusk, and a lost dog finds its way home.",
+   "Children leave bread out for the hedgehogs, and the hedgehogs leave a feather in return.",
+   "The rain stops just long enough for the market to set up.",
+   "A shy ghost finally finishes the song it has hummed for years.",
+   "A pumpkin in the community garden grows big enough to sit in.",
+   "The old willow drops a leaf with a tiny message written on it.",
+   "An apothecary gives away a jar of honey that tastes like a summer afternoon."
+  ],
+  "weather": [
+   "Warm drizzle that smells of fresh bread",
+   "Golden light slanting through autumn leaves",
+   "Soft snow that hushes every street",
+   "A gentle fog that hums old lullabies",
+   "A spring breeze carrying petals from somewhere unseen",
+   "A twilight sky the colour of peach tea"
+  ]
+ },
+ "cast": {
+  "Whispering Owl": [
+   "What is kept by being given away? Think on it.",
+   "Every story wants a listener. You are late, but you are here.",
+   "The Torn Page burns tales. I remember them faster.",
+   "Who knows? I do. But only in riddles, {hero}."
+  ],
+  "Teacup Toad": [
+   "Sit, sit. Nothing bad happens over tea.",
+   "Rain by four, sunshine by five. My shell is never wrong.",
+   "Is that sugar? Oh dear. I've quite forgotten what I was saying.",
+   "The Spilled Milk Gremlin was here again. Look at my saucer!"
+  ],
+  "Silver-Tongued Fox": [
+   "I cannot lie, so please don't ask me if your hat suits you.",
+   "A promise was broken on this road. I can smell it.",
+   "Keep your word, {hero}. The world is built out of kept words.",
+   "The Echo Jackal steals oaths. I go and fetch them back."
+  ],
+  "Library Sprite": [
+   "Shh! The books are sleeping. Well, most of them.",
+   "This book was meant for you. It told me so.",
+   "Someone left a story unfinished. I can't bear it.",
+   "Have you seen a blue book with a bent corner? It wandered off."
+  ],
+  "Thistle Imp": [
+   "Boo! Ha, you jumped. Life's better when you laugh.",
+   "Stop and smell the clover. No, really. Right now.",
+   "I've tied a bell to the mayor's hat. Don't tell.",
+   "You look worried, {hero}. Come and roll down the hill with me."
+  ],
+  "Pillow Spriggan": [
+   "Yawn. Sorry. Someone hugged me earlier.",
+   "Bad dreams? Leave them with me. I'll fold them up small.",
+   "The Waking Worry has been about. Keep a candle lit tonight.",
+   "Everyone deserves to wake up feeling safe."
+  ],
+  "Tanglekin": [
+   "Ooh, a loose thread! May I? Just a little pull?",
+   "Every knot can be undone. Some just need patience and biscuits.",
+   "The Hearthwoven folk keep tidying me up. So rude.",
+   "Give me a puzzle, {hero}, and I'll give you an afternoon."
+  ],
+  "Puddlekin": [
+   "Splash first, ask questions later!",
+   "Indoors too long and I dry up. Let's go out!",
+   "A rainy day is a present with the ribbon still on.",
+   "The Grumblecloud is sulking over the hill again. Shall we cheer it up?"
+  ],
+  "Hearthbound Goose": [
+   "HONK. Sorry. Have you heard the news?",
+   "The baker and the blacksmith were seen sharing a pie. Make of that what you will.",
+   "Secrets are just stories that haven't been told yet.",
+   "Who's that stranger? Honk. I'll find out."
+  ],
+  "The Echo Jackal (Unique Entity)": [
+   "Some things should stay lost. Some words, too.",
+   "Say your name. Go on. I'd like to borrow it.",
+   "I can't say my own name. Isn't that sad?",
+   "Every story ends. I only help it along."
+  ]
+ },
+ "hooks": {
+  "dramatic": [
+   "{who} {#arrive} at your door with a basket, a worried look and a story that can't wait.",
+   "The Silent Fog rolls into {place}, and {who} hasn't come home.",
+   "A storm blows through {place} and scatters every lantern on the road.",
+   "{faction} needs help tonight, and it needs exactly your kind of kindness.",
+   "Your {lost} turns up in the window of a curious shop. The keeper will only trade it for a story.",
+   "{who} has fallen out with an old friend, and the whole village is taking sides.",
+   "Every clock in {place} has stopped at the same minute, and {who} thinks it's their fault.",
+   "A letter arrives for you in {who}'s handwriting, but {who} swears they never wrote it.",
+   "The festival is tomorrow, and {thread} still isn't sorted.",
+   "{ally} sends an urgent note, smudged with flour: {trouble}.",
+   "The Echo Jackal has stolen a word from {who}, and it was an important one.",
+   "A road home has vanished from every map, and {who} is on the far side of it.",
+   "{nemesis} has opened a rival tea shop across the square. Feelings are running high.",
+   "The moonflowers in {place} are wilting, and the Gardeners say only you can help.",
+   "A frightened little spirit has moved into your pack and won't come out until {thread} is settled."
+  ],
+  "quiet": [
+   "{who} drops by with a pot of soup and stays for a long chat.",
+   "{ally} has left a warm scarf on your doorstep, with a note.",
+   "Over tea, {who} tells you something new about {thread}.",
+   "A Lantern-Keeper passing through {place} has news: {rumour}.",
+   "You spend a slow afternoon in {place}, and it does your heart good.",
+   "{who} asks for help with a jam recipe, and you end up laughing all evening.",
+   "A bookbinder has found a story about {place} that nobody remembers writing.",
+   "Someone in the village found your {lost} and has kept it safe, wrapped in a tea towel.",
+   "{faction} invites you to sit in on a gathering. Their hope, they say: {goal}.",
+   "A clockmaker in {place} hears a memory ticking inside an old clock. It belongs to {who}.",
+   "{who} shows you the best spot for watching the sunset over {place}.",
+   "The village goose has heard something about {thread}, and is honking about it to everyone."
+  ]
+ },
+ "lines": {
+  "rumour": [
+   "Did you hear? {X}. Isn't that lovely?",
+   "Over the garden fence, I heard {x}.",
+   "{X}. The goose told everyone before breakfast.",
+   "Don't tell a soul, but {x}.",
+   "The Lantern-Keepers say {x}.",
+   "{#word} {x}. Fancy that!"
+  ],
+  "any": [
+   "Kettle's on. It's always on, really.",
+   "Nothing a slice of pie and a good chat can't fix.",
+   "My garden grows best when I sing to it. Off-key works too.",
+   "If the lanterns flicker, someone nearby needs a hand.",
+   "{#oath}, is that the time? The bread!",
+   "The old willow knows everyone's secrets. Lovely tree. Terrible gossip.",
+   "{#weather} Perfect for a book and a blanket.",
+   "Leave a light in the window. Someone might be lost tonight."
+  ],
+  "enemy": [
+   "Hmph. I've nothing to say to you.",
+   "You've muddied my doorstep and my afternoon.",
+   "Shoo. Go and be kind somewhere else.",
+   "I know what you did with the last of the jam."
+  ]
+ },
+ "symbols": {
+  "sign": [
+   "a trail of crumbs leading somewhere",
+   "a lantern left burning in the rain",
+   "a loose thread caught on a gate",
+   "a pressed flower tucked into a book"
+  ],
+  "danger": [
+   "a sulking raincloud",
+   "a mischievous draught that blows out candles",
+   "a bramble that snags at sleeves",
+   "the Silent Fog creeping in"
+  ],
+  "offer": [
+   "a cup of tea that tastes like home",
+   "a seed that never stops growing",
+   "a scarf that mends itself",
+   "a map that writes its own roads"
+  ],
+  "oath": [
+   "Bless my buttons",
+   "Cinnamon and stars",
+   "By the old willow",
+   "Goodness gracious"
+  ],
+  "saying": [
+   "Nothing bad happens over tea.",
+   "A kind word is a lantern on a dark road.",
+   "Slow steps still lead somewhere.",
+   "Every broken thing can be mended, given time."
+  ],
+  "weather": [
+   "Smells like rain and fresh bread. My favourite.",
+   "The fog's humming again. Lullaby weather.",
+   "First frost tonight. Bring in the geraniums.",
+   "Sun's out. Even the goose looks cheerful."
+  ],
+  "word": [
+   "The Lantern-Keepers say",
+   "Over the garden fence they say",
+   "The goose has been honking that",
+   "At the tea shop they whisper"
+  ],
+  "mood": [
+   "with flour on their nose",
+   "humming a little song",
+   "with a basket of something warm",
+   "with muddy boots and a big smile",
+   "yawning, but happy to see you",
+   "with a ribbon tied on wrong",
+   "with a pocket full of acorns",
+   "a little out of breath from hurrying",
+   "holding a very important list",
+   "with a sleepy cat on one shoulder"
+  ]
+ },
+ "twist": [
+  "{X} is part of a story the Bookbinders have been looking for.",
+  "Someone has been leaving little gifts, and every one of them is about {x}.",
+  "An old clock in the Everclock workshop started ticking again the day {x} came up."
+ ],
+ "gentle": true,
+ "own": [
+  "hooks",
+  "twist",
+  "lines.enemy",
+  "symbols.sign",
+  "symbols.danger",
+  "symbols.mood",
+  "symbols.oath",
+  "symbols.saying"
+ ]
+}

@@ -1,0 +1,206 @@
+{
+  "tables": {
+    "place": [
+      "A skyship dock bolted to a floating rock in the Shattered Expanse",
+      "A fortress-city of red stone in the Warlord's Wastes",
+      "The sand-buried markets of Djun'kai",
+      "A Builder vault whose doors open by themselves",
+      "A bioluminescent glade in the Verdant Abyss",
+      "The base of an Obsidian Spire, humming faintly",
+      "A blood-duel arena ringed with relic-forged banners",
+      "The Rift-Strider's Bazaar, where nobody asks where anything came from"
+    ],
+    "trouble": [
+      "A gravity well flips the deck and everything not tied down falls into the sky.",
+      "A Bone-King's herald declares you prey for the next blood-hunt.",
+      "The Builder machine you woke has decided you are its new master, or its enemy.",
+      "The region flickers out of time, and when it returns the oasis is gone.",
+      "Ironfang mercenaries arrive with a contract that has your face drawn on it.",
+      "A fragment of the shattered moon falls burning toward the caravan route.",
+      "Your energy-blade sputters and dies at the worst possible moment.",
+      "Cultists of the Builder-Gods brand you a defiler and call for your blood."
+    ],
+    "quiet": [
+      "A skyship crew sits in the rigging, watching the moon-shards drift.",
+      "A data shard plays a Builder lullaby when warmed in the hand.",
+      "A Sandborn beast-tamer calms a dune-strider with a low hum.",
+      "Two warlord clans share a well under truce, and travellers are welcome at it.",
+      "A Silent Scholar trades cups of tea for stories about the Rift.",
+      "The Whispering Obelisks speak, and for once the words are kind.",
+      "A Machine-Kin mechanic mends broken gear and refuses to take coin.",
+      "A garden on a floating island is still tended by a rusted drone.",
+      "A child in Djun'kai sells maps drawn on Sky-Titan hide.",
+      "The storm clears and the floating city of Zerathis glitters overhead.",
+      "A Riftborn wanderer tells of a life lived in another age.",
+      "Bio-crystals grow in a cave, glowing softly like candles.",
+      "A Freeholds crew throws a night of songs on deck.",
+      "An old warrior teaches the opening stance of a Warlord blood-rite.",
+      "A caravan of off-world exiles shares food nobody here has ever tasted.",
+      "A Builder mural shows the sky before the moon was broken.",
+      "A tamed sky-ray follows the skyships for a whole afternoon.",
+      "The desert at night is cool and silent, and the stars hold still.",
+      "A relic dealer is offering fair prices, which is somehow suspicious.",
+      "A Ghost of the Fracture leaves warnings scratched on the caravan posts."
+    ],
+    "weather": [
+      "Crimson dust drifting off the dunes",
+      "A sky full of drifting moon-shards catching the sun",
+      "Static in the air that makes hair stand on end",
+      "A storm front rolling over the floating isles",
+      "Heat haze that bends the horizon into strange shapes",
+      "Bioluminescent spores drifting like warm snow",
+      "Wind that smells of ozone and old machines",
+      "A double sunset through a rift in the clouds",
+      "Gravity lulls that make every step feel light",
+      "Black rain from the volcanic wastes",
+      "Fog that shows glimpses of other times",
+      "Blinding clear skies and no shade anywhere"
+    ]
+  },
+  "cast": {
+    "Silver-Eyed Orphan": [
+      "I saw you coming. I see everything coming. I can't make it stop.",
+      "The cult wants my eyes. Please don't let them take my eyes.",
+      "Something big wakes tomorrow. Or yesterday. It's hard to tell.",
+      "You're kind, {hero}. In one future, you stay kind."
+    ],
+    "Moon-Scarred Trickster": [
+      "Which of me are you talking to? Choose carefully.",
+      "Fate is a game, and I always cheat.",
+      "Cover the mirror, would you? I'd rather not look.",
+      "Ha! You believe that road is real? Delightful."
+    ],
+    "The Never-Dying King": [
+      "I have conquered Xylandra four times. This time I will keep it.",
+      "Kill me if you like. I will be back for supper.",
+      "The Bone-Kings refuse to kneel. Their bones will kneel for them.",
+      "Serve me, {hero}, and you may die only once."
+    ],
+    "Warp-Haunted Relic Beast": [
+      "QUERY: WHAT ARE YOU. EXPLAIN.",
+      "I learn by breaking things. You are very interesting to break.",
+      "The ruins are my body. Leave them, and I let you live.",
+      "I have absorbed eleven scholars. I still do not understand you."
+    ],
+    "Wraithbone Automaton": [
+      "INTRUDER. THE MASTERS HAVE NOT AUTHORISED YOUR PRESENCE.",
+      "Last command received four thousand years ago: guard. Guarding.",
+      "State your rank among the Builders, or be removed.",
+      "The masters will return. The masters will return. The masters will return."
+    ],
+    "The Forgotten Stalker": [
+      "Help me. Please. I'm lost. That is what they said, isn't it?",
+      "I wore a scholar once. I still remember the equations.",
+      "Your voice is lovely, {hero}. I would like to keep it.",
+      "Don't look so frightened. I'm almost you already."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} on a burning skyship, with Bone-King raiders close behind.",
+      "A rift tears open over {place}, and {who} is pulled halfway through it.",
+      "{foe} has woken a Builder war machine, and it is walking toward you.",
+      "{faction} seizes the only water for leagues around and names its price.",
+      "A fragment of the moon falls near {place}. Something inside it is still alive.",
+      "The Ironfang Guild has put a bounty on {who}, and you are standing right next to them.",
+      "{nemesis} has found a relic that bends time, and today happened twice already.",
+      "A blood-duel is called in your name, and {who} must fight it if you will not.",
+      "Your skyship's engine dies over the Stormfront Seas, and the lightning is getting closer.",
+      "Builder-cult zealots carry off {who} to be offered to a sleeping god-machine.",
+      "Your {lost} turns up in the Rift-Strider's Bazaar, and it now glows.",
+      "{ally} sends a garbled signal from the Obsidian Spires: {trouble}.",
+      "The ground splits and a dune-worm rises under {place}.",
+      "A Ghost of the Fracture warns you that {thread} ends in fire, unless you act now.",
+      "Time skips. {who} is suddenly years older, and furious about it."
+    ],
+    "quiet": [
+      "{who} shares a flask of cactus wine on the deck under the moon-shards.",
+      "A Rift Scholar wants to hear everything you know about {thread}.",
+      "{ally} sends a messenger drone with supplies and a short note.",
+      "News reaches the caravan: {rumour}.",
+      "{who} shows you how to read the drift of the moon-shards like a map.",
+      "In Djun'kai, a relic dealer recognises the description of your {lost}.",
+      "{faction} is all anyone talks about in the bazaar. Their aim, they say: {goal}.",
+      "A Whispering Obelisk near {place} repeats a phrase about {thread}.",
+      "You repair your gear in a Machine-Kin workshop while {who} hums an old tune.",
+      "A Sandborn elder invites you to sit by the fire and talk about {who}.",
+      "You spend a calm night in {place}, watching the sky-reefs glow.",
+      "{who} teaches you a Skyborne toast that has to be shouted into the wind."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "The skyship crews are saying {x}.",
+      "Heard it in the bazaar: {x}.",
+      "{X}. The Obelisks foretold it, apparently.",
+      "Don't tell the Bone-Kings, but {x}.",
+      "A Riftborn told me {x}. Could have been last year. Could be next year.",
+      "{#word} {x}. Time's funny round here."
+    ],
+    "any": [
+      "Builder tech is either a miracle or a bomb. Usually both.",
+      "Never trust a map older than last week. The land moves.",
+      "Water is worth more than void-iron out here.",
+      "The Bone-Kings have one law: the strong rule. Everyone else has opinions.",
+      "{#oath}, that moon-shard nearly hit us!",
+      "I met myself once, near the Rift. We didn't get along.",
+      "{#weather} Pack goggles and pray.",
+      "If a machine starts humming, run. If it stops humming, run faster."
+    ],
+    "enemy": [
+      "Your bones will decorate a Bone-King's throne.",
+      "I'll sell your relics and your corpse, in that order.",
+      "Out here, the weak feed the strong. You look like food.",
+      "The Builders will judge you, and I'll carry out the sentence."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a scorched landing mark on the sand",
+      "a Builder glyph still glowing",
+      "a bone crown carved on a rock",
+      "a skyship flag torn and tangled"
+    ],
+    "danger": [
+      "a gravity well",
+      "Bone-King outriders",
+      "a reactivated war machine",
+      "a rift opening without warning"
+    ],
+    "offer": [
+      "a working Builder relic",
+      "passage on a Freeholds skyship",
+      "a shard of void-iron",
+      "a data shard nobody can read"
+    ],
+    "oath": [
+      "By the shattered moon",
+      "Builders' bones",
+      "Sun-King's crown",
+      "By the Rift"
+    ],
+    "saying": [
+      "The sand remembers every empire.",
+      "Fly high, die high.",
+      "Never wake what the Builders put to sleep.",
+      "Time is a river with holes in it."
+    ],
+    "weather": [
+      "Moon-shards drifting low today. Keep your head down.",
+      "Red dust on the wind. The Wastes are angry.",
+      "Air tastes of ozone. Something old just switched on.",
+      "Storm over the Expanse. Good day to stay grounded."
+    ],
+    "word": [
+      "The sky crews say",
+      "In the bazaar of Djun'kai they say",
+      "The Rift Scholars mutter",
+      "A Bone-King's scout swears"
+    ]
+  },
+  "twist": [
+    "Everything about {x} has happened before, in another age.",
+    "A Builder machine has been quietly watching {x}.",
+    "The Rift has touched {x}, and the cracks are spreading."
+  ]
+}

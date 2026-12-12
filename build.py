@@ -90,6 +90,103 @@ def meters_es(meters: list) -> list:
     return out
 
 
+ENGINE = HERE / "src/engine"
+HOOK_SLOTS = {"who", "foe", "ally", "thread", "place", "lost", "faction", "goal", "nemesis", "hero", "trouble", "rumour"}
+LINE_SLOTS = HOOK_SLOTS | {"x", "X", "o", "self"}
+READ_SLOTS = {"item", "gear", "who", "faction", "thread", "cond", "track", "trouble"}
+VOICE_SLOTS = {"hero", "self"}
+
+
+def merge(a, b):
+    """Deep merge: dicts merge, lists add up."""
+    for k, v in b.items():
+        if isinstance(v, dict):
+            merge(a.setdefault(k, {}), v)
+        elif isinstance(v, list):
+            a.setdefault(k, []).extend(v)
+        else:
+            a[k] = v
+    return a
+
+
+def engine() -> dict:
+    """The story engine's words: src/engine/<set>[-part].<lang>.json per language, <set>.voices.json paired."""
+    out = {"en": {}, "es": {}, "voices": {}}
+    for path in sorted(ENGINE.glob("*.json")):
+        name, kind = path.name.split(".")[0], path.name.split(".")[1]
+        data = json.loads(path.read_text())
+        group = name.split("-")[0]
+        if kind == "voices":
+            syms = data.pop("symbols", {})
+            merge(out["voices"].setdefault(group, {}), data)
+            for lang, s in syms.items():
+                merge(out[lang].setdefault(group, {}), {"symbols": s})
+        else:
+            merge(out[kind].setdefault(group, {}), data)
+    # every template puts a colon after {#word}, whatever its writer did
+    for lang in ("en", "es"):
+        for d in out[lang].values():
+            for pool in ("hooks", "lines"):
+                for k, v in d.get(pool, {}).items():
+                    d[pool][k] = [re.sub(r"\{#word\}(?!:)\s*", "{#word}: ", t) for t in v]
+    # templates put a colon after {#word}: "Word is: …", so its entries must not end in "that"/"que" or a colon
+    for lang in ("en", "es"):
+        for d in out[lang].values():
+            w = d.get("symbols", {}).get("word")
+            if w:
+                d["symbols"]["word"] = [re.sub(r"[\s,:]*((that|que)[\s,:]*)?$", "", x) for x in w]
+    check(out)
+    return out
+
+
+def check(eng: dict):
+    """Warn about symbols that are never defined, unknown slots and unpaired voices."""
+    warn = []
+    for lang in ("en", "es"):
+        core = eng[lang].get("core", {})
+        for group, d in eng[lang].items():
+            syms = set(core.get("symbols", {})) | set(d.get("symbols", {}))
+            def scan(where, texts, slots):
+                for t in texts:
+                    for h, k in re.findall(r"\{(#?)(\w+)\}", t):
+                        if h and k not in syms:
+                            warn.append(f"{lang}/{group} {where}: undefined symbol #{k}: {t[:70]}")
+                        elif not h and k not in slots:
+                            warn.append(f"{lang}/{group} {where}: unknown slot {k}: {t[:70]}")
+            for name, vals in d.get("symbols", {}).items():
+                scan(f"symbols.{name}", vals, set())
+            for kind, vals in d.get("hooks", {}).items():
+                scan(f"hooks.{kind}", vals, HOOK_SLOTS)
+            for kind, vals in d.get("lines", {}).items():
+                scan(f"lines.{kind}", vals, LINE_SLOTS)
+            for kind, vals in d.get("reads", {}).items():
+                scan(f"reads.{kind}", vals, READ_SLOTS)
+            scan("twist", d.get("twist", []), {"x", "X"})
+            for name, vals in d.get("cast", {}).items():
+                scan(f"cast.{name}", vals, LINE_SLOTS)
+            for kind, vals in d.get("tables", {}).items():
+                scan(f"tables.{kind}", vals, set())
+    for group, d in eng["voices"].items():
+        for k in ("style", "habit"):
+            for i, v in enumerate(d.get(k, [])):
+                for lang in ("en", "es"):
+                    if lang not in v:
+                        warn.append(f"voices/{group} {k}[{i}] has no {lang}")
+                        continue
+                    syms = set(eng[lang].get("core", {}).get("symbols", {}))
+                    for t in v[lang].get("pre", []) + v[lang].get("post", []):
+                        for h, s in re.findall(r"\{(#?)(\w+)\}", t):
+                            if (h and s not in syms) or (not h and s not in VOICE_SLOTS):
+                                warn.append(f"voices/{group} {k}[{i}].{lang}: {{{h}{s}}} in {t[:60]}")
+        for i, v in enumerate(d.get("secret", [])):
+            if not (v.get("en") and v.get("es")):
+                warn.append(f"voices/{group} secret[{i}] is not paired")
+    for w in warn[:40]:
+        print("  warning:", w)
+    if len(warn) > 40:
+        print(f"  … and {len(warn) - 40} more warnings")
+
+
 def main():
     meters = yaml.safe_load((PACKS / "meters.yaml").read_text()) or {}
     packs = {"en": [], "es": []}
@@ -109,6 +206,8 @@ def main():
         packs["es"].append(es)
     data = json.dumps(packs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = (HERE / "src/app.html").read_text().replace("/*PACKS*/{}", data)
+    eng = json.dumps(engine(), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    html = html.replace("/*ENGINE*/{}", eng)
     html = html.replace("/*BUILT*/", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     DIST.mkdir(exist_ok=True)
     (DIST / "index.html").write_text(html)

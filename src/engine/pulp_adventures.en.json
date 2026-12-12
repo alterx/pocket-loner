@@ -1,0 +1,308 @@
+{
+  "tables": {
+    "place": [
+      "The Bazaar of Secrets in Cairo, behind a curtain of brass lanterns",
+      "A seaplane dock in Shanghai harbour at midnight",
+      "The cockpit of a rattling trimotor over the Andes",
+      "A rope bridge above a jungle gorge",
+      "A step pyramid swallowed by the jungle, its lower hall flooded",
+      "A dining car on an express crossing the desert",
+      "A museum storeroom after hours, crates stencilled DO NOT OPEN",
+      "A tramp steamer's hold, reeking of copra and diesel",
+      "The Obsidian Pyramids of Mu, slick with mist",
+      "A Himalayan monastery reached by a basket on a rope",
+      "A New Orleans jazz club with a back room for séances",
+      "An airship mooring mast on top of a skyscraper",
+      "A sunken temple reached through a sea cave at low tide",
+      "A dig site at noon, tents flapping in the hot wind",
+      "A gambling den above a Shanghai noodle shop",
+      "The deck of an Amazon riverboat, mosquitoes thick as smoke",
+      "An explorers' club library full of stuffed trophies and maps",
+      "A cliffside tomb in the Valley of Giants",
+      "A mad inventor's laboratory crackling with arcing coils",
+      "A lighthouse on a reef that appears on no chart"
+    ],
+    "trouble": [
+      "The idol is a decoy, and the real one just took off on a seaplane.",
+      "A rival expedition dynamites the only way out of the temple.",
+      "The planks of the rope bridge start snapping one by one behind you.",
+      "Your guide's map is a forgery, and the guide has gone with the mules.",
+      "A ray gun blast melts the lock you were about to pick, and the alarm goes up.",
+      "The tomb's sand trap springs, and the chamber begins to fill.",
+      "The airship's gas cell is punctured, and you're losing height over the jungle.",
+      "Masked cultists surround the dig, chanting in a language that makes your ears ring."
+    ],
+    "quiet": [
+      "A desert trader offers mint tea and a story about a city under the dunes.",
+      "An old pilot shows you a chart with an island inked where none should be.",
+      "A professor's telegram arrives: the inscription has been translated, mostly.",
+      "A monkey steals your hat and leads you to a carved stone in the undergrowth.",
+      "The ship's cook tells tales of the mist that hides Mu.",
+      "You find the journal of a lost 1890s expedition, its last page torn out.",
+      "A rubbing of the glyphs matches the pattern on the museum's oldest vase.",
+      "A street magician in Shanghai does a trick with a coin stamped with a trident.",
+      "The jungle falls silent, and a jaguar made of pale light watches from a branch, then fades.",
+      "A village elder agrees to guide you, on your promise to leave the gold untouched.",
+      "The desert stars line up with the scratches on your compass case.",
+      "A customs officer looks the other way, with a wink and a smile.",
+      "The radio picks up a faint Morse message from a ship lost twenty years ago.",
+      "A grateful villager gives you a carved charm against curses.",
+      "A rival adventurer buys you a drink and lets slip where they're headed.",
+      "Rain washes the mud from a statue's face, and the face is familiar.",
+      "A bookseller in the Bazaar of Secrets slips a map in with your purchase.",
+      "Moonlight on the river reveals stepping stones that weren't there by day.",
+      "Your mechanic has fixed the plane and added a few surprises.",
+      "A monk at the Temple of Eternal Light pours you tea and says you were expected."
+    ],
+    "weather": [
+      "Blistering sun and shimmering dunes",
+      "Monsoon rain drumming on broad leaves",
+      "A hot desert wind thick with grit",
+      "Jungle steam so heavy your shirt never dries",
+      "Thin, icy air on the high passes",
+      "A squall line racing across the Pacific",
+      "Heat lightning over the bayou",
+      "Sea mist that hides the island until it's too late",
+      "A blood-red sunset over the pyramids",
+      "A tropical downpour that stops as suddenly as it started",
+      "Snow blowing sideways off the glacier",
+      "A full moon over still, dark water"
+    ]
+  },
+  "cast": {
+    "Ghost Pirate": [
+      "Ahoy, landlubber. That compass in your hand? It points to my gold.",
+      "Two hundred years bound to this rotten deck. Break the curse and the treasure's yours.",
+      "Dead sailors tell no tales. I tell plenty.",
+      "Hoist the colours, {hero}! The fog's lifting and the tide won't wait."
+    ],
+    "Mad Scientist": [
+      "Fools! They laughed at me at the Academy. Who's laughing now?",
+      "Don't touch that lever. Unless you want to see something magnificent.",
+      "Science demands sacrifice, {hero}. Preferably yours.",
+      "It's alive! Well, mostly. Mostly alive."
+    ],
+    "Cult Leader": [
+      "The stars are nearly right. Will you kneel with us, or beneath us?",
+      "Our god is patient. I am less so.",
+      "Join us, {hero}. Every great story ends at our altar.",
+      "You've seen the signs. You simply haven't understood them yet."
+    ],
+    "Ancient Mummy": [
+      "Who disturbs my eternal rest?",
+      "Three thousand years I have waited. I can give you three minutes to run.",
+      "Return what you took from my tomb, and the curse will sleep.",
+      "The sand remembers every thief."
+    ],
+    "Alien Invader": [
+      "TRANSLATION DEVICE ACTIVE. Greetings, primitive. Surrender is advised.",
+      "Your planet's air is disgusting. Your gold is excellent.",
+      "We have watched your little wars for centuries. Charming.",
+      "Take me to your leader. Or to your radio tower. Either will do."
+    ],
+    "21 Werewolf": [
+      "Stay away from me when the moon rises. I mean it.",
+      "There's a cure out there, {hero}. Help me find it before the next full moon.",
+      "I can smell your fear. Sorry. Occupational hazard.",
+      "Silver. Always silver. Point it somewhere else."
+    ],
+    "Bandit Lord": [
+      "Toll road, friend. Everything you own, or everything you are.",
+      "I've got two pistols and no patience.",
+      "Gold's heavy, {hero}. Let me lighten your load.",
+      "The law ends where my hills begin."
+    ],
+    "Sand Wraith": [
+      "Leave the city to the sand...",
+      "Dig, and the dunes will bury you.",
+      "I was a guardian once. Now I am the storm.",
+      "Water... you carry water... how cruel..."
+    ],
+    "Treasure Hunter": [
+      "You again? Every time I find a temple, you're already in it.",
+      "Finders keepers, {hero}. That's the only law down here.",
+      "I'll split it with you. Sixty-forty. In my favour, obviously.",
+      "Fame and a fat purse. Nothing else is worth getting shot at."
+    ],
+    "Amazonian Protector": [
+      "This forest is not yours to take from.",
+      "Walk softly, outsider. The trees are listening.",
+      "My people guarded this place long before your maps.",
+      "Leave the Heart where it lies, and you may leave too."
+    ],
+    "Vampire Lord": [
+      "Do come in. I insist. But you must cross the threshold yourself.",
+      "I have ruled this valley for four centuries. You are a mere evening.",
+      "Such a lovely pulse, {hero}.",
+      "The sun is your ally. The night is mine, and the night is long."
+    ],
+    "Desert Nomad": [
+      "The desert gives nothing freely. Not even directions.",
+      "The oasis is sacred. Drink, but do not take.",
+      "Your maps are wrong. The dunes move, and we move with them.",
+      "Share my fire, stranger, and tell me why you have come."
+    ],
+    "Black Widow Spy": [
+      "Darling, you'd be amazed what people let slip over champagne.",
+      "Who do I work for? Whoever's paying tonight.",
+      "Your papers are in order, {hero}. I made sure of it. You owe me.",
+      "Don't drink the second glass."
+    ],
+    "Spectral Monk": [
+      "The path you seek is behind you, not ahead.",
+      "I swore an oath to guard this place. Death did not release me.",
+      "Turn back before the bell, {hero}. After it, I cannot help you.",
+      "Many came for the treasure. None asked what it was for."
+    ],
+    "Shadow Assassin": [
+      "You never heard me. You never will.",
+      "My contract has your name on it. Nothing personal.",
+      "Smoke, a whisper, and then nothing.",
+      "Run if you like. It makes the work more interesting."
+    ],
+    "Phantom Librarian": [
+      "Shh. Some of these books are sleeping.",
+      "That volume is overdue by three hundred years.",
+      "Knowledge has a lending period, {hero}. Yours is up.",
+      "Every forbidden page is forbidden for a reason. Shall I read you one?"
+    ],
+    "Bayou Witch": [
+      "The swamp has its own rules, sugar. I'm all of them.",
+      "Bring me a lock of hair and a silver dime, and we'll talk.",
+      "Those city folk want to drain my swamp. Let 'em try.",
+      "The gators know my name. You'd do well to learn it."
+    ],
+    "Serpent Cultist": [
+      "The Coiled One stirs beneath the temple. Soon.",
+      "Shed your old skin, {hero}. Be reborn.",
+      "One drop of this venom and you'll see what I see.",
+      "The serpent swallows its own tail, and so will you."
+    ],
+    "Mercenary Captain": [
+      "Nothing personal. My contract says hold this pass.",
+      "Everyone here has a price. Mine's written down and signed.",
+      "You're good. Good enough to hire, maybe.",
+      "Retreat is a tactic, {hero}. You should try it."
+    ],
+    "Atlantean Warrior": [
+      "Surface dweller. You are standing on the roof of my city.",
+      "Atlantis sank so its secrets would not. Turn back.",
+      "My trident remembers every war your people forgot.",
+      "Prove yourself worthy, and the sea will part for you."
+    ],
+    "Time Anomaly Phantom": [
+      "Have we done this before? We have. We will.",
+      "I'm stuck between the tick and the tock. Pull me out.",
+      "Don't touch the clock, {hero}. That's how it happened to me.",
+      "Tomorrow you'll thank me. Yesterday you did."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} clutching a stone idol, with half a cult in hot pursuit.",
+      "A seaplane drops out of the clouds over {place}, guns blazing, and {foe} is at the controls.",
+      "Your {lost} turns up in a glass case at a Cairo auction. The bidding starts in an hour.",
+      "{nemesis} has the other half of the map, and a head start.",
+      "The ground at {place} shakes. Something under the temple is waking up: {trouble}",
+      "{ally} has been kidnapped. The ransom note is written in hieroglyphs.",
+      "A dart thuds into the post beside your head, carrying a message about {thread}.",
+      "{who} double-crosses you at the worst possible moment and drives off in your jeep.",
+      "Cultists in feathered masks storm {place}, chanting the name of a forgotten god.",
+      "{foe} wants what you found, and has brought a dozen rifles to discuss it.",
+      "The airship is on fire, the parachutes are gone, and {who} has a plan you won't like.",
+      "An avalanche thunders down the pass {#when}, and you're right in its path.",
+      "A crate in the hold starts thumping from the inside.",
+      "{who} is holding a ray gun, and clearly has no idea which end is which.",
+      "The idol's eyes begin to glow, and every door in the temple slams shut."
+    ],
+    "quiet": [
+      "{who} buys you a drink at {place} and unrolls a very old map.",
+      "A telegram arrives about {thread}: STOP. DO NOT TRUST THE GUIDE. STOP.",
+      "{ally} has patched up the plane and wants to know where you're headed.",
+      "Over campfire coffee, {who} tells a tale about {place} that can't possibly be true.",
+      "You find {#sign} carved into the trunk of a jungle tree.",
+      "A museum curator wants your opinion on {thread}, off the record.",
+      "A lazy afternoon at {place}, and the barman has news: {rumour}",
+      "{who} {#wants}, and offers you a seat on the next flight out.",
+      "A parcel arrives from Cairo: a scarab, a key, and no return address.",
+      "{who} shows you an old scar and the story behind it. It involves {thread}.",
+      "The ship's radio crackles with news about {thread}, then goes dead.",
+      "{who} teaches you a few words of the local language. One of them means trap."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Down at the docks they say {x}.",
+      "Heard it from a pilot who heard it from a smuggler: {x}.",
+      "The one expedition that came back swore {x}.",
+      "Keep this out of the papers: {x}.",
+      "In the Bazaar they're whispering that {x}.",
+      "Sounds like a tall tale, but {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "X never marks the spot. It marks the trap.",
+      "Pack light, shoot straight, and never read an inscription out loud.",
+      "The best maps are the ones somebody died drawing.",
+      "Every temple has a trap. The good ones have three.",
+      "If the locals won't go in, neither should you.",
+      "{#oath}! That's the biggest emerald I've ever seen.",
+      "Adventure is just trouble you happened to survive."
+    ],
+    "enemy": [
+      "The treasure is mine. It was always mine.",
+      "Nice hat, {hero}. Shame about the rest of you.",
+      "You're a long way from help out here.",
+      "Put the idol down, slowly, and nobody gets hurt. Much."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a page torn from an expedition journal",
+      "a spent shell casing in the dust",
+      "fresh tyre tracks through the sand",
+      "a carved glyph still warm from the sun",
+      "a feather from a ceremonial mask"
+    ],
+    "danger": [
+      "a pit of stakes hidden under the leaves",
+      "a rival with a high-powered rifle",
+      "a cursed idol",
+      "a river thick with crocodiles"
+    ],
+    "offer": [
+      "a seat on the last plane out",
+      "half the treasure",
+      "a genuine treasure map",
+      "a letter of credit from the explorers' club"
+    ],
+    "oath": [
+      "Great Scott",
+      "Jumping Jehoshaphat",
+      "Holy mackerel",
+      "By the eye of Ra"
+    ],
+    "saying": [
+      "Fortune favours the bold, and buries the reckless.",
+      "Never trust a map you didn't steal yourself.",
+      "The deeper the tomb, the meaner the curse.",
+      "Every legend starts with a fool who went first."
+    ],
+    "weather": [
+      "Monsoon's coming early. Get the plane under cover.",
+      "Sandstorm on the horizon. We dig in or we're done for.",
+      "Fog off the coast again. Mu weather, the sailors call it."
+    ],
+    "word": [
+      "Down at the docks they say",
+      "The old explorers swear",
+      "Word in the Bazaar is that",
+      "A pilot told me"
+    ]
+  },
+  "twist": [
+    "{X} has been working for the cult all along.",
+    "The real map was hidden with {x} from the very start.",
+    "{X} holds the key to the curse, and nobody has noticed."
+  ]
+}

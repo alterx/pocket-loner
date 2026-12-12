@@ -1,0 +1,296 @@
+{
+  "tables": {
+    "place": [
+      "A smoke-filled embassy reception with a string quartet",
+      "A snowbound border checkpoint at the end of a single road",
+      "A private club with no sign on the door",
+      "A rented room above a bakery, curtains always drawn",
+      "A sleeper car crossing the frontier at night",
+      "A hotel basement sauna where ministers talk freely",
+      "A park bench beside a frozen pond, perfect for dead drops",
+      "A desert compound behind three rings of wire",
+      "A shuttered cinema used as a listening post",
+      "The archive floor of the Directorate, half its shelves empty",
+      "A casino terrace above a harbour full of yachts",
+      "A numbers-station transmitter hut on a windy hill",
+      "A ministry corridor with a guard at every door",
+      "A server farm humming beneath a disused church",
+      "A ferry crossing with too many passengers in grey coats",
+      "A cemetery where one grave always has fresh flowers",
+      "A bookshop that sells only the same twelve titles",
+      "A crowded tram in the evening rush",
+      "A ski lodge cut off by the first snow of the season",
+      "A bombed-out apartment block in a war-torn capital",
+      "A hospital wing reserved for diplomatic patients",
+      "A cargo hold in a port nobody officially uses",
+      "A rooftop antenna farm above the old telephone exchange",
+      "The opera box the Veiled Court rents every season",
+      "A Kestrel Solutions office with nobody at reception",
+      "A safe-deposit vault in a bank that closed decades ago",
+      "A roadside café where someone notes down every table's talk",
+      "An airfield hangar with its windows painted black",
+      "A student flat full of burner phones still in their wrappers",
+      "A lakeside dacha owned by someone who officially died"
+    ],
+    "trouble": [
+      "Your contact is twenty minutes late, and someone in the same coat is reading the same newspaper.",
+      "The dead drop has been emptied, and something else left in its place.",
+      "Your cover name appears on a list of people to be detained at the border.",
+      "A routine passport check turns into a long wait in a windowless room.",
+      "Someone has been in your hotel room and wants you to know it.",
+      "The safehouse phone rings, and nobody is supposed to have the number.",
+      "A car has been parked across the street for three days with its engine running.",
+      "Your handler's voice on the line is calm, careful and clearly not alone.",
+      "The microfilm is blank: either it was swapped or it never held anything.",
+      "A photograph of you, taken this morning, is slipped under your door.",
+      "The Ascendant Bloc's cameras recognise your face before you reach the door.",
+      "An asset you trusted is seen getting into a Kestrel Solutions car.",
+      "The archive you came to search is already burning, courtesy of the Covenant of Ash.",
+      "A stranger greets you warmly by a name you used years ago.",
+      "The border closes an hour early, with you on the wrong side.",
+      "Your burner phone receives a message meant for someone in the next room.",
+      "A laser dot settles on the table between you and your contact.",
+      "The Directorate recalls you without explanation, and a car is already waiting.",
+      "A diplomat collapses mid-toast, and every eye turns to whoever poured the last drink.",
+      "The cipher changed overnight, and nobody told you.",
+      "An informant offers the same secret to you and to a rival, highest bid by midnight.",
+      "The Underground Echo leaks your mission to the press, hoping it helps.",
+      "A tail you lost an hour ago is waiting at your next stop.",
+      "The lift stops between floors, and the lights go out.",
+      "Your forged papers are perfect, which is exactly what makes the guard suspicious.",
+      "Someone in the Veiled Court has paid for your contact's silence, and the money is already spent.",
+      "A blackout drops over the district, and the shooting starts in the dark.",
+      "The defector you came to extract won't leave without a family that isn't in the plan.",
+      "The bug you planted is transmitting someone else's conversation: about you.",
+      "An international notice goes out with your real face and your cover's name."
+    ],
+    "quiet": [
+      "A coded classified ad in the morning paper confirms the meeting.",
+      "A chalk mark on a lamppost tells you the drop is clear.",
+      "An old colleague sends a postcard with a single word underlined.",
+      "The radio plays the same song twice in a row, and that is the signal.",
+      "A waiter brings a drink you didn't order and a matchbook with a number inside.",
+      "You spend an evening memorising a city map until you can walk it blind.",
+      "A shortwave broadcast reads out numbers in a calm voice until dawn.",
+      "The building's caretaker leaves soup at your door and asks no questions.",
+      "You find a hidden compartment in the safehouse wardrobe, already empty.",
+      "A Directorate courier delivers a new passport, still warm from the press.",
+      "A street musician plays the tune that means you are being watched.",
+      "You learn that an old file on you has been quietly destroyed.",
+      "A Veiled Court invitation arrives, embossed with a symbol you don't recognise.",
+      "You spend the afternoon at a chess club, losing on purpose to the right person.",
+      "An embassy clerk lets slip which floor the cameras don't cover.",
+      "You change your hair, your walk and your accent, and the mirror finally believes you.",
+      "The Underground Echo posts a list of burned agents, and your name is not on it yet.",
+      "A letter from home has been opened and resealed with great care.",
+      "You watch a Kestrel Solutions convoy leave the city and note the plates.",
+      "An old safehouse key still works, though the lock was supposedly changed.",
+      "A defector's memoir appears in a bookshop window, with one chapter torn out.",
+      "A quiet dinner with a rival agent ends in a toast and no shots fired.",
+      "A cleaner at the ministry turns out to know more about the files than the minister.",
+      "Snow covers every footprint overnight, yours included.",
+      "An encrypted message decodes into a recipe, and the recipe into coordinates.",
+      "A ticket for tomorrow's night train turns up in your coat pocket.",
+      "The Ascendant Bloc camera on your street has been turned to face the wall.",
+      "You sit through an opera to see who visits whose box at the interval.",
+      "A Covenant of Ash pamphlet falls out of a library book, quoting archives that no longer exist.",
+      "A photograph from an old operation turns up, with one face scratched out."
+    ],
+    "weather": [
+      "A freezing fog that swallows the street lamps",
+      "Sleet driving sideways across the checkpoint",
+      "Grey drizzle over a grey capital",
+      "A dry desert wind that gets into every lens",
+      "Snow falling softly on a silent border",
+      "A heatwave that makes every suit cling",
+      "Low cloud grounding every flight",
+      "A bright, cold morning of long shadows",
+      "Thunder over the harbour and no rain yet",
+      "Smog thick enough to hide a tail",
+      "Wet cobbles shining under neon",
+      "A blizzard closing the mountain pass"
+    ]
+  },
+  "cast": {
+    "Sophia Dubois": [
+      "Diplomacy is just lying with better cutlery.",
+      "I can get you into the reception. Getting out is your own affair.",
+      "Every auction is rigged, {hero}. The trick is knowing by whom.",
+      "My past is a closed file. Please don't be the one who opens it."
+    ],
+    "Jack Zhang": [
+      "Give me ten minutes and a wall socket, and I'll own the building.",
+      "When the Vault leaks, they'll know who did it. That's the point.",
+      "Your phone has been talking about you all morning.",
+      "Firewalls are just suggestions written by tired people."
+    ],
+    "Dmitri Volkov": [
+      "I don't ask what is in the crate. That is why I am still breathing.",
+      "I owe a debt to a dead friend. You will help me pay it, yes?",
+      "The General still remembers my name. So I sleep with the light on.",
+      "Old loyalties are like old wounds. They ache when the weather turns."
+    ],
+    "Maria Gutierrez": [
+      "I've lost a year of my life. Somebody has it written down.",
+      "The ledger says I was there. I don't remember the trip.",
+      "Don't stand between me and the door. It's not personal; it's habit.",
+      "Someone gave me orders for twelve months. I'd like to meet them."
+    ],
+    "William Buchanan": [
+      "In my day we had invisible ink and good manners. Both are gone.",
+      "I've died twice, officially. The obituaries were very kind.",
+      "The mission was never cancelled, {hero}. Only forgotten.",
+      "These young operatives have every gadget and no patience."
+    ],
+    "Suki Kim": [
+      "I can be anyone. That's the problem: I don't know who I was.",
+      "Give me a uniform and a clipboard, and every door opens.",
+      "Sometimes I wear a face so long I start to miss it.",
+      "There's someone out there with my eyes. I intend to find them."
+    ],
+    "Blackmail Rings": [
+      "We have photographs. We always have photographs.",
+      "Nobody has to know. That depends entirely on you.",
+      "We don't want money. We want a favour now and then, forever.",
+      "Smile. You're being recorded."
+    ],
+    "Contract Killers": [
+      "Nothing personal. Somebody paid.",
+      "The price on you just went up. Congratulations.",
+      "We only miss once. Then we stop missing.",
+      "Walk away now, and you were never on the list."
+    ],
+    "Cyber Cells": [
+      "We're already inside your phone. Say hello.",
+      "Information wants to be free. So do we.",
+      "Your secrets will be trending by morning.",
+      "We don't have a leader. Stop looking for one."
+    ],
+    "Freelance Militants": [
+      "Paid by the day, ammunition extra.",
+      "Whose side are we on? Whoever signed last.",
+      "Flashbang in three. Keep your eyes shut.",
+      "We were hired to extract someone. Not you. Yet."
+    ],
+    "Cross-Border Runners": [
+      "We don't open the crates, and we don't remember faces.",
+      "There's always a way across. It just costs more after dark.",
+      "Customs changed shift at midnight. We know what the new shift drinks.",
+      "You want across? Then you're cargo. Cargo doesn't talk."
+    ],
+    "Embedded Turncoats": [
+      "Loyal? Of course. Ask anyone in the office.",
+      "We've been inside so long we forget which side hired us.",
+      "Your file crossed my desk this morning. Interesting reading.",
+      "Trust the vetting, {hero}. We wrote it."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, and opens with a recognition code you haven't heard in years.",
+      "Your cover starts to fray: {who} recognises you from another life.",
+      "{foe} has your real name, and means to sell it to the highest bidder.",
+      "A car pulls up beside you and the rear door opens. {faction} wants a word. The aim: {goal}.",
+      "{faction} burns its own assets overnight. The aim: {goal}.",
+      "The safehouse at {place} has been compromised, and {ally} is still inside.",
+      "{nemesis} sends you a dossier on yourself, complete and accurate, with one page missing.",
+      "An encrypted message from {ally} decodes to a single word: run.",
+      "The trade for {thread} happens {#when}, but the other side has brought snipers.",
+      "Someone has rewritten your file. According to it, you work for {nemesis}.",
+      "Your face is on the evening news, under a name that isn't yours: {trouble}",
+      "At the border, {#when}: {trouble}",
+      "{foe} is waiting in the back seat of your car, smoking your cigarettes.",
+      "A sealed envelope with your codename arrives from {faction}: {trouble}",
+      "Your handler goes silent. The last transmission mentioned {thread}."
+    ],
+    "quiet": [
+      "{who} leaves a chalk mark where only you would look. A meeting, then.",
+      "A postcard from {ally}: wish you were here, and a map reference under the stamp.",
+      "You pass {who} in a crowded station. Neither of you shows a flicker of recognition.",
+      "An old file on {thread} turns up in a second-hand bookshop.",
+      "{ally} buys you a coffee and tells you which streets to avoid this week.",
+      "The night is quiet at {place}. Too quiet to trust, quiet enough to think.",
+      "A courier brings your new cover: a name, a past, a favourite drink.",
+      "You burn your old papers in the sink and watch the ash curl.",
+      "{who} sends you a book with one passage underlined. It's about {thread}.",
+      "A shortwave broadcast repeats your old call sign once, then falls silent.",
+      "{#word}: {rumour}",
+      "You feed the pigeons in a park until you're certain nobody is watching."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Off the record? {X}.",
+      "{#word}: {x}. You didn't hear it from me.",
+      "The embassy cables say {x}. The cables lie half the time.",
+      "My source at the ministry swears {x}.",
+      "{X}. Now forget I said it.",
+      "Burn this after reading: {x}."
+    ],
+    "any": [
+      "Never trust anyone who orders the same drink twice.",
+      "Every room has ears. This one has two pairs.",
+      "In this business, the truth is just the lie that lasted longest.",
+      "{#saying}",
+      "Smile. Somebody is always taking pictures.",
+      "I've never seen you before, and I'll never see you again. Understood?",
+      "The coffee here is terrible. That's why nobody listens in.",
+      "{#oath}, you look like someone who's being followed."
+    ],
+    "enemy": [
+      "Your cover was blown before you landed.",
+      "We've read your file. It's thin.",
+      "Nobody is coming to extract you.",
+      "You can talk to me, or to the people downstairs."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a cigarette stubbed out half-smoked",
+      "a chalk mark on a lamppost",
+      "a hair across the door frame, broken",
+      "a matchbook from a club with no name"
+    ],
+    "danger": [
+      "a car idling across the street",
+      "a camera that turns to follow you",
+      "a guard with a radio and a good memory",
+      "a sniper on the roof opposite"
+    ],
+    "offer": [
+      "a clean passport",
+      "a seat on the last plane out",
+      "a name from inside the Directorate",
+      "an extraction, no questions asked"
+    ],
+    "oath": [
+      "Bloody hell",
+      "For God's sake",
+      "Damn the ministry",
+      "Good heavens"
+    ],
+    "saying": [
+      "Trust everyone, but cut the cards.",
+      "The walls have ears, and the ears have friends.",
+      "A good cover never lies; it only leaves things out.",
+      "Never meet twice in the same place."
+    ],
+    "weather": [
+      "Fog tonight. Good weather for a crossing.",
+      "Snow on the pass. Nobody crosses before spring.",
+      "Rain all week. The cameras see nothing in the rain.",
+      "Clear skies. A bad night to be followed."
+    ],
+    "word": [
+      "The cables say",
+      "A source in the ministry claims",
+      "Off the record",
+      "The intercepts suggest"
+    ]
+  },
+  "twist": [
+    "It was a false-flag operation built around {x}.",
+    "The whole thing was a test, and {x} was the bait.",
+    "Someone has been feeding you lies about {x} from the start."
+  ]
+}

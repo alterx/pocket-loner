@@ -350,6 +350,7 @@ summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
 <div id="tray" role="dialog" aria-modal="true" aria-labelledby="trOut"></div>
 
 <script type="application/json" id="packs">/*PACKS*/{}</script>
+<script type="application/json" id="engine">/*ENGINE*/{}</script>
 <script>
 {
 /* ---------- language ---------- */
@@ -471,7 +472,8 @@ function rollDice(d){
 }
 function rollTable(t){const r=rollDice(t.dice);const row=t.rows.find(x=>r.v>=x[0]&&r.v<=x[1])||t.rows[rnd(t.rows.length)];return{roll:`${t.dice} ${r.s}`,text:row[2]}}
 const findT=(p,name)=>p?.tables.find(t=>t.name===name);
-const twistText=()=>{const b=`${C().TW_S[rnd(6)]} — ${C().TW_A[rnd(6)].toLowerCase()}`;const a=typeof S!=='undefined'&&S&&G()?anchor(G()):'';return a?b+tx(`. It involves ${a}.`,`. Tiene que ver con ${a}.`):b};
+const twistText=()=>{const b=`${C().TW_S[rnd(6)]} — ${C().TW_A[rnd(6)].toLowerCase()}`,g=typeof S!=='undefined'&&S&&G(),a=g?anchor(g):'';if(!a)return b;
+ const t=deal(g,EK(g)+'tw',W(g).twist||[])||tx('It involves {x}.','Tiene que ver con {x}.');return b+'. '+finish(expand(g,t,k=>k==='x'?a:k==='X'?up(a):null))};
 const inspire=()=>`${cell(C().ADJS)} · ${cell(C().VERBS)} · ${cell(C().NOUNS)}`;
 const setupText=()=>Object.entries(C().SETUP).map(([k,v])=>`${C().SETUP_L[k]}: ${v[rnd(6)]}`).join('\n');
 function premiseText(){const c=C(),th=c.THINGS[rnd(3)];return `${tx('Setting','Ambientación')}: ${cell(c.SETTINGS)}\n${tx('Tone','Tono')}: ${cell(c.TONES)}\n${tx('Things','Elementos')}: ${cell(th)}; ${cell(th)}\n${tx('Opposition','Oposición')}: ${cell(c.OPPS)}\n${tx('Actions','Acciones')}: ${cell(c.ACTIONS)}; ${cell(c.ACTIONS)}`}
@@ -595,7 +597,9 @@ const FAM=p=>p?.family?PACKS.filter(q=>q.family===p.family&&q.key!==p.key):[];
 const MIX=[0,.12,.25,.5];
 const mixOf=g=>g.mix??(g.borrow===false?0:2);
 function sources(g){const p=PK[g.pack]||null;
- if(!g.kin)g.kin=p?shuffle(FAM(p).filter(q=>q.tables.length>12)).slice(0,2).map(q=>q.key):[];
+ // gentle packs (cozy, children's) only borrow from each other
+ const soft=k=>!!(ENG.en?.[k]?.gentle);
+ if(!g.kin)g.kin=p?shuffle(FAM(p).filter(q=>q.tables.length>12&&(!soft(p.key)||soft(q.key)))).slice(0,2).map(q=>q.key):[];
  const kin=mixOf(g)?g.kin.filter(k=>PK[k]&&k!==g.pack).map(k=>PK[k]):[];
  return{p,kin}}
 function weights(g){const{p,kin}=sources(g);
@@ -613,18 +617,21 @@ function draw(g,p,t){
 }
 function catRoll(g,cat){
  const{p,kin}=sources(g),[re,no]=CAT[cat],nm=t=>t.en||t.name,ok=t=>re.test(nm(t))&&!(no&&no.test(nm(t)));
- const W=weights(g);let groups=[[W[0],p?p.tables.filter(ok).map(t=>[p,t]):[]],[W[1],kin.flatMap(q=>q.tables.filter(ok).map(t=>[q,t]))],[W[2],[[ANY,anyT(cat)]]],[.5,myTables(g,cat).map(t=>[MINE,myAsT(t)])]].filter(x=>x[0]>0&&x[1].length);
+ const W=weights(g),et=p&&engTables(g,cat);let groups=[[W[0],p?[...p.tables.filter(ok).map(t=>[p,t]),...(et?[[p,et]]:[])]:[]],[W[1],kin.flatMap(q=>q.tables.filter(ok).map(t=>[q,t]))],[W[2],[[ANY,anyT(cat)]]],[.5,myTables(g,cat).map(t=>[MINE,myAsT(t)])]].filter(x=>x[0]>0&&x[1].length);
  if(!groups.length)groups=[[1,[[ANY,anyT(cat)]]]];
  let r=Math.random()*groups.reduce((a,x)=>a+x[0],0),grp=groups[groups.length-1][1];
  for(const[w,l]of groups){if((r-=w)<0){grp=l;break}}
  const[q,t]=pick(grp);return{text:draw(g,q,t),src:t.name,from:q===p||q===ANY?'':q===MINE?t.name:packTitle(q)};
 }
 
+/* Extra rows written for this pack (src/engine/<pack>.*.json), dealt like one of its own tables. */
+function engTables(g,cat){const rows=(ENG[LANG()]||{})[g.pack]?.tables?.[cat];return rows?.length?{name:tx('More ','Más: ')+cat,en:'eng '+cat,dice:'deck',rows:rows.map((r,i)=>[i+1,i+1,r])}:null}
+
 /* Your tables: lists you write yourself. Roll them from Tables, or let new scenes draw from them. */
 const MINE={key:'mine'};
 const myTables=(g,feed)=>(S.myt||[]).filter(t=>t.rows.length&&(feed===undefined||t.feed===feed)&&(!t.pack||t.pack===g.pack));
 const myAsT=t=>({name:t.name,en:t.id,dice:'deck',rows:t.rows.map((r,i)=>[i+1,i+1,r])});
-const FEEDS=()=>[['',tx('Nothing: I roll it myself','Nada: la tiro yo')],['place',tx('Places','Lugares')],['trouble',tx('Trouble, in dramatic scenes','Problemas, en escenas dramáticas')],['quiet',tx('Quiet moments','Momentos de calma')],['weather',tx('Air and weather','Ambiente y clima')],['name',tx('Names for new people','Nombres para gente nueva')]];
+const FEEDS=()=>[['',tx('Nothing: I roll it myself','Nada: la tiro yo')],['place',tx('Places','Lugares')],['trouble',tx('Trouble, in dramatic scenes','Problemas, en escenas dramáticas')],['quiet',tx('Quiet moments','Momentos de calma')],['weather',tx('Air and weather','Ambiente y clima')],['name',tx('Names for new people','Nombres para gente nueva')],['hooks',tx('Scene callbacks: use {who}, {thread}, {place}…','Escenas que recuerdan: usa {who}, {thread}, {place}…')],['lines',tx('Things people say: use {self}, {who}, {thread}…','Cosas que dice la gente: usa {self}, {who}, {thread}…')]];
 
 /* Open questions: who, what, where, why, how, when, which, how much. Answered in words, not yes or no. */
 const OPENQ=[['many',/^(how (many|much|long|far|often))\b/i,/^¿?\s*(cuántos|cuántas|cuánto|cuánta)(?!\p{L})/iu],
@@ -711,80 +718,107 @@ function linkSheet(t,id){const g=G();
  const th=g.threads.find(y=>y.id===id);if(!th)return;
  sheet(`<h2>${tx('Thread','Hilo')}</h2><p style="font-size:18px">${esc(th.text)}</p><p class="small">${th.done?tx('Resolved','Resuelto'):tx('Open','Abierto')+' · '+tx('progress','avance')+` ${th.p||0}/${TMAX}`+pips6(th.p)}</p>${ment}<div class="row" style="margin-top:14px">${th.done?'':`<button class="btn blue" data-chase="${th.id}">${tx('Chase it','Seguirlo')}</button>`}<button class="btn ghost" data-th="${th.id}" data-a="done">${th.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button></div>`,false)}
 
-/* ---------- the story engine: callbacks, voices, readings, pacing (Pocket Loner's own, CC BY-SA 4.0) ---------- */
+/* ---------- the story engine: callbacks, voices, readings, pacing (Pocket Loner's own, CC BY-SA 4.0) ----------
+   Its words live in src/engine/*.json (see the README there): pools of templates with {slots} and {#symbols}. */
+const ENG=JSON.parse(document.getElementById('engine').textContent||'{}');
 const LX=()=>ES()?1:0;
 const fill=(t,o)=>t.replace(/\{(\w+)\}/g,(m,k)=>o[k]??m).replace(/([?!][”»"]?)[?.]/g,'$1');
 const qt=t=>tx(`“${t}”`,`«${t}»`);
+const up=t=>String(t??'').replace(/^\p{Ll}/u,m=>m.toUpperCase());
 const lcFirst=t=>String(t||'').replace(/^\p{Lu}(?!\p{Lu})/u,c=>c.toLowerCase());
 const openTh=g=>(g.threads||[]).filter(t=>!t.done);
-const gearList=g=>split(g.hero.gear);
+/* Gear is a comma list, but some items have commas of their own ("keys that open something, somewhere"): keep those together. */
+const gearList=g=>split(g.hero.gear).reduce((a,x)=>{if(a.length&&/^(en|de|del|que|con|para|y|o|in|on|of|with|for|and|or|that|somewhere|which)\b/i.test(x))a[a.length-1]+=', '+x;else a.push(x);return a},[]);
+/* Table rows in Title Case ("Fingerprint Copy Film") read as ordinary words mid-sentence. */
+const untitle=t=>{t=String(t||'');return/^(\p{Lu}[\p{Ll}'’-]*)(\s+(of|the|de|del|la|el|\p{Lu}[\p{Ll}'’-]*))+$/u.test(t)?t.toLowerCase():t};
+const famOf=g=>PK[g?.pack]?.family||'';
+/* A table row inside a sentence: "A crowded market" → "a crowded market"; proper names stay. */
+/* A faction as a grammatical singular, since templates say "{faction} gains ground" (Spanish plurals: "la facción de los…"). */
+const facS=n=>{const a=art(n);return ES()&&/^(los|las) /i.test(a)?'la facción de '+a:a};
+const midS=t=>String(t||'').replace(/^(A|An|The|Some|Un|Una|Unos|Unas|El|La|Los|Las|Algún|Alguna) /,m=>m.toLowerCase());
+/* A found thing with its article. */
+const withArt=t=>{t=lcFirst(untitle(String(t||'').trim().replace(/\.$/,'')));if(/^(a|an|the|some|\d+|un|una|unos|unas|el|la|los|las|\p{Lu})/u.test(t))return t;return ES()?(/a$|ión$|dad$/.test(t.split(/[ ,]/)[0])?'una ':'un ')+t:(/^[aeiou]/i.test(t)?'an ':'a ')+t};
+const EK=g=>LANG()+'/'+(g?.pack||'')+'|';
+function mergeW(a,b){const o=Array.isArray(a)?[...a]:{...a};for(const[k,v]of Object.entries(b||{}))o[k]=Array.isArray(v)?[...(o[k]||[]),...v]:v&&typeof v==='object'?mergeW(o[k]||{},v):v;return o}
+/* The pools for this story: core words, plus its genre family's and its pack's, in the current language. */
+function W(g){const k=EK(g);if(W.k!==k){const L=ENG[LANG()]||ENG.en||{},P=L[g?.pack]||{};
+  // a gentle pack (cozy, children's) skips its genre family, and its own pools replace the listed core ones
+  let v=mergeW(mergeW(L.core||{},P.gentle?{}:L[famOf(g)]||{}),P);
+  for(const path of P.own||[]){const[a,b]=path.split('.'),src=b?P[a]?.[b]:P[a];if(src&&(Array.isArray(src)?src.length:Object.keys(src).length)){if(b)v[a]={...v[a],[b]:src};else v[a]=src}}
+  W.v=v;W.k=k}return W.v}
+/* A deck, not dice: every entry that fits comes up once before any repeats. */
+function deal(g,key,arr,ok=()=>true){if(!arr?.length)return null;
+ const d=(g.tdk??={}),idx=arr.map((_,i)=>i).filter(i=>ok(arr[i]));if(!idx.length)return null;
+ let free=idx.filter(i=>!(d[key]||[]).includes(i));if(!free.length){d[key]=(d[key]||[]).filter(i=>!idx.includes(i));free=idx}
+ const i=pick(free);(d[key]??=[]).push(i);return arr[i]}
+const slotsOf=t=>[...String(t).matchAll(/\{(\w+)\}/g)].map(m=>m[1]);
+/* Grow a template: {#symbol} draws from the symbol's pool (which can nest), {slot} asks the story. */
+function expand(g,t,slot,depth=0){return String(t??'').replace(/\{(#?)(\w+)\}/g,(m,h,k)=>{
+ if(h){const sy=W(g).symbols?.[k];return sy?.length&&depth<6?expand(g,deal(g,EK(g)+'s:'+k,sy),slot,depth+1):''}
+ const v=slot(k);return v==null?'':v})}
+/* Tidy what the grammar made: spacing, doubled stops, capitals at the start of sentences. */
+const finish=t=>String(t).replace(/[ \t]{2,}/g,' ').replace(/\s+([,.;:!?…])/g,'$1').replace(/([?!…][”»"]?)\./g,'$1').replace(/([?!][”»"]?)\?/g,'$1').replace(/,\./g,'.').replace(/\.\.(?!\.)/g,'.')
+ .replace(/^([¿¡«“"(]*)(\p{Ll})/u,(m,a,b)=>a+b.toUpperCase()).replace(/([.!?…]\s+[¿¡«“"]*)(\p{Ll})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(a|de) el (?=\p{Ll})/gu,(m,p)=>p==='a'?'al ':'del ').trim();
+/* What the story holds right now, for templates to name. Each slot is chosen once per template. */
+function storyCtx(g,c){
+ const fo=g.cast.filter(x=>x.att==='enemy'&&x.kind!=='faction'),al=g.cast.filter(x=>x.att==='ally'),th=openTh(g),
+  pl=(g.places||[]).filter(x=>x.mem?.length&&x.name.length<=40&&!x.name.endsWith('…')),
+  lost=g.lost||[],fac=(g.clocks||[]).filter(x=>x.seg>0),people=g.cast.filter(x=>x.kind!=='faction'&&x.id!==c?.self?.id&&(x.mem?.length||x.att!=='neutral'));
+ const has={who:!!(c?.who||people.length),foe:!!fo.length,ally:!!al.length,thread:!!th.length,place:!!pl.length,lost:!!lost.length,faction:!!fac.length,goal:!!fac.length,nemesis:!!g.hero.nemesis,hero:!!g.hero.name,trouble:true,rumour:true};
+ const r={},memo={};let cl=null;const clock=()=>cl??=pick(fac);
+ const tbl=cat=>{const x=catRoll(g,cat);return lcFirst(untitle(String(x?.text||'').trim().replace(/\.$/,'')))};
+ const get={who:()=>{const w=c?.who||stale(people,g.scene);r.who??=w;return w.name},foe:()=>{const w=stale(fo,g.scene);r.who??=w;return w.name},
+  ally:()=>{const w=stale(al,g.scene);r.who??=w;return w.name},thread:()=>{const x=pick(th);r.tid=x.id;return qt(x.text)},place:()=>midS(stale(pl,g.scene).name),
+  lost:()=>pick(lost),faction:()=>{const k=clock();r.who??=g.cast.find(x=>x.id===k.cid);return facS(k.name)},goal:()=>{const x=String(clock().goal||'');return x&&!/[:—]/.test(x)?lcFirst(x):tx('their plans','sus planes')},
+  nemesis:()=>g.hero.nemesis,hero:()=>g.hero.name,trouble:()=>tbl('trouble'),rumour:()=>tbl('quiet')};
+ const slot=k=>k in memo?memo[k]:(memo[k]=get[k]&&has[k]?get[k]():null);
+ return{has,slot,r}}
+const fits=(t,has,extra={})=>slotsOf(t).every(k=>k in extra?extra[k]:has[k]);
 /* Something already in the story, for twists to land on. */
 function anchor(g){if(rnd(10)<4)return'';const o=[];
  const c=stale(g.cast.filter(x=>x.kind!=='faction'||rnd(2)),g.scene);if(c)o.push(c.name);
  const t=openTh(g);if(t.length)o.push(qt(pick(t).text));
  const pl=stale(g.places||[],g.scene);if(pl)o.push(pl.name);
  return o.length?pick(o):''}
-/* Callbacks: scene hooks built from what the story already holds. */
-const CB={dramatic:[
- ['{who} is back, and wants something from you.','{who} ha vuelto, y quiere algo de ti.','who'],
- ['{who} has found out what you are after: {thread}.','{who} ha descubierto lo que buscas: {thread}.','who,thread'],
- ['Someone is asking about you, on behalf of {who}.','Alguien pregunta por ti, de parte de {who}.','who'],
- ['A clue about {thread} is here, and so is danger.','Aquí hay una pista sobre {thread}, y también peligro.','thread'],
- ['What happened at {place} has followed you here.','Lo que pasó en {place} te ha seguido hasta aquí.','place'],
- ['Your lost {item} turns up, in the wrong hands.','Tu {item} perdido aparece, en malas manos.','item'],
- ['{foe} has set a trap for you.','{foe} te ha tendido una trampa.','foe'],
- ['{faction} moves openly: {goal}.','{faction} actúa a las claras: {goal}.','faction']],
- quiet:[
- ['{who} seeks you out to talk.','{who} te busca para hablar.','who'],
- ['News about {thread} reaches you.','Te llegan noticias sobre {thread}.','thread'],
- ['Someone here knows {who}, and has an opinion.','Alguien de aquí conoce a {who}, y tiene su opinión.','who'],
- ['You find a trace of {thread}.','Encuentras un rastro de {thread}.','thread'],
- ['{ally} sends word, and a favour.','{ally} te manda recado, y un favor.','ally'],
- ['People here are still talking about {place}.','Aquí la gente aún habla de {place}.','place']]};
+/* Callbacks: scene hooks built from what the story already holds. Your own "Scene callbacks" tables join the pool. */
 function callback(g,kind,c){
- const fo=g.cast.filter(x=>x.att==='enemy'&&x.kind!=='faction'),al=g.cast.filter(x=>x.att==='ally'),th=openTh(g),pl=(g.places||[]).filter(x=>x.mem?.length&&x.name.length<=40&&!x.name.endsWith('…')),
-  lost=g.lost||[],fac=(g.clocks||[]).filter(x=>x.seg>0),people=g.cast.filter(x=>x.kind!=='faction'&&(x.mem?.length||x.att!=='neutral'));
- const has={who:!!(c||people.length),thread:!!th.length,place:!!pl.length,item:!!lost.length,foe:!!fo.length,ally:!!al.length,faction:!!fac.length};
- const opts=(CB[kind]||[]).filter(t=>t[2].split(',').every(k=>has[k]));if(!opts.length)return null;
- const t=pick(opts),need=t[2].split(','),o={},r={};
- if(need.includes('who')){const w=c||stale(people,g.scene);o.who=w.name;r.who=w}
- if(need.includes('foe')){const w=stale(fo,g.scene);o.foe=w.name;r.who=w}
- if(need.includes('ally')){const w=stale(al,g.scene);o.ally=w.name;r.who=w}
- if(need.includes('thread')){const x=pick(th);o.thread=qt(x.text);r.tid=x.id}
- if(need.includes('place')){o.place=stale(pl,g.scene).name}
- if(need.includes('item'))o.item=pick(lost);
- if(need.includes('faction')){const cl=pick(fac);o.faction=cl.name;o.goal=lcFirst(cl.goal);r.who=g.cast.find(x=>x.id===cl.cid)}
- r.text=fill(t[LX()],o).replace(/^\p{Ll}/u,x=>x.toUpperCase());return r}
+ const C=storyCtx(g,{who:c}),mine=myTables(g,'hooks').flatMap(t=>t.rows),ok=x=>fits(x,C.has);
+ // your own rows come up about a third of the time, so they aren't lost among the built-in ones
+ const t=(mine.length&&rnd(3)===0&&deal(g,'mine|h',mine,ok))||deal(g,EK(g)+'h:'+kind,W(g).hooks?.[kind]||[],ok)||deal(g,'mine|h',mine,ok);if(!t)return null;
+ let text=finish(expand(g,t,C.slot));if(text&&!/[.!?…»”"]$/.test(text))text+='.';return text?{...C.r,text}:null}
 
-/* Voices: how each person talks, and what they hide. Stored as table indexes so they follow the language. */
-const VOICE={style:[["nervous and quick","nervioso y rápido"],["slow and careful","lento y cuidadoso"],["blunt","directo, sin rodeos"],["flowery","florido"],["in a whisper","en susurros"],["loud and cheerful","alto y alegre"],["cold and formal","frío y formal"],["always joking","siempre bromeando"],["suspicious","receloso"],["weary","cansado"],["pleading","suplicante"],["proud","orgulloso"]],
- habit:[["repeats your name","repite tu nombre"],["answers questions with questions","responde con preguntas"],["quotes old sayings","cita viejos refranes"],["never finishes a sentence","nunca acaba una frase"],["swears by something odd","jura por algo raro"],["fidgets with something","juguetea con algo"],["talks about the weather","habla del tiempo"],["overshares about family","cuenta demasiado de su familia"],["lies about small things","miente en cosas pequeñas"],["laughs nervously","se ríe con nervios"],["talks about themselves in the third person","habla de sí en tercera persona"],["keeps looking over their shoulder","no deja de mirar atrás"]],
- secret:[["owes money to someone dangerous","debe dinero a alguien peligroso"],["was there when it happened","estaba allí cuando pasó"],["is secretly working for someone else","trabaja en secreto para otra persona"],["is hiding someone","esconde a alguien"],["knows a hidden way in","conoce una entrada oculta"],["stole something that matters","robó algo importante"],["is sick and hiding it","está enfermo y lo oculta"],["is not who they claim to be","no es quien dice ser"],["loves someone they shouldn't","ama a quien no debe"],["has seen your nemesis","ha visto a tu némesis"],["has a map they won't show","tiene un mapa que no enseña"],["is terrified of something here","le aterra algo de este lugar"]]};
-function voiceOf(c){c.vx??=[rnd(12),rnd(12),rnd(12)];const L=LX();return{style:VOICE.style[c.vx[0]][L],habit:VOICE.habit[c.vx[1]][L],secret:VOICE.secret[c.vx[2]][L]}}
-const LINES={want:[["All I want is {x}. Is that so much to ask?","Todo lo que quiero es {x}. ¿Es mucho pedir?"],["Help me with {x}, and I'll help you.","Ayúdame con {x} y yo te ayudo."]],
- thread:[["{x}? I'd leave that alone, if I were you.","¿{x}? Yo que tú no me metería."],["Everyone is asking about {x}. Nobody likes the answer.","Todo el mundo pregunta por {x}. A nadie le gusta la respuesta."],["I might know something about {x}. Might.","Puede que sepa algo de {x}. Puede."]],
- other:[["{x}? Don't trust them.","¿{x}? No te fíes."],["{x} was here earlier, asking questions.","{x} estuvo aquí antes, haciendo preguntas."],["If you see {x}, I said nothing.","Si ves a {x}, yo no he dicho nada."]],
- place:[["Stay away from {x} after dark.","No te acerques a {x} de noche."],["Something is wrong at {x}. Everyone can feel it.","Algo va mal en {x}. Todo el mundo lo nota."]],
- nemesis:[["I've heard the name {x}. I wish I hadn't.","He oído el nombre de {x}. Ojalá no lo hubiera oído."]],
- rumour:[["Have you heard? {X}.","¿Te has enterado? {X}."]],
- about:[["{X}? I'd leave that alone, if I were you.","¿{X}? Yo que tú no me metería."],["I might know something about {x}. Might.","Puede que sepa algo de {x}. Puede."],["Nobody talks about {x}. Not here.","De {x} no se habla. Aquí no."],["{X}? Ask {o}, not me.","¿{X}? Pregúntale a {o}, no a mí."]],
- enemy:[["You've got some nerve, showing your face here.","Tienes valor, presentándote aquí."],["Why would I tell you anything?","¿Por qué iba a contarte nada?"],["Walk away while you still can.","Lárgate mientras puedas."]]};
+/* Voices: how each person talks, and what they hide. Stored as positions, so they follow the language. */
+const VO=(g,k)=>[...(ENG.voices?.core?.[k]||[]),...(ENG.voices?.[famOf(g)]?.[k]||[]),...(ENG.voices?.[g?.pack]?.[k]||[])];
+function voiceOf(c,g=G()){const st=VO(g,'style'),hb=VO(g,'habit'),se=VO(g,'secret'),L=LANG()==='es'?'es':'en';
+ c.vx??=[rnd(st.length||1),rnd(hb.length||1),rnd(se.length||1)];
+ const S1=st[c.vx[0]%(st.length||1)]?.[L],H1=hb[c.vx[1]%(hb.length||1)]?.[L],sec=se[c.vx[2]%(se.length||1)];
+ return{style:S1?.name||'',habit:H1?.name||'',secret:sec?.[L]||sec?.en||'',S:S1,H:H1}}
+/* Their style and habit wrap what they say, now and then. */
+function voiced(g,c,v,line,slot){
+ if(v.H?.mode==='cut'&&rnd(2)){const w=line.split(' ');if(w.length>5)line=w.slice(0,Math.ceil(w.length*.6)).join(' ').replace(/[,;:.!?…—-]+$/,'')+'…'}
+ let pre='',post='';const put=x=>{const a=x?.pre||[],b=x?.post||[];if(!a.length&&!b.length)return;
+  if(a.length&&(!b.length||rnd(2))){if(!pre)pre=pick(a)}else if(!post)post=pick(b)};
+ if(rnd(10)<4)put(v.S);if(rnd(10)<4)put(v.H);
+ return finish(expand(g,[pre,line,post].filter(Boolean).join(' '),slot))}
 function talkLine(g,c,q=''){
- const L=LX(),T=k=>pick(LINES[k])[L],top=[];
+ const lines=W(g).lines||{},C=storyCtx(g,{self:c}),top=[];
  const want=tagOf(c,'wants')||tagOf(c,'goal');if(want)top.push(['want',lcFirst(want).replace(/^que le /,'que me ')]);
  const th=openTh(g);if(th.length)top.push(['thread',qt(pick(th).text)]);
  const ot=g.cast.filter(x=>x.id!==c.id);if(ot.length)top.push(['other',stale(ot,g.scene).name]);
- const pl=(g.places||[]).filter(x=>x.id!==undefined);if(pl.length)top.push(['place',stale(pl,g.scene).name]);
+ const pl=g.places||[];if(pl.length)top.push(['place',midS(stale(pl,g.scene).name)]);
  if(g.hero.nemesis)top.push(['nemesis',g.hero.nemesis]);
- const ru=catRoll(g,'quiet');if(ru)top.push(['rumour',lcFirst(short(ru.text)).replace(/…$/,'')]);
- if(c.att==='enemy'&&rnd(2))return T('enemy');
+ const ru=catRoll(g,'quiet'),rt=String(ru?.text||'').trim().replace(/\.$/,'');if(rt&&rt.length<=90&&!/[.:;]/.test(rt))top.push(['rumour',lcFirst(rt)]);
+ top.push(['any',''],['any','']);
  const ab=/\b(?:about|of|on)\s+(.+?)[?.!]*$/i.exec(q)||/\b(?:sobre|de|del|acerca de)\s+(.+?)[?.!]*$/i.exec(q);
- const up=t=>String(t).replace(/^\p{Ll}/u,m=>m.toUpperCase());
- let k,x;if(ab&&ab[1].length<50){k='about';x=ab[1].replace(/^(el|la|los|las) /i,m=>m)}else[k,x]=pick(top.length?top:[['rumour',short(catRoll(g,'quiet').text)]]);
- if(k==='rumour')x=String(x).replace(/…$/,'');
- const others=g.cast.filter(y=>y.id!==c.id&&y.kind!=='faction');let tpl=T(k);if(tpl.includes('{o}')&&!others.length)tpl=LINES.about[0][L];
- let line=up(fill(tpl,{x,X:up(x),o:others.length?stale(others,g.scene).name:''}));
- if(c.att==='ally')line=tx('Good to see you. ','Me alegra verte. ')+line;return line}
+ let[k,x]=c.att==='enemy'&&rnd(2)?['enemy','']:ab&&ab[1].length<50?['about',ab[1]]:pick(top);
+ const others=g.cast.filter(y=>y.id!==c.id&&y.kind!=='faction'),o=others.length?stale(others,g.scene).name:'';
+ const slot=s=>s==='x'?x:s==='X'?up(x):s==='o'?o:s==='self'?c.name:C.slot(s),extra={x:true,X:true,o:!!o,self:true};
+ const own=W(g).cast?.[c.name];if(own?.length&&k!=='about'&&rnd(10)<5){k='own'}
+ const mine=myTables(g,'lines').flatMap(t=>t.rows),okL=t=>fits(t,C.has,extra),pool=k==='own'?own:(lines[k]||[]);
+ const tpl=(mine.length&&k!=='own'&&rnd(3)===0&&deal(g,'mine|l',mine,okL))||deal(g,EK(g)+'l:'+(k==='own'?'c:'+c.name:k),pool,okL)||deal(g,EK(g)+'l:any',lines.any||[],okL)||deal(g,'mine|l',mine,okL)||'…';
+ let line=voiced(g,c,voiceOf(c,g),finish(expand(g,tpl,slot)),slot);
+ if(c.att==='ally'&&rnd(2)){const hi=deal(g,EK(g)+'l:ally',lines.ally||[]);if(hi)line=finish(expand(g,hi,slot))+' '+line}
+ return line}
 function doTalk(id,q){const c=G().cast.find(x=>x.id===id);if(!c)return;closeSheet();
  act('',g=>{const cc=g.cast.find(x=>x.id===id),v=voiceOf(cc),line=talkLine(g,cc,q);push(g,{k:'talk',q:q||'',who:cc.name,wid:cc.id,style:v.style,habit:v.habit,line});remember(g,cc,tx(`Said: “${line}”`,`Dijo: «${line}»`));toastMsg=cc.name});
  $('#txt').value='';oqMode();fit()}
@@ -794,9 +828,11 @@ function revealSecret(g,c,e){if(!c||c.secretKnown)return;const v=voiceOf(c);c.se
 /* Conditions: lasting harm that gives a roll its Risk die until you rest. */
 const CONDS=[["Hurt","Herido"],["Exhausted","Agotado"],["Shaken","Conmocionado"],["Exposed","Expuesto"],["Lost","Perdido"],["Hunted","Perseguido"],["In debt","Endeudado"],["Poisoned","Envenenado"]];
 const FINDS=[["a key","una llave"],["a map fragment","un trozo de mapa"],["a weapon","un arma"],["a purse of coins","una bolsa de monedas"],["a sealed letter","una carta sellada"],["medicine","medicinas"],["a lantern","un farol"],["rope","una cuerda"],["a disguise","un disfraz"],["food and water","comida y agua"],["a strange token","una ficha extraña"],["a good tool","una buena herramienta"]];
-function findItem(g){const p=PK[g.pack],t=p?.traits?.gear&&findT(p,p.traits.gear);return t?lcFirst(draw(g,p,t)):pick(FINDS)[LX()]}
+function findItem(g){const p=PK[g.pack],t=p?.traits?.gear&&findT(p,p.traits.gear);return t?withArt(draw(g,p,t)):pick(FINDS)[LX()]}
 
 /* Readings: concrete ways to take a "but" or an "and", built from the scene. Each one changes the state when chosen. */
+/* A reading's words: from the pool for its key, or the built-in sentence. Readings are buttons: no final stop. */
+function say(g,key,o,en,es){const t=deal(g,EK(g)+'r:'+key,W(g).reads?.[key]||[])||tx(en,es);return finish(expand(g,t,k=>o[k]??null)).replace(/(?<!\.)\.$/,'')}
 function readOpts(g,e,target){
  if(g.conf||!/_and|_but/.test(e.out))return null;
  const sc=[...g.log].reverse().find(x=>x.k==='scene'),c=target||(sc?.wid&&g.cast.find(x=>x.id===sc.wid)),w=c?.name,
@@ -804,34 +840,34 @@ function readOpts(g,e,target){
  const O=[],add=(t,fx)=>O.push({t,fx});
  const cond=pick(CONDS.slice(0,6)),cn=cond[L];
  if(e.out==='yes_and'){
-  {const it=findItem(g);add(tx(`You also find something useful: ${it}`,`Además encuentras algo útil: ${it}`),{gain:1,item:it})}
-  if(c&&c.att!=='enemy'&&c.att!=='ally')add(tx(`${w} is impressed and takes your side`,`${w} queda impresionado y se pone de tu parte`),{att:c.id,v:'ally'});
-  if(c&&!c.secretKnown&&c.kind!=='faction')add(tx(`${w} lets a secret slip`,`A ${w} se le escapa un secreto`),{secret:c.id});
-  if(cl&&cl.seg>0)add(tx(`It sets back ${art(cl.name)}’s plans`,`Frena los planes de ${art(cl.name)}`),{clock:cl.id,d:-1});
-  if(conds.length)add(tx(`You shake off being ${conds[0].text.toLowerCase()}`,`Te sacudes el estado: ${conds[0].text.toLowerCase()}`),{uncond:conds[0].id});
-  if(th.length){const t=pick(th);add(tx(`A real lead on ${qt(t.text)}`,`Una pista de verdad sobre ${qt(t.text)}`),{tp:t.id,n:1})}
-  add(tx('You gain the upper hand: advantage on your next roll','Te haces con la ventaja: ventaja en tu próxima tirada'),{adv:1});
+  {const it=findItem(g);add(say(g,'yes_and.find',{item:it},'You also find something useful: {item}','Además encuentras algo útil: {item}'),{gain:1,item:it})}
+  if(c&&c.att!=='enemy'&&c.att!=='ally')add(say(g,'yes_and.ally',{who:w},'{who} is impressed and takes your side','{who} se pone de tu parte'),{att:c.id,v:'ally'});
+  if(c&&!c.secretKnown&&c.kind!=='faction')add(say(g,'yes_and.secret',{who:w},'{who} lets a secret slip','A {who} se le escapa un secreto'),{secret:c.id});
+  if(cl&&cl.seg>0)add(say(g,'yes_and.setback',{faction:facS(cl.name)},'It sets back {faction}’s plans','Frena los planes de {faction}'),{clock:cl.id,d:-1});
+  if(conds.length)add(say(g,'yes_and.uncond',{cond:conds[0].text.toLowerCase()},'You shake off being {cond}','Te sacudes el estado: {cond}'),{uncond:conds[0].id});
+  if(th.length){const t=pick(th);add(say(g,'yes_and.lead',{thread:qt(t.text)},'A real lead on {thread}','Una pista de verdad sobre {thread}'),{tp:t.id,n:1})}
+  add(say(g,'yes_and.adv',{},'You gain the upper hand: advantage on your next roll','Te haces con la ventaja: ventaja en tu próxima tirada'),{adv:1});
  }else if(e.out==='yes_but'){
-  if(gear.length){const it=pick(gear);add(tx(`It costs you your ${it.toLowerCase()}`,`Te cuesta tu ${it.toLowerCase()}`),{lose:it})}
-  add(tx(`You make it, but end up ${cn.toLowerCase()}`,`Lo logras, pero acabas ${cn.toLowerCase()}`),{cond:cn});
-  if(cl)add(tx(`It takes too long: ${art(cl.name)} gains ground`,`Lleva demasiado tiempo: ${art(cl.name)} gana terreno`),{clock:cl.id,d:1});
-  if(c&&c.kind!=='faction')add(tx(`${w} sees what you did, and will remember`,`${w} ve lo que hiciste, y lo recordará`),{mem:c.id});
-  if(trk.length){const t=pick(trk);add(tx(`It uses up some ${t.name.toLowerCase()} (−1)`,`Gasta ${t.name.toLowerCase()} (−1)`),{trk:t.id,d:-1})}
-  add(tx('You make a promise you will have to keep','Haces una promesa que tendrás que cumplir'),{thread:tx('Keep the promise I made','Cumplir la promesa que hice')});
+  if(gear.length){const it=pick(gear);add(say(g,'yes_but.lose',{gear:it.toLowerCase()},'It costs you your {gear}','Te cuesta tu {gear}'),{lose:it})}
+  add(say(g,'yes_but.cond',{cond:cn.toLowerCase()},'You make it, but end up {cond}','Lo logras, pero acabas {cond}'),{cond:cn});
+  if(cl)add(say(g,'yes_but.clock',{faction:facS(cl.name)},'It takes too long: {faction} gains ground','Lleva demasiado tiempo: {faction} gana terreno'),{clock:cl.id,d:1});
+  if(c&&c.kind!=='faction')add(say(g,'yes_but.seen',{who:w},'{who} sees what you did, and will remember','{who} ve lo que hiciste, y lo recordará'),{mem:c.id});
+  if(trk.length){const t=pick(trk);add(say(g,'yes_but.track',{track:t.name.toLowerCase()},'It uses up some {track} (−1)','Gasta {track} (−1)'),{trk:t.id,d:-1})}
+  add(say(g,'yes_but.promise',{},'You make a promise you will have to keep','Haces una promesa que tendrás que cumplir'),{thread:tx('Keep the promise I made','Cumplir la promesa que hice')});
  }else if(e.out==='no_but'){
-  if(th.length){const t=pick(th);add(tx(`You notice something about ${qt(t.text)}`,`Te fijas en algo sobre ${qt(t.text)}`),{tp:t.id,n:1})}
-  add(tx('You learn why it failed','Descubres por qué ha fallado'),{why:1});
-  add(tx('You see a better way: advantage on your next try','Ves una forma mejor: ventaja en tu próximo intento'),{adv:1});
-  if(c&&c.att==='ally')add(tx(`${w} steps in to help`,`${w} interviene para ayudar`),{mem:c.id});
-  if(conds.length)add(tx(`At least you recover from being ${conds[0].text.toLowerCase()}`,`Al menos te recuperas: ${conds[0].text.toLowerCase()}`),{uncond:conds[0].id});
-  {const it=findItem(g);add(tx(`Instead, you find something useful: ${it}`,`En su lugar, encuentras algo útil: ${it}`),{gain:1,item:it})}
+  if(th.length){const t=pick(th);add(say(g,'no_but.notice',{thread:qt(t.text)},'You notice something about {thread}','Te fijas en algo sobre {thread}'),{tp:t.id,n:1})}
+  add(say(g,'no_but.why',{},'You learn why it failed','Descubres por qué ha fallado'),{why:1});
+  add(say(g,'no_but.adv',{},'You see a better way: advantage on your next try','Ves una forma mejor: ventaja en tu próximo intento'),{adv:1});
+  if(c&&c.att==='ally')add(say(g,'no_but.help',{who:w},'{who} steps in to help','{who} interviene para ayudar'),{mem:c.id});
+  if(conds.length)add(say(g,'no_but.uncond',{cond:conds[0].text.toLowerCase()},'At least you recover from being {cond}','Al menos te recuperas: {cond}'),{uncond:conds[0].id});
+  {const it=findItem(g);add(say(g,'no_but.find',{item:it},'Instead, you find something useful: {item}','En su lugar, encuentras algo útil: {item}'),{gain:1,item:it})}
  }else if(e.out==='no_and'){
-  add(tx(`You end up ${cn.toLowerCase()}`,`Acabas ${cn.toLowerCase()}`),{cond:cn});
-  if(gear.length){const it=pick(gear);add(tx(`Your ${it.toLowerCase()} is lost or broken`,`Pierdes o rompes tu ${it.toLowerCase()}`),{lose:it})}
-  if(cl)add(tx(`${cl.name} seizes the moment`,`${cl.name} aprovecha el momento`),{clock:cl.id,d:1});
-  if(c&&c.att!=='enemy'&&c.kind!=='faction')add(tx(`${w} turns against you`,`${w} se vuelve contra ti`),{att:c.id,v:'enemy'});
-  const tr=catRoll(g,'trouble');if(tr)add(tx(`New trouble: ${short(tr.text)}`,`Un problema nuevo: ${short(tr.text)}`),{trouble:tr.text});
-  if(trk.length){const t=pick(trk);add(tx(`You lose ${t.name.toLowerCase()} (−1)`,`Pierdes ${t.name.toLowerCase()} (−1)`),{trk:t.id,d:-1})}
+  add(say(g,'no_and.cond',{cond:cn.toLowerCase()},'You end up {cond}','Acabas {cond}'),{cond:cn});
+  if(gear.length){const it=pick(gear);add(say(g,'no_and.lose',{gear:it.toLowerCase()},'Your {gear} is lost or broken','Pierdes o rompes tu {gear}'),{lose:it})}
+  if(cl)add(say(g,'no_and.clock',{faction:facS(cl.name)},'{faction} seizes the moment','{faction} aprovecha el momento'),{clock:cl.id,d:1});
+  if(c&&c.att!=='enemy'&&c.kind!=='faction')add(say(g,'no_and.turn',{who:w},'{who} turns against you','{who} se vuelve contra ti'),{att:c.id,v:'enemy'});
+  const tr=catRoll(g,'trouble');if(tr)add(say(g,'no_and.trouble',{trouble:lcFirst(untitle(short(tr.text)))},'New trouble: {trouble}','Un problema nuevo: {trouble}'),{trouble:tr.text});
+  if(trk.length){const t=pick(trk);add(say(g,'no_and.track',{track:t.name.toLowerCase()},'You lose {track} (−1)','Pierdes {track} (−1)'),{trk:t.id,d:-1})}
  }
  // the first option is the most specific; keep it and two others
  const first=O.shift(),rest=shuffle(O);return[first,...rest].filter(Boolean).slice(0,3);
@@ -1244,7 +1280,7 @@ function renderTables(){
  <div class="tbl">${['who','what','where','why','how','when','which','many'].map(k=>`<button class="core" data-oq="${k}">${OQL(k)}?</button>`).join('')}</div>
  <h3>${tx('Your tables','Tus tablas')}</h3><p class="small">${tx('Lists you write yourself. Roll them here, or let new scenes draw from them. They work in every story.','Listas que escribes tú. Tíralas aquí o deja que las escenas nuevas saquen de ellas. Sirven en todas tus historias.')}</p>
  ${mt.map(t=>`<div class="mytr"><button data-myt="${t.id}">${esc(t.name)}<small>${tx(`${t.rows.length} entries`,`${t.rows.length} entradas`)}${t.feed?' · '+esc(FL[t.feed]):''}${t.pack?' · '+esc(packTitle(PK[t.pack])):''}</small></button><button class="mini" data-myte="${t.id}" aria-label="${tx('Edit','Editar')} ${esc(t.name)}">${tx('Edit','Editar')}</button></div>`).join('')}
- <button class="btn ghost" data-mytnew style="margin-bottom:6px">+ ${tx('New table','Nueva tabla')}</button>
+ <div class="row" style="margin-bottom:6px"><button class="btn ghost" data-mytnew>+ ${tx('New table','Nueva tabla')}</button><button class="btn ghost" data-mytio>${tx('Import, share or write with AI…','Importar, compartir o escribir con IA…')}</button></div>
  ${p?`<h3>${esc(packTitle(p))}</h3><input id="tFilter" placeholder="${tx(`Filter ${p.tables.length} tables`,`Filtrar ${p.tables.length} tablas`)}" value="${esc(ui.filter)}" style="margin-bottom:10px">
  ${Object.entries(groups).map(([s,ts])=>`<p class="small" style="margin:14px 0 6px"><b>${esc(s)}</b></p><div class="tbl">${ts.map(([t,i])=>`<button data-pt="${i}">${esc(t.name)}<small>${esc(t.dice)}</small></button>`).join('')}</div>`).join('')||`<p class="small">${tx('No tables match.','Ninguna tabla coincide.')}</p>`}`:`<p class="small">${tx('This story uses core rules only. Pick an adventure pack from the menu to get its tables.','Esta historia usa solo las reglas básicas. Elige un pack de aventura en el menú para tener sus tablas.')}</p>`}`;
  renderLast();
@@ -1274,7 +1310,7 @@ function renderRules(){
  ['Callejones sin salida','Cuando un camino se hunde, deja de preguntar por él. Pregunta una vez si algo señala un nuevo camino. Cualquier Sí trae un elemento nuevo; No, pero… muestra por qué el camino está cerrado; si no, vuelve al objetivo y prueba otro ángulo.'],
  ['Inspiración','Cuando un sí o un no no basta, tira un adjetivo, un verbo y un sustantivo, e interprétalos con lo que ya hay en la escena.'],
  ['Preguntas abiertas','Empieza una pregunta por <b>quién, qué, dónde, por qué, cómo, cuándo, cuál</b> o <b>cuánto</b> y el oráculo responde con palabras: alguien que conoces o alguien nuevo, un lugar, un motivo, una manera, un momento. Interprétalo como con la Inspiración. <i>(Añadido de Pocket Loner.)</i>'],
- ['El motor de la historia','<i>Añadidos de Pocket Loner.</i> Tras un «y…» o un «pero…», el oráculo propone <b>interpretaciones</b> concretas: elige una y el juego aplica el cambio (pierdes equipo, ganas un estado, avanza un reloj, alguien cambia de bando). Los <b>estados</b> son un dado de Riesgo hasta que descanses. Las escenas a menudo <b>recuperan</b> a quien ya conoces y lo que dejaste a medias. Cada persona tiene una <b>voz</b> y un <b>secreto</b>: pregunta «¿Qué dice…?» o descúbrelo con un «Sí, y…». La <b>tensión</b> sube con los fracasos y trae escenas más duras. Los hilos acumulan <b>avance</b>: a 3 llega una revelación, a 6 el clímax. Al volver tras un descanso, verás un <b>resumen</b>.'],
+ ['El motor de la historia','<i>Añadidos de Pocket Loner.</i> Tras un «y…» o un «pero…», el oráculo propone <b>interpretaciones</b> concretas: elige una y el juego aplica el cambio (pierdes equipo, ganas un estado, avanza un reloj, alguien cambia de bando). Los <b>estados</b> son un dado de Riesgo hasta que descanses. Las escenas a menudo <b>recuperan</b> a quien ya conoces y lo que dejaste a medias. Cada persona tiene una <b>voz</b> y un <b>secreto</b>: pregunta «¿Qué dice…?» o descúbrelo con un «Sí, y…». La <b>tensión</b> sube con los fracasos y trae escenas más duras. Los hilos acumulan <b>avance</b>: a 3 llega una revelación, a 6 el clímax. Al volver tras un descanso, verás un <b>resumen</b>. Todo esto está escrito de antemano, miles de frases ajustadas a cada pack: sin IA y sin conexión. Añade las tuyas con <b>Tus tablas</b> (Escenas que recuerdan, Cosas que dice la gente), o importa tablas escritas por cualquier chatbot.'],
  ['Enlaces','Escribe <b>@</b> y un nombre para enlazar a una persona o un lugar: si es nuevo, se une al reparto, y recordará la escena. Escribe <b>#</b> para enlazar un hilo; uno nuevo se abre al escribirlo (termínalo con un punto). Toca un enlace para ver todo lo que sabes de él.'],
  ['El mundo vivo','Cada escena se te plantea: dónde, quién, qué pasa. Las personas y los lugares <b>recuerdan</b>: vence a alguien y volverá como enemigo; ayúdale y puede convertirse en aliado. Cada lugar recuerda cómo acabó tu última visita. <b>Las facciones tienen relojes</b> hacia sus objetivos; cuando uno se llena, el mundo cambia y se abre un hilo nuevo. Los packs pequeños <b>toman prestado</b> material de packs parecidos y de una capa común «cualquier lugar» (puedes desactivarlo en el menú). Las tablas se reparten como una baraja: nada se repite hasta agotar la tabla.'],
  ['Crear un Protagonista','Un nombre, un concepto en una línea, dos habilidades, una debilidad, dos piezas de equipo, un objetivo y un motivo, y si quieres una némesis. Suerte 6. El objetivo, el motivo y la némesis pueden surgir jugando.']]:[
@@ -1287,7 +1323,7 @@ function renderRules(){
  ['Dead ends','When a path collapses, stop asking about it. Ask once whether something points a new way. Any Yes brings a new element; No, but… shows why the way is closed; otherwise pull back to the goal and try another angle.'],
  ['Inspiration','When yes/no won\'t do, roll an adjective, a verb and a noun, and read them back into what is already in the scene.'],
  ['Open questions','Start a question with <b>who, what, where, why, how, when, which</b> or <b>how much</b> and the oracle answers in words: someone you know or someone new, a place, a reason, a manner, a moment. Read it in like Inspiration. <i>(A Pocket Loner addition.)</i>'],
- ['The story engine','<i>Pocket Loner additions.</i> After an “and…” or a “but…”, the oracle offers concrete <b>readings</b>: pick one and the game makes the change (you lose gear, take a condition, a clock moves, someone changes sides). <b>Conditions</b> are a Risk die until you rest. Scenes often <b>call back</b> people you know and things you left unfinished. Everyone has a <b>voice</b> and a <b>secret</b>: ask “What does… say?” or uncover it with a “Yes, and…”. <b>Tension</b> rises with failures and brings harder scenes. Threads build <b>progress</b>: at 3 a revelation, at 6 the climax. Come back after a break and you get a <b>recap</b>.'],
+ ['The story engine','<i>Pocket Loner additions.</i> After an “and…” or a “but…”, the oracle offers concrete <b>readings</b>: pick one and the game makes the change (you lose gear, take a condition, a clock moves, someone changes sides). <b>Conditions</b> are a Risk die until you rest. Scenes often <b>call back</b> people you know and things you left unfinished. Everyone has a <b>voice</b> and a <b>secret</b>: ask “What does… say?” or uncover it with a “Yes, and…”. <b>Tension</b> rises with failures and brings harder scenes. Threads build <b>progress</b>: at 3 a revelation, at 6 the climax. Come back after a break and you get a <b>recap</b>. All of this is written ahead of time, thousands of lines, tuned to each pack: no AI and no connection needed. Add your own with <b>Your tables</b> (Scene callbacks, Things people say), or import tables written by any chatbot.'],
  ['Links','Type <b>@</b> and a name to link a person or place: someone new joins the cast, and everyone named remembers the scene. Type <b>#</b> to link a thread; a new one opens as you write it (end it with a full stop). Tap a link to see everything you know about it.'],
  ['The living world','Each scene is framed for you: where, who, what\'s happening. People and places <b>remember</b>: beat someone and they come back as an enemy; help them and they may become an ally. Each place remembers how your last visit ended. <b>Factions run clocks</b> toward their goals; when one fills, the world changes and a new thread opens. Small packs <b>borrow</b> scene material from similar packs and from a shared “anywhere” layer (switch it off in the menu). Tables deal like a deck, so nothing repeats until a table is used up.'],
  ['Making a Protagonist','A name, a one-line concept, two skills, a frailty, two pieces of gear, a goal and motive, and optionally a nemesis. Luck 6. The goal, motive and nemesis can come out of play.']];
@@ -1432,6 +1468,67 @@ function menu(keep=false){ui.back=null;
  ui.inMenu=true;
  navigator.storage?.persisted?.().then(p=>{const el=$('#persistNote');if(el)el.textContent=p?tx('This browser has agreed to keep them.','Este navegador ha aceptado conservarlas.'):STANDALONE()?'':tx('Browsers can clear sites you haven’t opened in a while: installing the app or backing up keeps them safe.','Los navegadores pueden borrar sitios que no abres en un tiempo: instalar la app o hacer copias las protege.')}).catch(()=>{});
 }
+/* Your tables as plain text: "## Name | kind" then one entry per line. Easy to share, and easy for any chatbot to write or translate. */
+const FEEDKEY={'':'',place:'place',places:'place',lugar:'place',lugares:'place',trouble:'trouble',problemas:'trouble',problema:'trouble',quiet:'quiet',calma:'quiet',weather:'weather',clima:'weather',tiempo:'weather',name:'name',names:'name',nombres:'name',nombre:'name',hooks:'hooks',callbacks:'hooks',escenas:'hooks',lines:'lines',frases:'lines',dichos:'lines'};
+const mytText=()=>(S.myt||[]).map(t=>`## ${t.name}${t.feed?' | '+t.feed:''}\n${t.rows.join('\n')}`).join('\n\n');
+function parseMyt(txt){const out=[];let cur=null;
+ for(const raw of String(txt).split(/\r?\n/)){const l=raw.trim();if(!l||/^```/.test(l))continue;
+  const h=/^#{1,3}\s*(.+?)\s*(?:\|\s*([\p{L} ]+?))?\s*$/u.exec(l);
+  if(h){cur={name:h[1].replace(/\*\*/g,'').trim(),feed:FEEDKEY[(h[2]||'').toLowerCase().trim()]??'',rows:[]};out.push(cur);continue}
+  const r=l.replace(/^\s*(\d+[.)]|[-*•])\s*/,'').trim();if(!r)continue;if(!cur){cur={name:tx('Imported table','Tabla importada'),feed:'',rows:[]};out.push(cur)}cur.rows.push(r)}
+ return out.filter(t=>t.rows.length)}
+const aiPrompt=()=>tx(`Write tables for Pocket Loner, a solo roleplaying journal. My setting: [describe it here].
+
+Answer only with this plain-text format:
+
+## Table name | kind
+one entry per line
+
+Kinds:
+- place: where a scene happens (a short phrase)
+- trouble: what goes wrong in a tense scene (one sentence)
+- quiet: a calm moment or discovery (one sentence)
+- weather: air and weather (a short phrase)
+- name: names for new people
+- hooks: scenes that call back the story. They may use {who} (someone already met), {foe}, {ally}, {thread} (an open question), {place}, {lost} (something lost), {faction}, {nemesis}, {hero}
+- lines: things people say, in the first person. They may use {self} (the speaker), {hero}, {who}, {thread}, {place}
+- leave the kind out for a table I roll myself
+
+Write 4 tables of 20 entries. Never use "he" or "she" for {who}, {foe} or {ally}.
+
+To translate tables instead: paste them and ask to translate them into Spanish, keeping the format and every {slot} exactly as it is.`,
+`Escribe tablas para Pocket Loner, un diario de rol en solitario. Mi ambientación: [descríbela aquí].
+
+Responde solo con este formato de texto plano:
+
+## Nombre de la tabla | tipo
+una entrada por línea
+
+Tipos:
+- place: dónde ocurre una escena (una frase corta)
+- trouble: qué se tuerce en una escena tensa (una frase)
+- quiet: un momento de calma o un descubrimiento (una frase)
+- weather: ambiente y clima (una frase corta)
+- name: nombres para gente nueva
+- hooks: escenas que recuerdan la historia. Pueden usar {who} (alguien ya conocido), {foe}, {ally}, {thread} (una pregunta abierta), {place}, {lost} (algo perdido), {faction}, {nemesis}, {hero}
+- lines: cosas que dice la gente, en primera persona. Pueden usar {self} (quien habla), {hero}, {who}, {thread}, {place}
+- sin tipo, para una tabla que tiro yo
+
+Escribe 4 tablas de 20 entradas. Nunca uses adjetivos que concuerden en género con {who}, {foe} o {ally}.
+
+Para traducir tablas: pégalas y pide que las traduzca al inglés manteniendo el formato y cada {hueco} tal cual.`);
+function mytIO(){const has=(S.myt||[]).length;
+ sheet(`<h2>${tx('Import, share, write with AI','Importar, compartir, escribir con IA')}</h2>
+ <p class="small">${tx('Tables travel as plain text: a <b>## Name | kind</b> line, then one entry per line. Kinds: place, trouble, quiet, weather, name, hooks, lines, or none.','Las tablas viajan como texto plano: una línea <b>## Nombre | tipo</b> y luego una entrada por línea. Tipos: place, trouble, quiet, weather, name, hooks, lines, o ninguno.')}</p>
+ <h3>${tx('Write them with AI','Escríbelas con IA')}</h3>
+ <p class="small">${tx('Pocket Loner never needs AI. But you can ask any chatbot, on any device, to write or translate tables for you: copy this prompt, fill in your setting, and paste the answer below.','Pocket Loner nunca necesita IA. Pero puedes pedirle a cualquier chatbot, en cualquier dispositivo, que te escriba o traduzca tablas: copia estas instrucciones, describe tu ambientación y pega abajo la respuesta.')}</p>
+ <button class="btn ghost" data-mytprompt>${tx('Copy the prompt','Copiar las instrucciones')}</button>
+ <h3>${tx('Import','Importar')}</h3>
+ <form id="fMytIn" class="stack"><textarea id="mtIn" rows="7" style="font-family:var(--serif)" placeholder="## ${tx('Haunted inns | place','Posadas encantadas | place')}\n${tx('The Drowned Lantern, where the tide comes in through the floor','La Linterna Ahogada, donde la marea entra por el suelo')}\n…"></textarea>
+ <label class="small">${tx('…or open a text file','…o abre un archivo de texto')} <input type="file" id="mtFile" accept=".txt,.md,text/plain"></label>
+ <button class="btn blue">${tx('Import tables','Importar tablas')}</button></form>
+ ${has?`<h3>${tx('Share yours','Comparte las tuyas')}</h3><p class="small">${tx('Copy your tables to send them, keep them, or have them translated.','Copia tus tablas para enviarlas, guardarlas o traducirlas.')}</p><button class="btn ghost" data-mytcopy>${tx(`Copy ${S.myt.length} tables`,`Copiar ${S.myt.length} tablas`)}</button>`:''}`);
+ const f=$('#mtFile');if(f)f.onchange=async()=>{const x=f.files?.[0];if(x)$('#mtIn').value=await x.text()}}
 function mySheet(id){const t=(S.myt||[]).find(x=>x.id===id),p=PK[G().pack];
  sheet(`<h2>${t?tx('Edit table','Editar tabla'):tx('New table','Nueva tabla')}</h2>
  <form id="fMyt" class="stack" data-id="${t?.id||''}">
@@ -1488,6 +1585,9 @@ document.addEventListener('click',e=>{
  if(d.m==='recap'){ui.back=null;return recapSheet()}
  if(d.myt){const t=(S.myt||[]).find(x=>x.id===d.myt);if(!t?.rows.length)return toast(tx('This table is empty','Esta tabla está vacía'));return addRoll(t.name,'',draw(G(),MINE,myAsT(t)))}
  if(d.myte!==undefined||d.mytnew!==undefined)return mySheet(d.myte);
+ if(d.mytio!==undefined)return mytIO();
+ if(d.mytprompt!==undefined)return copy(aiPrompt());
+ if(d.mytcopy!==undefined)return copy(mytText());
  if(d.mytdel){S.myt=(S.myt||[]).filter(x=>x.id!==d.mytdel);save();closeSheet();render();return toast(tx('Table deleted','Tabla borrada'))}
  if(d.trk){const g=G(),t=(g.tracks||[]).find(x=>x.id===d.trk);if(!t)return;t.v=Math.max(0,Math.min(t.max||999,t.v+ +d.d));save();render();if(t.v===0)toast(tx(`${t.name}: none left`,`${t.name}: no queda nada`));return}
  if(d.trkdel){const g=G();g.tracks=(g.tracks||[]).filter(x=>x.id!==d.trkdel);save();return render()}
@@ -1599,6 +1699,9 @@ document.addEventListener('submit',e=>{
  if(f.id==='fPack'){const g=G(),k=$('#pk').value;g.pack=k;for(const m of PK[k]?.meters||[])g.meters[m.key]??=m.start??m.min??0;ui.filter='';save();closeSheet();render()}
  if(f.id==='fEdit'){const i=+f.dataset.i,t=$('#ed').value;closeSheet();act(tx('Edited','Editado'),g=>{g.log[i].text=t;applyLinks(g,g.log[i],false)},{scroll:false})}
  if(f.id==='fTrack'){const n=$('#nTrack').value.trim();if(!n)return $('#nTrack').focus();const mx=Math.max(0,Math.min(99,parseInt($('#mTrack').value)||0));const g=G();(g.tracks??=[]).push({id:uid(),name:n,v:mx||0,max:mx});save();render();const el=$('#nTrack');if(el)el.focus()}
+ if(f.id==='fMytIn'){const got=parseMyt($('#mtIn').value);if(!got.length)return toast(tx('Nothing to import: use “## Name” lines, then entries','Nada que importar: usa líneas «## Nombre» y luego las entradas'));
+  S.myt??=[];for(const t of got){const old=S.myt.find(x=>x.name.toLowerCase()===t.name.toLowerCase());if(old)Object.assign(old,{rows:t.rows,feed:t.feed});else S.myt.push({id:'my'+uid(),pack:'',...t})}
+  save();closeSheet();render();return toast(tx(`Imported ${got.length} tables, ${got.reduce((a,t)=>a+t.rows.length,0)} entries`,`Importadas ${got.length} tablas, ${got.reduce((a,t)=>a+t.rows.length,0)} entradas`))}
  if(f.id==='fMyt'){const rows=$('#mtR').value.split('\n').map(x=>x.replace(/^\s*(\d+[.)]|[-*•])\s*/,'').trim()).filter(Boolean),name=$('#mtN').value.trim()||tx('My table','Mi tabla');
   if(!rows.length)return toast(tx('Add at least one entry, one per line','Añade al menos una entrada, una por línea'));
   S.myt??=[];let t=S.myt.find(x=>x.id===f.dataset.id);if(!t){t={id:'my'+uid()};S.myt.push(t)}Object.assign(t,{name,rows,feed:$('#mtF').value,pack:$('#mtP').checked?G().pack:''});

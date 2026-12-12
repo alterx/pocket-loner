@@ -1,0 +1,296 @@
+{
+  "tables": {
+    "place": [
+      "Un bar de carretera abierto toda la noche, con una sola letra de neón encendida",
+      "La sala de descanso de comisaría, donde el café sabe a discusiones viejas",
+      "Un callejón mojado detrás de un club nocturno",
+      "La planta menos tres de un aparcamiento, con luces de sensor",
+      "Una casa de empeños con una trastienda de la que nadie habla",
+      "Una lavandería donde las secadoras nunca paran",
+      "Una habitación de motel pagada en efectivo, por semanas",
+      "Un bar de azotea sobre el distrito financiero",
+      "Un patio de contenedores en el Muelle Crossline",
+      "Un piso piloto de la Comisión de Desarrollo en un edificio aún lleno de inquilinos",
+      "Una redacción de la Señal con más pantallas que periodistas",
+      "Un club social de los Restos donde cada foto de la pared es de un entierro",
+      "Un depósito de pruebas con el precinto roto",
+      "Una cocina de reparto a domicilio sin nombre en la puerta",
+      "Una pared con un mural del Patchwork, la pintura aún fresca",
+      "Un trastero alquilado a nombre de un inquilino muerto",
+      "Un comedor social parroquial donde todo el mundo escucha confesiones",
+      "Una farmacia de guardia bajo una cruz verde que parpadea",
+      "Una partida de póquer en un restaurante que cerró hace años",
+      "Una cochera de autobuses a las cuatro de la mañana",
+      "Un pasillo de los juzgados lleno de acuerdos susurrados",
+      "El muelle de carga de un hospital, con las ambulancias en silencio",
+      "La parada de taxis frente al vestíbulo Horizon",
+      "Un estudio de tatuajes que también imprime carnés",
+      "Un túnel de lavado que lava mejor el dinero que los coches",
+      "La escalera de un bloque viejo que huele a lejía",
+      "Los bajos de un puente donde los drones no ven",
+      "Un gimnasio de boxeo con una caja de caudales detrás del ring",
+      "Un ático con los muebles aún envueltos en plástico",
+      "Un andén inundado del Tercer Raíl"
+    ],
+    "trouble": [
+      "Aparece un cadáver justo donde te vieron hace una hora.",
+      "El móvil de tu informante salta al buzón de voz, y luego ni siquiera da tono.",
+      "Un dron flota al otro lado de la ventana, con la luz roja parpadeando.",
+      "Asuntos Internos pide tu expediente, y alguien le ha añadido páginas.",
+      "Un abogado del Sindicato llega antes que la policía.",
+      "El dinero de la bolsa está marcado, y parte ya circula por ahí.",
+      "Una multitud del Patchwork llena la calle, y entre ella va la persona a la que persigues.",
+      "La Señal publica tu foto bajo un titular que aún no es verdad.",
+      "Un matón de los Restos quiere cobrarse esta noche una deuda vieja, con intereses.",
+      "El testigo se retracta ante las cámaras, sonriendo a alguien fuera de plano.",
+      "Hay un localizador bajo el paso de rueda de tu coche, y no es tuyo.",
+      "Llega una cuadrilla de desahucios de la Comisión de Desarrollo, con excavadoras y una orden judicial.",
+      "La caja fuerte está abierta y vacía, y tus huellas están en la manilla.",
+      "Dos bandas se presentan a la misma entrega, y las dos esperan que pagues tú.",
+      "Un coche patrulla cierra un extremo del callejón, y una furgoneta negra el otro.",
+      "El móvil que te llevaste de la escena empieza a sonar, y en la pantalla sale tu nombre.",
+      "Desde la barra te pasan una servilleta: te esperan fuera.",
+      "Salta la alarma de incendios, y la multitud te arrastra justo por delante de las cámaras.",
+      "Tu intermediario dobla el precio a mitad del trabajo.",
+      "La prueba que necesitas entra en la trituradora justo cuando abres la puerta.",
+      "Notas el cañón de una pistola en la espalda, en un ascensor abarrotado.",
+      "Un crío en bici te arranca el sobre y desaparece entre el tráfico.",
+      "Se va la luz en el club, y cuando vuelve el dinero ya no está.",
+      "Una inspectora a la que no conoces sabe exactamente dónde estuviste anoche.",
+      "La persona que contrataste para limpiar llama: sobra un cuerpo.",
+      "La policía precinta el puente, y el único rodeo pasa por territorio rival.",
+      "Sale a la luz una grabación con tu voz diciendo cosas que nunca dijiste.",
+      "Quien iba a conducir en la huida ha desaparecido, y las llaves también.",
+      "Un poli corrupto te ofrece protección, y el precio es alguien que conoces.",
+      "Te congelan la cuenta justo en el momento en que la necesitas."
+    ],
+    "quiet": [
+      "La lluvia se lleva la sangre de la alcantarilla antes del alba.",
+      "Llega un viejo expediente en un sobre sin remite, con manchas de café incluidas.",
+      "Un vendedor ambulante te pasa un café gratis y un nombre.",
+      "Pasas la noche en un reservado del bar reconstruyendo la cronología en servilletas.",
+      "Aparece de madrugada un mural del Patchwork, y una de las caras se parece mucho a la tuya.",
+      "Un poli jubilado acepta hablar, pero solo de los viejos tiempos.",
+      "La Señal publica una noticia que exculpa a alguien que creías culpable.",
+      "Encuentras una llave pegada bajo un cajón, con el número de una taquilla rayado.",
+      "Un trío de jazz toca para un club vacío, y escuchas hasta la hora de cierre.",
+      "Una vecina te habla de la furgoneta que aparca en la puerta todos los jueves.",
+      "Un veterano de los Restos sirve dos copas y te cuenta cómo funcionaban antes las cosas.",
+      "Tu desechable recibe un mensaje: una dirección y ningún remitente.",
+      "La Comisión de Desarrollo cuelga los planos de la manzana, y falta un edificio.",
+      "En la casa de empeños reconocen el reloj por el que preguntas.",
+      "Pasas seis horas en un coche aparcado, y por fin aparece la persona que esperabas.",
+      "En el turno de noche del hospital te dejan sentarte junto a un testigo que aún no puede hablar.",
+      "Un dron se estrella en la calle, con la tarjeta de memoria aún parpadeando.",
+      "En el cepillo de una iglesia hay un sobre con dinero y una confesión.",
+      "Encuentras la libreta del informante, escrita en un código de listas de la compra.",
+      "Asuntos Internos te deja una tarjeta en el parabrisas, y nada más.",
+      "Una foto antigua muestra a dos jefes rivales sonriendo juntos en una boda.",
+      "Un taxista recuerda una carrera de la noche del asesinato.",
+      "En el turno de noche del depósito te preparan un té y te dejan mirar.",
+      "Un crío dibuja el coche que buscas, con la abolladura de la puerta y todo.",
+      "Duermes unas horas en el sofá de alguien de confianza mientras la ciudad zumba fuera.",
+      "Deja de llover, y durante una hora las calles casi parecen limpias.",
+      "Un correo del Sindicato te pide fuego, y le ves el tatuaje.",
+      "Un mensaje de voz desde un número dado de baja: solo estática y una campana.",
+      "Alguien ha pagado tu cuenta en el bar sin dejar nombre.",
+      "En el registro del ayuntamiento encuentran la escritura que necesitas, y luego trituran el registro de copias."
+    ],
+    "weather": [
+      "Una lluvia constante que nunca termina de parar",
+      "Vapor que sale de las alcantarillas",
+      "Una noche de calor pegajoso, sin un soplo de aire",
+      "Neón reflejado en cada charco",
+      "Niebla que sube desde el río",
+      "Llovizna y el siseo de los neumáticos",
+      "Un chaparrón repentino que vacía las calles",
+      "Un atardecer de humo del color de un moratón viejo",
+      "Una helada que convierte los charcos en cristal",
+      "Truenos sobre la refinería",
+      "Viento que aúlla entre los rascacielos",
+      "Un alba gris después de una noche de sirenas"
+    ]
+  },
+  "cast": {
+    "Detective Mara Vélez": [
+      "Todo caso archivado tiene un cuerpo caliente en algún sitio, {hero}.",
+      "Mi unidad enterró este expediente. Lo estoy desenterrando con las manos.",
+      "Tengo una placa y una deuda. Adivina cuál abre más puertas.",
+      "Habla conmigo ahora o con Asuntos Internos después. Yo soy la opción amable."
+    ],
+    "Frank «Vice» Bellamy": [
+      "Al final todo el mundo habla. Yo solo pongo la música.",
+      "La primera copa la paga la casa. La segunda cuesta un nombre.",
+      "No tomo partido. Tomar partido te mata.",
+      "En mi pared de la memoria cabe una foto más, {hero}. Que no sea la tuya."
+    ],
+    "Lily Knox": [
+      "No estoy aquí. No me has visto. Por favor.",
+      "Hoy he cambiado de tarjeta tres veces. No basta.",
+      "Hay alguien a quien protejo. Es todo lo que vas a sacarme.",
+      "Pregunta rápido. Me voy en dos minutos, con respuesta o sin ella."
+    ],
+    "Nicholas «Cage» Tran": [
+      "Un último trabajo. Ya lo he dicho otras veces, pero esta vez dependen de ello tres nombres.",
+      "Los papeles son falsos. Las firmas, auténticas. Ahí está el arte.",
+      "Llaman los viejos amigos y contesto. Es mi peor costumbre.",
+      "Cualquier cosa cruza una frontera si parece lo bastante aburrida."
+    ],
+    "Daisy Quell": [
+      "Esta noche mira las pantallas. Querrás tener buen sitio.",
+      "Yo no hackeo sistemas. Les enseño humildad.",
+      "Alguien muy poderoso va a tener una mañana muy pública.",
+      "Tú también estás en mis archivos, {hero}. Tranquilidad: aún no tienes ningún interés."
+    ],
+    "Max Harrow": [
+      "Nunca toco la mercancía. Para eso están los guantes.",
+      "Lo que no deja rastro cuesta más. Todo lo bueno cuesta más.",
+      "La gente se reemplaza. Un buen proveedor, no.",
+      "Un trato más y me voy a una isla que nadie sabrá encontrar."
+    ],
+    "Oficial corrupto": [
+      "Puedo perder un expediente, o encontrar uno. Tú eliges.",
+      "Tranquilidad. Esto es una charla amistosa. De momento.",
+      "La placa dice proteger y servir. No dice a quién.",
+      "No me has visto aquí. Las cámaras tampoco."
+    ],
+    "Jefe callejero": [
+      "Esta manzana es mía. Estás pisando mi acera.",
+      "El respeto sale barato. La falta de respeto sale carísima.",
+      "Mis lugartenientes andan inquietos. No les des un motivo.",
+      "¿Quieres trabajar aquí? Pagas. Aquí paga todo el mundo."
+    ],
+    "Operativo a contrato": [
+      "Ni sombra, ni rastro, ni rencores.",
+      "Ya he usado ese nombre antes. Tampoco me quedaba bien.",
+      "El cliente lo quiere limpio. Y yo también.",
+      "Si esto se vuelve personal, me largo. Procura que no."
+    ],
+    "Mula de mensajería": [
+      "No sé qué hay en la bolsa, ni quiero saberlo.",
+      "Tengo veinte minutos para cruzar la ciudad. Aparta.",
+      "Tienen mi dirección. No digo más.",
+      "Firma aquí. No lo abras delante de mí."
+    ],
+    "Ladrón de precisión": [
+      "Toda alarma tiene su nana. Solo hay que tararearla.",
+      "Entrar y salir, cuatro minutos. Cinco si tienen perro.",
+      "Este es mi último golpe. Esta vez va en serio.",
+      "No toques nada. Ya respiras demasiado fuerte."
+    ],
+    "Depredador de cuello blanco": [
+      "Nunca he infringido una ley. Solo las he leído con mucha atención.",
+      "La eficiencia es algo precioso. Pregunta a mis accionistas.",
+      "Cítame a declarar. A mis abogados les vendrá bien el ejercicio.",
+      "La gente como tú pierde dinero. La gente como yo lo mueve."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, y te pide que guardes una bolsa sin mirar dentro.",
+      "{foe} ha comprado a un poli, y el poli tiene tu dirección.",
+      "Las sirenas se cierran sobre {place}, y eres la única persona que sigue allí.",
+      "{faction} te manda un abogado con una sonrisa y un contrato. El objetivo: {goal}.",
+      "{faction} mueve ficha esta noche, a la vista de todos. El objetivo: {goal}.",
+      "{ally} llama desde una cabina, susurra tu nombre y se corta la línea.",
+      "Un dron te sigue hasta casa desde {place}, y ni se molesta en esconderse.",
+      "{nemesis} te deja una tarjeta en la almohada: la foto de alguien que te importa.",
+      "El trato por {thread} se tuerce {#when}, con pistolas a ambos lados de la mesa.",
+      "Tu nivel de sospecha se dispara: {who} le ha dado tu nombre a la policía.",
+      "La lluvia oculta el coche hasta que lo tienes encima: {trouble}",
+      "En la trastienda, en {place}: {trouble}",
+      "{foe} te ofrece una tregua con unas copas, {#when}. Nadie toca los vasos.",
+      "Alguien ha borrado todas las cámaras entre {thread} y tú: {trouble}",
+      "Aparece el cadáver de {who}, y tu número es el último que marcó."
+    ],
+    "quiet": [
+      "{who} te invita a una copa al fondo de la barra y no dice nada durante un buen rato.",
+      "{ally} desliza una nota doblada bajo tu puerta: un nombre y una hora.",
+      "Escampa sobre {place}, y la ciudad casi parece honrada.",
+      "De un libro de la biblioteca cae un viejo recorte de prensa sobre {thread}.",
+      "Pasas la noche con un café frío y todo lo que tienes sobre {thread}.",
+      "{who} {#wants}, y antes paga la cena.",
+      "Una radio en la habitación de al lado pone una canción antigua, y por un momento olvidas el caso.",
+      "{#word}: {rumour}",
+      "{ally} te cura los cortes en la mesa de una cocina a las tres de la mañana.",
+      "El letrero de neón de tu ventana se apaga letra a letra.",
+      "{who} te deja un mensaje de voz: una respiración y luego una risa que casi reconoces.",
+      "En {place}, alguien con gabardina te saluda con la cabeza y sigue su camino."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "¿Lo que se dice en la calle? {X}.",
+      "{#word}: {x}. Esta es gratis. La siguiente, no.",
+      "Un poli con el que bebo dice que {x}.",
+      "{X}. Qué curioso que nadie lo apunte.",
+      "Esto no te lo he dicho yo: {x}.",
+      "{X}. En esta ciudad, eso significa que alguien está cobrando."
+    ],
+    "any": [
+      "En esta ciudad no hay inocentes. Solo gente con mejores abogados.",
+      "{#saying}",
+      "La lluvia no limpia nada. Solo cambia la mugre de sitio.",
+      "Te invitaría a una copa, pero no bebo con gente que hace preguntas.",
+      "Todo el mundo tiene un precio. Casi todos, baratos.",
+      "Ojo con las cámaras. Ellas nunca te quitan el ojo de encima.",
+      "{#oath}. Otra noche, otro cadáver.",
+      "La confianza es un préstamo, y los intereses te matan."
+    ],
+    "enemy": [
+      "Esto te viene grande, y el agua sigue subiendo.",
+      "Sigue cavando. Te estás cavando tu propia tumba.",
+      "Nadie te echará de menos. Lo he comprobado.",
+      "Sé dónde duermes. Mal, me imagino."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un móvil desechable en una alcantarilla",
+      "un gemelo en el bordillo",
+      "una mancha de lejía en la moqueta",
+      "una multa de aparcamiento del otro lado de la ciudad"
+    ],
+    "danger": [
+      "un dron suspendido en silencio",
+      "un poli con cuentas pendientes",
+      "un coche sin matrícula",
+      "una banda sin nada que perder"
+    ],
+    "offer": [
+      "una coartada limpia",
+      "un chivatazo antes de la redada",
+      "un nombre nuevo y un billete de autobús",
+      "un expediente que debía estar destruido"
+    ],
+    "oath": [
+      "Maldita sea",
+      "Demonios",
+      "Dios nos asista",
+      "Por todos los santos"
+    ],
+    "saying": [
+      "Al final, todo el mundo habla.",
+      "Sigue el dinero y vigila tu espalda.",
+      "En esta ciudad, la verdad se paga aparte.",
+      "Más vale un amigo en comisaría que dos en la cuneta."
+    ],
+    "weather": [
+      "Otra vez lluvia. Siempre llueve cuando muere alguien.",
+      "Noche de calor. Con calor, la paciencia dura poco.",
+      "Esta noche hay niebla en el río. Buena noche para desaparecer.",
+      "Viene tormenta. Mañana las alcantarillas irán llenas."
+    ],
+    "word": [
+      "Dicen en la calle",
+      "Me ha contado un pajarito",
+      "En comisaría no se habla de otra cosa",
+      "Según mi contacto del centro"
+    ]
+  },
+  "twist": [
+    "Alguien compró el silencio en torno a {x} mucho antes de que llegaras.",
+    "Todo se remonta a un viejo encubrimiento relacionado con {x}.",
+    "Alguien de dentro del cuerpo lleva tiempo tapando todo lo que tiene que ver con {x}."
+  ]
+}

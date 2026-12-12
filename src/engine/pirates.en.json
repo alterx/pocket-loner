@@ -1,0 +1,260 @@
+{
+  "tables": {
+    "place": [
+      "A careening beach where a ship lies on its side for scraping",
+      "The gun deck of a sloop, smoke still hanging",
+      "A Port Royal rum shop with sand on the floor",
+      "A treasure galleon's hold, empty but for one chest",
+      "The great cabin of a captured merchantman",
+      "A mangrove creek too shallow for a navy frigate",
+      "A crumbling Spanish fort above a turquoise bay",
+      "A Maroon village hidden in the mountain forest",
+      "A Dutch counting house in a neutral port, ledgers everywhere",
+      "The Pirate Court of Tortuga, sitting in a tavern back room",
+      "A Royal Navy frigate's brig, three decks down",
+      "A sugar plantation's boiling house, fires roaring",
+      "The crow's nest, swaying high above the sea",
+      "A sandbar that vanishes at high tide",
+      "A wreck on the reef at Shipbreaker Cove, half under water",
+      "A sea cave where smugglers stack their casks",
+      "The governor's ballroom in Nassau, all candles and spies",
+      "A fishing village that flies whichever flag is closest",
+      "A flibustier camp, meat smoking on a boucan",
+      "A jungle path to a buried cache marked by a skull-shaped rock",
+      "A market square where a crier reads out the latest pardon",
+      "A seaside chapel where crews pray before a boarding",
+      "A gallows by the harbour, freshly tarred",
+      "A powder magazine below the waterline",
+      "A becalmed ship on a sea like glass",
+      "A rope walk on the Port Royal waterfront",
+      "A lighthouse whose keeper sells signals to the highest bidder",
+      "A merchant brig's galley, the knives swinging on their hooks",
+      "An uncharted island with a freshwater spring",
+      "A longboat rowing through the fog of the Lost Shoals"
+    ],
+    "trouble": [
+      "A Royal Navy frigate rounds the headland with its gun ports open.",
+      "The water casks have gone foul, and land is days away.",
+      "The crew grumbles about the share-out, and someone says the word mutiny.",
+      "The wind dies, and a Spanish galleon is close enough to rake you.",
+      "A storm splits the mainmast and drives the ship toward the reef.",
+      "The treasure map leads to a hole someone else dug first.",
+      "Fever sweeps the lower deck, and the ship's surgeon is drunk.",
+      "A Dutch merchant pays in coin that turns out to be lead under the silver.",
+      "The quartermaster is found dead, a black spot clutched in one hand.",
+      "A royal pardon arrives, and half the crew wants to take it.",
+      "The powder is damp just as the enemy closes.",
+      "A boarding party swings across, cutlasses out.",
+      "The ship runs aground on a sandbar at low tide.",
+      "The harbour chain is raised behind you.",
+      "A flibustier captain claims your prize under a French letter of marque.",
+      "A shark follows the ship, and someone has just gone overboard.",
+      "The governor's men arrest half your crew in the tavern.",
+      "The fort's guns open fire as you slip out of the bay.",
+      "A stowaway turns out to be a Spanish spy.",
+      "The prize you took is carrying plague.",
+      "The navigator's charts are wrong, and the Lost Shoals close in.",
+      "A Maroon ambush catches your shore party in the jungle.",
+      "Your captain is challenged to a duel on the beach at dawn.",
+      "Rats get into the biscuit, and the rations are halved.",
+      "A hurricane rises on the horizon, black as tar.",
+      "The rum runs out, and the crew turns sullen.",
+      "A turncoat signals the navy with a lantern from the stern.",
+      "Spain doubles the bounty on every captain in the Brotherhood.",
+      "The anchor cable parts in the night, and the ship drifts toward the rocks.",
+      "Your prisoner is worth a fortune, and every ship in the Caribbean knows it."
+    ],
+    "quiet": [
+      "Dolphins race the bow at sunrise.",
+      "The crew sings a shanty while working the capstan.",
+      "You split a coconut on the beach and watch the ship being careened.",
+      "An old sailor teaches you to read the weather from the colour of the sea.",
+      "A Maroon trader brings fresh fruit and news from the mountains.",
+      "The ship's cat brings you a flying fish, very pleased with itself.",
+      "A message in a bottle washes up, in a hand you almost recognise.",
+      "The night is clear, and the navigator teaches you the southern stars.",
+      "A Dutch captain shares a pipe and gossip from every port.",
+      "The crew votes on the articles, and for once nobody argues.",
+      "You find a doubloon wedged between the deck planks.",
+      "A flibustier cook roasts a feast on the beach.",
+      "The ship's carpenter carves you a little figurehead from driftwood.",
+      "A wedding takes place on the quarterdeck, the captain officiating.",
+      "You swim in a lagoon so clear the fish seem to fly.",
+      "A letter from home catches up with you, three months late.",
+      "Rain fills every barrel, and the crew dances on deck.",
+      "A tattooist in Tortuga inks a compass rose on your arm.",
+      "The sea is flat calm, and you fish off the stern all afternoon.",
+      "A Spanish priest trades medicine for a promise not to sack the town.",
+      "You find an old logbook in a wreck, its last entry unfinished.",
+      "The Brotherhood holds a council on the beach, and you get a vote.",
+      "A monkey steals your hat, and a stranger brings it back, laughing.",
+      "The navy frigate sails right past you in the fog.",
+      "A governor's clerk slips you a copy of the shipping schedule.",
+      "The surgeon pulls a tooth and gives you rum for the pain.",
+      "A pod of whales surfaces beside the ship and blows.",
+      "You learn a knot that can hold a ship through a storm.",
+      "At night, the wake glows green with sea fire.",
+      "A Royal Navy deserter asks to sign the articles."
+    ],
+    "weather": [
+      "Trade winds, steady and warm",
+      "A flat calm, sails hanging slack",
+      "A squall line racing over the water",
+      "Tropical rain falling in sheets",
+      "A hurricane building on the horizon",
+      "Fog rolling over the shoals",
+      "Blazing sun on a glassy sea",
+      "A stiff breeze and whitecaps",
+      "Thunder over the jungle hills",
+      "A red sky at dawn",
+      "Muggy heat and swarming mosquitoes",
+      "A moonlit night with a following wind"
+    ]
+  },
+  "cast": {
+    "Captain Anne Bonny": [
+      "They'll sing about me in every tavern from Nassau to London. Mark it.",
+      "The gallows took someone from me. I'll take a great deal more back.",
+      "I don't need a legend. The legend needs me.",
+      "Draw your cutlass, {hero}. Talking is for the governor's men."
+    ],
+    "Governor Woodes Rogers": [
+      "I was a privateer once. I know every trick, because I invented half of them.",
+      "Take the King's pardon, {hero}. It's the last kindness you'll be offered.",
+      "Pirates expelled, commerce restored. I mean to have it carved over the door.",
+      "My ledger holds every informant in Nassau. Your name could be in it, one way or another."
+    ],
+    "Edward \"Blackbeard\" Teach": [
+      "They say I light my beard before a fight. Stay and find out.",
+      "Chaos is a fine wind, {hero}. I sail wherever it blows.",
+      "Crowns betrayed me. Now I tax their ships.",
+      "Fear does half my fighting for me. The blunderbuss does the rest."
+    ],
+    "Captain Calico Jack Rackham": [
+      "El Dorado is real, {hero}. I've seen the map. Well, part of it.",
+      "Fame, fine coats and a song in every tavern. What else is there?",
+      "A pistol this handsome deserves a better reason than you.",
+      "Panic? Never. I simply plan quickly, and loudly."
+    ],
+    "Governor Don Rafael de Eslava": [
+      "The Caribbean belongs to Spain. The rest of you are merely visiting.",
+      "My dispatches travel faster than your ships, and they say interesting things.",
+      "Honour is not a word for pirates. You may borrow it while you are under my roof.",
+      "Old blood remembers every insult, {hero}. Every single one."
+    ],
+    "Anne Dieu-le-Veut": [
+      "God wills it, they say. I say I will it, and God can catch up.",
+      "Free fleets under one flag. Help me, or get out of my wake.",
+      "Someone I love is in chains. Every captain who helps break them will be paid in kind.",
+      "Insult me once and we duel. Twice, and we marry. Choose carefully."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, rowing hard with a navy longboat in pursuit.",
+      "{foe} has hoisted the black flag and is bearing down on you.",
+      "At {place}, the guns open fire without warning.",
+      "{faction} sends a fleet to blockade the islands. The aim: {goal}.",
+      "{faction} raises its colours over a new harbour, {#when}. The aim: {goal}.",
+      "{ally} is to hang at dawn, and the gallows are already tarred.",
+      "{nemesis} has put a price on your head in every port from Havana to Tortuga.",
+      "A sail appears on the horizon, {#when}, flying no flag at all.",
+      "The crew mutters about {thread}, and the quartermaster calls a vote.",
+      "A hurricane drives you into strange waters: {trouble}",
+      "At {place}, {#when}: {trouble}",
+      "{foe} has slipped aboard your ship among the new hands.",
+      "The treasure tied to {thread} has been moved, and the map is now a death trap.",
+      "{who} offers you the King's pardon, with conditions in very small ink.",
+      "A boarding party comes over the rail in the dark: {trouble}"
+    ],
+    "quiet": [
+      "{who} shares a bottle of rum on the beach and a story about {thread}.",
+      "{ally} sends word by fishing boat: a time, a cove and a toast.",
+      "The sea is calm off {place}, and the crew sleeps on deck under the stars.",
+      "An old chart concerning {thread} turns up in a sea chest you bought cheap.",
+      "{who} {#wants}, and pays in Spanish silver.",
+      "{#word}: {rumour}",
+      "You watch the sunset from the crow's nest, and nobody calls you down.",
+      "{ally} teaches you a shanty with far too many verses.",
+      "In a tavern at {place}, a one-eyed fiddler plays a song about your last voyage.",
+      "A fishing boat brings fresh turtle and news about {thread}.",
+      "{who} challenges you to a game of dice, and loses with good grace.",
+      "The ship is careened and scraped clean, and the crew spends the day on the sand."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Heard it in a Tortuga tavern: {x}.",
+      "{#word}: {x}. Drink to it, and don't repeat it.",
+      "{X}. The whole Brotherhood's talking about it.",
+      "A Dutch trader swore {x}, and the Dutch never lie about money.",
+      "{X}. Mark me, there's gold in it somewhere.",
+      "The fishermen say {x}. They hear everything."
+    ],
+    "any": [
+      "{#saying}",
+      "The dead tell no tales. The living tell far too many.",
+      "The sea takes what it wants. The rest is ours.",
+      "Sign the articles or swim. Your choice.",
+      "I've sailed under five flags, and not one of them paid on time.",
+      "{#oath}, this rum tastes of tar.",
+      "A ship's only as good as its worst sailor. Don't be the worst sailor.",
+      "Every island has a secret, and most of them bite."
+    ],
+    "enemy": [
+      "You'll dance the hempen jig before the month is out.",
+      "I'll see you keelhauled and fed to the sharks.",
+      "Strike your colours, or we'll strike them for you.",
+      "Nobody will remember your name. The sea keeps no records."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a cutlass notch on the rail",
+      "a trail of spilled gunpowder",
+      "a doubloon in the sand",
+      "a tar-black handprint on the hatch"
+    ],
+    "danger": [
+      "a navy frigate on the horizon",
+      "a reef hidden under the swell",
+      "a crew on the edge of mutiny",
+      "a shark circling the longboat"
+    ],
+    "offer": [
+      "a share of the plunder",
+      "a berth on a fast sloop",
+      "a letter of marque",
+      "a chart of the Lost Shoals"
+    ],
+    "oath": [
+      "Blood and thunder",
+      "Shiver my timbers",
+      "Davy Jones take me",
+      "By the deep"
+    ],
+    "saying": [
+      "Dead men tell no tales.",
+      "A fair wind never lasts.",
+      "Gold weighs more than gratitude.",
+      "Red sky at morning, sailors take warning."
+    ],
+    "weather": [
+      "Red sky this morning. Batten down before noon.",
+      "Trade winds holding. Fair sailing to Tortuga.",
+      "Hurricane season. Keep one eye on the sky.",
+      "Not a breath of wind. We'll roast here for days."
+    ],
+    "word": [
+      "The talk in Tortuga is",
+      "A fisherman swears",
+      "Every tavern in Nassau says",
+      "Word from the Brotherhood is"
+    ]
+  },
+  "twist": [
+    "An old map hidden aboard leads straight to {x}.",
+    "The Crown has been paying for everything to do with {x}.",
+    "Spanish gold stolen long ago is tied to {x}."
+  ]
+}

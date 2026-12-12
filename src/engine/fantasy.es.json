@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "Un puente de peaje abarrotado en el camino a Eldrida",
+      "La puerta de una fortaleza provincial rodeada de espinos",
+      "Un mercado de reliquias en los bajos fondos de Eldrida",
+      "Un monasterio quemado de la Llama Hueca",
+      "Un ídolo cubierto de musgo en lo hondo de Raíz Sombría",
+      "La escalera hundida de unas ruinas de Rhygir",
+      "Una torre de mago con los pisos altos encadenados",
+      "Una marisma bajo la luna, llena de menhires ahogados",
+      "Un altar junto al camino a un dios que ya nadie nombra",
+      "Las catacumbas inundadas bajo Eldrida",
+      "Una posada mediana de vigas bajas y canciones a gritos",
+      "Una casa de postas enana excavada en la montaña",
+      "Una casa de cambio del Pacto de la Espada del Dragón, con rejas en las ventanas",
+      "Un corro de tocones donde se reúne la Asamblea de Zarzas",
+      "Una ladera chamuscada por un dragón, sembrada de armaduras viejas",
+      "El salón de baile de una mansión noble que se cae a pedazos",
+      "Un paso de barca sobre un río negro y lento",
+      "Un jardín de tumbas élfico invadido por hiedra plateada",
+      "Un campamento de caravana saqueado en la linde del bosque",
+      "Una atalaya en una frontera en la que no se ponen de acuerdo dos señores",
+      "Una sala de archivos sellada en el Círculo Cortado",
+      "Una horca de cruce de caminos adornada con coronas de espinas",
+      "Un puerto de montaña helado bajo la Aguja del Dragón",
+      "Una plaza de aldea donde alguien ha talado el mayo",
+      "Un molino cuya rueda gira sin agua",
+      "La cabaña de una bruja de seto medio hundida en la turba",
+      "Un pabellón de caza noble lleno de cabezas disecadas",
+      "Los jardines de la sima bajo la Hondonada de Madera Negra",
+      "Un anfiteatro en ruinas donde se juraron los viejos pactos",
+      "Una cueva santuario iluminada con piedras susurrantes"
+    ],
+    "trouble": [
+      "La guardia de una casa noble decide que eres espía del Pacto sin Espinas.",
+      "El suelo se abre y una oleada de Magia Salvaje convierte el aire en cristal.",
+      "Unos goblins cortan las correas de tu mochila y desaparecen entre la maleza.",
+      "Una plaga brota de una tumba reciente y los muertos empiezan a moverse.",
+      "El puente que necesitas arde, y todos culpan a los soldados de la Corona.",
+      "Un recaudador del Pacto de la Espada del Dragón reclama la reliquia que llevas, y trae testigos.",
+      "El sendero de Raíz Sombría se dobla sobre sí mismo y la luz se acaba.",
+      "Una forma pálida sale del muro de la cripta y todas las antorchas parpadean.",
+      "Suena un cuerno de guerra orco muy cerca, y otro le responde a tu espalda.",
+      "Alguien envenena el vino del banquete y todas las miradas caen sobre ti.",
+      "Una piedra de guarda se agrieta y algo antiguo empuja desde el otro lado.",
+      "La Cámara de Ecos ha borrado de todos los registros el nombre con el que contabas.",
+      "La sombra de un dragón pasa por encima y los caballos se desbocan.",
+      "El suelo de la ruina cede sobre una sala que ningún mapa recuerda.",
+      "Un hechizo que lanzaste antes vuelve contra ti con intereses.",
+      "Unos inquisidores del Círculo Cortado exigen verte las manos en busca de marcas de hechizo.",
+      "Una estatua del jardín tiene tu cara, y está llorando.",
+      "Unos jinetes sin colores prenden fuego a la aldea.",
+      "Las espinas de los estandartes del rey sangran durante la noche y la multitud se enciende.",
+      "Un muro de zarzas crece de lado a lado del camino en lo que dura un suspiro.",
+      "Otro cazador de reliquias llega antes a la cámara y sella la puerta tras de sí.",
+      "Al alba no hay rastro de tu guía, ni de la mitad de la comida.",
+      "Algo invocado se escapa de su círculo y va a buscar a quien lo trazó.",
+      "El río crece negro y se lleva la única barca.",
+      "Unos bandidos con sobrevestas robadas de la Llama Hueca cortan el paso.",
+      "Una maldición cae sobre tu equipo y el hierro se oxida al tocarlo.",
+      "Las campanas del pueblo tocan a cierre y las puertas se cierran de golpe.",
+      "Alguien enganchado a la sangre de wyrm te ataca, con los ojos desorbitados, suplicando un vial.",
+      "Sube niebla de la marisma y todas las voces que hay en ella dicen tu nombre.",
+      "El túnel de delante está lleno de telarañas, y todavía tiemblan."
+    ],
+    "quiet": [
+      "Un pastor comparte su pan y una historia sobre los Siete Vigilantes.",
+      "Bajo un puente aparece un emblema de la Llama Hueca grabado hace poco, con mucho cuidado.",
+      "Un cocinero mediano canta una canción que, según dicen, espanta a los lobos.",
+      "Los niños de la plaza juegan al rey Vaelor contra el Pacto sin Espinas.",
+      "Un mapa viejo de una capilla muestra un camino por Raíz Sombría que ya no existe.",
+      "Una herrería enana arregla el equipo de los viajeros y no acepta ni una moneda.",
+      "Una inscripción élfica en un mojón advierte de no despertar a los muertos.",
+      "Una piedra susurrante tirada en el camino zumba bajito si se acerca al oído.",
+      "Las campanas de Eldrida anuncian un nacimiento real y las tabernas invitan a todo el mundo.",
+      "Un zorro guía hasta un manantial de agua limpia y fría.",
+      "Una peregrina deja una vela en un altar del camino por alguien que ya no está.",
+      "Aparece una página arrancada de un grimorio del Colegio con la tinta aún fresca.",
+      "Dos casas nobles firman una tregua en el cruce delante de toda la aldea.",
+      "Un arpista ciego toca una balada antigua sobre San Variel.",
+      "El bosque se queda en calma y los espíritus de las raíces dejan pasar a los viajeros.",
+      "En un campamento abandonado hay una carta dirigida a nadie.",
+      "Un erudito ambulante copia las runas de todas las hojas viejas del pueblo.",
+      "Esta noche en el molino todo el mundo habla en susurros y nadie explica por qué.",
+      "Un caballero retirado enseña a los niños de la aldea a sostener una espada.",
+      "Una mercader del Pacto de la Espada del Dragón sirve té a los forasteros y reparte consejos amistosos.",
+      "Escampa y la Aguja del Dragón asoma en el horizonte.",
+      "Los aldeanos cuelgan coronas de espinas en las puertas por el santo del rey.",
+      "Un crío goblin cambia botones brillantes por mendrugos de pan.",
+      "Aparece una bodega escondida con hierbas secas y buen vino.",
+      "Una bruja de seto lee la mano en la feria y se ríe de lo que dicen las líneas.",
+      "Un ciervo blanco observa desde la linde y no huye.",
+      "El barquero lleva la cuenta exacta de todos los que han cruzado esta semana.",
+      "En un arroyo brilla una escama de dragón todavía tibia.",
+      "Un monje copia un libro prohibido a la luz de una vela y no pregunta nombres.",
+      "Un soldado viejo invita a una ronda en memoria de un amigo perdido."
+    ],
+    "weather": [
+      "Lluvia fina sobre los páramos, con olor a hierro",
+      "Niebla baja que esconde las torres del castillo",
+      "Viento caliente del sur con ceniza de la Aguja",
+      "Escarcha en los setos de espino al amanecer",
+      "Truenos sobre las montañas, pero ni una gota",
+      "Noche clara y fría, con cada estrella bien nítida",
+      "Un calabobos que no termina nunca",
+      "Bruma bajo la luna subiendo de la marisma",
+      "Hojas que caen fuera de temporada",
+      "Nevadas que cierran los puertos altos",
+      "Un resplandor verde en el horizonte después del ocaso",
+      "Aire tibio y quieto que pone nerviosos a los perros"
+    ]
+  },
+  "cast": {
+    "Rey Vaelor el Atado a las Espinas": [
+      "La corona corta. Me la pongo igual.",
+      "Tráeme la paz entre las provincias y olvidaré que alguna vez te presentaste ante mí.",
+      "Mis antepasados juraron algo que debo cumplir. Nadie me dejó leerlo antes.",
+      "{hero}, el Pacto sin Espinas tiene oídos en mi propia mesa. Encuéntralos."
+    ],
+    "Magíster Syrenth del Sínodo Umbral": [
+      "El Colegio enterró la verdad sobre la magia. Pienso desenterrarla.",
+      "Corre las cortinas. El sol y yo tenemos un acuerdo: no nos vemos.",
+      "Todo recuerdo tiene un precio. Algunos salen más baratos que otros.",
+      "Las zonas de Magia Salvaje no son una maldición. Son una puerta."
+    ],
+    "Sir Kaelen de la Llama Hueca": [
+      "He visto el fuego de San Variel. Todavía me arde detrás de los ojos.",
+      "La Corona arrasó nuestros monasterios. Recuerdo cada nombre.",
+      "Ayúdame a encontrar la reliquia y quizá mis pecados me dejen dormir.",
+      "Aguanta la línea. Los dioses antiguos miran, incluso ahora."
+    ],
+    "Vel Harrowglass": [
+      "Todo tiene un precio. Las reliquias, simplemente, uno mejor.",
+      "Véndemelo a mí y no a un ladronzuelo de caminos. Yo pago en monedas, no en promesas.",
+      "No mires el frasco. Un poco de icor de wyrm mantiene la espalda recta.",
+      "El Pacto controla el comercio de reliquias. Los que van por libre acaban en el río."
+    ],
+    "Madre Talia de la Asamblea de Zarzas": [
+      "El bosque recuerda cómo ardió el Bosque Gris. Yo también.",
+      "No puedo seguirte bajo un techo de piedra. Las raíces no me lo permiten.",
+      "Derriba las murallas y el verde hará el resto.",
+      "Las bestias me cuentan que andas por donde no debes, {hero}."
+    ],
+    "Guardián Ysryn de la Cámara de Ecos": [
+      "Hay verdades que están mejor a oscuras. Yo guardo muchísimas.",
+      "Los recuerdos que llevo son de otra persona. Solo los tengo en préstamo.",
+      "Si cavas demasiado hondo, la Cámara se fijará en ti.",
+      "Aldorath olvidó su pasado por algo. Que siga olvidado."
+    ],
+    "Anciano Wyrm": [
+      "Vi arder la Primera Era. Tú eres una chispa muy pequeña.",
+      "Habla rápido, que mi nidada duerme.",
+      "Seis de los Siete Vigilantes ya no están. Yo pienso quedarme.",
+      "Cada corona de mi tesoro fue de alguien que vino a hacer preguntas."
+    ],
+    "La Matrona de Ojos de Piedra": [
+      "No levantes la vista. Prefiero hablar contigo que añadirte al jardín.",
+      "Lo único que quería era silencio. La piedra es muy callada.",
+      "Deja los espejos en la puerta.",
+      "Los inquisidores no dejan de venir. El jardín no deja de crecer."
+    ],
+    "Orco Colmillo de Sangre": [
+      "Los clanes tienen hambre. Las provincias están gordas. Así de simple.",
+      "Enséñame un símbolo sagrado y lo rompo antes de que me rompa a mí.",
+      "Vuestros nobles queman nuestras estepas y luego nos llaman saqueadores.",
+      "O peleas conmigo o me das de comer. No hay tercer camino."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} con los colores de la Corona de Espinas y un pliego sellado con tu nombre.",
+      "Una flecha envuelta en espinas se clava en el poste de al lado. {who} quiere verte antes del anochecer.",
+      "{foe} ha contratado a cazadores de reliquias del Pacto de la Espada del Dragón para atraparte.",
+      "La tierra tiembla. La Magia Salvaje se desborda cerca de {place}, y {who} está en medio.",
+      "{faction} ya actúa a cara descubierta, y los caminos se llenan de soldados.",
+      "Un rugido baja desde la Aguja del Dragón y, de pronto, {thread} no puede esperar.",
+      "Alguien ha usado una piedra susurrante para robarle un recuerdo a {who}. Era uno que compartíais.",
+      "De la noche a la mañana crecen muros de zarzas alrededor de {place}, y {who} se queda dentro.",
+      "{nemesis} ha comprado un asiento en la mesa del rey. El banquete es esta noche.",
+      "Un cadáver de la plaga sale de la niebla dando tumbos, y lleva tu {lost}.",
+      "Un guardián enmascarado de la Cámara de Ecos viene a quitarte lo que sabes sobre {thread}.",
+      "Los inquisidores del Círculo Cortado detienen a {who} por hacer magia sin licencia.",
+      "{ally} te manda un mensaje manchado de sangre desde las ruinas de Rhygir: {trouble}.",
+      "Una partida de orcos quema las granjas alrededor de {place}, y {who} sale a caballo sin compañía a detenerla.",
+      "Un heraldo real lee una citación en nombre del rey: juzgarán a {who}, y tu testimonio es el único."
+    ],
+    "quiet": [
+      "{who} te invita a compartir el fuego y un odre de cerveza mediana.",
+      "Un juglar canta una canción nueva sobre {place}. Sales en ella, más o menos.",
+      "{ally} te envía una piedra susurrante. Zumba con un mensaje amable.",
+      "En una capilla de la Llama Hueca, un monje anciano te cuenta lo que sabe de {thread}.",
+      "Una erudita del Colegio se ha enterado de que perdiste tu {lost}, y sabe dónde suelen acabar esas cosas.",
+      "{who} deja una rosa de zarza prensada sobre tu mochila, con una nota sobre {thread}.",
+      "Llegan noticias de Eldrida por el camino: {rumour}.",
+      "Descansas en una casa de postas enana, y allí está {who}, remendando botas.",
+      "En la taberna no se habla de otra cosa que de {faction}. Su meta, dicen: {goal}.",
+      "Un pastor te señala el camino por Raíz Sombría que tomó {who} la primavera pasada.",
+      "Encuentras una habitación tranquila en {place} y, por una vez, duermes hasta mediodía.",
+      "{who} te enseña un brindis antiguo de cuando la corona aún no se había rajado."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En Eldrida dicen que {x}.",
+      "Me lo contó un juglar: {x}. Los juglares mienten, pero no siempre.",
+      "{X}. Eso dicen los de las Zarzas, por lo menos.",
+      "No lo repitas delante de la gente del rey: {x}.",
+      "Lo vi con mis propios ojos: {x}.",
+      "{#word} {x}. Tú sabrás qué pensar."
+    ],
+    "any": [
+      "Las espinas del rey crecen cada año. Todo el mundo lo ve. Nadie lo dice.",
+      "Lleva hierro frío encima cerca de Raíz Sombría. Los árboles tienen memoria.",
+      "No me fío de nada que salga del Círculo Cortado. Y de los estudiantes, menos.",
+      "Cada semana pasan cazadores de reliquias. Vuelven menos.",
+      "{#oath}, ¿has visto lo que cuesta el pan en Eldrida?",
+      "Mi abuelo vio una vez a un Vigilante sobrevolar la Aguja. No volvió a dormir bien.",
+      "{#weather} Malo para la cosecha, bueno para los fantasmas.",
+      "Si la Cámara de Ecos pregunta por ti, ya has hablado de más."
+    ],
+    "enemy": [
+      "La Corona se enterará de esto.",
+      "He enterrado en las ruinas de Rhygir a gente con más agallas que tú.",
+      "Llevas algo que no es tuyo. Me lo quedo ahora.",
+      "Vuelve corriendo a Eldrida y reza para que las espinas no te sigan."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una corona de espinas clavada en una puerta",
+      "una quemadura con forma de alas",
+      "una piedra susurrante caída en el barro",
+      "un emblema roto de la Llama Hueca"
+    ],
+    "danger": [
+      "una oleada de Magia Salvaje",
+      "piqueros de la Corona buscando espías",
+      "un muerto de la plaga en la cuneta",
+      "un muro de zarzas que se cierra"
+    ],
+    "offer": [
+      "un vial de sangre de wyrm",
+      "un asiento en la mesa del rey",
+      "un salvoconducto falsificado",
+      "una página de la Cámara de Ecos"
+    ],
+    "oath": [
+      "Por los Siete Vigilantes",
+      "Espinas y sangre",
+      "San Variel nos ampare",
+      "Por la Llama Hueca"
+    ],
+    "saying": [
+      "Toda corona tiene espinas; unas las esconden mejor que otras.",
+      "El bosque no perdona y olvida aún menos.",
+      "Quien compra una reliquia, compra su maldición.",
+      "Nunca le preguntes la hora a un dragón."
+    ],
+    "weather": [
+      "Ceniza en el viento. La Aguja anda inquieta otra vez.",
+      "Niebla en Raíz Sombría: los senderos se están moviendo.",
+      "Anoche hubo relámpagos verdes. Tiempo de Magia Salvaje.",
+      "Escarcha en las espinas. El rey estará de malas."
+    ],
+    "word": [
+      "Los heraldos de Eldrida dicen que",
+      "En los mercados de reliquias se cuenta que",
+      "La gente de las Zarzas susurra que",
+      "Un estudiante del Colegio jura que"
+    ]
+  },
+  "twist": [
+    "La Cámara de Ecos ya ha borrado parte de la verdad sobre {x}.",
+    "De algún modo, {x} está ligado al juramento de sangre del rey.",
+    "{X} lleva la marca de la Magia Salvaje, y la marca se extiende."
+  ]
+}

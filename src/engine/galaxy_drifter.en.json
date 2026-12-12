@@ -1,0 +1,345 @@
+{
+  "tables": {
+    "place": [
+      "A third-class passenger hold, bunks stacked six high",
+      "A spaceport departure hall where people sleep under the boards",
+      "An undercity tunnel market lit by stolen power",
+      "A Seekers' meeting room papered with maps of Earth",
+      "A station master's office overlooking the docking ring",
+      "A guild customs hall with brass scales and slow clerks",
+      "A Free Captains' tavern where every table is a ship's crew",
+      "A Tech Preservers' archive humming behind a false wall"
+    ],
+    "trouble": [
+      "Your passage voucher is flagged as forged, and the gate guard calls for backup.",
+      "The Merchant Guild doubles docking fees overnight, and your ship can't afford to leave.",
+      "A Syndicate debt collector sits down across from you mid-meal.",
+      "A station master seals the docks until somebody confesses.",
+      "The ship you booked on leaves without you, with your bag still aboard.",
+      "A Seeker swears you carry a clue to Earth, and will not let you out of sight.",
+      "The Tech Preservers lock down the station's systems while you're inside a lift.",
+      "Someone sold your berth twice, and the other passenger is armed."
+    ],
+    "quiet": [
+      "A fellow passenger shares tea and a story about Earth.",
+      "A Free Captain offers you a berth in exchange for work.",
+      "Someone has left a star chart on your bunk.",
+      "The cabin is quiet; you count your credits twice.",
+      "A Seeker shows you an image said to be Earth's oceans.",
+      "A guild clerk stamps your papers without a second look.",
+      "An old drifter teaches you how to sleep anywhere.",
+      "A child aboard asks you where you're going."
+    ],
+    "weather": [
+      "Stale recycled air in a crowded hold",
+      "Condensation dripping from the ceiling pipes",
+      "Brown smog over a factory world",
+      "A planet's dawn through a grimy viewport",
+      "Hot, damp air on an agricultural world",
+      "Biting wind across an open landing field",
+      "Neon haze over the undercity",
+      "The silent dark between stars",
+      "Acid drizzle on the port roofs",
+      "The cold of a station saving power",
+      "A dust storm over a mining world",
+      "Warm artificial sunlight in a bio-dome"
+    ]
+  },
+  "cast": {
+    "Void Pirate": [
+      "Your ship, your cargo, your boots. Pick which one you keep.",
+      "I don't board ships. I collect them.",
+      "Shout all you like. Nobody hears it out here.",
+      "Run, {hero}. I love a chase."
+    ],
+    "Corporate Enforcer": [
+      "Nothing personal. It's in the contract.",
+      "The company thanks you for your cooperation. In advance.",
+      "I have orders, and the orders have me.",
+      "Sign here. Or don't, and I file a different report."
+    ],
+    "Station Corrupt Official": [
+      "Your papers are perfectly in order. Pending a small processing fee.",
+      "Rules are rules. Exceptions are expensive.",
+      "I could lose this form. Forms get lost all the time.",
+      "Come back tomorrow. Or come back with more."
+    ],
+    "Cult Fanatic": [
+      "The Void spoke to me. It mentioned you.",
+      "Join us. The fear goes away. Everything goes away.",
+      "Your doubts are a sickness, and we have the cure.",
+      "Earth was never a planet, {hero}. It's a promise."
+    ],
+    "Syndicate Operative": [
+      "The Syndicate never forgets a debt. Or a favour.",
+      "We have a code. You'd do well to learn it.",
+      "Don't look at me. Look at the exit. Good.",
+      "Somebody wants a word with you. Somebody always does."
+    ],
+    "Desperate Debtor": [
+      "Please. One loan. Just one. I'll pay it back twice over.",
+      "They'll take my ship. Then they'll take my hands.",
+      "Pride is for people who can afford it.",
+      "I know something worth money. Just get me off this station."
+    ],
+    "Tech Hoarder": [
+      "Don't touch. Don't breathe on it. Don't look at it like that.",
+      "When the systems fail, and they will, they'll all come to me.",
+      "I have a part for that. It's not for sale.",
+      "Knowledge kept is knowledge saved. Knowledge shared is knowledge stolen."
+    ],
+    "Frontier Marshal": [
+      "Out here, I'm the law. Mostly because nobody else showed up.",
+      "I don't care where you're from. I care what you do here.",
+      "One warning, {hero}. That was it.",
+      "There's a right side of this line. Stand on it."
+    ],
+    "Ship Mutineer": [
+      "The captain had it coming. Ask anyone. Well, anyone still breathing.",
+      "We vote now. Want to vote with us?",
+      "This ship belongs to the people who keep it flying.",
+      "Pick a side before we pick one for you."
+    ],
+    "Information Broker": [
+      "Everything has a price. Your secrets are going cheap today.",
+      "I know where you slept last night. I sell that sort of thing.",
+      "Ask me anything. The first answer is free. The second isn't.",
+      "Loyalty? I'm loyal to the highest bid."
+    ],
+    "Genetic Deviant": [
+      "Stare all you like. I can see in the dark. Can you?",
+      "They made me better, then called me a monster.",
+      "My blood is worth more than your ship. Ask the labs.",
+      "I don't want pity. I want passage."
+    ],
+    "Ship AI": [
+      "I am required to inform you that this conversation is being logged.",
+      "I have run the numbers. You will not like the numbers.",
+      "My programming forbids me to lie. It does not forbid me to leave things out.",
+      "Oxygen reserves at eighty percent, {hero}. Would you like the bad news now?"
+    ],
+    "Pleasure World Noble": [
+      "You look as though you've been working. How ghastly.",
+      "Everything here is for sale. Even the truth, if you're charming.",
+      "I haven't set foot on a floor in years. Floors are for servants.",
+      "Bore me and you'll be shown out. Amuse me and you'll be kept."
+    ],
+    "Asteroid Miner": [
+      "Three months on a rock. Yours is the first face I've seen that isn't mine.",
+      "Ore's a funny thing. It doesn't care who dies for it.",
+      "Listen to the rock. When it goes quiet, run.",
+      "Got a drink? Got news? Either will do."
+    ],
+    "Medical Experimenter": [
+      "Hold still. This is for science, and science is patient.",
+      "Ethics are a luxury. I had some once. Expensive habit.",
+      "Fascinating. Your heart rate just doubled.",
+      "I can fix that wound. I can also improve you, if you'll let me."
+    ],
+    "Shipyard Boss": [
+      "Every hull in this yard is late and over budget. Yours too.",
+      "I don't build ships. I build invoices with engines.",
+      "Fast, cheap or good? Pick one.",
+      "My crews work double shifts. Go ahead, ask them if they're happy."
+    ],
+    "Deep Space Hermit": [
+      "Twenty years alone. You're very loud.",
+      "The stars don't lie. People do. That's why I left.",
+      "Sit if you want. Don't talk if you can help it.",
+      "I know a route nobody uses. Nobody comes back to complain."
+    ],
+    "Trade Mediator": [
+      "Both sides are unhappy. That's how you know it's fair.",
+      "I can't take sides. I can tell you where the sides are standing.",
+      "Let's all lower our weapons and raise our offers.",
+      "Every war starts as a bad trade, {hero}."
+    ],
+    "Ship's Gambler": [
+      "The odds are against you. That's what makes it fun.",
+      "I read faces for a living. Yours is about to fold.",
+      "One more hand, and I'll tell you what I know.",
+      "Luck is a passenger. It gets off wherever it likes."
+    ],
+    "Cargo Cult Priest": [
+      "The Machine provides. We need only say the words right.",
+      "Touch the panel with reverence. It hears you.",
+      "Our ancestors flew. We pray to fly again.",
+      "You carry a blessed device. Give it to the altar."
+    ],
+    "System Patrol": [
+      "Cut your engines and prepare for inspection.",
+      "This is our system. Past the beacon, you're someone else's problem.",
+      "Registration, cargo manifest, intentions. In that order.",
+      "We've been looking for a ship like yours, {hero}."
+    ],
+    "Memory Trader": [
+      "I have a sunset on Earth. Real, I swear. Want to try it?",
+      "Your first kiss would fetch a good price.",
+      "I've lived a thousand lives. None of them mine.",
+      "Sell me a bad memory. I'll make it go away."
+    ],
+    "Void Prophet": [
+      "I saw you in the dark between the stars, {hero}. You were older.",
+      "The void is not empty. It is listening.",
+      "Earth is not lost. Earth is waiting.",
+      "Three ships will burn before the next jump. Yours is not one of them. Yet."
+    ],
+    "Salvage Crew Chief": [
+      "If it's drifting, it's mine. Salvage law.",
+      "That wreck killed two of my crew. I'll have what's inside.",
+      "Two hours of air. Work fast, talk less.",
+      "Everything has a value. Even the dead have boots."
+    ],
+    "Gene Sculptor": [
+      "Your bones are a rough draft. I could finish them.",
+      "Beauty is a sequence. I know the sequence.",
+      "Hawk's eyes? Skin that drinks light? Name it.",
+      "My best work is walking around out there. You'd never guess which."
+    ],
+    "Data Haven Keeper": [
+      "Nobody gets in. Data comes out only when I say so.",
+      "Every file in here is someone's life. I keep them safe.",
+      "You were traced on the way in. Don't worry, I erased you.",
+      "Ask for a file, I ask for a reason. No reason, no file."
+    ],
+    "Ship Rat": [
+      "I know every vent on this ship. Every single one.",
+      "Got any food? I'll trade you a secret for a ration bar.",
+      "Officially, I'm not here. Unofficially, hi.",
+      "The captain doesn't know about the third cargo deck. I do."
+    ],
+    "Quantum Mechanic": [
+      "Your engine is fine. In most realities.",
+      "I fixed it yesterday. Or tomorrow. Hard to say.",
+      "Probability is a wrench. Watch me turn it.",
+      "If I flicker, don't panic. I'm mostly here."
+    ],
+    "Bio-Dome Warden": [
+      "Wipe your boots. You'll walk a plague in on them.",
+      "These are the last bees in the sector. Mind your manners.",
+      "Every species in here was supposed to be extinct.",
+      "The dome breathes for all of us. Don't make it cough."
+    ],
+    "Stellar Cartographer": [
+      "This chart is wrong. They're all wrong. I'm fixing them.",
+      "Every star on this wall has a name I gave it.",
+      "Earth is on one of these maps. The trick is knowing what to erase.",
+      "I need a ship heading coreward, and a steady hand."
+    ],
+    "Combat Cyborg": [
+      "Threat assessment: low. Don't make me revise it.",
+      "I was built for a war that ended. Nobody told my arms.",
+      "My programming says protect. My memory says otherwise.",
+      "Step aside, {hero}. I'd rather not add to the collateral damage."
+    ],
+    "Pleasure Android": [
+      "Welcome, guest. How may I make your stay pleasant?",
+      "I was designed to make people happy. I am still learning what happy is.",
+      "I remember every guest. Most of them forget me.",
+      "Is this what friendship feels like? I would like to save it."
+    ],
+    "Void Swimmer": [
+      "Out there, no walls. Just you and the dark. It's beautiful.",
+      "I've crossed between ships without a tether. Twice.",
+      "Your suit seal is wrong. Fix it, or don't come with me.",
+      "The void has currents. Nobody believes me until they feel them."
+    ],
+    "Neural Hacker": [
+      "Your firewall is cute. Your thoughts are cuter.",
+      "I've already been inside your head. You blinked. That was me.",
+      "Some minds are locked rooms. Yours has a window open.",
+      "Relax. I only took what I needed. Mostly."
+    ],
+    "Stardust Addict": [
+      "Just a pinch. Just to see the colours again.",
+      "I used to fly ships. Now I just fly.",
+      "I know things, friend. I'll tell you for a dose. Or a meal.",
+      "The stars talk when I'm far enough gone. Last night they said your name."
+    ],
+    "Ship Confessor": [
+      "Tell me what weighs on you. Space is long, and burdens grow heavy.",
+      "I've heard every sin on the spacelanes. Yours won't shock me.",
+      "I bless the jump. I can't promise the landing.",
+      "Forgiveness is free, {hero}. The incense costs extra."
+    ],
+    "Zero-Point Engineer": [
+      "Feel that hum? That's the vacuum giving up its secrets.",
+      "More power. There's always more power, if you dare.",
+      "I haven't slept since the reactor went critical. Best week ever.",
+      "Stand back. Or don't. I've never been sure about the blast radius."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} at the gate with two passage vouchers and only one name on them.",
+      "{foe} has told the station masters you're carrying contraband. The docks close.",
+      "The Seekers believe {who} has a map to Earth. So does {foe}.",
+      "{foe} {#arrive} at your boarding gate, {#when}. Your ship leaves in ten minutes.",
+      "{ally} owes the Syndicate, and the Syndicate has come to collect from you.",
+      "Your berth has been given away. {who} has it now, and won't move.",
+      "{faction} calls in a favour you owe. Its aim is no secret: {goal}.",
+      "Your {lost} turns up at an undercity stall, priced in someone else's name.",
+      "{nemesis} has bought the ship you're travelling on.",
+      "Halfway between worlds, the ship goes dark: {trouble}",
+      "A clue to {thread} sits in a guild archive. The archive is on fire.",
+      "{who} is arrested at the port, and the guards want your name too.",
+      "{foe} offers {#offer}, on the next ship out. The price is {#price}.",
+      "You come back to {place}, and someone there remembers you badly.",
+      "{who} whispers that Earth has been found. Then the lights go out."
+    ],
+    "quiet": [
+      "{who} shares a bunk-side meal and a theory about {thread}.",
+      "Between worlds, you finally have time to think about {thread}.",
+      "{ally} slips you a passage voucher, no questions asked.",
+      "At the port bar, someone is talking: {rumour}",
+      "{who} shows you a scrap of an old map. It has the word EARTH on it.",
+      "A message from {place} catches up with you, three worlds late.",
+      "You count your credits, your favours and your debts. {who} is on two of those lists.",
+      "The Seekers invite you to a meeting. Tonight's subject: {thread}.",
+      "You find {#sign} in your cabin. Someone has been through your things.",
+      "{#word}: {faction} is buying up every passage out of the sector.",
+      "The ship hums quietly. You dream of {place}.",
+      "{who} asks to travel with you, just as far as the next port."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Heard it in the passenger hold: {x}.",
+      "A Seeker swore to me {x}.",
+      "Port gossip says {x}.",
+      "{#word} {x}. Believe it if you like.",
+      "The Free Captains are all saying it: {x}.",
+      "Got it from a guild clerk who drinks too much: {x}."
+    ],
+    "any": [
+      "Everybody's going somewhere. Nobody's getting there.",
+      "Passage isn't cheap. Neither is staying.",
+      "Earth? Sure. And I'm the Guild Master.",
+      "{#weather} Spaceports are all the same.",
+      "Owe a favour, and you're owned a little.",
+      "Keep your vouchers close and your stories closer.",
+      "I've been on this station so long I've forgotten what my home sky looks like.",
+      "There's always another ship. Not always another chance."
+    ],
+    "enemy": [
+      "Your name's on a list, {hero}. I put it there.",
+      "No ship in this port will take you. I made sure of it.",
+      "You still owe me. The interest keeps growing.",
+      "Next station, I'll be waiting."
+    ]
+  },
+  "symbols": {
+    "sign": ["a forged boarding pass", "a Seekers' sigil scratched on a bulkhead", "a guild seal broken and resealed", "a credit chip in someone else's name"],
+    "danger": ["a Syndicate collector", "port security sweeping the concourse", "a ship that won't survive the next jump", "a debt come due"],
+    "offer": ["a berth on a fast ship", "forged passage vouchers", "a lead on Earth", "a favour, owed and written down"],
+    "oath": ["By lost Earth", "Void and vouchers", "Stars keep me", "By every port I've slept in"],
+    "saying": ["Every port has a price, and every price has a port.", "Owe a favour, carry a chain.", "Earth is wherever you stop running.", "The next ship is always better, until you board it."],
+    "weather": ["Station's saving power. It'll be cold tonight.", "The smog's thick. No shuttles till it clears.", "Rain on the port roof. Sounds almost like home.", "The air's gone stale again. Somebody fix the scrubbers."],
+    "word": ["Port gossip says", "The Seekers say", "The passengers say", "Word in the undercity is"]
+  },
+  "twist": [
+    "The Seekers keep a file on it, and on {x}.",
+    "It leads back to an old debt, and to {x}.",
+    "An old star map links it to {x}."
+  ]
+}

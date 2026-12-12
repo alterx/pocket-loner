@@ -1,0 +1,36 @@
+{
+  "secret": [
+    {
+      "en": "holds a patent stolen from a dead inventor",
+      "es": "tiene una patente robada a un inventor muerto"
+    },
+    {
+      "en": "has a clockwork heart",
+      "es": "tiene un corazón de relojería"
+    },
+    {
+      "en": "sells blueprints to the Clockwork Syndicate",
+      "es": "vende planos al Sindicato de la Relojería"
+    },
+    {
+      "en": "was born at the bottom of a Black Baron's mine",
+      "es": "nació en el fondo de la mina de un Barón Negro"
+    },
+    {
+      "en": "builds bombs for the Smogbreakers",
+      "es": "fabrica bombas para los rompenieblas"
+    },
+    {
+      "en": "knows the way to the City of Gears",
+      "es": "conoce el camino a la Ciudad de los Engranajes"
+    },
+    {
+      "en": "owes a fortune to the Neo-Industrial League",
+      "es": "debe una fortuna a la Liga Neoindustrial"
+    },
+    {
+      "en": "reports in secret to the Iron Vanguard",
+      "es": "informa en secreto a la Vanguardia de Hierro"
+    }
+  ]
+}

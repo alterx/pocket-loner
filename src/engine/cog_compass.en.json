@@ -1,0 +1,168 @@
+{
+  "tables": {
+    "place": [
+      "A coal-black airship dock swaying on its mooring mast",
+      "The reading room of the Clockwork Library, ladders on rails",
+      "A Black Baron's pithead, the winding wheel screaming",
+      "A Smogbreakers' hideout inside a disused gasometer",
+      "A Neo-Industrial League ballroom lit by steam-driven chandeliers",
+      "An Iron Vanguard proving ground scarred by cannon fire",
+      "The Astral Cartographers' observatory, its dome cranked open",
+      "A patent office where clerks guard blueprints like gold",
+      "A riverside steamboat landing thick with coal smoke",
+      "A Clockwork Syndicate fence's shop full of ticking curios",
+      "The engine room of an iron serpent land train",
+      "An automaton repair shop with half-built servants on hooks",
+      "A Mechanical Engineers' lecture theatre, mid-demonstration",
+      "A soot-black workers' tavern beneath the factory chimneys",
+      "A pneumatic-post sorting hall, tubes hissing overhead",
+      "A forest of chimney pots on the London rooftops",
+      "A frontier airship waystation on the American plains",
+      "A Parisian automaton theatre between performances",
+      "The gondola of a pleasure balloon above the smog line",
+      "The press room of the Cog & Compass Gazette, presses thundering"
+    ],
+    "trouble": [
+      "A boiler gauge climbs into the red, and the release valve has been welded shut.",
+      "A Clockwork Syndicate thief swaps your blueprints for blank paper.",
+      "An Iron Vanguard battle suit marches down the high street, its pilot unconscious.",
+      "The airship's gasbag tears in a crosswind, and the ground is a long way down.",
+      "A Black Baron's private guards close the mine gates with you inside.",
+      "Your automaton freezes mid-task, and a strange punched card drops from its chest.",
+      "A patent clerk declares your invention already registered, by someone else, yesterday.",
+      "A Smogbreakers bomb goes off early, and the whole street vanishes into black fog."
+    ],
+    "quiet": [
+      "The Gazette prints your name in the classifieds, beside a cipher only you could read.",
+      "An old engineer shows you how to tune a governor by ear.",
+      "Your familiar runs low on steam, and you spend the evening refilling and oiling it.",
+      "An Astral Cartographers balloon drifts over, dropping leaflets about a new comet.",
+      "A street urchin sells you a brass cog stamped with a crest you don't know.",
+      "A Neo-Industrial League invitation arrives, gilt-edged, goggles optional.",
+      "The smog lifts for one afternoon, and the city sees blue sky for the first time in years.",
+      "In a pawnshop you find a music box that plays a tune in code."
+    ],
+    "weather": [
+      "Yellow smog thick enough to taste",
+      "Coal-black rain that stains every collar",
+      "A brisk high-altitude wind, good for sailing",
+      "A thunderstorm crackling around the mooring masts",
+      "Steam fog rising off the river at dawn",
+      "A rare clear sky, scrubbed blue",
+      "Soot-flecked snow on the rooftops",
+      "Hot, still air heavy with engine fumes",
+      "Gusts that set every weathervane spinning",
+      "A storm front rising on the horizon like a wall",
+      "Drizzle hissing on hot boilers",
+      "Thin, cold air above the clouds"
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, clutching a blueprint someone would kill for.",
+      "{foe} has hired a clockwork assassin, and it already has your scent.",
+      "A boiler bursts at {place}, and the shrapnel carries a maker's mark you know.",
+      "{faction} unveils a new machine to a cheering crowd. The aim: {goal}.",
+      "{faction} moves against its rivals, {#when}. The aim: {goal}.",
+      "{ally} is still aboard a runaway land train, and someone has cut the brakes.",
+      "{nemesis} has patented your life's work, and the courts agree.",
+      "The airship lurches as grappling hooks bite the rail: {trouble}",
+      "An automaton walks out of the smog carrying your name on a brass plate.",
+      "The Gazette's morning edition names you a saboteur. Every constable has a copy.",
+      "Down in the coal tunnels, {#when}: {trouble}",
+      "{foe} challenges you to a duel of inventions, and the loser's workshop burns.",
+      "A mooring mast snaps at {place}, and an airship drifts loose over the city.",
+      "Someone has wound every clock at {place} to strike at once: {trouble}",
+      "A message tube arrives from {ally}, still hot, with a single word: sabotage."
+    ],
+    "quiet": [
+      "{who} invites you to tea, served by a clockwork butler that keeps forgetting the sugar.",
+      "{ally} tinkers with your gear by gaslight, humming an old music-hall tune.",
+      "The Gazette runs a long article about {thread}. Most of it is wrong. Not all of it.",
+      "Above the smog at {place}, the stars are bright and the engines quiet.",
+      "{who} shows you a sketch of a flying machine that should not be able to fly.",
+      "{#word}: {rumour}",
+      "Your cogwork familiar brings you a gift: a key, a button and a bent spoon.",
+      "{ally} sends a pneumatic message: an invitation and a pressed flower.",
+      "A night in the Clockwork Library turns up a footnote about {thread}.",
+      "{who} {#wants}, over a plate of oysters and a pot of strong coffee.",
+      "The factory whistles fall silent for a holiday, and the whole city exhales.",
+      "At {place}, an old engineer tells you how the first engine sounded."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "The Gazette says {x}. The Gazette says a great many things.",
+      "{#word}: {x}. Mark my words, there's a patent behind it.",
+      "{X}. Every engineer in the city is talking about it.",
+      "Down at the docks they swear {x}.",
+      "{X}. And coal's gone up again, naturally.",
+      "A cartographer's balloon brought word: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Steam is a fine servant and a terrible master.",
+      "Mind your fingers near the gears. They don't care whose they are.",
+      "Coal's up again. The Black Barons must be buying another airship.",
+      "My automaton has better manners than half the League.",
+      "{#oath}, the smog's thick enough to stand a spoon in today.",
+      "Every invention is just somebody's stubbornness, cast in brass.",
+      "Patents, patents. In my day you just built the thing."
+    ],
+    "enemy": [
+      "Your invention is crude, and so are you.",
+      "I'll have your workshop, your patents and your goggles.",
+      "The Barons own the coal. Without coal, you're nothing.",
+      "One turn of this key and the whole contraption goes up, with you on it."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a smear of fresh engine oil",
+      "a brass gear with filed teeth",
+      "a scorched punched card",
+      "a bootprint black with coal dust"
+    ],
+    "danger": [
+      "a boiler past its limits",
+      "a clockwork sentry on patrol",
+      "a gas leak in the dark",
+      "a Black Baron's hired thugs"
+    ],
+    "offer": [
+      "a berth on an airship",
+      "a stolen blueprint",
+      "a sack of good coal",
+      "a patent, signed and sealed"
+    ],
+    "oath": [
+      "Great gears and pistons",
+      "By Babbage's beard",
+      "Gears and gaskets",
+      "Steam and thunder"
+    ],
+    "saying": [
+      "Steam waits for no one.",
+      "A loose bolt today, a burst boiler tomorrow.",
+      "The cleverest machine still needs coal.",
+      "Measure twice, rivet once."
+    ],
+    "weather": [
+      "Smog's settling in. Keep your goggles handy.",
+      "Fair wind aloft today. Good sailing for airships.",
+      "Storm's brewing. Lightning loves a mooring mast.",
+      "Coal rain tonight. Your collar won't survive it."
+    ],
+    "word": [
+      "The Gazette reports",
+      "The engineers are saying",
+      "Word down at the docks is",
+      "A balloonist swears"
+    ]
+  },
+  "twist": [
+    "A secret patent filed years ago ties everything to {x}.",
+    "It was all an experiment, and {x} was the test bench.",
+    "The Clockwork Syndicate has been pulling strings around {x}."
+  ]
+}

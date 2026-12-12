@@ -1,0 +1,12 @@
+{
+  "secret": [
+    {"en": "has a security clearance nobody can explain", "es": "tiene una autorización de seguridad que nadie sabe explicar"},
+    {"en": "appears in a classified report as a fatality", "es": "aparece en un informe clasificado como víctima mortal"},
+    {"en": "reports to the Sentinels of the Veil every Sunday", "es": "informa cada domingo a los Centinelas del Velo"},
+    {"en": "has a double who should not exist", "es": "tiene un doble que no debería existir"},
+    {"en": "hears the static even when the radio is off", "es": "oye la estática aunque la radio esté apagada"},
+    {"en": "once sold an artifact to the Black Sigil", "es": "vendió una vez un artefacto al Sigilo Negro"},
+    {"en": "remembers nothing from before a certain night in 1987", "es": "no recuerda nada anterior a cierta noche de 1987"},
+    {"en": "hides a Lazarus Accord tattoo under a watch strap", "es": "esconde un tatuaje del Acuerdo Lázaro bajo la correa del reloj"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "secret": [
+    {"en": "carries a bounty from three systems", "es": "tiene precio en tres sistemas"},
+    {"en": "is living under a stolen identity", "es": "vive con una identidad robada"},
+    {"en": "has a corporate kill-switch implanted in the skull", "es": "lleva un interruptor de apagado corporativo implantado en el cráneo"},
+    {"en": "deserted from a war fleet", "es": "desertó de una flota de guerra"},
+    {"en": "is a machine and does not know it", "es": "es una máquina y no lo sabe"},
+    {"en": "sold the coordinates of a colony to raiders", "es": "vendió a unos saqueadores las coordenadas de una colonia"},
+    {"en": "hears a voice in the static that nobody else hears", "es": "oye en la estática una voz que nadie más oye"},
+    {"en": "is a clone, and the original is still out there", "es": "es un clon, y el original sigue ahí fuera"},
+    {"en": "smuggled something alien aboard", "es": "subió algo alienígena a bordo de contrabando"},
+    {"en": "was the only survivor of a mining disaster, and caused it", "es": "fue la única persona que sobrevivió a un desastre minero, y lo provocó"},
+    {"en": "owes years of labour to a corporation", "es": "debe años de trabajo a una corporación"},
+    {"en": "has memories that belong to someone else", "es": "tiene recuerdos que son de otra persona"},
+    {"en": "piloted the mech that burned a city", "es": "pilotó el mecha que arrasó una ciudad"},
+    {"en": "knows the codes to a derelict warship", "es": "conoce los códigos de una nave de guerra abandonada"},
+    {"en": "hoards clean water while others go thirsty", "es": "acapara agua limpia mientras otros pasan sed"},
+    {"en": "is still on a rival crew's payroll", "es": "sigue cobrando de una tripulación rival"}
+  ]
+}

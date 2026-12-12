@@ -1,0 +1,308 @@
+{
+  "tables": {
+    "place": [
+      "El Bazar de los Secretos de El Cairo, tras una cortina de faroles de latón",
+      "Un muelle de hidroaviones en el puerto de Shanghái a medianoche",
+      "La cabina de un trimotor que traquetea sobre los Andes",
+      "Un puente de cuerda sobre un desfiladero de la jungla",
+      "Una pirámide escalonada devorada por la selva, con la sala inferior inundada",
+      "Un vagón restaurante en un expreso que cruza el desierto",
+      "El almacén de un museo fuera de horas, con cajas rotuladas NO ABRIR",
+      "La bodega de un carguero vagabundo que apesta a copra y a gasóleo",
+      "Las Pirámides de Obsidiana de Mu, resbaladizas de bruma",
+      "Un monasterio del Himalaya al que se sube en una cesta colgada de una cuerda",
+      "Un club de jazz de Nueva Orleans con una trastienda para sesiones de espiritismo",
+      "Un mástil de amarre de dirigibles en lo alto de un rascacielos",
+      "Un templo hundido al que se entra por una cueva marina con la marea baja",
+      "Una excavación a mediodía, con las tiendas sacudidas por el viento caliente",
+      "Un garito de juego sobre una casa de fideos de Shanghái",
+      "La cubierta de un vapor fluvial en el Amazonas, con mosquitos espesos como humo",
+      "La biblioteca de un club de exploradores, llena de trofeos disecados y mapas",
+      "Una tumba excavada en el acantilado del Valle de los Gigantes",
+      "El laboratorio de un inventor chiflado, chisporroteando entre bobinas",
+      "Un faro sobre un arrecife que no figura en ninguna carta náutica"
+    ],
+    "trouble": [
+      "El ídolo es un señuelo, y el auténtico acaba de despegar en un hidroavión.",
+      "Una expedición rival vuela con dinamita la única salida del templo.",
+      "Los tablones del puente de cuerda empiezan a partirse uno a uno a tu espalda.",
+      "El mapa del guía es falso, y el guía se ha esfumado con las mulas.",
+      "Un disparo de pistola de rayos funde la cerradura que ibas a forzar, y salta la alarma.",
+      "Se dispara la trampa de arena de la tumba, y la cámara empieza a llenarse.",
+      "Han perforado el globo de gas del dirigible, y estáis perdiendo altura sobre la selva.",
+      "Una turba de cultistas enmascarados rodea la excavación, cantando en una lengua que hace zumbar los oídos."
+    ],
+    "quiet": [
+      "Un comerciante del desierto te ofrece té con hierbabuena y la historia de una ciudad bajo las dunas.",
+      "Una vieja piloto te enseña una carta con una isla dibujada donde no debería haber ninguna.",
+      "Llega el telegrama del profesor: la inscripción está traducida. Casi entera.",
+      "Un mono te roba el sombrero y te lleva hasta una piedra tallada entre la maleza.",
+      "El cocinero del barco cuenta historias de la bruma que esconde Mu.",
+      "Encuentras el diario de una expedición perdida de 1890, con la última página arrancada.",
+      "Un calco de los glifos coincide con el dibujo del jarrón más antiguo del museo.",
+      "Un mago callejero de Shanghái hace un truco con una moneda que lleva grabado un tridente.",
+      "La selva se queda en silencio, y un jaguar de luz pálida te observa desde una rama antes de desvanecerse.",
+      "Una anciana del poblado acepta guiarte, si prometes no tocar el oro.",
+      "Las estrellas del desierto se alinean con los arañazos de la tapa de tu brújula.",
+      "Un aduanero mira hacia otro lado, con un guiño y una sonrisa.",
+      "La radio capta un débil mensaje en morse de un barco perdido hace veinte años.",
+      "Alguien del poblado, agradecido, te regala un amuleto tallado contra las maldiciones.",
+      "Una aventurera rival te invita a una copa y se le escapa adónde va.",
+      "La lluvia limpia el barro de la cara de una estatua, y esa cara te suena.",
+      "Un librero del Bazar de los Secretos te mete un mapa entre la compra.",
+      "La luna sobre el río descubre unas piedras para cruzar que de día no estaban.",
+      "Tu mecánica ha arreglado el avión y le ha añadido unas cuantas sorpresas.",
+      "Un monje del Templo de la Luz Eterna te sirve té y te dice que te esperaban."
+    ],
+    "weather": [
+      "Un sol abrasador y dunas que reverberan",
+      "Lluvia monzónica tamborileando sobre hojas enormes",
+      "Un viento caliente del desierto cargado de arena",
+      "Un vapor de selva tan denso que la camisa nunca se seca",
+      "Aire fino y helado en los pasos altos",
+      "Una línea de turbonada que cruza el Pacífico a toda prisa",
+      "Relámpagos de calor sobre el pantano",
+      "Bruma marina que esconde la isla hasta que ya es tarde",
+      "Una puesta de sol rojo sangre sobre las pirámides",
+      "Un chaparrón tropical que para tan de golpe como empezó",
+      "Nieve que sopla de lado desde el glaciar",
+      "Luna llena sobre un agua quieta y oscura"
+    ]
+  },
+  "cast": {
+    "Pirata fantasma": [
+      "Eh, tú, rata de tierra. ¿Esa brújula que llevas? Apunta a mi oro.",
+      "Doscientos años atado a esta cubierta podrida. Rompe la maldición y el tesoro es tuyo.",
+      "Los muertos no cuentan cuentos. Yo cuento un montón.",
+      "¡Iza la bandera, {hero}! La niebla se levanta y la marea no espera."
+    ],
+    "Científico loco": [
+      "¡Necios! En la Academia se reían de mí. ¿Quién se ríe ahora?",
+      "No toques esa palanca. A menos que quieras ver algo magnífico.",
+      "La ciencia exige sacrificios, {hero}. Preferiblemente los tuyos.",
+      "¡Está vivo! Bueno, casi. Casi vivo."
+    ],
+    "Líder de culto": [
+      "Las estrellas casi están en su sitio. ¿Te arrodillarás con nosotros, o debajo de nosotros?",
+      "Nuestro dios es paciente. Yo no tanto.",
+      "Únete a nosotros, {hero}. Todas las grandes historias terminan en nuestro altar.",
+      "Has visto las señales. Lo que pasa es que aún no las entiendes."
+    ],
+    "Momia antigua": [
+      "¿Quién perturba mi descanso eterno?",
+      "He esperado tres mil años. Puedo darte tres minutos para correr.",
+      "Devuelve lo que te llevaste de mi tumba, y la maldición dormirá.",
+      "La arena recuerda a todos los ladrones."
+    ],
+    "Invasor alienígena": [
+      "TRADUCTOR ACTIVADO. Saludos, forma de vida primitiva. Se recomienda la rendición.",
+      "El aire de tu planeta es asqueroso. Tu oro es excelente.",
+      "Llevamos siglos observando vuestras guerritas. Encantadoras.",
+      "Llévame ante tu líder. O ante tu torre de radio. Cualquiera de las dos sirve."
+    ],
+    "21 Hombre lobo": [
+      "Aléjate de mí cuando salga la luna. Lo digo en serio.",
+      "Ahí fuera hay una cura, {hero}. Ayúdame a encontrarla antes de la próxima luna llena.",
+      "Huelo tu miedo. Perdona. Gajes del oficio.",
+      "Plata. Siempre plata. Apunta con eso hacia otro lado."
+    ],
+    "Señor bandido": [
+      "Camino de peaje, colega. Todo lo que tienes, o todo lo que eres.",
+      "Tengo dos pistolas y ninguna paciencia.",
+      "El oro pesa mucho, {hero}. Deja que te aligere la carga.",
+      "La ley se acaba donde empiezan mis colinas."
+    ],
+    "Espectro de arena": [
+      "Deja la ciudad a la arena...",
+      "Cava, y las dunas te enterrarán.",
+      "Una vez fui guardián. Ahora soy la tormenta.",
+      "Agua... llevas agua... qué crueldad..."
+    ],
+    "Cazador de tesoros": [
+      "¿Tú otra vez? Cada vez que encuentro un templo, ya estás dentro.",
+      "Quien lo encuentra se lo queda, {hero}. Es la única ley aquí abajo.",
+      "Lo repartimos. Sesenta y cuarenta. A mi favor, claro.",
+      "Fama y la bolsa bien llena. Nada más vale que te peguen un tiro."
+    ],
+    "Protector amazónico": [
+      "Este bosque no es tuyo para llevarte nada de él.",
+      "Pisa con cuidado, gente de fuera. Los árboles escuchan.",
+      "Mi pueblo guardaba este lugar mucho antes de vuestros mapas.",
+      "Deja el Corazón donde está, y podrás marcharte tú también."
+    ],
+    "Señor vampiro": [
+      "Pasa, por favor. Insisto. Pero tienes que cruzar el umbral por tu propio pie.",
+      "Llevo cuatro siglos gobernando este valle. Tú no eres más que una velada.",
+      "Qué pulso tan delicioso, {hero}.",
+      "El sol es tu aliado. La noche es mía, y la noche es larga."
+    ],
+    "Nómada del desierto": [
+      "El desierto no regala nada. Ni siquiera indicaciones.",
+      "El oasis es sagrado. Bebe, pero no te lleves nada.",
+      "Vuestros mapas están mal. Las dunas se mueven, y nosotros con ellas.",
+      "Comparte mi fuego, caminante, y dime a qué has venido."
+    ],
+    "Espía viuda negra": [
+      "Cariño, no te imaginas lo que se le escapa a la gente con una copa de champán.",
+      "¿Para quién trabajo? Para quien pague esta noche.",
+      "Tus papeles están en regla, {hero}. Ya me encargué yo. Me debes una.",
+      "No te bebas la segunda copa."
+    ],
+    "Monje espectral": [
+      "El camino que buscas está detrás de ti, no delante.",
+      "Juré guardar este lugar. La muerte no me liberó del juramento.",
+      "Vuélvete antes de que suene la campana, {hero}. Después, no podré ayudarte.",
+      "Muchos vinieron por el tesoro. Nadie preguntó para qué servía."
+    ],
+    "Asesino de las sombras": [
+      "Nunca me oíste. Nunca me oirás.",
+      "Mi contrato lleva tu nombre. No es nada personal.",
+      "Humo, un susurro, y luego nada.",
+      "Corre si quieres. Así el trabajo tiene más gracia."
+    ],
+    "Bibliotecario fantasma": [
+      "Chist. Algunos de estos libros están durmiendo.",
+      "Ese volumen lleva trescientos años de retraso en la devolución.",
+      "El saber tiene un plazo de préstamo, {hero}. El tuyo ha vencido.",
+      "Cada página prohibida lo está por algo. ¿Te leo una?"
+    ],
+    "Bruja del bayou": [
+      "El pantano tiene sus propias reglas, cielo. Y las reglas soy yo.",
+      "Tráeme un mechón de pelo y una moneda de plata, y hablamos.",
+      "Esa gente de ciudad quiere desecar mi pantano. Que lo intenten.",
+      "Los caimanes saben cómo me llamo. Más te vale aprenderlo."
+    ],
+    "Cultista de la serpiente": [
+      "El Enroscado se agita bajo el templo. Pronto.",
+      "Muda la piel vieja, {hero}. Vuelve a nacer.",
+      "Una gota de este veneno y verás lo que yo veo.",
+      "La serpiente se muerde la cola, y tú también lo harás."
+    ],
+    "Capitán mercenario": [
+      "No es nada personal. Mi contrato dice que defienda este paso.",
+      "Aquí todo el mundo tiene un precio. El mío está por escrito y firmado.",
+      "Se te da bien esto. Lo bastante como para contratarte, quizá.",
+      "Retirarse también es una táctica, {hero}. Deberías probarla."
+    ],
+    "Guerrero atlante": [
+      "Habitante de la superficie: estás pisando el tejado de mi ciudad.",
+      "La Atlántida se hundió para que sus secretos no se hundieran. Vuélvete.",
+      "Mi tridente recuerda todas las guerras que tu pueblo olvidó.",
+      "Demuestra que lo mereces, y el mar se abrirá para ti."
+    ],
+    "Fantasma de la anomalía temporal": [
+      "¿Esto ya lo hemos hecho? Sí. Y lo haremos.",
+      "Me he quedado atrapado entre el tic y el tac. Sácame de aquí.",
+      "No toques el reloj, {hero}. Así es como me pasó a mí.",
+      "Mañana me lo agradecerás. Ayer ya lo hiciste."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} abrazando un ídolo de piedra, con medio culto pisándole los talones.",
+      "Un hidroavión cae de entre las nubes sobre {place}, ametrallando, y {foe} va a los mandos.",
+      "Tu {lost} aparece en una vitrina de una subasta en El Cairo. La puja empieza dentro de una hora.",
+      "{nemesis} tiene la otra mitad del mapa, y te lleva ventaja.",
+      "El suelo de {place} tiembla. Algo bajo el templo se está despertando: {trouble}",
+      "Han secuestrado a {ally}. La nota del rescate está escrita en jeroglíficos.",
+      "Un dardo se clava en el poste junto a tu cabeza, con un mensaje sobre {thread}.",
+      "{who} te traiciona en el peor momento posible y se larga con tu jeep.",
+      "Cultistas con máscaras de plumas irrumpen en {place}, invocando a un dios olvidado.",
+      "{foe} quiere lo que has encontrado, y ha traído una docena de rifles para negociarlo.",
+      "El dirigible arde, no quedan paracaídas, y {who} tiene un plan que no te va a gustar.",
+      "Un alud baja rugiendo por el paso {#when}, y estás justo en su camino.",
+      "Una caja de la bodega empieza a dar golpes desde dentro.",
+      "{who} empuña una pistola de rayos sin tener la menor idea de por dónde dispara.",
+      "Los ojos del ídolo empiezan a brillar, y todas las puertas del templo se cierran de golpe."
+    ],
+    "quiet": [
+      "{who} te invita a una copa en {place} y despliega un mapa muy antiguo.",
+      "Llega un telegrama sobre {thread}: STOP. NO TE FÍES DEL GUÍA. STOP.",
+      "{ally} ha remendado el avión y quiere saber adónde vas.",
+      "Con un café de campamento, {who} cuenta una historia sobre {place} que no puede ser verdad.",
+      "Encuentras {#sign} tallado en el tronco de un árbol de la selva.",
+      "Alguien del museo quiere tu opinión sobre {thread}, extraoficialmente.",
+      "Una tarde perezosa en {place}, y quien atiende la barra trae noticias: {rumour}",
+      "{who} {#wants}, y te ofrece un asiento en el próximo vuelo.",
+      "Llega un paquete de El Cairo: un escarabajo, una llave y ningún remite.",
+      "{who} te enseña una vieja cicatriz y te cuenta su historia. Tiene que ver con {thread}.",
+      "La radio del barco crepita con noticias sobre {thread}, y luego se queda muda.",
+      "{who} te enseña unas palabras del idioma de la zona. Una de ellas significa trampa."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En los muelles dicen que {x}.",
+      "Me lo contó una piloto que se lo oyó a un contrabandista: {x}.",
+      "La única expedición que volvió juraba que {x}.",
+      "Que no salga en los periódicos: {x}.",
+      "En el Bazar se cuchichea que {x}.",
+      "Parece un cuento chino, pero {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "La equis nunca marca el tesoro. Marca la trampa.",
+      "Viaja ligero, dispara recto y no leas nunca una inscripción en voz alta.",
+      "Los mejores mapas son los que alguien murió dibujando.",
+      "Todo templo tiene una trampa. Los buenos tienen tres.",
+      "Si la gente de aquí no entra, tú tampoco.",
+      "¡{#oath}! Es la esmeralda más grande que he visto en mi vida.",
+      "La aventura no es más que un lío del que saliste con vida."
+    ],
+    "enemy": [
+      "El tesoro es mío. Siempre ha sido mío.",
+      "Bonito sombrero, {hero}. Lástima de lo demás.",
+      "Aquí estás muy lejos de cualquier ayuda.",
+      "Deja el ídolo en el suelo, despacio, y nadie saldrá herido. Mucho."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una página arrancada del diario de una expedición",
+      "un casquillo vacío en el polvo",
+      "huellas de neumático recientes en la arena",
+      "un glifo tallado, todavía caliente por el sol",
+      "una pluma de una máscara ceremonial"
+    ],
+    "danger": [
+      "un foso de estacas escondido bajo las hojas",
+      "un rival con un rifle de mira telescópica",
+      "un ídolo maldito",
+      "un río infestado de cocodrilos"
+    ],
+    "offer": [
+      "un asiento en el último avión",
+      "la mitad del tesoro",
+      "un mapa del tesoro auténtico",
+      "una carta de crédito del club de exploradores"
+    ],
+    "oath": [
+      "Rayos y centellas",
+      "Por todos los faraones",
+      "Recórcholis",
+      "Por el ojo de Ra"
+    ],
+    "saying": [
+      "La fortuna sonríe a los audaces, y entierra a los temerarios.",
+      "No te fíes de un mapa que no hayas robado tú.",
+      "Cuanto más honda la tumba, peor la maldición.",
+      "Toda leyenda empieza con alguien lo bastante loco para ir primero."
+    ],
+    "weather": [
+      "El monzón se adelanta. Mete el avión a cubierto.",
+      "Tormenta de arena en el horizonte. O nos atrincheramos o se acabó.",
+      "Otra vez niebla en la costa. Tiempo de Mu, lo llaman los marineros."
+    ],
+    "word": [
+      "En los muelles dicen que",
+      "Los viejos exploradores juran que",
+      "En el Bazar se comenta que",
+      "Una piloto me contó que"
+    ]
+  },
+  "twist": [
+    "{X} ha trabajado para el culto desde el principio.",
+    "El mapa verdadero estuvo escondido con {x} desde el primer momento.",
+    "{X} guarda la clave de la maldición, y nadie se ha dado cuenta."
+  ]
+}

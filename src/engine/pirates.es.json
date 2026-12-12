@@ -1,0 +1,260 @@
+{
+  "tables": {
+    "place": [
+      "Una playa de carena donde un barco yace de costado para rascarle el casco",
+      "La cubierta de cañones de una balandra, con el humo aún suspendido",
+      "Una tienda de ron en Port Royal con arena en el suelo",
+      "La bodega de un galeón del tesoro, vacía salvo por un cofre",
+      "La cámara del capitán de un mercante apresado",
+      "Un caño de manglar demasiado somero para una fragata",
+      "Un fuerte español en ruinas sobre una bahía turquesa",
+      "Un palenque cimarrón escondido en el bosque de la montaña",
+      "Una casa de contratación holandesa en un puerto neutral, llena de libros de cuentas",
+      "El Tribunal Pirata de Tortuga, reunido en la trastienda de una taberna",
+      "El calabozo de una fragata de la Marina Real, tres cubiertas más abajo",
+      "La casa de calderas de un ingenio de azúcar, con los fuegos rugiendo",
+      "La cofa, meciéndose muy por encima del mar",
+      "Un banco de arena que desaparece con la pleamar",
+      "Un pecio en el arrecife de la Ensenada Rompebarcos, medio sumergido",
+      "Una cueva marina donde los contrabandistas apilan sus barriles",
+      "El salón de baile del gobernador en Nassau, todo velas y espías",
+      "Una aldea de pescadores que iza la bandera que tenga más cerca",
+      "Un campamento de flibustiers con carne ahumándose en la barbacoa",
+      "Un sendero de selva hacia un alijo enterrado junto a una roca con forma de calavera",
+      "Una plaza de mercado donde un pregonero lee el último indulto",
+      "Una capilla junto al mar donde las tripulaciones rezan antes del abordaje",
+      "Una horca junto al puerto, recién embreada",
+      "Un pañol de pólvora por debajo de la línea de flotación",
+      "Un barco encalmado en un mar como un espejo",
+      "Una cordelería en el puerto de Port Royal",
+      "Un faro cuyo farero vende señales al mejor postor",
+      "La cocina de un bergantín mercante, con los cuchillos balanceándose en sus ganchos",
+      "Una isla sin cartografiar con un manantial de agua dulce",
+      "Un bote que avanza a remo entre la niebla de los Bajos Perdidos"
+    ],
+    "trouble": [
+      "Una fragata de la Marina Real dobla el cabo con las portas abiertas.",
+      "El agua de los barriles se ha podrido, y la tierra está a varios días.",
+      "La tripulación protesta por el reparto, y alguien pronuncia la palabra motín.",
+      "El viento muere, y un galeón español está lo bastante cerca para barrerte la cubierta.",
+      "Una tormenta parte el palo mayor y empuja el barco hacia el arrecife.",
+      "El mapa del tesoro lleva a un agujero que otro cavó antes.",
+      "Las fiebres recorren la cubierta baja, y el cirujano de a bordo está borracho.",
+      "Un mercader holandés paga con monedas que resultan ser plomo bajo la plata.",
+      "Encuentran muerto al contramaestre, con una mancha negra apretada en la mano.",
+      "Llega un indulto real, y media tripulación quiere aceptarlo.",
+      "La pólvora está húmeda justo cuando el enemigo se echa encima.",
+      "Un grupo de abordaje salta a tu cubierta, alfanje en mano.",
+      "El barco encalla en un banco de arena con la bajamar.",
+      "Alzan la cadena del puerto a tu espalda.",
+      "Un capitán flibustier reclama tu presa con una patente de corso francesa.",
+      "Un tiburón sigue al barco, y alguien acaba de caer por la borda.",
+      "La gente del gobernador detiene a media tripulación en la taberna.",
+      "Los cañones del fuerte abren fuego cuando sales a escondidas de la bahía.",
+      "Resulta que un polizón es un espía español.",
+      "La presa que tomaste lleva la peste a bordo.",
+      "Las cartas del piloto están mal, y los Bajos Perdidos se cierran a tu alrededor.",
+      "Una emboscada cimarrona sorprende en la selva al grupo que bajó a tierra.",
+      "Retan a tu capitán a un duelo en la playa al alba.",
+      "Las ratas se meten en la galleta, y las raciones se reducen a la mitad.",
+      "Se alza un huracán en el horizonte, negro como la brea.",
+      "Se acaba el ron, y la tripulación se vuelve hosca.",
+      "Un traidor hace señales a la marina con un farol desde la popa.",
+      "España dobla la recompensa por cada capitán de la Hermandad.",
+      "El cable del ancla se parte en plena noche, y el barco deriva hacia las rocas.",
+      "Tu prisionero vale una fortuna, y todos los barcos del Caribe lo saben."
+    ],
+    "quiet": [
+      "Los delfines corren junto a la proa al amanecer.",
+      "La tripulación canta una saloma mientras vira el cabrestante.",
+      "Abres un coco en la playa mientras carenan el barco.",
+      "Un viejo marinero te enseña a leer el tiempo en el color del mar.",
+      "Un comerciante cimarrón trae fruta fresca y noticias de las montañas.",
+      "El gato de a bordo te trae un pez volador, muy orgulloso de sí mismo.",
+      "Llega a la orilla un mensaje en una botella, con una letra que casi reconoces.",
+      "La noche está despejada, y el piloto te enseña las estrellas del sur.",
+      "Un capitán holandés comparte su pipa y los chismes de todos los puertos.",
+      "La tripulación vota los artículos, y por una vez nadie discute.",
+      "Encuentras un doblón encajado entre las tablas de cubierta.",
+      "Un cocinero flibustier asa un festín en la playa.",
+      "El carpintero de a bordo te talla un mascarón diminuto en madera de deriva.",
+      "Se celebra una boda en el alcázar, y el capitán oficia.",
+      "Nadas en una laguna tan clara que los peces parecen volar.",
+      "Te alcanza una carta de casa, con tres meses de retraso.",
+      "La lluvia llena todos los barriles, y la tripulación baila en cubierta.",
+      "En Tortuga te tatúan una rosa de los vientos en el brazo.",
+      "El mar está en calma chicha, y pasas la tarde pescando desde la popa.",
+      "Un cura español cambia medicinas por la promesa de no saquear el pueblo.",
+      "En un pecio encuentras un viejo cuaderno de bitácora con la última entrada a medias.",
+      "La Hermandad celebra consejo en la playa, y tienes voto.",
+      "Un mono te roba el sombrero, y un desconocido te lo devuelve muerto de risa.",
+      "La fragata de la marina pasa a tu lado en la niebla sin verte.",
+      "Un escribiente del gobernador te pasa una copia del calendario de flotas.",
+      "El cirujano te saca una muela y te da ron para el dolor.",
+      "Una manada de ballenas sale a la superficie junto al barco y resopla.",
+      "Aprendes un nudo capaz de sujetar un barco en plena tormenta.",
+      "De noche, la estela brilla verde con la luz del mar.",
+      "Un desertor de la Marina Real pide firmar los artículos."
+    ],
+    "weather": [
+      "Alisios constantes y cálidos",
+      "Calma chicha, con las velas colgando",
+      "Una línea de turbonada que corre sobre el agua",
+      "Lluvia tropical cayendo a cántaros",
+      "Un huracán formándose en el horizonte",
+      "Niebla que avanza sobre los bajíos",
+      "Un sol de justicia sobre un mar de cristal",
+      "Brisa fuerte y borreguillos",
+      "Truenos sobre las colinas de la selva",
+      "Cielo rojo al amanecer",
+      "Calor bochornoso y nubes de mosquitos",
+      "Una noche de luna con viento de popa"
+    ]
+  },
+  "cast": {
+    "Capitana Anne Bonny": [
+      "Cantarán sobre mí en todas las tabernas, de Nassau a Londres. Apúntalo.",
+      "La horca me quitó a alguien. Yo me cobraré mucho más.",
+      "No necesito una leyenda. La leyenda me necesita a mí.",
+      "Saca el alfanje, {hero}. Hablar es cosa de la gente del gobernador."
+    ],
+    "Gobernador Woodes Rogers": [
+      "Fui corsario. Conozco todos los trucos, porque la mitad los inventé yo.",
+      "Acepta el perdón del rey, {hero}. Es la última amabilidad que te van a ofrecer.",
+      "Piratas expulsados, comercio restablecido. Pienso grabarlo sobre la puerta.",
+      "En mi libro están todos los informantes de Nassau. Tu nombre podría estar en él, de un modo u otro."
+    ],
+    "Edward \"Barbanegra\" Teach": [
+      "Dicen que me prendo fuego a la barba antes de pelear. Quédate y lo verás.",
+      "El caos es buen viento, {hero}. Yo navego hacia donde sople.",
+      "Las coronas me traicionaron. Ahora cobro peaje a sus barcos.",
+      "El miedo pelea la mitad de mis batallas. El trabuco, el resto."
+    ],
+    "Capitán Calico Jack Rackham": [
+      "El Dorado existe, {hero}. He visto el mapa. Bueno, una parte.",
+      "Fama, buenas casacas y una canción en cada taberna. ¿Qué más se puede pedir?",
+      "Una pistola tan bonita merece un motivo mejor que tú.",
+      "¿Pánico? Nunca. Solo planeo deprisa y a voces."
+    ],
+    "Gobernador Don Rafael de Eslava": [
+      "El Caribe es de España. Los demás estáis de visita.",
+      "Mis despachos viajan más deprisa que vuestros barcos, y dicen cosas muy interesantes.",
+      "El honor no es palabra para piratas. Puedes tomarla prestada mientras estés bajo mi techo.",
+      "La sangre antigua recuerda cada ofensa, {hero}. Todas y cada una."
+    ],
+    "Anne Dieu-le-Veut": [
+      "Dios lo quiere, dicen. Yo digo que lo quiero yo, y que Dios se dé prisa en seguirme.",
+      "Flotas libres bajo una sola bandera. Ayúdame o apártate de mi estela.",
+      "Alguien a quien quiero está encadenado. Cada capitán que ayude a romper esas cadenas cobrará en la misma moneda.",
+      "Si me ofendes una vez, nos batimos en duelo. Si lo haces dos, nos casamos. Elige bien."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, remando con todas sus fuerzas y con un bote de la marina detrás.",
+      "{foe} ha izado la bandera negra y viene directo hacia ti.",
+      "En {place}, los cañones abren fuego sin previo aviso.",
+      "{faction} envía una flota a bloquear las islas. El objetivo: {goal}.",
+      "{faction} iza su pabellón sobre un puerto nuevo, {#when}. El objetivo: {goal}.",
+      "{ally} va a la horca al alba, y el patíbulo ya está embreado.",
+      "{nemesis} ha puesto precio a tu cabeza en todos los puertos, de La Habana a Tortuga.",
+      "Aparece una vela en el horizonte, {#when}, y no lleva bandera alguna.",
+      "La tripulación murmura sobre {thread}, y el contramaestre pide una votación.",
+      "Un huracán te arrastra a aguas extrañas: {trouble}",
+      "En {place}, {#when}: {trouble}",
+      "{foe} se ha colado a bordo de tu barco entre los marineros nuevos.",
+      "El tesoro ligado a {thread} ha cambiado de sitio, y ahora el mapa es una trampa mortal.",
+      "{who} te ofrece el perdón del rey, con condiciones escritas en letra muy pequeña.",
+      "Un grupo de abordaje salta la borda en la oscuridad: {trouble}"
+    ],
+    "quiet": [
+      "{who} comparte contigo una botella de ron en la playa y una historia sobre {thread}.",
+      "{ally} te manda recado con un pesquero: una hora, una cala y un brindis.",
+      "El mar está en calma en {place}, y la tripulación duerme en cubierta bajo las estrellas.",
+      "En un cofre de marinero comprado por cuatro perras aparece una vieja carta náutica sobre {thread}.",
+      "{who} {#wants}, y paga en plata española.",
+      "{#word}: {rumour}",
+      "Ves la puesta de sol desde la cofa, y nadie te llama para que bajes.",
+      "{ally} te enseña una saloma con demasiadas estrofas.",
+      "En una taberna en {place}, un violinista tuerto toca una canción sobre tu último viaje.",
+      "Un pesquero trae tortuga fresca y noticias sobre {thread}.",
+      "{who} te reta a una partida de dados, y pierde con elegancia.",
+      "Carenan y rascan el casco, y la tripulación pasa el día en la arena."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Lo oí en una taberna de Tortuga: {x}.",
+      "{#word}: {x}. Brinda por ello y no lo repitas.",
+      "{X}. Toda la Hermandad habla de ello.",
+      "Un mercader holandés juró que {x}, y los holandeses nunca mienten con el dinero.",
+      "{X}. Hazme caso, ahí hay oro en alguna parte.",
+      "Los pescadores dicen que {x}. Se enteran de todo."
+    ],
+    "any": [
+      "{#saying}",
+      "Los muertos no cuentan cuentos. Los vivos, demasiados.",
+      "El mar se lleva lo que quiere. Lo demás es nuestro.",
+      "Firma los artículos o ponte a nadar. Tú eliges.",
+      "He navegado bajo cinco banderas, y ninguna pagaba a tiempo.",
+      "¡{#oath}! Este ron sabe a brea.",
+      "Un barco vale lo que su peor marinero. Que no seas tú.",
+      "Cada isla tiene un secreto, y casi todos muerden."
+    ],
+    "enemy": [
+      "Antes de fin de mes bailarás en la punta de una soga.",
+      "Haré que te pasen por la quilla y te echen a los tiburones.",
+      "Arría tu bandera, o la arriaremos nosotros.",
+      "Nadie recordará tu nombre. El mar no lleva registros."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una muesca de alfanje en la borda",
+      "un reguero de pólvora derramada",
+      "un doblón en la arena",
+      "una mano negra de brea en la escotilla"
+    ],
+    "danger": [
+      "una fragata de la marina en el horizonte",
+      "un arrecife oculto bajo el oleaje",
+      "una tripulación a punto de amotinarse",
+      "un tiburón rondando el bote"
+    ],
+    "offer": [
+      "una parte del botín",
+      "un puesto en una balandra rápida",
+      "una patente de corso",
+      "una carta de los Bajos Perdidos"
+    ],
+    "oath": [
+      "Rayos y truenos",
+      "Por las barbas de Neptuno",
+      "Que me lleve el diablo",
+      "Por todos los mares"
+    ],
+    "saying": [
+      "Los muertos no hablan.",
+      "El buen viento nunca dura.",
+      "El oro pesa más que la gratitud.",
+      "A barco nuevo, capitán viejo."
+    ],
+    "weather": [
+      "Cielo rojo esta mañana. Asegura las escotillas antes del mediodía.",
+      "Los alisios aguantan. Buena travesía hasta Tortuga.",
+      "Temporada de huracanes. Un ojo siempre en el cielo.",
+      "Ni un soplo de viento. Aquí nos vamos a asar varios días."
+    ],
+    "word": [
+      "En Tortuga se comenta",
+      "Jura un pescador",
+      "En todas las tabernas de Nassau dicen",
+      "Según la Hermandad"
+    ]
+  },
+  "twist": [
+    "Un viejo mapa escondido a bordo lleva directamente a {x}.",
+    "La Corona lleva tiempo pagando todo lo relacionado con {x}.",
+    "Un oro español robado hace mucho tiene que ver con {x}."
+  ]
+}

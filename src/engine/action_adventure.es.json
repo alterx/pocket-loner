@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "La escalinata de un templo en la selva, resbaladiza de musgo y lluvia",
+      "Una azotea iluminada por neones sobre una metrópolis a medianoche",
+      "Un bazar asfixiado de polvo donde cada puesto vende mapas",
+      "Un monasterio nevado al que se llega por un puente de cadenas",
+      "Una tumba hundida bajo una línea de metro abarrotada",
+      "Un puesto de escucha de la Guerra Fría dentro de un faro en ruinas",
+      "La bodega de un avión de carga, con las cajas amarradas y temblando",
+      "Un yate casino fondeado frente a una isla azotada por la tormenta",
+      "Un paso fronterizo al anochecer, con la barrera bajada",
+      "Una cámara acorazada bajo un museo privado, con la red de láseres zumbando",
+      "Un tren nocturno que cruza las montañas, con todos los compartimentos ocupados",
+      "Una cisterna inundada bajo una vieja ciudad imperial",
+      "Una pista de aterrizaje en el desierto con un camión cisterna y sin torre",
+      "La galería de una casa de subastas durante un apagón",
+      "Un archivo de la Orden Vigilante excavado en un acantilado",
+      "La sala de máquinas de un carguero, ensordecedora y ardiente",
+      "Un puente de tablones sobre un río lleno de cocodrilos",
+      "Una catedral derrumbada convertida en mercado de armas",
+      "Una recepción diplomática en la última planta de una embajada",
+      "Una azotea del zoco llena de ropa tendida y antenas de radio",
+      "Una cueva de hielo en el Himalaya con un altar congelado dentro",
+      "Una aldea sumergida frente a la costa, con el campanario asomando sobre las olas",
+      "Una estación de investigación abandonada en la taiga",
+      "Un teleférico parado a media montaña",
+      "Una capilla de catacumbas forrada de huesos y de cables en mal estado",
+      "Un mercado flotante al amanecer, con las barcas pegadas casco con casco",
+      "Un centro de datos escondido en una torre con forma de pirámide",
+      "Un club de los años veinte donde la orquesta toca en clave",
+      "Una excavación arqueológica rodeada de alambre de espino",
+      "Un puerto empapado de lluvia donde el Mercado de Sangre de Tinta trapichea de noche"
+    ],
+    "trouble": [
+      "El suelo de la cámara empieza a inclinarse, y las paredes a cerrarse.",
+      "Los Fantasmas de Calder han llegado antes y están cortando la cámara acorazada.",
+      "Un francotirador al que nunca viste abate a tu contacto a mitad de frase.",
+      "El artefacto de tu bolsa empieza a zumbar, y todos los perros de la calle se quedan mirando.",
+      "El puente se desploma a tu espalda, y el otro extremo está plagado de guardias.",
+      "El Coro Pálido ha echado algo en el agua que hace cantar a la gente.",
+      "Un equipo de la División del Espejo, con trajes idénticos, te cerca desde ambos extremos de la calle.",
+      "El piloto salta en paracaídas y te deja a los mandos.",
+      "El mapa que pagaste lleva a un callejón sin salida y a una tumba recién cavada.",
+      "Tu pasaporte salta en rojo en el control, y la barrera no se levanta.",
+      "Una carga de demolición del Octavo Meridiano estalla dos plantas más abajo.",
+      "Se rompe el sello de la tumba, y el aire se vuelve rancio y verdoso.",
+      "Tu tapadera salta por los aires en plena gala, y por megafonía.",
+      "Cuando llegas al piso franco, ya está ardiendo.",
+      "Un dron barre las azoteas con un foco, y se te acaban las sombras.",
+      "La reliquia que robaste es falsa, y la auténtica hace tictac.",
+      "El río crece en minutos, y la canoa ha desaparecido.",
+      "Alguien de tu confianza te encañona y se disculpa: es una deuda.",
+      "Los vagones del tren se desenganchan dentro de un túnel de montaña.",
+      "Un intermediario del Mercado de Sangre de Tinta ha vendido tu paradero a tres compradores.",
+      "El hielo se agrieta bajo tus pies, y el agua de debajo es negra.",
+      "Un monje de la Orden Vigilante sella la salida, contigo todavía dentro.",
+      "Emboscan al convoy en el punto más estrecho del paso.",
+      "El ascensor se detiene entre dos plantas, y las luces se ponen rojas.",
+      "Han borrado tus pruebas grabadas y han dejado una cinta en blanco en su lugar.",
+      "Una tormenta de arena se traga la carretera, y los motores empiezan a ahogarse.",
+      "Una nube de murciélagos sale en tromba del templo, y detrás viene algo más grande.",
+      "Cae el martillo, y el lote se lo lleva tu enemigo.",
+      "Tu radio crepita con tu propia voz, dando órdenes que nunca diste.",
+      "La cuenta atrás del aparato salta de golpe al último minuto."
+    ],
+    "quiet": [
+      "Un vendedor ambulante reconoce el símbolo de tu mapa y te dibuja uno mejor.",
+      "Una vieja piloto, en la barra, habla de una montaña que no figura en ninguna carta.",
+      "Alguien del archivo de la Orden Vigilante te deja leer una página. Solo una.",
+      "Un buzón muerto guarda una casete con alguien cantando una nana en una lengua perdida.",
+      "Un gato del templo te lleva hasta una puerta detrás de la cascada.",
+      "Un crío del bazar te vende una moneda acuñada por un emperador olvidado.",
+      "La campana del monasterio suena al alba, y los monjes comparten su pan contigo.",
+      "Una cazatesoros rival te invita a una copa y te ofrece una tregua, solo por esta noche.",
+      "La luz de la luna entra por una grieta y se alinea con un relieve de la pared del fondo.",
+      "Un desertor deja una llave pegada con cinta bajo la mesa de un café.",
+      "Deja de llover, y la selva huele a la primera mañana del mundo.",
+      "La familia de un cartógrafo te entrega una caja de cartas que nadie llegó a leer.",
+      "La radio capta una emisora de jazz que dejó de emitir en 1938.",
+      "Alguien que pesca en la bahía te enseña dónde suena la campana sumergida con la marea baja.",
+      "Una médica de campaña te cura las heridas sin hacer preguntas.",
+      "Un mensajero de los Fantasmas de Calder te deja un maletín en la puerta, sin cerrar.",
+      "Una profesora te manda un escaneo de la inscripción con tres palabras rodeadas.",
+      "Un mural del metro representa justo el artefacto que persigues.",
+      "Un viejo soldado recuerda el convoy que nunca llegó, y dónde se detuvo.",
+      "La noche del desierto es tan silenciosa que casi se oyen las estrellas.",
+      "Encuentras una fotografía tuya en un álbum de una expedición de los años treinta.",
+      "Un guía de la zona se ofrece a llevarte por el camino largo, que resulta ser el seguro.",
+      "Alguien del séquito de un diplomático te susurra la hora y el lugar de una reunión secreta.",
+      "El vigilante del museo te deja quedarte después del cierre a cambio de una buena historia.",
+      "Un soldador, café cargado y dos horas de calma bastan para descifrar el código.",
+      "El libro de un contrabandista registra la misma caja enviada a cinco ciudades distintas.",
+      "Deja de nevar, y el paso seguirá abierto un día más.",
+      "Un carterista te devuelve la cartera con una nota dentro: te están siguiendo.",
+      "Una música callejera toca una melodía que encaja con las muescas de la reliquia.",
+      "La Hermana Constance te deja un acertijo en una estampa, bajo la puerta."
+    ],
+    "weather": [
+      "Lluvia monzónica martilleando los tejados de chapa",
+      "Un calor de desierto que dobla el horizonte",
+      "Vientos de ventisca sobre los pasos altos",
+      "Vapor y niebla que suben de las copas de la selva",
+      "Un viento caliente y arenoso que recorre el bazar",
+      "Neones en los charcos después de la tormenta",
+      "Un frente frío que entra desde el mar",
+      "Nubarrones apilados sobre las ruinas",
+      "Aire fino de montaña y un sol blanco",
+      "Una noche húmeda, con las cigarras chillando",
+      "Salitre y temporal en la isla",
+      "Contaminación sobre la ciudad, y un atardecer color óxido"
+    ]
+  },
+  "cast": {
+    "Dra. Halima Qadir": [
+      "El régimen enterró la verdad bajo un museo. Sé en qué planta.",
+      "Ya me he fiado antes de quien no debía. Dame un motivo para fiarme de ti.",
+      "No te muevas. Puedo coserte eso, pero va a escocer.",
+      "Estas notas están cifradas por algo, {hero}. No las leas en voz alta."
+    ],
+    "Comandante Barlow Vex": [
+      "Este emplazamiento está bajo mi mando. Todo lo que hay en él es secreto, y eso te incluye.",
+      "Algo se mueve bajo la capital. Pienso mantenerlo ahí abajo.",
+      "No quiero tu ayuda. Quiero tu silencio.",
+      "El control no es una debilidad, {hero}. Es lo único que mantiene en pie esta ciudad."
+    ],
+    "Hermana Constance de la Bóveda": [
+      "Lo que se escribe dos veces se lee una. Busca la segunda copia.",
+      "El Séptimo Evangelio termina donde empieza. Igual que tu búsqueda.",
+      "Pregúntame claro y te responderé en círculos. Es la única forma honrada.",
+      "Tres puertas, {hero}. La que temes es la que se abre."
+    ],
+    "Lucien Marek": [
+      "He llevado secretos para siete gobiernos. Este me lo quedo.",
+      "Mi pasaporte cambia más deprisa que mi cara. Ese es el truco.",
+      "Todo el mundo tiene algo contra mí. Por eso valgo tanto con vida.",
+      "Una última entrega, {hero}. Luego desaparezco. Ayúdame a desaparecer."
+    ],
+    "Rafi Danvers": [
+      "¿Quieres un buen estallido? Los tengo en todos los idiomas.",
+      "Sé que es un trato condenado. No puedo evitarlo.",
+      "Los rebeldes necesitan estas cajas antes de la cumbre. Ahora conduces para mí.",
+      "No toques el cable azul. Ni el rojo. Mira, mejor no toques nada."
+    ],
+    "Delphine Sujata": [
+      "Mientes. Te delata el ojo izquierdo.",
+      "Existe una grabación de un dios cantando. Voy a encontrar el original.",
+      "Mis recuerdos no encajan, {hero}. Algunos no son míos.",
+      "Pisa donde yo piso. El suelo tiene sus manías."
+    ],
+    "El Tuétano": [
+      "El contrato sigue abierto. Tu nombre sigue en él.",
+      "No recuerdo quién me contrató. Recuerdo el trabajo.",
+      "Apártate de mi camino y seguirás respirando.",
+      "¿Quién soy? Pregúntaselo a quienes me fabricaron. Ahora cuesta encontrarlos."
+    ],
+    "Operativo del Sindicato de las Dunas": [
+      "El cliente quiere el artefacto, yo quiero mi parte y tú quieres vivir. Todos podemos salir ganando.",
+      "Mis viejos amigos me están cazando. Tus enemigos salen más baratos.",
+      "El desierto no guarda registros, {hero}. Yo tampoco.",
+      "Un paso en falso y la arena acaba contigo antes que yo."
+    ],
+    "El Llorón": [
+      "El calendario ha olvidado mi día. Yo no.",
+      "Sal y amanecer, sal y amanecer... Los oigo venir.",
+      "En el puente perderás algo. Llora ahora y ahórrate las lágrimas.",
+      "Ya avisé a quien vino antes que tú, {hero}. Tampoco me hizo caso."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} con un artefacto robado, y tres agencias pisándole los talones.",
+      "{faction} da su golpe aprovechando un desfile: {goal}.",
+      "Tu {lost} aparece en el catálogo de una subasta, lote 47. La puja se abre esta noche.",
+      "{nemesis} te manda una postal desde {place}. El sello es un temporizador.",
+      "El suelo de {place} cede y deja al descubierto una tumba que nadie abría desde hace mil años.",
+      "{foe} tiene la otra mitad de la llave, y un asiento en el próximo vuelo.",
+      "{ally} desaparece de una habitación de hotel cerrada por dentro, y solo deja {#sign}.",
+      "Un helicóptero se alza sobre {place}, barriendo la zona con el foco. Te busca a ti.",
+      "El artefacto que persigues vuelve a cambiar de manos: {trouble}",
+      "{who} te apunta con una pistola, y luego la vuelve hacia la puerta que tienes detrás.",
+      "{faction} te congela las cuentas y te quema la tapadera, {#when}.",
+      "Alguien ha volado el único puente, y la respuesta a {thread} está al otro lado.",
+      "Empieza una cuenta atrás en todas las pantallas de {place}.",
+      "Han sustituido a {who}. El reemplazo es muy bueno, pero no perfecto.",
+      "Tu contacto para {thread} aparece en una bolsa para cadáveres, con tu nombre en la etiqueta."
+    ],
+    "quiet": [
+      "{who} comparte contigo una bebida fría en una azotea ardiente, y un rumor sobre {thread}.",
+      "Las noticias sobre {thread} llegan en una casete sin etiqueta.",
+      "{ally} ha encontrado un mapa mejor, y un sombrero mejor.",
+      "En {place}, {who} se ofrece a enseñarte un atajo que ya nadie usa.",
+      "Encuentras {#sign} en el reverso de una postal de museo.",
+      "{who} {#wants}, y paga la cena para suavizar la petición.",
+      "Un día tranquilo en {place}. Un guía de la zona te pone al día: {rumour}",
+      "Un mensaje cifrado sobre {thread} suena a medianoche en una frecuencia muerta.",
+      "{who} te presta un jeep, una brújula y una advertencia.",
+      "Una fotografía antigua de {place} muestra una puerta que ya no existe.",
+      "{ally} te manda una postal: ojalá estuvieras aquí. El aquí está rodeado con un círculo.",
+      "{who} te enseña tres palabras de una lengua muerta. Te harán falta dos."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Los conseguidores del bazar dicen que {x}.",
+      "Me lo contó una piloto de la ruta de montaña: {x}.",
+      "No se lo repitas a la División, pero {x}.",
+      "Todos los contrabandistas de la costa lo saben: {x}.",
+      "¿Extraoficialmente? {X}.",
+      "Mi contacto en la embajada jura que {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Todo mapa miente. Los buenos mienten a tu favor.",
+      "Nunca toques la cosa brillante del centro de la sala.",
+      "Si es antiguo y brilla, alguien lo está buscando ya.",
+      "Las fronteras son rayas en un papel. Las balas no saben leer.",
+      "{#oath}, otra tumba no.",
+      "Lleva una cuerda. Lleva siempre una cuerda.",
+      "La historia no duerme. Espera."
+    ],
+    "enemy": [
+      "Esto te viene grande, y el agua sigue subiendo.",
+      "Dámelo, {hero}, y lo dejamos en tablas.",
+      "No consta que entraras en este país. Tampoco constará que salgas.",
+      "En este desierto he enterrado a gente mejor que tú."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un pasaporte quemado en un cenicero",
+      "una placa de espejo olvidada en una mesa",
+      "un colgante de hueso con el cordón roto",
+      "arañazos recientes en una cerradura antigua",
+      "una casete con la cinta arrancada"
+    ],
+    "danger": [
+      "un francotirador en el campanario",
+      "un cable trampa en la escalera",
+      "una multitud demasiado callada",
+      "una caja marcada con el emblema del Octavo Meridiano"
+    ],
+    "offer": [
+      "un pasaporte limpio",
+      "un asiento en un avión de carga",
+      "una página del Séptimo Evangelio",
+      "un contacto dentro de la División del Espejo"
+    ],
+    "oath": [
+      "Rayos",
+      "Dioses de la selva",
+      "Maldita sea mi estampa",
+      "Por todos los demonios"
+    ],
+    "saying": [
+      "La equis marca el tesoro, y la trampa.",
+      "Los dioses antiguos son rencorosos.",
+      "Llévate el artefacto y deja la maldición, si puedes.",
+      "Toda salida tiene un precio."
+    ],
+    "weather": [
+      "El monzón se ha adelantado este año. Esta noche las carreteras serán ríos.",
+      "Hay tormenta en la costa. Los aviones no despegan, así que aquí no se va nadie.",
+      "Con este calor la gente se descuida, y los guardias se duermen."
+    ],
+    "word": [
+      "Los conseguidores dicen que",
+      "En el bazar se comenta que",
+      "Los contrabandistas juran que",
+      "Alguien de la embajada dice que"
+    ]
+  },
+  "twist": [
+    "{X} lleva todo este tiempo vendiendo información al Mercado de Sangre de Tinta.",
+    "{X} aparece en una fotografía de 1936, sin un día más.",
+    "El artefacto nunca fue el premio. El premio era {x}."
+  ]
+}

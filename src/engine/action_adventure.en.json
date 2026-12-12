@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "A jungle temple stair slick with moss and rain",
+      "A neon-lit rooftop above a midnight metropolis",
+      "A dust-choked bazaar where every stall sells maps",
+      "A snowbound monastery reached by an iron chain bridge",
+      "A sunken tomb beneath a crowded subway line",
+      "A Cold War listening post inside a ruined lighthouse",
+      "A cargo plane's hold, crates strapped down and shuddering",
+      "A casino yacht anchored off a storm-lashed island",
+      "A border checkpoint at dusk, the barrier down",
+      "A vault beneath a private museum, the laser grid humming",
+      "A night train through the mountains, every compartment taken",
+      "A flooded cistern under an old imperial city",
+      "A desert airstrip with one fuel truck and no tower",
+      "An auction house gallery during a blackout",
+      "A Vigilant Order archive carved into a cliff",
+      "A freighter's engine room, deafening and hot",
+      "A plank bridge over a river full of crocodiles",
+      "A collapsed cathedral turned into an arms market",
+      "A diplomatic reception on the top floor of an embassy",
+      "A souk rooftop strung with washing and radio aerials",
+      "A Himalayan ice cave with a frozen shrine inside",
+      "A drowned village off the coast, its bell tower above the waves",
+      "An abandoned research station in the taiga",
+      "A cable car stalled halfway up a mountain",
+      "A catacomb chapel lined with bones and bad wiring",
+      "A floating market at dawn, boats jammed hull to hull",
+      "A server farm hidden inside a pyramid-shaped tower",
+      "A jazz-age club where the band plays in code",
+      "An archaeological dig fenced with razor wire",
+      "A rain-soaked harbour where the Inkblood Market trades at night"
+    ],
+    "trouble": [
+      "The chamber floor starts to tilt, and the walls begin to close.",
+      "Calder's Ghosts got here first, and they're cutting the vault open.",
+      "Your contact is shot mid-sentence by a sniper you never saw.",
+      "The artifact in your bag starts to hum, and every dog in the street turns to stare.",
+      "The bridge collapses behind you, and the far end is crawling with guards.",
+      "The Pale Chorus has dosed the water supply with something that makes people sing.",
+      "A Looking Glass Division team in identical suits closes in from both ends of the street.",
+      "The pilot bails out, leaving you at the controls.",
+      "The map you paid for leads to a dead end and a fresh grave.",
+      "Your passport flags red at the checkpoint, and the barrier stays down.",
+      "An Eighth Meridian demolition charge goes off two floors below.",
+      "The tomb's seal breaks, and the air turns stale and green.",
+      "Your cover is blown in the middle of the gala, over the microphone.",
+      "The safe house is already on fire when you arrive.",
+      "A drone sweeps the rooftops with a spotlight, and you've run out of shadows.",
+      "The relic you stole is a fake, and the real one is ticking.",
+      "The river rises in minutes, and the canoe is gone.",
+      "Someone you trusted holds you at gunpoint and apologises: it's a debt.",
+      "The train's carriages uncouple in a mountain tunnel.",
+      "An Inkblood Market broker has sold your location to three buyers.",
+      "The ice cracks under you, and the water beneath is black.",
+      "A Vigilant Order monk seals the exit, with you still inside.",
+      "The convoy is ambushed at the narrowest point of the pass.",
+      "The lift stops between floors, and the lights turn red.",
+      "Your recorded evidence has been erased, a blank tape left in its place.",
+      "A sandstorm swallows the road, and the engines start to choke.",
+      "A cloud of bats pours out of the temple, and something larger follows.",
+      "The gavel falls, and the lot is sold to your enemy.",
+      "Your radio crackles with your own voice, giving orders you never gave.",
+      "The countdown on the device skips straight to the last minute."
+    ],
+    "quiet": [
+      "A street vendor recognises the symbol on your map and draws you a better one.",
+      "An old pilot at the bar tells of a mountain that isn't on any chart.",
+      "A Vigilant Order archivist lets you read one page, and only one.",
+      "A dead drop holds a cassette of someone singing a lullaby in a lost language.",
+      "A temple cat leads you to a door behind the waterfall.",
+      "A child in the bazaar sells you a coin stamped with a forgotten emperor.",
+      "The monastery bell rings at dawn, and the monks share their bread with you.",
+      "A rival treasure hunter buys you a drink and offers a truce, for tonight.",
+      "Moonlight through a crack lines up with a carving on the far wall.",
+      "A defector leaves a key taped under a café table.",
+      "The rain stops, and the jungle smells like the first morning of the world.",
+      "A cartographer's family hands over a box of letters nobody ever read.",
+      "The radio picks up a jazz station that went off the air in 1938.",
+      "A fisher shows you where the drowned bell tolls at low tide.",
+      "A field medic dresses your wounds and asks no questions.",
+      "A Calder's Ghosts courier leaves a briefcase on your doorstep, unlocked.",
+      "A professor sends a scan of the inscription with three words circled.",
+      "A mural in the subway shows the very artifact you're chasing.",
+      "An old soldier remembers the convoy that never arrived, and where it stopped.",
+      "The desert night is so quiet you can almost hear the stars.",
+      "You find a photograph of yourself in a 1930s expedition album.",
+      "A local guide offers to take you the long way, which turns out to be the safe one.",
+      "A diplomat's aide whispers the time and place of a secret meeting.",
+      "The museum guard lets you stay after closing, in exchange for a good story.",
+      "A soldering iron, black coffee and two quiet hours crack the code.",
+      "A smuggler's ledger lists the same crate shipped to five different cities.",
+      "The snow stops, and the pass will stay open one more day.",
+      "A pickpocket returns your wallet with a note inside: you're being followed.",
+      "A street musician plays a melody that matches the notches on the relic.",
+      "Sister Constance leaves a riddle on a prayer card under your door."
+    ],
+    "weather": [
+      "Monsoon rain hammering tin roofs",
+      "Desert heat that bends the horizon",
+      "Blizzard winds over the high passes",
+      "Steam and fog rising off the jungle canopy",
+      "A hot, gritty wind through the bazaar",
+      "Neon in the puddles after a storm",
+      "A cold front rolling in off the sea",
+      "Thunderheads stacked over the ruins",
+      "Thin mountain air and a white sun",
+      "A humid night, cicadas screaming",
+      "Sea spray and a full gale on the island",
+      "Smog over the city, the sunset the colour of rust"
+    ]
+  },
+  "cast": {
+    "Dr. Halima Qadir": [
+      "The regime buried the truth under a museum. I know which floor.",
+      "I've trusted the wrong people before. Give me a reason to trust you.",
+      "Hold still. I can stitch that, but it's going to sting.",
+      "These notes are coded for a reason, {hero}. Don't read them aloud."
+    ],
+    "Commander Barlow Vex": [
+      "This site is under my command. Everything in it is classified, including you.",
+      "Something is moving under the capital. I intend to keep it there.",
+      "I don't want your help. I want your silence.",
+      "Control isn't a weakness, {hero}. It's the only thing holding this city together."
+    ],
+    "Sister Constance of the Vault": [
+      "What is written twice is read once. Find the second copy.",
+      "The Seventh Gospel ends where it begins. So will your search.",
+      "Ask me plainly and I will answer in circles. It is the only honest shape.",
+      "Three doors, {hero}. The one you fear is the one that opens."
+    ],
+    "Lucien Marek": [
+      "I've carried secrets for seven governments. This one I'm keeping.",
+      "My passport changes faster than my face. That's the trick.",
+      "Everyone has something on me. That makes me very valuable alive.",
+      "One last delivery, {hero}. Then I disappear. Help me disappear."
+    ],
+    "Rafi Danvers": [
+      "You want a bang? I've got bangs in every language.",
+      "I know it's a doomed deal. I can't help myself.",
+      "The rebels need these crates before the summit. You're my driver now.",
+      "Don't touch the blue wire. Or the red. Honestly, touch nothing."
+    ],
+    "Delphine Sujata": [
+      "You're lying. Your left eye gives it away.",
+      "There's a recording of a god singing. I'm going to find the original.",
+      "My memories don't line up, {hero}. Some of them aren't mine.",
+      "Step where I step. The floor has opinions."
+    ],
+    "The Marrowman": [
+      "The contract's still open. Your name's still on it.",
+      "I don't remember who hired me. I remember the job.",
+      "Stay out of my way, and you'll stay breathing.",
+      "Who am I? Ask the people who made me. They're hard to find now."
+    ],
+    "Dune Syndicate Operative": [
+      "The client wants the artifact, I want my cut, you want to live. Everyone can be happy.",
+      "My old friends are hunting me. Your enemies are cheaper.",
+      "The desert keeps no records, {hero}. Neither do I.",
+      "One wrong move and the sand gets you before I do."
+    ],
+    "The Weeper": [
+      "The calendar has forgotten my day. I have not.",
+      "Salt and sunrise, salt and sunrise... I hear them coming.",
+      "You will lose something at the bridge. Weep now, and save the tears.",
+      "I warned the last one, {hero}. They didn't listen either."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} with a stolen artifact, and three agencies close behind.",
+      "{faction} makes its move under cover of a parade: {goal}.",
+      "Your {lost} turns up in an auction catalogue, lot 47. Bidding opens tonight.",
+      "{nemesis} sends you a postcard from {place}. The stamp is a timer.",
+      "The floor of {place} gives way, onto a tomb nobody has opened in a thousand years.",
+      "{foe} has the other half of the key, and a seat on the next flight out.",
+      "{ally} vanishes from a locked hotel room, leaving only {#sign}.",
+      "A helicopter rises over {place}, searchlight sweeping. It's looking for you.",
+      "The artifact you're chasing changes hands again: {trouble}",
+      "{who} pulls a gun on you, then turns it on the door behind you.",
+      "{faction} freezes your accounts and burns your cover, {#when}.",
+      "Someone has blown the only bridge, and the answer to {thread} is on the other side.",
+      "A countdown starts on every screen in {place}.",
+      "{who} has been replaced. The replacement is very good, but not perfect.",
+      "Your contact for {thread} turns up in a body bag, with your name on the tag."
+    ],
+    "quiet": [
+      "{who} shares a cold drink on a hot rooftop, and a rumour about {thread}.",
+      "News about {thread} arrives on a cassette with no label.",
+      "{ally} has found a better map, and a better hat.",
+      "At {place}, {who} offers to show you a shortcut nobody uses any more.",
+      "You find {#sign} on the back of a museum postcard.",
+      "{who} {#wants}, and pays for dinner to soften the request.",
+      "A quiet day at {place}. A local guide fills you in: {rumour}",
+      "A coded message about {thread} plays at midnight on a dead frequency.",
+      "{who} lends you a jeep, a compass and a warning.",
+      "An old photograph of {place} shows a door that's no longer there.",
+      "{ally} sends a postcard: wish you were here. The here is circled.",
+      "{who} teaches you three words of a dead language. You'll need two of them."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "The fixers in the bazaar say {x}.",
+      "Heard it from a pilot on the mountain route: {x}.",
+      "Don't repeat this to the Division, but {x}.",
+      "Every smuggler on the coast knows it: {x}.",
+      "Off the books? {X}.",
+      "My contact at the embassy swears {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Every map is a lie. The good ones lie in your favour.",
+      "Never touch the shiny thing in the middle of the room.",
+      "If it's ancient and glowing, somebody's already looking for it.",
+      "Borders are lines on paper. Bullets don't read.",
+      "{#oath}, not another tomb.",
+      "Pack a rope. Always pack a rope.",
+      "History doesn't sleep. It waits."
+    ],
+    "enemy": [
+      "You're out of your depth, and the water's rising.",
+      "Hand it over, {hero}, and we'll call it a draw.",
+      "There's no record of you entering this country. There won't be one of you leaving.",
+      "I've buried better than you in this desert."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a burned passport in an ashtray",
+      "a mirrored badge left on a table",
+      "a bone pendant on a broken cord",
+      "fresh scratches on an ancient lock",
+      "a cassette with the tape pulled out"
+    ],
+    "danger": [
+      "a sniper in the bell tower",
+      "a tripwire across the stairs",
+      "a crowd that's far too quiet",
+      "a crate stamped with the Eighth Meridian's mark"
+    ],
+    "offer": [
+      "a clean passport",
+      "a seat on a cargo plane",
+      "a page of the Seventh Gospel",
+      "a contact inside the Looking Glass Division"
+    ],
+    "oath": [
+      "Holy smoke",
+      "Great gods of the jungle",
+      "Hell's bells",
+      "Mother of pearl"
+    ],
+    "saying": [
+      "X marks the spot, and the trap.",
+      "Old gods hold grudges.",
+      "Take the artifact, leave the curse, if you can.",
+      "Every exit has a price."
+    ],
+    "weather": [
+      "Monsoon's early this year. The roads will be rivers by night.",
+      "Storm off the coast. Planes are grounded, so nobody's leaving.",
+      "Heat like this makes people careless, and guards sleepy."
+    ],
+    "word": [
+      "The fixers say",
+      "Word in the bazaar is that",
+      "The smugglers swear",
+      "Somebody at the embassy says"
+    ]
+  },
+  "twist": [
+    "{X} has been trading information with the Inkblood Market all along.",
+    "{X} appears in a photograph from 1936, unchanged.",
+    "The artifact was never the prize. {X} was."
+  ]
+}

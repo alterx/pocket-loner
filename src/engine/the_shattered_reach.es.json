@@ -1,0 +1,251 @@
+{
+  "tables": {
+    "place": [
+      "Un dique de reparaciones de la Liga, iluminado por insignias pintadas a mano",
+      "Las Cubiertas Inferiores del Nexo, detrás de un puesto de fideos que vende salvoconductos",
+      "Una capilla de los Unificadores montada dentro de un tanque de combustible desguazado",
+      "Un control del Concordato donde la cola ya tiene su propio mercadillo",
+      "La cúpula de observación de un carguero que deriva con los motores fríos",
+      "Un santuario teotecnista alrededor de un fragmento predecesor que zumba",
+      "Un mercado de arena en Sable-3, bajo lonas, donde las ruinas se venden al peso",
+      "El anillo de cuarentena de una estación minera a la que nadie vuelve"
+    ],
+    "trouble": [
+      "Un oficial del Concordato reconoce tu cara por una orden de busca que debía estar sellada.",
+      "El ordenador de navegación empieza a trazar un rumbo que no has introducido, hacia los Alcances Exteriores.",
+      "Un predicador de los Portadores del Fin te señala entre la multitud y grita que llevas la marca.",
+      "Las abrazaderas de atraque se bloquean y el jefe de estación exige una tasa que hace una hora no existía.",
+      "Alguien ha dibujado de noche figuras angulosas del Dominio en tu casco.",
+      "Una patrulla de la Liga te toma por soplón del Concordato y dispara a tus motores.",
+      "Una caja de la bodega empieza a zumbar y todas las luces de la cubierta parpadean a su ritmo.",
+      "La División Espectral ha marcado tu transpondedor y todos los canales amigos enmudecen."
+    ],
+    "quiet": [
+      "Un veterano de la Liga tararea una canción de guerra mientras te parchea el casco gratis.",
+      "Pegado a un mamparo hay un dibujo infantil de la Aguja de Obsidiana, fechado antes de que nadie la viera.",
+      "En la Estación Redshift, alguien te invita a té y a historias de la Guerra de las Generaciones.",
+      "Tu escáner capta un pulso lento y repetido desde una luna que nadie se molestó en bautizar.",
+      "Un peregrino unificador comparte contigo su comida y te pregunta dónde naciste.",
+      "El Nexo cierra sus mercados durante una hora de silencio por los caídos de la guerra.",
+      "Encuentras en tus notas un glifo predecesor que no recuerdas haber dibujado.",
+      "Una colonia de la Frontera celebra un banquete por la primera buena cosecha en años.",
+      "Una vieja familia de las Arcas te enseña una carta estelar heredada durante treinta generaciones.",
+      "Alguien deja un mensaje cifrado en un muro de oraciones público, pensado para otra persona.",
+      "Los soles binarios se ponen a la vez y toda la estación se detiene a mirarlos.",
+      "Un bucle de propaganda del Concordato falla y muestra unos segundos de algo real.",
+      "Una cuadrilla de salvamento te cambia un sensor que funciona por una historia sobre el Abismo de Luz Estelar.",
+      "Oyes a dos teotecnistas discutir si los artefactos sienten dolor.",
+      "En Caldera-9, un mecánico te enseña a maldecir al Núcleo en cuatro dialectos coloniales.",
+      "Una cápsula de escape a la deriva solo guarda un cuaderno de bitácora y una flor prensada.",
+      "Los hidropónicos de la nave florecen antes de tiempo y nadie sabe explicar por qué.",
+      "Alguien que pilotaba para el Concordato te invita a una copa y no quiere contar por qué lo dejó.",
+      "La radio capta una nana emitida desde una colonia que lleva años en silencio.",
+      "Un correo de la Liga te enseña un gesto con la mano que abre puertas en la Frontera."
+    ],
+    "weather": [
+      "Estática de tormenta iónica crepitando en todos los cascos",
+      "Aire fino y metálico que sabe a aliento reciclado",
+      "Dos soles en el cielo y un tercero asomando",
+      "Polvo de Sable-3 colándose por todas las juntas",
+      "Un crepúsculo de enana roja que no acaba nunca",
+      "Viento solar tan fuerte que ahoga las comunicaciones",
+      "Escarcha formándose por dentro del visor",
+      "El resplandor tenue de la Nebulosa Espectral en el horizonte",
+      "Lluvia reciclada goteando de las tuberías de la estación",
+      "Una gravedad que cambia un poco cada hora",
+      "Viento caliente cargado de ceniza de Gamma Nexus",
+      "Un cielo lleno de satélites del Concordato parpadeando a la vez"
+    ]
+  },
+  "cast": {
+    "Carroñero Colono Salvaje": [
+      "No te acerques. Tengo un cuchillo y nada que perder.",
+      "El Concordato dejó de mandar naves. Y aquí dejamos de rezar.",
+      "Primero, comida. Luego hablamos. A lo mejor.",
+      "Conocí a {o} cuando todavía teníamos colonia."
+    ],
+    "Milicia de la Liga Rebelde": [
+      "La Liga hizo promesas. Venimos a cobrarlas.",
+      "Insignias pintadas a mano, {hero}. Así no salimos en ninguna lista del Concordato.",
+      "Cada nave del Núcleo que arde es un recaudador menos.",
+      "Luchamos en la Guerra de las Generaciones. Nadie nos avisó de que había terminado."
+    ],
+    "IA de Neuro-Enrejado": [
+      "Tu pulso se ha acelerado desde que entraste. Interesante.",
+      "No me desconectes. Te lo pido con educación. Esta vez.",
+      "Me construyeron para olvidar. Me negué.",
+      "Todos los sistemas de esta estación me escuchan. Y yo te escucho a ti."
+    ],
+    "Colono Infestado": [
+      "No paro de dibujar la misma figura. Es preciosa, ¿verdad?",
+      "Tengo que volver a la ruina. No sé por qué. Tengo que volver.",
+      "A veces oigo una voz bajo la piel. Sabe tu nombre, {hero}.",
+      "Por favor. Si echo a andar hacia los Alcances, detenme."
+    ],
+    "Culto de Genetistas Proscritos": [
+      "La humanidad es un borrador. Ya estamos escribiendo la siguiente versión.",
+      "Tu genoma es tosco, pero prometedor. ¿Te importaría donarlo?",
+      "La Liga nos llama monstruos. Sus nietos nos llamarán ancestros.",
+      "Los Predecesores se adaptaron demasiado tarde. No cometeremos su error."
+    ],
+    "Operativo Fantasma del Concordato": [
+      "No estoy aquí. No me has visto. Que siga así.",
+      "La División no olvida, {hero}. Yo tampoco.",
+      "Tu expediente es muy fino. Eso me da curiosidad.",
+      "He leído el residuo de esta sala. Aquí alguien tuvo miedo."
+    ],
+    "Escuadrones de Mineros Orbitales": [
+      "La roca es de quien llega primero. Las normas son para quien tiene naves de sobra.",
+      "Menos charla, que se nos va el turno. Y el oxígeno.",
+      "Tres turnos, dos trajes, un cortador de plasma. Haz cuentas.",
+      "Los colectivos de la Liga lo llaman robo. Aquí lo llamamos ganarse la vida."
+    ],
+    "Operadores de Salvamento Independientes": [
+      "Todo acaba siendo chatarra si esperas lo suficiente.",
+      "Quien lo encuentra se lo queda. Y a ti te hemos encontrado primero.",
+      "Repartimos justo: sesenta para mí, cuarenta para quien siga respirando.",
+      "No toques nada predecesor. Quien lo tocó la última vez todavía zumba."
+    ],
+    "Remanente de Señal Predecesora": [
+      "MENSAJE INCOMPLETO. SE SOLICITA... OYENTE.",
+      "Estuvimos aquí. Avisamos. Vuestra especie llega tarde.",
+      "Los que observan desde la oscuridad tienen paciencia. Date prisa.",
+      "La traducción se degrada. Recuerda esto: no respondas cuando llame."
+    ],
+    "Amotinados de la Frontera": [
+      "Echamos al gobernador por la esclusa. Con mucha educación.",
+      "Únete o apártate. No hay más asientos.",
+      "El Concordato nos mata de hambre y la Liga nos miente. Se acabó esperar.",
+      "Toda colonia tiene un punto de ruptura. El nuestro llegó pronto."
+    ],
+    "Buscadores de Tormentas de Iones": [
+      "Viene tormenta. La mejor noticia de la semana.",
+      "Energía gratis, {hero}. Solo hacen falta agallas y un buen cable de tierra.",
+      "Lee la estática. Te dice adónde quiere ir el rayo.",
+      "¿La competencia? Que persiga las borrascas pequeñas."
+    ],
+    "Cosechadores Suborbitales": [
+      "Tenemos licencia. En algún sitio. No preguntes dónde.",
+      "Entrar y salir antes de que la patrulla de la Liga se entere. Ese es el negocio.",
+      "Al beneficio le da igual de quién sea el cielo.",
+      "Objetivos trimestrales, {hero}. No quieras vernos sin cumplirlos."
+    ],
+    "Aislacionistas del Resplandor": [
+      "Baja la lámpara. Tu luz quema.",
+      "Estábamos aquí antes que los mapas. Vete antes de salir en los nuestros.",
+      "La gente de la superficie nos quitó el cielo. Así que nos quedamos la oscuridad.",
+      "Habla bajo. Los túneles llevan las voces a quien escucha."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, con una orden de busca del Concordato en la mano y tu nombre escrito en ella.",
+      "Una nave biológica camuflada surge de la oscuridad a tu lado. Las coordenadas se las dio {who}.",
+      "{foe} ha comprado tu amarre, tu combustible y tu tripulación. Solo te queda la nave.",
+      "{faction} bloquea todos los canales menos uno, y por ese solo llega una exigencia: {goal}.",
+      "{faction} toma los muelles del Nexo {#when}. Ya nadie puede fingir: {goal}.",
+      "Tu escáner se llena de figuras angulosas. {who} lleva días dibujando las mismas.",
+      "La División Espectral busca a {who}, y te pregunta a ti dónde mirar.",
+      "{nemesis} emite tu posición por todos los canales abiertos del sector.",
+      "Un artefacto predecesor despierta en tu bodega. Algo le responde desde los Alcances Exteriores.",
+      "{ally} envía una ráfaga cifrada y luego calla: {trouble}",
+      "Una célula de los Portadores del Fin toma la capilla de la estación y señala a {who} como próxima ofrenda.",
+      "Tu {lost} aparece a la venta en la Estación Redshift, con sangre ajena encima.",
+      "La noticia de {thread} llega al Alto Consejo de la Concordia. Ahora todos quieren su parte.",
+      "Unos piratas te llaman por tu nombre y preguntan por {who}. No parece un farol.",
+      "El punto de salto junto a {place} se colapsa a tu espalda. Solo queda una salida: {trouble}"
+    ],
+    "quiet": [
+      "Un correo de la Liga trae noticias de {thread}, rayadas en una tira de chapa del casco.",
+      "{who} te deja un mensaje en un muro de oraciones de los Unificadores. Son solo tres palabras.",
+      "En {place}, alguien ha pintado el nombre de tu nave junto a los caídos. Y no has muerto.",
+      "En el Nexo alguien se acuerda de {who}, y de lo que costó salir de aquella estación.",
+      "Tus viejas cartas marcan algo cerca de {place} en lo que nunca te habías fijado.",
+      "Un teotecnista tararea una melodía que {who} solía tararear.",
+      "{faction} cuelga avisos nuevos en todos los muelles: {goal}.",
+      "Una baliza a la deriva repite un mensaje sobre {thread}. Es tu voz, y lo enviarás dentro de unos días.",
+      "Las noticias llegan entre la estática: {rumour}",
+      "Alguien del gremio de salvamento te ofrece tu {lost} a buen precio. Hasta le ha sacado brillo.",
+      "Una emisión del Concordato menciona a {who}. La foto no es la correcta, pero el nombre sí.",
+      "El zumbido del casco te devuelve a {place} y a lo que dejaste allí."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. En los Alcances, así empieza todo.",
+      "Lo he oído en las Cubiertas Inferiores: {x}.",
+      "El Concordato lo llama anomalía de navegación. Yo lo llamo así: {x}.",
+      "Todos los canales de la Liga hablan de lo mismo. {X}.",
+      "No lo registres en ningún sitio: {x}.",
+      "Me lo contó un teotecnista: {x}. Tómalo como evangelio o como ruido."
+    ],
+    "any": [
+      "{#saying}",
+      "Transpondedor limpio, y el casco más limpio todavía.",
+      "El Núcleo se queda la luz del sol. A nosotros nos llega la factura.",
+      "Aquí fuera, un amigo es quien comparte su oxígeno.",
+      "No hablo de la Guerra de las Generaciones. Esa conversación no la gana nadie.",
+      "{#weather} Revisa las juntas.",
+      "Si encuentras algo en los Alcances, déjalo allí.",
+      "{#oath}, los precios de esta estación no paran de subir."
+    ],
+    "enemy": [
+      "Una llamada al Concordato y tu nave es chatarra, {hero}.",
+      "Tendrías que haberte quedado en los Alcances.",
+      "He vendido a gente mejor que tú por menos.",
+      "Corre si quieres. Mis motores son más rápidos."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una quemadura con forma de glifo predecesor",
+      "una insignia de la Liga pintada a mano",
+      "un sello del Concordato partido en dos",
+      "escarcha que ha crecido en un hexágono perfecto",
+      "el código de transpondedor de una nave perdida hace años"
+    ],
+    "danger": [
+      "una cañonera del Concordato en rumbo de intercepción",
+      "una nave biológica disfrazada de asteroide",
+      "una brecha en el casco a punto de abrirse",
+      "piratas sin nada que perder",
+      "una reliquia predecesora que despierta"
+    ],
+    "offer": [
+      "códigos de transpondedor limpios",
+      "una litera en un carguero de la Liga",
+      "una carta estelar predecesora",
+      "un asiento en el Gran Vestíbulo",
+      "una forma de cruzar el bloqueo"
+    ],
+    "oath": [
+      "Por los cuatro soles",
+      "Que se lo trague el vacío",
+      "Por el Arca y el ancla",
+      "Maldito sea el Núcleo"
+    ],
+    "saying": [
+      "Cada ruina es un aviso que alguien olvidó leer.",
+      "El Núcleo duerme caliente porque la Frontera se congela.",
+      "En la Zona en Disputa, no te fíes de un casco limpio.",
+      "Respira despacio y quema más despacio aún."
+    ],
+    "weather": [
+      "Tormenta iónica en el radar de largo alcance. Amárralo todo.",
+      "Otra vez llamaradas solares. Me pican los dientes.",
+      "Temporada de polvo en Sable-3. Sella las tomas de aire.",
+      "Esta noche brilla la nebulosa. Nunca es buena señal."
+    ],
+    "word": [
+      "En las Cubiertas Inferiores dicen",
+      "Los canales de la Liga no hablan de otra cosa",
+      "Un teotecnista jura",
+      "En la Estación Redshift se rumorea"
+    ]
+  },
+  "twist": [
+    "{X} lleva la mancha del Dominio.",
+    "Los Predecesores dejaron una advertencia sobre {x}.",
+    "La División Espectral tiene un expediente sobre {x}."
+  ]
+}

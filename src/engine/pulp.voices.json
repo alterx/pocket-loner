@@ -1,0 +1,20 @@
+{
+  "secret": [
+    {"en": "isn't really retired", "es": "no se ha retirado de verdad"},
+    {"en": "has a secret identity", "es": "tiene una identidad secreta"},
+    {"en": "was in on the big heist", "es": "participó en el gran golpe"},
+    {"en": "betrayed an old gang", "es": "traicionó a su antigua banda"},
+    {"en": "is working undercover for the law", "es": "trabaja de incógnito para la ley"},
+    {"en": "knows where the treasure is buried", "es": "sabe dónde está enterrado el tesoro"},
+    {"en": "owes the boss a life", "es": "le debe una vida al jefe"},
+    {"en": "cheats at cards, and always has", "es": "hace trampas a las cartas, y siempre las ha hecho"},
+    {"en": "once shot the wrong person", "es": "una vez disparó a quien no debía"},
+    {"en": "has powers nobody knows about", "es": "tiene poderes que nadie conoce"},
+    {"en": "is the real brains behind the gang", "es": "es la verdadera cabeza de la banda"},
+    {"en": "carries a stolen fortune in a battered case", "es": "lleva una fortuna robada en una maleta vieja"},
+    {"en": "is being blackmailed by a rival", "es": "sufre el chantaje de un rival"},
+    {"en": "built the trap you walked into", "es": "construyó la trampa en la que caíste"},
+    {"en": "has a big reward posted across the border", "es": "tiene precio a su cabeza al otro lado de la frontera"},
+    {"en": "once saved the life of your nemesis", "es": "una vez salvó la vida de tu némesis"}
+  ]
+}

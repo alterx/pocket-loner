@@ -1,0 +1,219 @@
+{
+  "tables": {
+    "place": [
+      "A mech graveyard where rusting frames stand in rows like headstones",
+      "A forward repair bay strung with tarps and hanging actuators",
+      "The cockpit of a downed mech, still warm",
+      "A flooded subway line used as a supply tunnel",
+      "A ceasefire hotel in a neutral city, full of delegates and spies",
+      "A field hospital in a gutted shopping arcade",
+      "A refugee camp built between the legs of a dead mech",
+      "An Arctic listening post half buried in snow",
+      "A cratered plain the locals call the Moonfields",
+      "A black market for mech parts under an elevated highway",
+      "A rooftop observation post above a ruined skyline",
+      "A climate dome sheltering the last orchard in the region",
+      "A mountain pass bristling with old fortifications",
+      "A rail yard where mechs are loaded under camouflage nets",
+      "A Pan-Pacific floating research platform",
+      "A pilots' bar decorated with cockpit hatches from fallen units",
+      "A regenerated forest swallowing an abandoned airbase",
+      "A toxic wasteland marked with faded hazard flags",
+      "An underground command bunker humming with old servers",
+      "A Southern Coalition farming cooperative with a guard mech at the gate",
+      "A United African Front mining town ringed by watchtowers",
+      "A Eurasian Dominion supply depot behind three fences",
+      "An Atlantic Federation press tent near the front line",
+      "A bridge that has changed hands five times this year",
+      "A drowned coastal city where only the towers still show",
+      "A mech parade ground in a capital far from the war",
+      "A desalination plant both sides have agreed not to shell",
+      "A border checkpoint on a road no truck has used in years",
+      "A burned-out village where a mech fell through a house",
+      "A maintenance hangar that smells of coolant and cold coffee"
+    ],
+    "trouble": [
+      "Your reactor coughs, stalls and refuses to restart.",
+      "A ghost mech walks out of the fog with no pilot and its weapons hot.",
+      "An EMP burst kills your displays and leaves you blind inside the cockpit.",
+      "Satellite surveillance catches your heat signature in a zone where you officially aren't.",
+      "The ceasefire breaks while you're halfway across no man's land.",
+      "Your employer changes sides overnight, and your orders now point at your former allies.",
+      "A scavenger gang in welded-together mechs blocks the road and demands a toll.",
+      "The floor of the ruined building gives way under your mech's weight.",
+      "An unexploded shell lies right across the only way forward.",
+      "A drone swarm locks onto your position and starts circling.",
+      "A reporter livestreams your mech firing near civilians, and the footage is already spreading.",
+      "Your black box has been tampered with, and the logs say you did something you didn't.",
+      "An actuator seizes mid-stride and your mech tips toward the river.",
+      "A rival pilot challenges you in front of everyone, and refusing would cost you your unit.",
+      "Your diplomatic convoy is ambushed by people wearing your own side's colours.",
+      "A treaty inspector arrives just as the banned weapons are being unloaded.",
+      "A rogue AI hijacks your targeting system and starts choosing its own targets.",
+      "Local militia take your maintenance crew hostage.",
+      "Toxic rain eats through a seal, and the cockpit alarm starts screaming.",
+      "Your supply drop lands in enemy territory, clearly marked with your unit's insignia.",
+      "A coolant line bursts and your mech starts to overheat in the middle of the fight.",
+      "An informant sells your patrol route to the other side.",
+      "The bridge you need is mined, and whoever laid the charges is gone.",
+      "A heavy assault mech appears where intelligence swore there were none.",
+      "The command channel goes dead, and the last order was to hold at all costs.",
+      "A child runs into your mech's path in the middle of a firefight.",
+      "Your neural link spikes, and for a moment the mech's damage is your own pain.",
+      "The refugees you're escorting refuse to go on, convinced you're leading them into a trap.",
+      "A sandstorm swallows your squad, and your sensors show ghosts in every direction.",
+      "Someone has stolen your mech's ignition codes."
+    ],
+    "quiet": [
+      "A mechanic hums while tightening the bolts on your mech's knee joint.",
+      "You find a child's drawing of your mech pinned to the hangar wall.",
+      "The ceasefire holds long enough for both sides to bury their dead.",
+      "An old pilot shows you a scar from the first mech battalion and tells the story behind it.",
+      "Villagers bring bread to the hangar and won't take payment.",
+      "You find a decommissioned mech overgrown with flowering vines.",
+      "The black box of a fallen unit plays its pilot's last song.",
+      "A Pan-Pacific engineer explains how the new reclamation drones clean poisoned soil.",
+      "Someone has painted a name on your mech's flank in a language you don't speak.",
+      "The squad shares a tin of real coffee, saved for a special occasion.",
+      "A radio picks up a broadcast from a city where the war has ended.",
+      "You spend the evening fixing a farm's water pump with your mech's tools.",
+      "A courier delivers letters that were held up for three months.",
+      "At dawn, deer cross the old battlefield, unafraid of the silent mechs.",
+      "A Southern Coalition diplomat asks to sit in your cockpit, just once.",
+      "During the truce, an enemy pilot waves at you from across the river.",
+      "A street market sells toys shaped like famous mechs from both sides.",
+      "Old reports in the bunker mention a pre-war installation beneath the ice.",
+      "Your neural link hums quietly, and for a moment the mech feels like home.",
+      "A medic teaches the children in the camp to count in three languages.",
+      "The rain stops, and the whole ruined city smells of wet stone.",
+      "You find a box of photographs in a collapsed flat and keep one.",
+      "A United African Front patrol shares its water and its rumours.",
+      "Engineers test a regeneration seed, and a patch of grass appears overnight.",
+      "The pilots hold a quiet ceremony for a mech scrapped after twenty years of service.",
+      "In the mess hall, a cracked screen shows the mech parade in the capital.",
+      "A stray dog adopts your hangar and sleeps under your mech's foot.",
+      "A veteran with a prosthetic arm fixes your comms for the price of a story.",
+      "Snow falls on the mech graveyard and covers the rust.",
+      "A letter from home arrives, a little water-stained but still readable."
+    ],
+    "weather": [
+      "Acid drizzle streaking the cockpit glass",
+      "Fog thick enough to hide a heavy mech",
+      "Ash drifting down from a burning refinery",
+      "Heat haze rippling over the crater fields",
+      "Freezing wind across the Arctic ice shelf",
+      "A storm of static on every radar screen"
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, at the controls of a mech painted in the other side's colours.",
+      "A ghost mech is marching on {place}, and {who} is the only one who knows how to stop it.",
+      "{foe} has your mech's ignition codes. Every second counts: {trouble}",
+      "{faction} breaks the ceasefire {#when}. The aim is no secret now: {goal}.",
+      "{faction} sends a heavy assault lance into your sector. Their orders are plain: {goal}.",
+      "The Great Powers swap alliances overnight, and suddenly {who} is on the enemy side.",
+      "Satellite footage puts you at {place}. Someone wants you blamed for what happened there.",
+      "{nemesis} challenges you to a duel on open ground, with both sides watching.",
+      "A black box surfaces with the truth about {thread}, and everyone is coming for it.",
+      "{ally} calls for evac from a collapsing building: {trouble}",
+      "Your {lost} turns up on a mech pirate's trophy rack.",
+      "{who} asks you to smuggle a banned bio-mechanical prototype out of the city tonight.",
+      "The command channel orders you to fire on {place}. {who} is still there.",
+      "An AI Accord inspector arrives asking about {who}, with a warrant and an escort.",
+      "The sirens start {#when}: {trouble}"
+    ],
+    "quiet": [
+      "A war correspondent asks about {thread} and offers to trade footage.",
+      "{who} sends you a coded message hidden in the field hospital's laundry list.",
+      "The mechanics at {place} kept your old cockpit seat. They want you to have it.",
+      "A drone drops a package from {who}: a spare part and a short note.",
+      "{faction} plasters the town with propaganda posters: {goal}.",
+      "Someone in the pilots' bar remembers {who} and buys a round in their name.",
+      "Rumours run through the refugee camp: {rumour}",
+      "A scavenger offers to sell back your {lost}. The price is a story about {place}.",
+      "An old map in the bunker marks something near {place} that no satellite image shows.",
+      "The radio plays a song {who} used to sing over the squad channel.",
+      "A Southern Coalition farmer politely asks you to keep your mech off the fields.",
+      "The night is quiet, and you think about {thread} until the reactor hum puts you to sleep."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. That's what the pilots are saying.",
+      "Heard it in the hangar: {x}.",
+      "Don't put this in your report: {x}.",
+      "The propaganda channel won't say it, but {x}.",
+      "{X}. Satellite images don't lie. Usually.",
+      "The refugees saw it with their own eyes: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Check your coolant before you check your guns.",
+      "Every war is a proxy war to someone far away.",
+      "The Great Powers sign the treaties. We dig the craters.",
+      "A mech is only as good as the crew that fixes it.",
+      "{#weather} Bad for the sensors.",
+      "I've been on four sides of this war. They all serve the same coffee.",
+      "{#oath}, another ceasefire, another funeral."
+    ],
+    "enemy": [
+      "Climb out of that cockpit slowly, {hero}.",
+      "Your mech will look nice in our graveyard.",
+      "I've read your file. I know where your actuators are weakest.",
+      "Nobody will remember your name when I'm done with you."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a fresh scorch line across the asphalt",
+      "giant footprints full of rainwater",
+      "a cockpit hatch torn off its hinges",
+      "rail-cannon casings still warm",
+      "a unit insignia scraped off with a knife"
+    ],
+    "danger": [
+      "a ghost mech on patrol",
+      "an unexploded cluster shell",
+      "a sniper mech on the ridge",
+      "a drone swarm overhead",
+      "a minefield nobody mapped"
+    ],
+    "offer": [
+      "a decommissioned mech that still runs",
+      "clean ignition codes",
+      "a seat at the peace talks",
+      "a crate of spare actuators",
+      "safe passage through Federation lines"
+    ],
+    "oath": [
+      "By all the iron in the world",
+      "Rust and ruin",
+      "Reactor take it",
+      "By the Geneva Protocol"
+    ],
+    "saying": [
+      "The bigger the mech, the louder the fall.",
+      "Generals draw the lines; pilots die on them.",
+      "Never trust a quiet front.",
+      "Iron forgets. People don't."
+    ],
+    "weather": [
+      "Fog's rolling in. Perfect weather for an ambush.",
+      "Acid rain tonight. Seal the joints.",
+      "Sandstorm by morning. The sensors will be useless.",
+      "Cold snap coming. The hydraulics will freeze."
+    ],
+    "word": [
+      "The pilots' bar says",
+      "Satellite chatter suggests",
+      "Down in the hangar they say",
+      "The refugees whisper"
+    ]
+  },
+  "twist": [
+    "{X} turns up in a black box nobody was meant to hear.",
+    "One of the Great Powers has been behind {x} from the start.",
+    "{X} goes back to the Silent War, long before the treaties."
+  ]
+}

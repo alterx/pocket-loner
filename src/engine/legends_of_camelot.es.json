@@ -1,0 +1,274 @@
+{
+  "tables": {
+    "place": [
+      "La liza a las afueras de Camelot una mañana de justas",
+      "La capilla de un ermitaño en el Bosque Peligroso",
+      "Un vado custodiado por un caballero que no dice su nombre",
+      "Una arboleda druídica rodeada de robles milenarios",
+      "La orilla brumosa que mira hacia Avalon",
+      "Una casa larga sajona quemada hasta las vigas",
+      "Las cocinas de Camelot en día de banquete",
+      "Una calzada romana comida por las zarzas"
+    ],
+    "trouble": [
+      "Un heraldo te acusa ante toda la corte de quebrantar la paz del rey.",
+      "Los sajones cruzan el río al alba y las hogueras de aviso no prenden.",
+      "Un caballero de armadura negra corta el puente y desafía a quien quiera pasar.",
+      "Los agentes de Mordred meten una carta falsa en tus alforjas.",
+      "La niebla del lago se traga el camino y algo dentro de ella te llama por tu nombre.",
+      "Un corro de hadas se cierra a tu alrededor y el sol se pone a mediodía.",
+      "Desaparece una reliquia sagrada de la capilla y tú fuiste quien rezó allí la última vez.",
+      "La maldición de un druida cae sobre tu caballo, que se niega a cruzar agua corriente."
+    ],
+    "quiet": [
+      "Un escudero practica con el estafermo y no deja de caerse.",
+      "Unos peregrinos camino de Glastonbury comparten su pan con los viajeros.",
+      "Un juglar canta junto al fuego de la posada la historia de Tristán e Isolda.",
+      "En la escarcha se ven las huellas de un ciervo blanco.",
+      "Un druida anciano corta muérdago sagrado con una hoz de oro.",
+      "Las campanas de Camelot repican por una boda.",
+      "Un ermitaño habla de un caballero que pasó por allí buscando el Grial.",
+      "Una mano surge del lago, alza algo brillante y vuelve a hundirse."
+    ],
+    "weather": [
+      "Niebla que sube del lago al amanecer",
+      "Llovizna gris y suave sobre las colinas",
+      "Sol de pleno verano sobre el campo de justas",
+      "Nieve en los montes y lobos aullando",
+      "Una tormenta que parece seguir a la hueste sajona",
+      "Atardecer dorado de otoño, con humo en todas las chimeneas"
+    ]
+  },
+  "cast": {
+    "Baobhan Sith": [
+      "Baila conmigo, alma viajera. Solo un baile. La noche es tan larga…",
+      "Mi vestido es verde por las colinas. El bajo es rojo por otros motivos.",
+      "El amanecer no me sienta bien. Quédate hasta entonces, ¿quieres?",
+      "¿Hierro en el cinto? Qué descortesía, {hero}."
+    ],
+    "Caballero Negro": [
+      "Nadie cruza este puente sin cruzar antes su espada con la mía.",
+      "Mi armadura está maldita. Y quien intente quitármela, también.",
+      "El miedo sirve mejor que la lealtad.",
+      "Ríndete y solo me quedaré con tu caballo."
+    ],
+    "Caballero Brutal": [
+      "La caballerosidad es cosa de perdedores.",
+      "Los caballeros gentiles dan cadáveres gentiles.",
+      "Esta temporada he partido una docena de escudos. El tuyo será el decimotercero.",
+      "Suplica. Me divierte."
+    ],
+    "Hechicero oscuro": [
+      "Merlín guarda el saber como un avaro. Yo simplemente lo tomo.",
+      "Los muertos me cuentan cosas interesantísimas.",
+      "El poder es lo único honrado en este reino.",
+      "Tráeme el grimorio de la abadía anegada y te haré señor de tierras."
+    ],
+    "Fantasma de un rey antiguo": [
+      "Este salón era mío antes de que naciera vuestro Arturo. De rodillas.",
+      "No descansaré hasta que mi corona repose junto a mis huesos.",
+      "Cada primavera vienen cazadores de tesoros a cavar en mi tumba. Ninguno se va.",
+      "Dime, {hero}, ¿alguien canta todavía mi nombre?"
+    ],
+    "Gigante": [
+      "Personita, espadita. Vete a casa.",
+      "Esta colina es mía. Las ovejas son mías. Estás pisando mi cena.",
+      "Lanza una piedra tan grande como la mía y te dejo pasar.",
+      "Todos los años vienen matagigantes. Guardo sus yelmos en fila."
+    ],
+    "Gnomos": [
+      "¡Cuidado con las botas! Eso que pisas es nuestro tejado.",
+      "Te arreglamos la hoja, pero las virutas nos las quedamos. Lo justo es lo justo.",
+      "Unos saqueadores de túneles se llevaron nuestro mejor martillo. Tienes pinta de poder recuperarlo.",
+      "No hacemos tratos con los de la superficie. Normalmente."
+    ],
+    "Caballero Verde": [
+      "Golpéame una vez, y dentro de un año y un día te devolveré el golpe.",
+      "Tu destreza no me importa. Enséñame tu honor.",
+      "Muchos caballeros han aceptado mi juego. Pocos cumplieron el trato.",
+      "Cumple tu palabra, {hero}, y no tendrás nada que temer de mí. Seguramente."
+    ],
+    "Elfo del lago": [
+      "Los tuyos vacían mi lago de peces y luego se preguntan por qué las aguas se enfadan.",
+      "Habla bajo. El lago escucha.",
+      "Puede que te cure. Aún no lo he decidido.",
+      "La Dama del Lago guarda sus secretos. Yo también."
+    ],
+    "Ogro": [
+      "Hambre. Siempre hambre.",
+      "Aldea tiene ovejas. Aldea tiene pan. Aldea te tiene a ti.",
+      "Cosa pequeña habla demasiado.",
+      "Dame el carro y me voy. A lo mejor."
+    ],
+    "Pixies": [
+      "¡Ji, ji! Tienes los cordones atados entre sí. No te habías dado cuenta, ¿eh?",
+      "Te enseñaremos a salir del bosque. Seguramente por el camino bueno.",
+      "¿Tienes nata? ¿Miel? ¿Botones brillantes?",
+      "No traigas gatos. Odiamos los gatos."
+    ],
+    "Guerrero sajón": [
+      "Tu rey se esconde tras sus murallas. Nosotros no.",
+      "Esta tierra es nuestra por la espada, y la espada no lo discute.",
+      "Beberé de tu cráneo en el banquete de la victoria.",
+      "Pelea bien y recordaré tu nombre, aunque seas de Britania."
+    ],
+    "Señor de la guerra sajón": [
+      "Britania se arrodillará. La única pregunta es cuánto arderá antes.",
+      "Los caballeros de Arturo montan bien. Y mueren bien.",
+      "Tráeme los nombres de la guardia del castillo y conservarás tus tierras.",
+      "Pacta conmigo ahora, {hero}, mientras todavía lo ofrezco."
+    ],
+    "Bruja del pantano": [
+      "Acércate, cielo. No muerdo. Casi nunca.",
+      "Una pizca de desgracia para la aldea, una cucharada para la curandera.",
+      "¡Hierro! Guarda eso, cosa asquerosa.",
+      "Todo lo que hay en mi caldero fue la suerte de alguien.",
+      "El pantano me obedece. Tú también lo harás, con el tiempo.",
+      "Puedo ser garza, sapo o una mendiga a tu puerta. Elige."
+    ],
+    "Caballero traidor": [
+      "La lealtad paga mal. He visto las cuentas.",
+      "Me senté una vez a la Mesa Redonda. Desde el campamento de Mordred se ve mejor.",
+      "Confía en mí. Todos los demás lo hicieron.",
+      "Una palabra tuya y la puerta se abre. Piensa en la recompensa."
+    ],
+    "Rey Trol": [
+      "Los troles pelean entre ellos. Yo hago que peleen para mí.",
+      "Mi corona es de hierro. Mi martillo, más grande. Inclínate.",
+      "¿Matagigantes? Que vengan. Me gustan sus botas.",
+      "Tráeme tributo y tus puentes seguirán en pie."
+    ],
+    "Bruja": [
+      "La curiosidad es mi único pecado. Eso y los maleficios. Dos pecados.",
+      "¿Esa poción? No la toques. O sí. Tengo curiosidad por ver qué hace.",
+      "Los cazadores de brujas queman a quien no deben. Ya me encargo yo de eso.",
+      "Cuéntame un secreto, {hero}, y te contaré uno mejor."
+    ],
+    "Bruja de las nieblas": [
+      "La niebla me muestra muchas cosas. A ti te vi la semana pasada.",
+      "Hay secretos que protegen el reino. Déjalos estar.",
+      "Haz tu pregunta. El cristal se impacienta.",
+      "Cuando se levante la niebla ya no estaré. Ni tu camino de vuelta."
+    ],
+    "Hada del bosque": [
+      "Por favor, no pises las campanillas. Les ha costado toda la primavera.",
+      "Puedo curarte ese corte. No te muevas, que no duele.",
+      "Los saqueadores están talando los robles viejos. Ayúdame a pararlos.",
+      "Le caes bien al bosque, {hero}. Eso no pasa a menudo."
+    ],
+    "Goblin de los pantanos": [
+      "¡Brillante! Dámelo. ¿No? Pues ya lo cogeré luego.",
+      "El tesoro no es lo bastante grande. El tesoro nunca es lo bastante grande.",
+      "¡Fuego no! ¡Apágalo, apágalo!",
+      "Los guardabosques ponen trampas. Yo las pongo mejores."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} a la corte y arroja un guantelete a tus pies.",
+      "Una partida sajona cruza la frontera cerca de {place}, y {who} queda al otro lado.",
+      "{foe} tiene el oído de Mordred, y las mentiras sobre ti corren por la corte.",
+      "Han visto a un caballero de verde en {place}. Ha lanzado un desafío, y {who} lo ha aceptado.",
+      "{faction} reúne fuerzas, y Camelot llama a todas las espadas que encuentra.",
+      "Las brumas de Avalon cubren {place}, y cuando se levantan {who} ya no está.",
+      "Un decreto real falso te pone fuera de la ley. {who} sabe qué mano lo escribió.",
+      "{nemesis} ha encontrado la forma de entrar en el castillo por las viejas cloacas romanas.",
+      "Han visto un dragón rojo sobre las colinas galesas, y el rey quiere que alguien se ocupe antes del banquete.",
+      "Tu {lost} aparece como premio del torneo, ofrecido por un caballero de armadura negra.",
+      "Un druida llega a tu hoguera sangrando: {trouble}.",
+      "La torre de Merlín se queda a oscuras, y {who} fue la última visita.",
+      "Falta el anillo de la reina Ginebra, y en la corte se murmura que lo tiene {who}.",
+      "Alguien ha envenenado las manzanas del banquete, y a {who} ya le está haciendo efecto.",
+      "Una banshee aúlla sobre {place} tres noches seguidas. Alguien de allí va a morir."
+    ],
+    "quiet": [
+      "{who} te invita a compartir plato en el extremo humilde del gran salón.",
+      "Un escudero te trae noticias de {ally}, y una bolsita de monedas.",
+      "En la capilla, un sacerdote te cuenta lo que se sabe de {thread}.",
+      "Un juglar ha compuesto un lai sobre {place}. Casi todo es mentira, y gusta muchísimo.",
+      "{who} te reta a un asalto amistoso con espadas romas.",
+      "Un druida, junto a las piedras erguidas, dice que {thread} estaba profetizado hace mucho.",
+      "Llegan noticias de la corte: {rumour}.",
+      "{faction} da que hablar en la corte. Su meta, según las malas lenguas: {goal}.",
+      "Una pescadora de la orilla del lago vio aparecer tu {lost} hace una semana.",
+      "Pasas la noche en vela en la capilla, y {who} se arrodilla a tu lado sin decir nada.",
+      "{who} te enseña un jardín escondido detrás de las cocinas del castillo.",
+      "Un caballero viejo te cuenta cómo era {place} antes de que llegaran los sajones."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En la corte dicen que {x}.",
+      "Me lo contó un peregrino: {x}. Los peregrinos lo oyen todo por el camino.",
+      "{X}. Hazme caso, es un presagio.",
+      "Que no te oiga la gente de Mordred, pero {x}.",
+      "Mi prima, que trabaja en las cocinas del castillo, jura que {x}.",
+      "{#word} {x}. Merlín sabrá qué significa."
+    ],
+    "any": [
+      "El rey es justo. La corte, no tanto.",
+      "Nunca comas nada que te ofrezca el pueblo de las hadas. Nunca.",
+      "Hoy en día hay un caballero en cada cruce, y todos quieren batirse.",
+      "Los sajones queman iglesias. Los druidas dicen que eso pasa por olvidar los viejos ritos.",
+      "{#oath}, ¡lo que cuesta hoy un buen caballo!",
+      "Unos dicen que el Grial está en Avalon. Otros, que en el corazón. Yo digo que en alguna bodega.",
+      "{#weather} Buen tiempo para una gesta, si te gusta acabar empapado.",
+      "Si Merlín te sonríe, corre. Si te sonríe Morgana, corre más."
+    ],
+    "enemy": [
+      "No tienes honor, y pronto no tendrás cabeza.",
+      "Camelot caerá, y tú antes.",
+      "He descabalgado a caballeros mejores que tú antes del desayuno.",
+      "Vuelve a tu Mesa Redonda y cuéntales que perdiste."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una lanza rota en la cuneta",
+      "un corro de setas blancas",
+      "un hachazo sajón en la puerta de una iglesia",
+      "un cabello dorado enganchado en una espina"
+    ],
+    "danger": [
+      "una partida sajona",
+      "un caballero con ganas de batirse",
+      "un corro de hadas bajo tus pies",
+      "los espías de Mordred"
+    ],
+    "offer": [
+      "un sitio en la Mesa Redonda",
+      "la bendición de la Dama del Lago",
+      "un amuleto druídico",
+      "un caballo de las cuadras del rey"
+    ],
+    "oath": [
+      "Por el Grial",
+      "Por la espada de san Miguel",
+      "Por Dios y por el rey",
+      "Por las piedras viejas"
+    ],
+    "saying": [
+      "Caballero sin honor, espada sin dueño.",
+      "A la mesa de las hadas, ni sentarse.",
+      "El Grial encuentra al puro, no al impaciente.",
+      "Donde la niebla es espesa, Avalon está cerca."
+    ],
+    "weather": [
+      "Niebla en el lago. Esta noche Avalon queda cerca.",
+      "Cielo rojo sobre la costa sajona. Habrá sangre al amanecer.",
+      "Otra vez lluvia para el torneo. Los caballeros estarán de un humor de perros.",
+      "Truenos en pleno invierno. Merlín anda tramando algo."
+    ],
+    "word": [
+      "Los heraldos dicen que",
+      "En el gran salón se comenta que",
+      "Los druidas susurran que",
+      "Un caballero andante jura que"
+    ]
+  },
+  "twist": [
+    "La gente de Mordred lleva mucho tiempo vigilando todo lo que rodea a {x}.",
+    "Una vieja profecía de Merlín habla de {x}.",
+    "El pueblo de las hadas tiene una deuda pendiente con {x}, y piensa cobrarla."
+  ]
+}

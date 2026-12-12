@@ -1,0 +1,296 @@
+{
+  "tables": {
+    "place": [
+      "Una casa de empeños junto a Seven Dials, con el escaparate lleno de anillos de luto",
+      "La sala de lectura de una biblioteca privada de suscriptores",
+      "Un almacén a orillas del Támesis que huele a brea y a té",
+      "El último banco de una iglesia de Southwark negra de hollín",
+      "Unos baños turcos con un vapor tan espeso como la niebla",
+      "El sótano de un patólogo, iluminado por una sola lámpara que sisea",
+      "El salón de fumadores de un club de caballeros, callado como una tumba",
+      "El camerino de un teatro de variedades sembrado de maquillaje",
+      "Un vestíbulo de llegadas bajo una bóveda de hierro y cristal",
+      "Una pensión de los bajos fondos con una docena de camas por cuarto",
+      "Una imprenta donde las prensas no paran en toda la noche",
+      "Un salón de sesiones espiritistas con cortinas de terciopelo y una tablilla rajada",
+      "Un coche de punto que traquetea entre la niebla",
+      "Una botica con frascos de agua de colores en el escaparate",
+      "Un fumadero de opio en los muelles, detrás de una tienda de efectos navales",
+      "Un salón de Mayfair cuando ya se han ido los invitados",
+      "Un pasillo de manicomio pintado de un verde que pretende calmar",
+      "Una capilla de cementerio en las afueras de Highgate",
+      "Las cámaras bajo un banco, atestadas de libros de cuentas",
+      "Un tejado sobre Fleet Street, un bosque de chimeneas",
+      "El probador de un sastre con un espejo que da a la calle",
+      "El mostrador de una comisaría, abarrotado y lleno de gritos",
+      "El jardín de invierno en ruinas de una casa de campo cerrada",
+      "Una sala de subastas con un lote tapado con una sábana",
+      "Un café donde los periodistas intercambian chismes",
+      "Una lavandería de vapor, todo silbidos y sábanas hirviendo",
+      "La buhardilla de un encuadernador llena de manuscritos que nadie reclamó",
+      "Una vista forense un lunes lluvioso por la mañana",
+      "Una esclusa del canal a medianoche, con el farol del guarda balanceándose",
+      "Un invernadero en un baile benéfico, todo orquídeas y cuchicheos"
+    ],
+    "trouble": [
+      "La única persona que vio algo está ahora internada en un manicomio, y los médicos no permiten visitas.",
+      "Un agente al que no conoces te detiene con una orden firmada esta misma mañana.",
+      "La carta que necesitabas ha ardido; solo queda la esquina con el sello.",
+      "El periódico de la mañana pone tu nombre en primera plana, junto al del crimen.",
+      "La niebla se espesa hasta que no ves tu propia mano, y unos pasos se acercan.",
+      "Alguien ha cambiado los frascos, y ya has bebido de uno.",
+      "Un caballero muy educado del servicio silencioso te sugiere, con mucha suavidad, que dejes el caso.",
+      "El cadáver del depósito se ha entregado a una familia que no existe.",
+      "La persona que confirmaba tu coartada jura no haberte visto en la vida.",
+      "Se apaga el gas, y alguien más respira en la habitación.",
+      "Entra un ladrillo por la ventana, envuelto en una página de tus propias notas.",
+      "El libro negro ha comprado la deuda de tu alojamiento, y los alguaciles ya están en la puerta.",
+      "Aparece en Scotland Yard una confesión falsificada con tu firma.",
+      "Quien sospechas se escabulle entre un cortejo fúnebre en el que todo el mundo viste el mismo negro.",
+      "Se declara un incendio en el archivo minutos después de que llegues.",
+      "Alguien del club Ashgrove ha hecho correr la voz de que te dejas comprar.",
+      "El cochero se equivoca de calle a propósito, y las puertas no se abren.",
+      "En plena sesión de espiritismo, la víctima habla por boca del médium y dice tu nombre.",
+      "Encuentran sin vida a la persona clave del caso, con una tarjeta de visita en la mano fría.",
+      "Un vigía del pacto de Rookery silba, y todas las puertas del callejón se cierran de golpe.",
+      "El veneno estaba en la tinta, y llevas un rato chupándote el dedo para pasar las páginas.",
+      "El armario de pruebas de la comisaría amanece vacío.",
+      "Un carruaje se sube a la acera y viene derecho hacia ti.",
+      "De pronto tu informante pide el doble, y el tiempo corre.",
+      "La silueta a la que seguías se da la vuelta y se toca el sombrero para saludarte.",
+      "Cede una trampilla en el suelo del almacén, sobre agua negra.",
+      "La iglesia de San Elvan reclama el cuerpo para enterrarlo antes de la autopsia.",
+      "Un carterista te roba el cuaderno, con todos los nombres que has ido reuniendo.",
+      "La habitación está cerrada por dentro, y tú estás dentro.",
+      "Un magistrado respetado responde por quien sospechas, y nadie quiere oír una palabra en contra."
+    ],
+    "quiet": [
+      "Un barrendero menciona un guante de señora abandonado en el puente al amanecer.",
+      "El estanquero recuerda exactamente qué tabaco compró la víctima, y cuándo.",
+      "Un trozo de papel secante muestra una dirección al revés, que se lee en un espejo.",
+      "Un panfleto de la sociedad de la tinta y la ceniza, metido bajo tu puerta, nombra a tres directivos de un banco en apuros.",
+      "La lluvia lava el hollín de una lápida y deja ver una fecha de dentro de una semana.",
+      "Un crío que vende cerillas te cuenta quién pagó la corona del entierro.",
+      "El libro del prestamista registra el mismo reloj empeñado dos veces, con dos nombres distintos.",
+      "Una tetera bien cargada y una hora de calma te devuelven un detalle olvidado.",
+      "La casera apunta a todas las visitas, hasta el número que calzan.",
+      "Un horario de trenes tiene una salida rodeada con tinta roja.",
+      "Un perro en la escena solo se acerca a un abrigo concreto.",
+      "Al secretario del forense se le escapa que el informe se reescribió.",
+      "En el teatro de variedades alguien tararea una melodía que la víctima solía silbar.",
+      "Bajo las tablas del suelo: una caja de lata con cartas atadas con cinta negra.",
+      "Una fotografía de una merienda en un jardín muestra una cara que no debería estar ahí.",
+      "Un librero reconoce la encuadernación de tu misterioso volumen.",
+      "La niebla se levanta un momento, y ves quién está al otro lado de la plaza.",
+      "Un viejo agente de ronda recuerda un caso muy parecido, hace veinte años.",
+      "Alguien ha dejado una ramita de romero en la puerta de la víctima.",
+      "Un boticario identifica la mancha: aceite de almendras, y algo más.",
+      "El chico del telégrafo recuerda un mensaje enviado a una hora muy rara.",
+      "Alguien del pacto de Rookery te pone en la mano un nudo de mensaje y desaparece.",
+      "Un sermón en San Elvan cita el mismo versículo que la nota anónima.",
+      "Una criada comenta que todos los relojes de la casa se pararon a las cuatro y diez.",
+      "Un cartel de teatro pegado encima de otro deja ver el nombre de alguien que desapareció la primavera pasada.",
+      "Una marca en el alféizar coincide con una bota de tacón remendado.",
+      "En el cementerio, alguien de luto te cuenta quién no fue al entierro.",
+      "El empleado del banco hablará, siempre que haya ostras de por medio y nadie mirando.",
+      "La tripulación de una barcaza vio una lámpara haciendo señales desde el tejado del almacén.",
+      "En el margen de un libro de la biblioteca, alguien escribió un nombre y luego lo tachó."
+    ],
+    "weather": [
+      "Niebla amarilla tan espesa que se puede saborear",
+      "Llovizna que convierte el hollín en pasta negra",
+      "Un viento del este, crudo, que sube del río",
+      "Farolas de gas con un halo de bruma húmeda",
+      "Aguanieve que sisea sobre los adoquines",
+      "Un sol breve y enfermizo entre el humo",
+      "Escarcha por dentro de los cristales",
+      "Lluvia que tamborilea toda la tarde sobre los coches de punto",
+      "Una capa de humo quieta y asfixiante sobre los tejados",
+      "Truenos sobre el río, y todavía sin llover",
+      "Nieve que se vuelve gris antes de tocar el suelo",
+      "Una noche despejada y gélida, con todas las chimeneas humeando"
+    ]
+  },
+  "cast": {
+    "Capitán Augustus Blackwood": [
+      "Llevé placa veinte años. Todavía sé qué puertas hay que echar abajo.",
+      "Hale hizo desaparecer esas pruebas. Lo vi con mis propios ojos.",
+      "La ginebra me ayuda a pensar. No me mires así.",
+      "Todo caso deja una huella, {hero}. Hasta los que se archivan."
+    ],
+    "Señorita Prudence Fairfax": [
+      "Un mismo nombre une tres muertes. Pienso publicarlo.",
+      "Cielo, en todos los salones de Londres hay un secreto. Y me han invitado a casi todos.",
+      "Lord Wyndham me enseñó cómo se fabrica un escándalo. Ahora le devuelvo el favor.",
+      "Dame una frase, {hero}. Solo una, y tu nombre saldrá en todos los periódicos."
+    ],
+    "Dr. Theodore Marlowe": [
+      "El arsénico deja firma, si sabes leer las uñas.",
+      "Mis ayudantes creen que he perdido el juicio. Seguramente mienten.",
+      "La Real Sociedad de Medicina dice que no sirvo para esto. Los muertos opinan otra cosa.",
+      "No pude salvar a aquel paciente. Pero todavía puedo decir quién lo envenenó."
+    ],
+    "Ivy Addams": [
+      "En los bajos fondos lo oigo todo. Casi todo cuesta un extra.",
+      "Un último golpe y desaparezco. Nadie me encuentra dos veces.",
+      "Ormsey me llama informante. Ormsey quiere decir cebo.",
+      "Quien me tendió la trampa está a punto de repetirlo. Esta vez no."
+    ],
+    "Sr. Jeremy Bentley": [
+      "La caridad es algo maravilloso, {hero}. Abre todas las puertas.",
+      "Todo el mundo tiene un precio. El mío, sencillamente, es más alto.",
+      "El primo Gregory tiene una memoria muy inoportuna. Y ningún precio.",
+      "Ven a la gala. Estará toda la gente que importa, y alguna que dejará de importar muy pronto."
+    ],
+    "Señorita Margaret Sterling": [
+      "Nombre a nombre. Así se arranca la podredumbre.",
+      "Mi hermana murió en un manicomio que, oficialmente, nunca existió.",
+      "Sir Alder Brackley tiene acciones de la miseria. Pienso leerlas en voz alta, en público.",
+      "Mi instinto nunca me ha mentido. La gente sí."
+    ],
+    "El estafador": [
+      "Confía en mí. Al final, todo el mundo lo hace.",
+      "Tengo muchas referencias, y todas inmejorables.",
+      "El dinero de los incautos tiene prisa por cambiar de dueño. Yo solo le abro la puerta.",
+      "Tienes cara de persona honrada, {hero}. Eso se puede arreglar."
+    ],
+    "El contrabandista": [
+      "Si cabe en un baúl, cruza una frontera.",
+      "Yo no pregunto qué hay en la caja. Tú tampoco deberías.",
+      "Hay un aduanero que daría lo que fuera por conocerme. Que se quede con las ganas.",
+      "Una vez perdí un cargamento. Todavía lo estoy pagando."
+    ],
+    "El ladrón de pisos altos": [
+      "Las cerraduras son solo sugerencias.",
+      "Si querían tenerlo bajo llave, no haberlo hecho tan bonito.",
+      "Una vez me atraparon y me dejaron ir. Todavía me pregunto por qué.",
+      "Deja una ventana abierta esta noche, {hero}. Yo me encargo del resto."
+    ],
+    "El falsificador": [
+      "Nada es original. Todo es una copia muy buena.",
+      "A tu firma le tiembla la te. Podría arreglártelo.",
+      "Dame una semana y un poco de té frío, y te doy una cédula real.",
+      "Hay un conservador de museo que conoce mi mano. Yo no piso los museos."
+    ],
+    "El chantajista": [
+      "Yo no amenazo, {hero}. Solo recuerdo.",
+      "Cada sobre lacrado es una promesa. Yo las cumplo.",
+      "El miedo sale más barato que la fuerza, y dura más.",
+      "Tengo un expediente de cada persona de esta sala. El tuyo es el más fino. De momento."
+    ],
+    "El falsificador de moneda": [
+      "Los grabadores del Banco son unos aficionados. Mira ese trazo.",
+      "Mis billetes son mejores que los suyos. Ese es todo el problema.",
+      "Toca el papel. Venga, tócalo. Eso es oficio.",
+      "Hay un banquero por ahí que me ahorcaría dos veces. Lo recuerdo con cariño."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} con una carta lacrada en negro, y no quiere decir quién la envía.",
+      "Un agente aporrea tu puerta: han sacado a {who} del río con vida, {#mood}.",
+      "{foe} manda una corona fúnebre a tu alojamiento. La tarjeta lleva tu nombre.",
+      "La niebla de {place} se traga un grito, luego una figura que corre, luego silencio.",
+      "{faction} consigue que te detengan, sin ruido y conforme a la ley: {goal}.",
+      "Tu {lost} figura como prueba en un asesinato del que no sabes nada.",
+      "Un vendedor de periódicos vocea un titular sobre {thread}. Sale tu nombre.",
+      "{nemesis} te deja una tarjeta de visita en la almohada mientras duermes.",
+      "{who} pierde el color al verte, y luego jura que no os conocéis de nada.",
+      "Aparece un segundo cadáver en {place}, colocado exactamente igual que el primero.",
+      "Acusan a {ally} del crimen, y las pruebas son muy convincentes.",
+      "Alguien ha imitado tu letra en una confesión sobre {thread}.",
+      "Un carruaje se detiene a tu lado {#when}. La puerta se abre. No baja nadie.",
+      "{faction} compra el periódico que estaba a punto de publicar la verdad.",
+      "Las farolas de la calle se apagan una a una, hasta llegar a tu puerta: {trouble}"
+    ],
+    "quiet": [
+      "{who} te manda una nota: té a las cuatro, y sin compañía.",
+      "Un chico te entrega un paquete sobre {thread}: un guante, una llave, un billete.",
+      "Con una copa de jerez delante, {who} recuerda un pequeño detalle sobre {place}.",
+      "La lluvia te retiene en casa con tus notas sobre {thread}, y empieza a asomar un patrón.",
+      "{ally} ha estado preguntando por los bajos fondos de tu parte, y trae un nombre.",
+      "Encuentras {#sign} entre las páginas de un himnario.",
+      "{who} quiere confesar algo, pero solo en la penumbra de una iglesia.",
+      "Una hora tranquila en {place}. En la mesa de al lado, alguien no sabe guardar un secreto: {rumour}",
+      "El correo trae una carta anónima sobre {thread}, con un leve olor a violetas.",
+      "{who} te pide que investigues un asunto sin importancia. Sí la tiene.",
+      "Llega un viejo expediente de Scotland Yard, con páginas arrancadas.",
+      "{who} desliza una papeleta de empeño bajo tu puerta, sin más explicación."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "En el café dicen que {x}.",
+      "En la cocina de los señores se sabe todo: {x}.",
+      "Ni una palabra a los periódicos, ¿eh? {X}.",
+      "Los cocheros lo comentaban: {x}.",
+      "Me lo contó una criada a la que se lo contó un lacayo: {x}.",
+      "En Fleet Street pagarían bien por esto: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "En Londres todo el mundo miente sobre algo. El truco es averiguar sobre qué.",
+      "Cada pista es una moneda, y ya he gastado demasiadas.",
+      "Cuidado con la niebla. Esconde cosas peores que carteristas.",
+      "La verdad cuesta dinero, y esta semana no me llega.",
+      "Yo no vi nada. Nunca veo nada. Por eso sigo respirando.",
+      "{#weather} No es noche de andar haciendo preguntas.",
+      "Siempre hay una carta. Encuentra la carta."
+    ],
+    "enemy": [
+      "Yo que tú dejaría de hacer preguntas. Son malas para la salud.",
+      "No encontrarás nada, {hero}. Ya me he asegurado de ello.",
+      "Buenas noches. Cuidado con la escalera al salir. Es muy empinada.",
+      "El río está lleno de gente lista."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una carta a medio quemar en la chimenea",
+      "una mancha de maquillaje en el marco de una puerta",
+      "una papeleta de empeño con el número arrancado",
+      "un olor a almendras amargas",
+      "la huella de una bota con el tacón remendado"
+    ],
+    "danger": [
+      "un degollador en la niebla",
+      "un coche de punto con las cortinillas echadas",
+      "una taza de té servida por un desconocido",
+      "un agente que ya ha cobrado"
+    ],
+    "offer": [
+      "un nombre dicho en confianza",
+      "una carta de presentación falsificada",
+      "una invitación al club Ashgrove",
+      "un sitio en la sesión de espiritismo"
+    ],
+    "oath": [
+      "Santo cielo",
+      "Por los huesos de San Elvan",
+      "Santos misericordiosos",
+      "Válgame Dios"
+    ],
+    "saying": [
+      "Cada pista es una moneda que se paga en dudas.",
+      "La niebla no lo esconde todo para siempre.",
+      "La casa más callada guarda el secreto más ruidoso.",
+      "Sigue el dinero, y cuidado con la escalera."
+    ],
+    "weather": [
+      "Esta noche hay niebla de la espesa. No te verás ni las botas.",
+      "Otra vez lluvia. El río vendrá crecido, y con lo que traiga.",
+      "La niebla sube de los muelles. No te apartes de las farolas."
+    ],
+    "word": [
+      "Los criados dicen que",
+      "En los cafés se cuchichea que",
+      "Los cocheros juran que",
+      "En Fleet Street dan por hecho que"
+    ]
+  },
+  "twist": [
+    "{X} estuvo en el lugar del crimen aquella noche, con otro nombre.",
+    "Todas las cartas señalan a {x}, y se escribieron para que alguien las encontrara.",
+    "{X} lleva años pagándole el alquiler a alguien, y nadie sabe por qué."
+  ]
+}

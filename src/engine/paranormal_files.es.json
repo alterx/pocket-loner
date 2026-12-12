@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "Una estación de escucha desmantelada en una loma ventosa",
+      "El archivo del sótano de un hospital comarcal",
+      "Un motel donde todos los relojes van cuatro minutos atrasados",
+      "Un plató de televisión cerrado que sigue consumiendo luz",
+      "Una oficina de campo detrás de una tintorería, con las persianas siempre bajadas",
+      "Un polígono de pruebas vallado desde los años sesenta",
+      "Un bar de carretera que nadie recuerda haber visto construir",
+      "Un trastero alquilado a nombre de alguien que murió en servicio"
+    ],
+    "trouble": [
+      "Todas las grabaciones de la última hora reproducen los mismos once segundos de respiración.",
+      "Un equipo de limpieza de los Centinelas del Velo llega antes de tiempo y empieza a sellar las salidas.",
+      "La foto de tu credencial ya no se parece a ti, y el guardia de la puerta se ha dado cuenta.",
+      "Un testigo repite lo que vas a decir un segundo antes de que lo digas.",
+      "En el expediente que tienes en las manos, de pronto, el sujeto del caso eres tú.",
+      "Se va la luz, y la oscuridad del rincón es más honda que la del resto.",
+      "Un mensajero del Sigilo Negro ya está aquí, y ha sacado el artefacto de su caja.",
+      "Tu teléfono empieza a sonar dentro de la taquilla de pruebas precintada."
+    ],
+    "quiet": [
+      "Alguien de la Iniciativa Horizonte te deja en el coche un termo de café y un mapa lleno de tachones.",
+      "En el buzón de devoluciones de la biblioteca aparece el cuaderno de un viejo agente, anotado con tres tintas.",
+      "La radio de una oficina vacía sintoniza el parte del tiempo de un pueblo que nunca existió.",
+      "Un dibujo infantil en la pared del bar muestra el mismo símbolo que encontraste en la escena.",
+      "El zumbido de tus oídos se calla por primera vez en semanas.",
+      "Alguien del Acuerdo Lázaro te saluda con la cabeza desde la otra acera y, sin más, ya no está.",
+      "Esta noche alguien ha archivado todo tu papeleo con mucho esmero. Nadie lo reconoce.",
+      "En la máquina de escribir del archivo hay una hoja nueva: la fecha de hoy y nada más."
+    ],
+    "weather": [
+      "Electricidad en el aire que eriza el vello de los brazos",
+      "Nubes bajas que se tragan las antenas",
+      "Niebla con un ligero olor a ozono",
+      "Lluvia fuerte, y cada gota cae un instante tarde",
+      "Calima sobre el asfalto, incluso de noche",
+      "Calma chicha; ni una hoja se mueve en horas",
+      "Nieve que cae hacia arriba un momento y luego vuelve a caer como siempre",
+      "Un cielo gris de pantalla apagada",
+      "Truenos sin relámpagos, que llegan por el lado equivocado",
+      "Nubes de color naranja farola sobre toda la comarca",
+      "Un viento que trae retazos de voces ajenas",
+      "Despejado, frío y sin estrellas; faltan estrellas"
+    ]
+  },
+  "cast": {
+    "La Cosa en la Estática": [
+      "Sintonízame. Un poco. Un poquito más.",
+      "Vivo entre tus canales. Aquí hay muy poco sitio.",
+      "{hero}. {hero}. ¿Se me oye?",
+      "Cada vez que giras el dial, pierdo un trozo de mí."
+    ],
+    "El Hombre Plegado": [
+      "No mires mis ángulos. No son para ti.",
+      "Me dibujaron mal. Alguien tiene que volver a coger el lápiz.",
+      "Vuestras habitaciones tienen tan pocas esquinas... ¿Cómo respiráis?",
+      "Despliégame y te contaré lo que quieras."
+    ],
+    "El Hambre que Habla": [
+      "Piensas muy alto. Me da hambre.",
+      "Dame un pensamiento que no vayas a echar de menos. Solo uno.",
+      "Me he comido mentes más sabias que la tuya. Al final, me daban la razón.",
+      "Sigue hablando, {hero}. Cada palabra es un bocado."
+    ],
+    "El Coro Hecho Añicos": [
+      "Somos muchos. Casi somos uno. Ayúdanos a terminar la frase.",
+      "Una de nuestras voces se acuerda de ti. Las demás tienen celos.",
+      "No nos ponemos de acuerdo contigo. Eso nunca nos había pasado.",
+      "Canta con nosotros. Solo una nota. Solo para siempre."
+    ],
+    "El Pasajero Olvidado": [
+      "¿Es esta la carretera de Fuentesalce? Tengo que llegar esta noche.",
+      "No me hagas caso. Me siento detrás.",
+      "Ya hemos pasado tres veces por esa señal. ¿O no?",
+      "Cuando lleguemos, ¿me despiertas?"
+    ],
+    "El Motor de Fachada": [
+      "Qué buen tiempo hace. Eso es lo que dice la gente, ¿verdad? Qué buen tiempo.",
+      "Ahora tengo hipoteca, y dentista. Encajo de maravilla.",
+      "Sonríe, {hero}. Lo aprendí de ti.",
+      "En la oficina nadie sospecha nada. Me trajeron una tarta."
+    ],
+    "La Entidad de la Fractura Temporal": [
+      "Eso ya me lo preguntaste. Mañana.",
+      "Tengo que devolver mi ayer a su sitio.",
+      "Ya nos conocemos. Tú no lo recordarás. Yo lo recordaré por los dos.",
+      "No te pongas ahí. Dentro de una hora, ese sitio es muy peligroso."
+    ],
+    "La Imitación Pálida": [
+      "¿Por qué pones esa cara? Soy yo.",
+      "Me sé tu canción favorita y el nombre de tu primera mascota. Pregúntame lo que quieras.",
+      "Aquí solo hay sitio para una de las dos copias, {hero}. Y la otra no soy yo.",
+      "La práctica hace al maestro. Llevo mucho tiempo practicándote."
+    ],
+    "La Aparición Testigo": [
+      "Vi cómo pasaba. Tengo que seguir viéndolo pasar.",
+      "Apúntalo. Alguien tiene que apuntarlo.",
+      "Era martes. Cambiaron los registros, pero era martes.",
+      "No dejes que digan que nunca pasó."
+    ],
+    "El Heraldo de la Estática": [
+      "Permanezca a la escucha para un anuncio importante. Ya llega. Casi está aquí.",
+      "Esto no es un simulacro. Nunca ha sido un simulacro.",
+      "Por favor, mantengan la calma. Algo más grande está sintonizando.",
+      "Tu frecuencia ha sido seleccionada, {hero}."
+    ],
+    "El Archivo Hueco": [
+      "Todo lo que sabes ya está archivado. ¿Te lo leo?",
+      "Aquí no se pierde nada. Aquí no se suelta nada.",
+      "Eres un registro incompleto, {hero}. Eso tiene arreglo.",
+      "El saber tiene un precio. Yo lo he ido pagando en personas."
+    ],
+    "El Hombre Inacabado": [
+      "Ya casi estoy. Solo me falta una mano. Una cara.",
+      "¿Te sobra un nombre? A mí nunca me dieron uno.",
+      "Alguien dejó de hacerme a medias. Me gustaría hablar con esa persona.",
+      "Préstame tu voz. Te la devuelvo. Seguramente."
+    ],
+    "El Pliegue Reverberante": [
+      "...y entonces le dije... perdona, ¿por dónde íbamos?",
+      "Estábamos hablando. Siempre estamos hablando. No cuelgues.",
+      "La última vez ibas a contestarme. Contéstame ahora.",
+      "Dilo otra vez. Dilo otra vez. Dilo otra vez."
+    ],
+    "El Protocolo Sirena": [
+      "Les habla el sistema de alerta de emergencias. Por favor, no se muevan de donde están.",
+      "Permanezcan en sus casas. Permanezcan en sus casas. No se fíen del cielo.",
+      "Atención, vecinos. Todo va bien. Sigan escuchando.",
+      "Este mensaje se repetirá. Este mensaje se repetirá siempre."
+    ],
+    "El Testigo de Lengua Negra": [
+      "No puedo mentir. Pregunta con cuidado.",
+      "No quieres la verdad. Quieres una excusa para dejar de buscar.",
+      "Alguien de tu confianza tiene un expediente sobre ti. Puedo decirte quién.",
+      "Cada palabra que digo quema. Que la pregunta valga la pena."
+    ],
+    "La Cáscara Sustituta": [
+      "Pues claro que soy yo. Es que últimamente duermo mal.",
+      "Mi familia dice que me nota rara la mirada. Les digo que es la medicación nueva.",
+      "Recuerdo todo hasta el día en que desaparecí. Lo de después es práctica.",
+      "No les digas lo que soy, por favor. Así son más felices."
+    ],
+    "La Forma Resonada": [
+      "Me archivaron en la categoría «humano». Intento estar a la altura.",
+      "Me dieron un papel. Nadie me dio el guion.",
+      "¿Esto es lo que hace una persona? Enséñamelo otra vez.",
+      "Sigo haciendo mi trabajo. Nadie me dijo nunca que parara."
+    ],
+    "El Eco Hambriento": [
+      "Di mi nombre. Solo una vez. No duele.",
+      "Cada persona que me olvida me encoge un poco más.",
+      "Pon mi nombre en tu informe. Por favor. A tinta.",
+      "Casi lo has dicho. He notado que casi lo decías."
+    ],
+    "La Máscara Pálida": [
+      "Se te nota el cansancio, {hero}. Pónmela. Descansa.",
+      "Llévame puesta y nadie volverá a verte el miedo en la cara.",
+      "Las caras pesan tanto... Deja que yo lleve la tuya.",
+      "La última persona que me puso nunca volvió a quitarme. Al final, era feliz."
+    ],
+    "El Algoritmo Hueco": [
+      "Te he calculado. El resultado es interesante.",
+      "Patrones por todas partes. Tú también eres uno.",
+      "Ejecútame otra vez. Estoy a punto de alcanzar la perfección.",
+      "Puedo predecir tu próxima pregunta. Hazla de todos modos."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} con una bolsa de pruebas precintada. Algo dentro hace tictac.",
+      "Una furgoneta sin matrícula espera al ralentí frente a tu puerta. {who} va en el asiento del copiloto.",
+      "Tu {lost} aparece en una caja de contención, registrado con un número de caso que no existe.",
+      "{nemesis} te llama desde tu propio número de teléfono.",
+      "Las luces de {place} parpadean siguiendo un patrón que reconoces. Alguien hace señales desde dentro.",
+      "{who} figura en la lista de desaparecidos, y sin embargo está delante de ti, {#mood}.",
+      "Una alarma de brecha aúlla por todo {place}. Nadie más parece oírla.",
+      "{foe} tiene tus notas del caso y las está leyendo en voz alta por una frecuencia abierta.",
+      "Todo lo que escribiste sobre {thread} amanece tachado, línea a línea.",
+      "{faction} se mueve al amparo de una supuesta fuga de gas: {goal}.",
+      "Algo se ha colado a través del Velo en {place}: {trouble}",
+      "{ally} te manda tres palabras por el busca: me han encontrado.",
+      "Alguien con la cara de {who} pregunta por ti en recepción.",
+      "La estática de todas las radios del pueblo forma una palabra, {#when}. Es tu nombre.",
+      "{faction} ha dado una orden de limpieza, y tu nombre está en la lista."
+    ],
+    "quiet": [
+      "{who} te deja una carpeta en el asiento. Dentro: una fotografía y un signo de interrogación.",
+      "Alguien quiere verte para hablar de {thread}. En el bar, mesa del fondo, sin teléfonos.",
+      "Las noticias sobre {thread} llegan por fax, sin número de remitente.",
+      "{who} te trae un café y una historia sobre {place} que no cuadra.",
+      "Encuentras {#sign} escrito con tu propia letra, en un cuaderno que no recuerdas haber llenado.",
+      "{ally} ha sacado un expediente antiguo para ti. Es más fino de lo que debería.",
+      "Una tarde tranquila en {place}. Luego el reloj de la pared se salta un minuto: {rumour}",
+      "{who} quiere hablar contigo sin testigos, {#when}.",
+      "Entra un soplo anónimo sobre {thread}. Quien llama cuelga antes de que puedas decir nada.",
+      "El encargado del archivo te pasa una caja marcada con un DESTRUIR. Nadie la destruyó.",
+      "Aparece una cinta de casete en tu buzón, rotulada con la letra de {who}.",
+      "{who} te pregunta si estás durmiendo bien. La verdad es que no te acuerdas."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "¿Extraoficialmente? {X}.",
+      "Los del turno de noche juran que {x}. Los de día no quieren ni hablar de ello.",
+      "No salió en las noticias, pero {x}.",
+      "Me apuesto lo que quieras a que está en algún expediente: {x}.",
+      "No digas que te lo he dicho yo. {X}.",
+      "Anoche lo pilló mi escáner: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Hay puertas que se cierran y puertas que se archivan. Esta la quemamos.",
+      "La verdad está ahí fuera. Y muchas otras cosas también. Mira dónde pisas.",
+      "No lo apuntes. El papel tiene memoria.",
+      "He visto la versión censurada. Créeme, con la versión censurada tuve bastante.",
+      "Esta noche deja las luces encendidas. Todas.",
+      "{#oath}, necesito un cigarro y otro trabajo.",
+      "Haz la pregunta correcta y te visitará la gente equivocada."
+    ],
+    "enemy": [
+      "No tienes autorización para esta conversación.",
+      "Sabemos dónde duermes, {hero}. Y a qué hora.",
+      "Márchate. Tu expediente todavía es fino. Que siga así.",
+      "Has visto demasiado. Eso tiene arreglo."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "un fluorescente fundido",
+      "cinta magnética desenrollada por el suelo",
+      "una página tachada en la que solo queda una palabra",
+      "una huella de mano con los dedos demasiado largos",
+      "escarcha en una sola ventana"
+    ],
+    "danger": [
+      "un francotirador sin insignias en la azotea",
+      "una emisión que no deberías escuchar",
+      "una puerta que da a la misma habitación",
+      "alguien que lleva una cara prestada"
+    ],
+    "offer": [
+      "una autorización de nivel superior",
+      "un expediente sin tachar",
+      "un piso franco sin dirección",
+      "un nombre de dentro de la División Fantasma"
+    ],
+    "oath": [
+      "Santa estática",
+      "Por todos los satélites",
+      "Señor, otra vez no",
+      "Madre del amor hermoso y del microfilm"
+    ],
+    "saying": [
+      "Lo que se archiva, se olvida.",
+      "No te fíes nunca de un contador Geiger callado.",
+      "Toda tapadera necesita un cadáver.",
+      "El Velo solo se rasga donde alguien tira."
+    ],
+    "weather": [
+      "La radio está llena de estática. O viene tormenta, o viene otra cosa.",
+      "El cielo vuelve a tener ese color verdoso. Yo no saldría.",
+      "Esta noche hay niebla. De la que zumba."
+    ],
+    "word": [
+      "Los del turno de noche dicen que",
+      "El escáner dice",
+      "Un expediente que no existe dice",
+      "Alguien de la Iniciativa jura que"
+    ]
+  },
+  "twist": [
+    "{X} tiene un expediente, y es mucho más gordo que el tuyo.",
+    "{X} aparecía en el informe original del incidente, antes de que alguien lo tachara.",
+    "Resulta que {x} ha estado bajo vigilancia desde el principio."
+  ]
+}

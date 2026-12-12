@@ -1,0 +1,219 @@
+{
+  "tables": {
+    "place": [
+      "Un bar clandestino tras una barbería, donde la orquesta toca en tono menor",
+      "Las estanterías restringidas de la biblioteca de la Universidad de Miskatonic",
+      "Un muelle envuelto en niebla en Kingsport, con la marea baja",
+      "Una granja de Dunwich con las ventanas de arriba tapiadas desde dentro",
+      "Una casa de huéspedes en Innsmouth cuyo patrón nunca parpadea",
+      "La sala de lectura de un club de caballeros con el piso de arriba cerrado con llave",
+      "Una polvorienta librería de viejo en Providence, que huele a moho y a tabaco de pipa",
+      "La hemeroteca de un periódico, llena de recortes amarillentos",
+      "Un faro cuyo farero escribe cartas a nadie",
+      "La sala de un sanatorio donde todos los pacientes dibujan el mismo símbolo",
+      "La sala de espera de una estación en un ramal cerrado en 1912",
+      "Un observatorio universitario cuyo telescopio apunta a un trozo de cielo vacío",
+      "Una cripta inundada bajo una iglesia colonial",
+      "Un almacén de la Fundación Blackwood lleno de cajas con hallazgos de expediciones",
+      "Un hotel de playa fuera de temporada, con todas las habitaciones vacías menos la tuya",
+      "Un laboratorio en un sótano con las paredes cubiertas de ecuaciones a tiza",
+      "Una colina coronada de piedras erguidas sobre un pueblo moribundo",
+      "El camarote de un vapor en una travesía que dura un día de más",
+      "Una delegación de la Oficina de Investigación con las persianas siempre bajadas",
+      "La trastienda de una casa de empeños llena de objetos que nadie empeñó",
+      "Una fábrica textil abandonada donde los telares aún traquetean de noche",
+      "Una mansión en lo alto del acantilado con un observatorio para estrellas que no salen en ningún catálogo",
+      "Una capilla de la Orden Esotérica de Dagon junto a los muelles, con las ventanas pintadas",
+      "Un club de jazz en Boston donde nadie sabe quién compuso las canciones de la cantante",
+      "Una marisma al anochecer, con luces que se mueven a ras del agua",
+      "El almacén de un museo, con cajas selladas por una finca que ya no existe",
+      "Un viejo cementerio cuyas lápidas más antiguas son anteriores al pueblo",
+      "El archivo de un hospital, con cajones rotulados con enfermedades que no existen",
+      "Una sede de la Secta de la Sabiduría Estelar disfrazada de sociedad de conferencias",
+      "Un restaurante de carretera en un cruce que no figura en ningún mapa"
+    ],
+    "trouble": [
+      "Un testigo al que interrogaste ayer aparece flotando en el puerto, con una sonrisa.",
+      "El libro que tomaste prestado ha reescrito su último capítulo, y tu nombre sale en él.",
+      "Unas figuras encapuchadas te siguen desde la estación, nunca más cerca, nunca más lejos.",
+      "La policía decide que todas las sospechas apuntan a ti.",
+      "Tus manos empiezan a dibujar el símbolo anguloso sin tu permiso.",
+      "La marea sube demasiado deprisa, y algo nada con ella.",
+      "Un caballero del Crepúsculo Plateado te ofrece hacerte miembro, y negarte no es una opción.",
+      "Las estrellas que ves por la ventana están en el sitio equivocado."
+    ],
+    "quiet": [
+      "Una bibliotecaria amable te prepara un té y no hace preguntas sobre la sección restringida.",
+      "Pasas una tarde en el cine, riéndote con una comedia, y casi olvidas.",
+      "Llega la carta de una vieja amistad, llena de noticias corrientes.",
+      "Un pescador te enseña los nudos de siempre y no menciona el arrecife.",
+      "Nieva sobre Arkham y el pueblo parece una postal.",
+      "Encuentras una flor prensada en un libro prohibido, y una nota de amor de 1789.",
+      "Una orquesta de jazz toca hasta el amanecer y, durante un rato, el mundo es solo música.",
+      "Un empleado de la Fundación Blackwood te pasa en silencio un cheque y una advertencia."
+    ],
+    "weather": [
+      "Niebla marina subiendo por las calles del puerto",
+      "Una llovizna fría que sabe a sal",
+      "Un cielo demasiado despejado, con demasiadas estrellas",
+      "Un calor de verano pesado que huele a marisma",
+      "Viento que gime sobre las colinas, casi con voz",
+      "Nieve que amortigua cada paso",
+      "Truenos sobre las colinas, y ni una gota de lluvia",
+      "Un crepúsculo verdoso que dura demasiado",
+      "Una luna baja e hinchada sobre el arrecife",
+      "Hojas de otoño que corretean a tu espalda como si algo te siguiera",
+      "Un mar de fondo gris del Atlántico golpeando el rompeolas",
+      "Un aire tan quieto que se oye el mar a millas tierra adentro"
+    ]
+  },
+  "cast": {
+    "Acólito del culto": [
+      "Cuando las estrellas estén en su sitio, desearás haber escuchado.",
+      "La Orden cuida de los suyos. ¿Tú tienes a alguien, {hero}?",
+      "Antes era oficinista. Ahora tengo un propósito.",
+      "Deja el libro. Vete. Es la única amabilidad que me está permitida."
+    ],
+    "Profundo": [
+      "El mar recuerda. El mar tiene paciencia.",
+      "Tu sangre huele a sal, {hero}. ¿Has mirado bien tu árbol genealógico?",
+      "Baja al arrecife. Bajo el frío, el agua es cálida.",
+      "Estábamos aquí antes que vuestros puertos. Seguiremos aquí después."
+    ],
+    "Ghoul": [
+      "El aire fresco está sobrevalorado. Baja. Tenemos historias.",
+      "Los muertos nos cuentan cosas. Casi todos se quejan.",
+      "No corras, {hero}. Conocemos cada túnel bajo este pueblo.",
+      "Una vez fuimos humanos. Algunos todavía lo somos, los domingos."
+    ],
+    "Yith": [
+      "Este cuerpo es prestado. Lo devolveré casi intacto.",
+      "He leído tu futuro en nuestro archivo. Es una entrada breve.",
+      "Vuestro siglo es tan ruidoso. Y tan breve.",
+      "No te alarmes, {hero}. Solo estamos catalogando tu mente."
+    ],
+    "Mi-Go": [
+      "Tu cerebro es un instrumento notable. Nos gustaría tomarlo prestado.",
+      "Hemos viajado muy lejos para estudiarte. No te muevas, por favor.",
+      "Imitar vuestra habla es difícil. Vuestros gritos, mucho más fácil.",
+      "El frío entre las estrellas es agradable. Podrías verlo desde dentro de un cilindro."
+    ],
+    "Cirujano mi-go": [
+      "El procedimiento es indoloro. Lo que viene después es cuestión de perspectiva.",
+      "Túmbate, por favor. La primera incisión siempre es la más interesante.",
+      "Otro sujeto ha escapado antes de terminar. Inaceptable.",
+      "Tu conciencia se conservará, {hero}. Lo demás es opcional."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, aferrando un libro que no debería existir.",
+      "Un barco atraca en {place} sin tripulación, y en la lista de pasaje solo figura {who}.",
+      "{foe} ha encontrado tus notas, y ahora todas las páginas llevan el mismo símbolo.",
+      "{faction} se reúne {#when}. Entre los cánticos, por fin lo entiendes: {goal}.",
+      "{faction} compra el edificio donde vives. El nuevo contrato tiene una cláusula: {goal}.",
+      "Esta noche las estrellas se alinean sobre {place}, y quien está en el círculo es {who}.",
+      "{nemesis} te envía un paquete: páginas con tu propia letra, fechadas la semana que viene.",
+      "{who} despierta hablando un idioma que no conoce nadie vivo.",
+      "{ally} llama desde una cabina de Innsmouth, y la línea se llena de ruido de agua: {trouble}",
+      "Te devuelven tu {lost} por correo, desde una dirección que ardió en 1890.",
+      "Un profesor de Miskatonic muere en mitad de una clase, y sus últimas palabras fueron sobre {thread}.",
+      "La marea baja en {place} y no vuelve a subir. Algo espera de pie sobre la arena.",
+      "{who} empieza a frecuentar un club de caballeros, y vuelve a casa oliendo a incienso y a agua de mar.",
+      "La Oficina de Investigación te pregunta por {who}. Ya conocen las respuestas.",
+      "Todos los relojes del pueblo se paran {#when}: {trouble}"
+    ],
+    "quiet": [
+      "Una bibliotecaria de Miskatonic te pasa una ficha sobre {thread} y luego finge no conocerte.",
+      "{who} escribe desde el extranjero. El matasellos es de una ciudad que se hundió hace siglos.",
+      "Una vieja fotografía de {place} muestra un edificio que hoy no está.",
+      "{faction} publica un anuncio cifrado en el periódico de la mañana: {goal}.",
+      "En el bar clandestino la conversación vuelve siempre a lo mismo: {rumour}",
+      "Un anticuario tiene tu {lost} en su catálogo, como pieza de museo.",
+      "Sueñas con {place} bajo el mar y te despiertas con sal en los labios.",
+      "{who} te envía flores. La tarjeta está firmada con una letra que no reconoces.",
+      "Una nota al margen de un libro de la biblioteca menciona a {who} por su nombre, en tinta de 1820.",
+      "La radio pone una melodía que {who} solía silbar, y luego solo estática.",
+      "Alguien con una letra muy pulcra ha reordenado tus notas sobre {thread}.",
+      "Una velada tranquila, pero no puedes dejar de pensar en {thread}."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Los periódicos no lo publicarán.",
+      "Un marinero de los muelles jura que {x}.",
+      "En el comedor de profesores se hizo el silencio cuando alguien lo mencionó: {x}.",
+      "Baja la voz. {X}.",
+      "{X}. La Oficina ya anda husmeando.",
+      "Ha llegado una carta de Dunwich. Dice que {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Hay libros que mejor dejarlos en la estantería. Casi todos, en realidad.",
+      "No bajes a la orilla cuando oscurezca.",
+      "El mundo es más viejo de lo que admiten los profesores.",
+      "{#weather} Quédate en casa esta noche, si tienes juicio.",
+      "Dejé de leer las estrellas. Empezaron a leerme a mí.",
+      "La ley seca es el menor de los secretos de este pueblo.",
+      "{#oath}, ¿has oído eso?"
+    ],
+    "enemy": [
+      "Has leído demasiado, {hero}. Se te nota en los ojos.",
+      "La Orden te manda saludos. Y su cuchillo.",
+      "Haz una pregunta más y te responderán las estrellas.",
+      "Nadie te encontrará. El mar es muy profundo."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una huella mojada con los dedos palmeados",
+      "un símbolo a tiza que duele mirar",
+      "una página arrancada de un viejo grimorio",
+      "arena en una habitación lejos del mar",
+      "una carta estelar con una estrella rodeada en rojo"
+    ],
+    "danger": [
+      "un cultista con una hoja escondida",
+      "una marea que sube demasiado deprisa",
+      "un libro que te lee a ti",
+      "una procesión encapuchada en la niebla",
+      "algo inmenso bajo el arrecife"
+    ],
+    "offer": [
+      "una llave de las estanterías restringidas",
+      "una traducción que nadie más pudo terminar",
+      "un billete para salir de Innsmouth",
+      "un amuleto protector de origen incierto",
+      "una carta de presentación para la Orden"
+    ],
+    "oath": [
+      "Que el cielo nos proteja",
+      "Dios misericordioso",
+      "Por todo lo sagrado",
+      "Señor, ten piedad"
+    ],
+    "saying": [
+      "Algunas puertas se cierran por algo.",
+      "El mar no devuelve nada que quiera quedarse.",
+      "Lo que saben las estrellas no debería saberlo nadie.",
+      "La curiosidad entierra a algo más que gatos."
+    ],
+    "weather": [
+      "Otra vez niebla del puerto. Echa el cerrojo.",
+      "Demasiadas estrellas esta noche. Corre las cortinas.",
+      "Esta semana la marea va mal. Los pescadores no salen.",
+      "Truena sobre Dunwich y no cae ni una gota."
+    ],
+    "word": [
+      "En los muelles dicen",
+      "Los profesores susurran",
+      "Una carta sin firma asegura",
+      "Las viejas familias cuentan"
+    ]
+  },
+  "twist": [
+    "{X} aparece en un libro escrito hace siglos.",
+    "De algún modo, todo lo de {x} depende de la alineación de las estrellas.",
+    "La Fundación Blackwood lleva tiempo financiando en silencio todo lo que rodea a {x}."
+  ]
+}

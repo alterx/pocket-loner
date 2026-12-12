@@ -1,0 +1,12 @@
+{
+  "secret": [
+    {"en": "runs contraband in a hidden compartment", "es": "pasa contrabando en un compartimento oculto"},
+    {"en": "owes a crime boss half a ship", "es": "le debe media nave a un capo del crimen"},
+    {"en": "found alien ruins and never reported them", "es": "encontró unas ruinas alienígenas y nunca dio parte"},
+    {"en": "has been flying without a permit for years", "es": "lleva años volando sin permiso"},
+    {"en": "caused the FTL accident everyone blames on someone else", "es": "provocó el accidente de FTL que todos achacan a otra persona"},
+    {"en": "knows a smuggler's run nobody else has charted", "es": "conoce una ruta de contrabando que nadie más ha cartografiado"},
+    {"en": "has warrants out in three systems", "es": "tiene órdenes de captura en tres sistemas"},
+    {"en": "was born on a world that no longer exists", "es": "nació en un mundo que ya no existe"}
+  ]
+}

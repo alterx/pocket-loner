@@ -1,0 +1,168 @@
+{
+  "tables": {
+    "place": [
+      "Un muelle de dirigibles negro de carbón, meciéndose en su mástil de amarre",
+      "La sala de lectura de una biblioteca de relojería, con escaleras sobre raíles",
+      "La bocamina de un Barón Negro, con la rueda del pozo chirriando",
+      "El escondite de los rompenieblas dentro de un gasómetro abandonado",
+      "Un salón de baile de la Liga Neoindustrial iluminado por arañas de vapor",
+      "Un campo de pruebas de la Vanguardia de Hierro marcado por los cañonazos",
+      "El observatorio de los cartógrafos astrales, con la cúpula abierta a manivela",
+      "Una oficina de patentes donde los escribientes guardan los planos como oro",
+      "Un embarcadero fluvial de vapores, cargado de humo de carbón",
+      "La tienda de un perista del Sindicato de la Relojería, llena de curiosidades que hacen tictac",
+      "La sala de máquinas de un tren terrestre, una de esas serpientes de hierro",
+      "Un taller de autómatas con sirvientes a medio montar colgados de ganchos",
+      "Un anfiteatro de los ingenieros mecánicos, en plena demostración",
+      "Una taberna obrera negra de hollín al pie de las chimeneas de la fábrica",
+      "Una sala de clasificación del correo neumático, con tubos silbando en lo alto",
+      "Un bosque de chimeneas sobre los tejados de Londres",
+      "Una estación de dirigibles en las llanuras de la frontera americana",
+      "Un teatro de autómatas parisino entre dos funciones",
+      "La barquilla de un globo de recreo por encima del smog",
+      "La sala de imprentas de la Gaceta del Engranaje y Brújula, con las prensas tronando"
+    ],
+    "trouble": [
+      "La aguja del manómetro entra en rojo, y alguien ha soldado la válvula de seguridad.",
+      "Un ladrón del Sindicato de la Relojería cambia tus planos por papel en blanco.",
+      "Un traje de combate de la Vanguardia de Hierro avanza por la calle mayor con el piloto inconsciente.",
+      "La bolsa de gas del dirigible se rasga con el viento cruzado, y el suelo queda muy lejos.",
+      "Los guardias de un Barón Negro cierran las puertas de la mina contigo dentro.",
+      "Tu autómata se detiene a medio trabajo, y de su pecho cae una extraña tarjeta perforada.",
+      "En la oficina de patentes te dicen que tu invento ya está registrado, por otra persona, desde ayer.",
+      "Una bomba de los rompenieblas estalla antes de tiempo, y la calle entera desaparece en una niebla negra."
+    ],
+    "quiet": [
+      "La Gaceta publica tu nombre en los anuncios por palabras, junto a una cifra que solo tú sabrías leer.",
+      "Una vieja ingeniera te enseña a ajustar un regulador de oído.",
+      "Tu familiar se queda sin vapor, y pasas la tarde rellenándolo y engrasándolo.",
+      "Pasa un globo de los cartógrafos astrales soltando octavillas sobre un cometa nuevo.",
+      "Un pilluelo te vende un engranaje de latón con un escudo que no conoces.",
+      "Llega una invitación de la Liga Neoindustrial, con cantos dorados; los anteojos son opcionales.",
+      "El smog se levanta una tarde, y la ciudad ve el cielo azul por primera vez en años.",
+      "En una casa de empeños encuentras una caja de música que toca una melodía cifrada."
+    ],
+    "weather": [
+      "Un smog amarillo tan espeso que se puede saborear",
+      "Lluvia negra de carbón que mancha todos los cuellos",
+      "Un viento fresco de altura, bueno para navegar",
+      "Una tormenta que chisporrotea entre los mástiles de amarre",
+      "Niebla de vapor que sube del río al amanecer",
+      "Un cielo despejado de los que casi nunca se ven, azul y limpio",
+      "Nieve salpicada de hollín sobre los tejados",
+      "Aire quieto y caliente, cargado de humo de máquinas",
+      "Rachas que hacen girar todas las veletas",
+      "Un frente de tormenta que se alza en el horizonte como una muralla",
+      "Llovizna que sisea sobre las calderas calientes",
+      "Aire fino y frío por encima de las nubes"
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, aferrando un plano por el que alguien mataría.",
+      "{foe} ha contratado a un asesino de relojería, y ya tiene tu rastro.",
+      "Revienta una caldera en {place}, y la metralla lleva una marca de fabricante que conoces.",
+      "{faction} presenta una máquina nueva ante una multitud entusiasmada. El objetivo: {goal}.",
+      "{faction} actúa contra sus rivales, {#when}. El objetivo: {goal}.",
+      "{ally} sigue a bordo de un tren terrestre desbocado, y alguien ha cortado los frenos.",
+      "{nemesis} ha patentado la obra de tu vida, y los tribunales le dan la razón.",
+      "El dirigible da un bandazo cuando los garfios muerden la borda: {trouble}",
+      "Un autómata sale del smog con tu nombre grabado en una placa de latón.",
+      "La edición matinal de la Gaceta te acusa de sabotaje. Todos los guardias tienen un ejemplar.",
+      "En los túneles del carbón, {#when}: {trouble}",
+      "{foe} te reta a un duelo de inventos, y el taller de quien pierda arderá.",
+      "Se parte un mástil de amarre en {place}, y un dirigible queda a la deriva sobre la ciudad.",
+      "Alguien ha dado cuerda a todos los relojes en {place} para que suenen a la vez: {trouble}",
+      "Llega un tubo neumático de {ally}, todavía caliente, con una sola palabra: sabotaje."
+    ],
+    "quiet": [
+      "{who} te invita a tomar el té, servido por un mayordomo de relojería que siempre olvida el azúcar.",
+      "{ally} trastea con tu equipo a la luz de gas mientras tararea una vieja canción de cabaret.",
+      "La Gaceta publica un largo artículo sobre {thread}. Casi todo es falso. No todo.",
+      "Sobre el smog, en {place}, las estrellas brillan y los motores callan.",
+      "{who} te enseña el boceto de una máquina voladora que no debería poder volar.",
+      "{#word}: {rumour}",
+      "Tu familiar mecánico te trae un regalo: una llave, un botón y una cuchara torcida.",
+      "{ally} te manda un mensaje por tubo neumático: una invitación y una flor prensada.",
+      "Una noche en la biblioteca de relojería te descubre una nota al pie sobre {thread}.",
+      "{who} {#wants}, entre una bandeja de ostras y una cafetera bien cargada.",
+      "Los silbatos de las fábricas callan por un día de fiesta, y toda la ciudad respira.",
+      "En {place}, una vieja ingeniera te cuenta cómo sonaba la primera máquina."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "La Gaceta dice que {x}. La Gaceta dice muchas cosas.",
+      "{#word}: {x}. Hazme caso, detrás hay una patente.",
+      "{X}. No hay ingeniero en la ciudad que no hable de ello.",
+      "En los muelles juran que {x}.",
+      "{X}. Y el carbón ha vuelto a subir, cómo no.",
+      "Lo trajo el globo de un cartógrafo: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "El vapor es buen criado y mal amo.",
+      "Cuidado con los dedos cerca de los engranajes. No les importa de quién sean.",
+      "El carbón, otra vez más caro. Los Barones Negros se estarán comprando otro dirigible.",
+      "Mi autómata tiene mejores modales que media Liga.",
+      "¡{#oath}! Hoy el smog está tan espeso que una cuchara se tendría de pie.",
+      "Todo invento es la cabezonería de alguien, fundida en latón.",
+      "Patentes, patentes. En mis tiempos, construías el trasto y listo."
+    ],
+    "enemy": [
+      "Tu invento es tosco. Como tú.",
+      "Me quedaré con tu taller, tus patentes y tus anteojos.",
+      "Los Barones son dueños del carbón. Sin carbón no eres nada.",
+      "Una vuelta a esta llave y todo el artefacto vuela por los aires, contigo encima."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una mancha de aceite de motor reciente",
+      "un engranaje de latón con los dientes limados",
+      "una tarjeta perforada chamuscada",
+      "una huella negra de polvo de carbón"
+    ],
+    "danger": [
+      "una caldera al límite",
+      "un centinela de relojería de ronda",
+      "una fuga de gas en la oscuridad",
+      "los matones a sueldo de un Barón Negro"
+    ],
+    "offer": [
+      "una litera en un dirigible",
+      "un plano robado",
+      "un saco de buen carbón",
+      "una patente firmada y sellada"
+    ],
+    "oath": [
+      "Por todos los engranajes y pistones",
+      "Por las barbas de Babbage",
+      "Engranajes y juntas",
+      "Vapor y truenos"
+    ],
+    "saying": [
+      "El vapor no espera a nadie.",
+      "Perno flojo hoy, caldera reventada mañana.",
+      "Hasta la máquina más lista necesita carbón.",
+      "Mide dos veces y remacha una."
+    ],
+    "weather": [
+      "Se asienta el smog. Ten los anteojos a mano.",
+      "Hoy sopla buen viento en las alturas. Día de dirigibles.",
+      "Se prepara tormenta. A los rayos les encantan los mástiles de amarre.",
+      "Esta noche llueve carbón. Tu cuello no sobrevivirá."
+    ],
+    "word": [
+      "Informa la Gaceta",
+      "Comentan los ingenieros",
+      "En los muelles se dice",
+      "Jura un aeronauta"
+    ]
+  },
+  "twist": [
+    "Una patente secreta registrada hace años lo vincula todo con {x}.",
+    "Todo era un experimento, y {x} era el banco de pruebas.",
+    "El Sindicato de la Relojería lleva tiempo moviendo los hilos en torno a {x}."
+  ]
+}

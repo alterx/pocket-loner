@@ -1,0 +1,12 @@
+{
+  "secret": [
+    {"en": "left the rest of their party behind on the lower level", "es": "abandonó al resto de su grupo en el nivel inferior"},
+    {"en": "has a map of the dungeon and has never shared it", "es": "tiene un mapa de la mazmorra y nunca lo ha enseñado"},
+    {"en": "has been down here far longer than anyone thinks", "es": "lleva aquí abajo mucho más tiempo del que nadie cree"},
+    {"en": "set some of the traps on this level", "es": "puso algunas de las trampas de este nivel"},
+    {"en": "is afraid of the dark and hides it badly", "es": "le tiene miedo a la oscuridad y lo disimula fatal"},
+    {"en": "sold out the last expedition to the monsters below", "es": "vendió a la última expedición a los monstruos de abajo"},
+    {"en": "carries a cursed coin from the deepest vault", "es": "lleva una moneda maldita de la cámara más profunda"},
+    {"en": "hears the dungeon whisper, and sometimes answers", "es": "oye susurrar a la mazmorra, y a veces le contesta"}
+  ]
+}

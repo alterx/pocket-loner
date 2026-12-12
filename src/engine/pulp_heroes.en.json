@@ -1,0 +1,386 @@
+{
+  "tables": {
+    "place": [
+      "A speakeasy that never closed, behind a florist's cold room",
+      "The radio tower on top of the Gazette building, red light blinking",
+      "A rail yard at three in the morning, boxcars sealed with lead tags",
+      "An alley strung with laundry behind the fish market",
+      "The mezzanine of a shuttered picture palace",
+      "A zeppelin mooring deck, wind howling through the girders",
+      "A soup kitchen in a church basement, steam on the windows",
+      "The City Hall records annex, after the cleaners have gone"
+    ],
+    "trouble": [
+      "A tommy gun opens up from a passing sedan, and the street empties.",
+      "The police arrive, and the commissioner's people have orders to shoot the masked one on sight.",
+      "Your informant is pulled out of the river with a nickel in their mouth.",
+      "A radio broadcast tells the whole city where your hideout is.",
+      "The hostage is wired to a bomb with a clock face, and the hands are moving.",
+      "A rival masked vigilante drops in, after the same target.",
+      "The building is condemned, and the fire escape tears loose under you.",
+      "Someone has framed you for the bank job, with your calling card left at the scene.",
+      "A hypnotised crowd turns towards you as one.",
+      "The bridge is rising, and the getaway car is speeding towards the gap.",
+      "Your brakes have been cut, and the street runs straight down to the docks.",
+      "The witness recognises your voice from your daytime life.",
+      "A gas canister rolls across the floor, hissing green.",
+      "Reporters' flashbulbs pop, and your mask is slipping.",
+      "The judge frees the suspect on a technicality, and the suspect waves at you on the way out.",
+      "The dockers lock the gates, and they're carrying hooks and lengths of pipe.",
+      "The zeppelin casts off with you still on the gangway.",
+      "The safe you cracked was empty, and the alarm was a silent one.",
+      "Fire breaks out in the tenement, and the gang has nailed the doors shut.",
+      "Your ally's car is parked outside the villain's hideout."
+    ],
+    "quiet": [
+      "A shoeshine kid tells you which cars have been parked outside the judge's house.",
+      "The late edition of the Gazette carries a classified ad written in your code.",
+      "The waitress at the all-night diner keeps your coffee hot and asks no questions.",
+      "The rain stops, and for once the city looks almost clean.",
+      "A beat cop slips you a carbon copy of a report that was never filed.",
+      "A jazz band plays a slow number for the dead, and the whole club goes quiet.",
+      "An anonymous envelope holds the key to a locker at Union Station.",
+      "A pigeon on your windowsill carries a tiny tube with a message inside."
+    ],
+    "weather": [
+      "Rain slicking the asphalt under neon",
+      "Smog that turns the streetlights to smears",
+      "A cold snap that freezes the gutters",
+      "August heat; every window open and every radio on",
+      "Steam boiling up from the manholes",
+      "Sleet blowing in off the river",
+      "A thunderstorm rattling the skyscraper windows",
+      "Coal smoke hanging low over the tenements",
+      "Fog creeping up from the docks",
+      "A muggy night without a breath of wind",
+      "First snow, already grey with soot",
+      "Wind howling between the towers"
+    ]
+  },
+  "cast": {
+    "Criminal Mastermind": [
+      "Every piece on the board is mine. Including you, if you'd only see it.",
+      "You stopped one plan. I had nine.",
+      "This city needs a firm hand, {hero}. Mine.",
+      "My bodyguards are loyal, my lawyers are better, and my patience is gone."
+    ],
+    "Corrupt Police Commissioner": [
+      "Evidence has a funny way of getting lost around here.",
+      "I run a clean department. Exactly as clean as I need it.",
+      "One more stunt, vigilante, and I'll hang a murder on you.",
+      "Everyone in this precinct owes me something."
+    ],
+    "Cult High Priest": [
+      "The stars over the city are aligning. Can't you feel it?",
+      "Kneel, and the Dark One will remember your face kindly.",
+      "Your guns are toys before what's coming.",
+      "Every soul in this city is a candle. I mean to light them all."
+    ],
+    "Mad Scientist": [
+      "Humanity is a rough draft. I'm writing the final edition.",
+      "Hold still. This will only hurt for the rest of your life.",
+      "The serum works. The side effects are being studied.",
+      "They called me unethical. I call it progress."
+    ],
+    "Crime Boss Enforcer": [
+      "Nothing personal. The boss pays, I deliver.",
+      "I've got a hundred rounds and the whole night.",
+      "Professionals don't miss twice.",
+      "Walk away, {hero}. I'd hate to waste a bullet on a hero."
+    ],
+    "Crooked Judge": [
+      "Order in my court. My court, my order.",
+      "Justice is blind, {hero}. I just tell it where to walk.",
+      "I'll take that case under advisement. Along with the envelope.",
+      "Bail is set at whatever you can't afford."
+    ],
+    "Foreign Spy": [
+      "Your country's secrets are poorly guarded. It's almost insulting.",
+      "I serve my nation. You serve yours. Let's not make it personal.",
+      "The radio in my suitcase hears everything.",
+      "I have six passports, {hero}. None of them is mine."
+    ],
+    "Industrialist Tycoon": [
+      "Unions, vigilantes, reporters. Costs of doing business.",
+      "I own the factory, the paper and the senator. What do you own?",
+      "Progress has a price, and someone else always pays it.",
+      "My private security is better armed than the National Guard."
+    ],
+    "Asylum Escapee": [
+      "The doctors said I'd never get out. The doctors said a lot of things.",
+      "I remember every name on every chart. Every single one.",
+      "They'll answer for what they did in that basement.",
+      "Don't send me back. Please. Anything but that."
+    ],
+    "Black Market Smuggler": [
+      "You want it, I can get it. You don't ask where from.",
+      "The coast guard's on my payroll. So's the harbour master.",
+      "Who's that behind you? Never mind. Just nerves.",
+      "Cash only, {hero}. Trust is too expensive."
+    ],
+    "Occult Assassin": [
+      "The prophecy has your name in it. I'm sorry.",
+      "I walk where the shadows go. You can't follow.",
+      "I am bound by rules older than this city. Be grateful.",
+      "Hold up a holy symbol if you like. It only buys you a minute."
+    ],
+    "Corrupt Reporter": [
+      "The truth? The truth doesn't sell papers.",
+      "Give me a quote, or I'll make one up for you.",
+      "My sponsors like you better as a villain, {hero}. So that's what you are.",
+      "Buy me a drink and I'll tell you tomorrow's headline."
+    ],
+    "Gang Lieutenant": [
+      "This is our block. You're trespassing.",
+      "The boss says I'm next in line. You're in my way.",
+      "Say that again. I dare you.",
+      "Respect, {hero}. That's all I want. That and your wallet."
+    ],
+    "Deranged Inventor": [
+      "Welcome to my workshop. Mind the tripwire. No, the other one.",
+      "The perfect machine kills elegantly. Watch.",
+      "You think your gadgets are clever? Adorable.",
+      "Every death trap needs a tester, {hero}."
+    ],
+    "Hypnotist Villain": [
+      "Look into the watch. Back and forth. Back and forth.",
+      "The mayor dances whenever I snap my fingers.",
+      "Your will is strong, {hero}. That makes it more fun to bend.",
+      "Don't look away. Why would you ever want to look away?"
+    ],
+    "Socialite Spy": [
+      "Darling, secrets are the only jewellery that never goes out of style.",
+      "Every party is a battlefield. I simply dress better for it.",
+      "Half the cabinet told me their secrets. Over cocktails.",
+      "Pearls are lovely, {hero}. These ones are also poisoned."
+    ],
+    "Rogue Detective": [
+      "I carry a badge. That makes me right.",
+      "There are things in my past that would hang me. Don't dig.",
+      "I plant evidence like a gardener. Carefully, and in season.",
+      "Internal Affairs can't touch me. Neither can you."
+    ],
+    "Cult Assassin": [
+      "The faithful have judged you, heretic.",
+      "My blade is blessed. Yours is merely sharp.",
+      "I do not hate you. I obey.",
+      "Pray, {hero}. It changes nothing, but pray."
+    ],
+    "Political Fixer": [
+      "Elections are won before the first ballot is cast.",
+      "I've got a file on every alderman in this city.",
+      "A permit? A pardon? A name cleared? Everything's for sale.",
+      "Too many enemies? No such thing. Only too few files."
+    ],
+    "Underground Fighter": [
+      "The ring's open. You want a round?",
+      "I don't fight for money. Money's just how they keep score.",
+      "Hit me. Go on. I can take it.",
+      "One more fight, {hero}, then I'm out. That's what I always say."
+    ],
+    "Fence and Forger": [
+      "I don't know you. I've never known you. Now, what do you need?",
+      "Papers, passports, deeds. Whatever helps you sleep.",
+      "Hot goods cool off nicely in my back room.",
+      "Keep the cops off me and I'll keep you in papers."
+    ],
+    "Corrupt Priest": [
+      "The confessional is sacred, {hero}. And very profitable.",
+      "God forgives. The parish council needs a little encouragement.",
+      "Some nights I wonder if anyone up there is listening at all.",
+      "Donations keep the lights on. And the secrets in."
+    ],
+    "Experimental Subject": [
+      "It hurts. It always hurts. Help me get out.",
+      "They made me stronger. They never made it stop.",
+      "I can hear the needles coming down the corridor.",
+      "Don't let them take me back to the lab."
+    ],
+    "Nightclub Owner": [
+      "Everybody comes to my club. Even the people who shouldn't.",
+      "The band plays until I say stop.",
+      "My bouncers don't ask questions. They answer them.",
+      "Have a drink on the house, {hero}. Then get out of my house."
+    ],
+    "International Terrorist": [
+      "This city is rotten. I'm only dragging the rot into the light.",
+      "The revolution doesn't negotiate.",
+      "Every safe house has a back door. You'll never find mine.",
+      "History will call me a hero. You'll be a footnote."
+    ],
+    "Crime Family Matriarch": [
+      "Family comes first. Then family. Then whatever's left.",
+      "Sit. Eat. Then we talk business.",
+      "Touch my children and the river will be your bed.",
+      "I've buried three rivals and outlived four more, {hero}. Mind your manners."
+    ],
+    "Occult Librarian": [
+      "Some books bite. That one bites hardest.",
+      "The burners are coming for my shelves. I won't let them.",
+      "I study darkness, {hero}. I don't worship it. Mostly.",
+      "This tome does not leave the reading room. Or the reading room may leave with it."
+    ],
+    "Radio Villain": [
+      "Good evening, city. Stay tuned. Stay obedient.",
+      "Tonight my voice is in every kitchen and every bedroom.",
+      "Counter-broadcasts? Cute. I own the frequency.",
+      "Hear that hum, {hero}? That's everyone agreeing with me."
+    ],
+    "Circus Performer": [
+      "Ladies and gentlemen, children of all ages... and you.",
+      "The show must go on. Even if you don't.",
+      "My lions are hungry, and you smell like sawdust.",
+      "Every act needs a volunteer. Step right up."
+    ],
+    "Government Agent": [
+      "Federal business. Step aside.",
+      "I have orders, paperwork, and very little patience for masks.",
+      "We know who you are, {hero}. We just haven't decided what to do about it.",
+      "Crooked politicians first. Vigilantes after. You're on the list."
+    ],
+    "Opium Den Operator": [
+      "Stay a while. Forget your troubles. The first pipe is free.",
+      "My customers are very loyal. They have to be.",
+      "The crusaders come and go. The smoke stays.",
+      "You look tired, {hero}. Everyone looks tired before they come in."
+    ],
+    "Vigilante Rival": [
+      "This is my city. Stay off my rooftops.",
+      "Your code is soft. Mine gets results.",
+      "We want the same thing. Don't make me prove I want it more.",
+      "Next time, {hero}, I won't leave them tied up for you."
+    ],
+    "Asylum Doctor": [
+      "Fascinating. Lie down and tell me about your nightmares.",
+      "A mind is just a lock. I have so many keys.",
+      "My patients never complain. Not any more.",
+      "Every record in this asylum says exactly what I want it to say."
+    ],
+    "Art Forger": [
+      "The museum's masterpiece? I painted it last Tuesday.",
+      "An expert is just someone I haven't fooled yet.",
+      "Perfection isn't a crime, {hero}. Selling it is.",
+      "The brushstrokes are mine. The signature belongs to history."
+    ],
+    "Dock Worker Boss": [
+      "Nothing comes off a ship without my say-so.",
+      "My crews work hard. Cargo goes missing. It's a mystery.",
+      "Cross me, and every crate in this harbour has your name on it.",
+      "The strike's over when I say it's over."
+    ],
+    "Society Blackmailer": [
+      "One photograph, {hero}. That's all it takes to end a career.",
+      "I don't take money. I take favours. They're worth more.",
+      "My safe deposit box holds half the city's dignity.",
+      "Smile. You're on someone's list. Possibly mine."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} through the skylight, bleeding, with a ledger that could bring down City Hall.",
+      "Your symbol is painted on the clouds by a searchlight. Someone is calling you, and it isn't a friend.",
+      "{foe} takes hostages at {place} and asks for you by name, on the radio.",
+      "Your {lost} turns up at a crime scene, planted right beside the body.",
+      "{nemesis} has bought the late edition. Tomorrow's headline is your real name.",
+      "A black sedan follows {who} away from {place}. Then a second one joins it.",
+      "Sirens wail across the city {#when}. Something big is burning: {trouble}",
+      "{ally} has been arrested, and the commissioner is making it personal.",
+      "A body falls from the roof at {place} and lands on the hood of your car.",
+      "Every radio in the diner switches to the same station. A voice is talking about {thread}.",
+      "{who} pulls a gun on you, hands shaking, {#mood}.",
+      "The power fails across the whole district, and gunfire starts in the dark.",
+      "{foe} has rigged {place} to blow and left you a riddle instead of a fuse.",
+      "A zeppelin drifts low over the city, dropping leaflets with your face on them.",
+      "Someone has bombed the newspaper that was about to print the truth about {thread}."
+    ],
+    "quiet": [
+      "{who} slides into your booth at the diner and orders two coffees, one for you.",
+      "A shoeshine kid has news about {thread}, and wants a quarter for it.",
+      "{ally} has mended your coat and left a note in the pocket.",
+      "At {place} the jazz is soft, and {who} is willing to talk.",
+      "You find {#sign} in the alley behind the precinct house.",
+      "A late-night radio play tells a story suspiciously like {thread}.",
+      "Rain on the window, the city quiet for once, and a call from {who}.",
+      "A slow night at {place}. The bartender leans in: {rumour}",
+      "{who} {#wants}, and names a meeting place: the pier, at midnight.",
+      "A carbon copy of a police report about {thread} turns up in your mailbox.",
+      "{who} brings you a sandwich and a rumour from the docks.",
+      "An old photograph arrives with no note: you, unmasked, years ago."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Word on the street is {x}.",
+      "The cabbies are all saying {x}.",
+      "Don't print this, but {x}.",
+      "Heard it at the shoeshine stand: {x}.",
+      "The precinct knows, but nobody's talking: {x}.",
+      "Overheard it in a speakeasy last night: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "This city eats people. Mind it doesn't eat you.",
+      "Everybody's on the take. The trick is knowing who's taking what.",
+      "Keep your hat low and your voice lower.",
+      "Night like this, somebody ends up in the river.",
+      "{#weather} Bad night for honest work.",
+      "The papers lie. The radio lies louder.",
+      "I don't ask questions in this town. Questions get answers, and answers get you killed."
+    ],
+    "enemy": [
+      "Nice mask. I'll hang it on my wall.",
+      "You can't save everyone, {hero}. You can't even save yourself.",
+      "This city belongs to us. You're just a rumour.",
+      "Next time, I won't miss."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a spent drum magazine in the gutter",
+      "a calling card with a red thumbprint",
+      "lipstick on a cigarette butt",
+      "tyre marks leading into the river",
+      "a matchbook from a speakeasy"
+    ],
+    "danger": [
+      "a sedan with its lights off",
+      "a sniper on the water tower",
+      "a bought cop",
+      "a package that's ticking"
+    ],
+    "offer": [
+      "a tip from the inside",
+      "a clean set of papers",
+      "a name from the commissioner's ledger",
+      "a ride out of town"
+    ],
+    "oath": [
+      "Holy smokes",
+      "Jeepers",
+      "For crying out loud",
+      "Sweet mother of mercy"
+    ],
+    "saying": [
+      "In this town, the law is whoever's holding the gun.",
+      "Every alley has two exits. Find the second one.",
+      "Money talks, and lead argues.",
+      "The dead pay no debts, so the living pay double."
+    ],
+    "weather": [
+      "Rain again. Washes the blood off the streets, at least.",
+      "Smog so thick tonight you can't see the searchlights.",
+      "Cold enough to freeze the river. Won't stop the bodies."
+    ],
+    "word": [
+      "Word on the street is",
+      "The cabbies say",
+      "Down at the docks they say",
+      "The late edition says"
+    ]
+  },
+  "twist": [
+    "{X} is on the payroll of the very boss you're after.",
+    "{X} was in the newsreel footage, standing right behind the mayor.",
+    "{X} knows exactly who you are under the mask."
+  ]
+}

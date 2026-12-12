@@ -1,0 +1,259 @@
+{
+ "tables": {
+  "place": [
+   "El mercado flotante de hierbas de Mossmere al amanecer",
+   "Un huerto iluminado con faroles en el valle de Cindergrove",
+   "El desván de un relojero en Willowbend, con cien relojes haciendo tictac",
+   "Un jardín de flores de luna en un tejado de Brindlewick",
+   "La carreta de un encuadernador aparcada bajo un roble viejo",
+   "Un puesto de té al final de un puente envuelto en niebla suave",
+   "Un tendedero de la aldea tendido de orilla a orilla de un arroyo",
+   "Una capillita de campanas donde ninguna campana suena"
+  ],
+  "trouble": [
+   "El horno de la panadería se ha enfriado, y las empanadas de la cosecha tienen que estar listas esta noche.",
+   "Se apaga un farol en el camino viejo, y hay alguien de viaje todavía ahí fuera, en la Niebla Silenciosa.",
+   "Dos vecinos dejan de hablarse por una valla que se mueve sola.",
+   "Una estantería entera de libros de la biblioteca se ha escapado y está escondida en algún rincón del pueblo.",
+   "Las Horas Huecas se han llevado la tarde, y de repente todo el mundo llega tarde.",
+   "Una tetera desbocada rueda colina abajo salpicando infusión calmante por todas partes.",
+   "Los banderines de la fiesta se han deshecho durante la noche, y un hilo deshilachado se pierde en el bosque.",
+   "Un espíritu amable se ha disgustado porque alguien le ha movido su silla favorita.",
+   "Una poción para el hipo deja a la alcaldesa con voz de ganso.",
+   "El puente del mercado ha decidido que hoy prefiere estar en otra parte.",
+   "Una cometa se ha llevado una carta muy importante hasta lo alto del viejo sauce.",
+   "Los Tomarraíces han arrancado las flores de luna la noche antes de que florecieran.",
+   "El reloj de la torre da las trece, y nadie recuerda qué viene después.",
+   "Una nube refunfuñona persigue a un aldeano con mala suerte vaya donde vaya.",
+   "Un malentendido a la hora del té deja dolida a una amistad de toda la vida.",
+   "La Milla Evanescente se ha tragado el camino a casa, y los postes indicadores no se ponen de acuerdo.",
+   "Se pierde una receta, y la panadera más vieja del pueblo no recuerda el ingrediente secreto.",
+   "Una bufanda encantada se ha tejido sola alrededor de un gato dormido y no lo suelta.",
+   "Falta una página de un cuento muy querido, y la historia entera se ha hecho un lío.",
+   "La primera helada llega demasiado pronto, y las rosas tardías aún no están listas."
+  ],
+  "quiet": [
+   "Un guardián de faroles enciende una lámpara en una ventana vacía y sigue su camino sonriendo.",
+   "Aparece una bufanda en un umbral la primera noche de frío.",
+   "La panadería regala bollos de canela calentitos a quien se pare a charlar.",
+   "Una encuadernadora lee en voz alta en la plaza una historia perdida.",
+   "Un gnomo de jardín amanece cada día un poco más cerca de la verja.",
+   "Un relojero arregla un reloj parado, y una pareja de ancianos vuelve a oír la canción de su boda.",
+   "Las luciérnagas escriben una palabra sobre el estanque y luego se dispersan.",
+   "Los jardineros de Moonwake dejan una sola flor plateada en el brocal del pozo.",
+   "Llega una carta dirigida a quien más la necesite.",
+   "Los vecinos se juntan para arreglar el tejado de la casita más vieja.",
+   "Una viajera de muy lejos enseña a la aldea un juego de cartas nuevo.",
+   "El salón de té bautiza una mezcla nueva en honor a una buena acción de la semana pasada.",
+   "Un mapa viejo de la posada muestra un sendero que solo aparece al atardecer.",
+   "Una campana silenciosa suena una vez al anochecer, y un perro perdido encuentra el camino a casa.",
+   "Los niños dejan pan para los erizos, y los erizos dejan una pluma a cambio.",
+   "La lluvia para justo el rato necesario para montar el mercado.",
+   "Un fantasma tímido termina por fin la canción que llevaba años tarareando.",
+   "Una calabaza del huerto comunitario crece tanto que cabe alguien sentado dentro.",
+   "El viejo sauce deja caer una hoja con un mensaje diminuto escrito en ella.",
+   "Un boticario regala un tarro de miel que sabe a tarde de verano."
+  ],
+  "weather": [
+   "Llovizna templada que huele a pan recién hecho",
+   "Luz dorada que se cuela entre las hojas de otoño",
+   "Nieve blanda que acalla todas las calles",
+   "Una niebla suave que tararea nanas antiguas",
+   "Brisa de primavera con pétalos que vienen de quién sabe dónde",
+   "Un cielo de crepúsculo color té de melocotón"
+  ]
+ },
+ "cast": {
+  "Búho susurrante": [
+   "¿Qué es lo que se conserva regalándolo? Piénsalo.",
+   "Toda historia busca quien la escuche. Llegas tarde, pero has llegado.",
+   "La Página Rasgada quema cuentos. Yo los recuerdo más deprisa.",
+   "¿Quién lo sabe? Yo. Pero solo en acertijos, {hero}."
+  ],
+  "Sapo de taza de té": [
+   "Siéntate, siéntate. Con un té delante no pasa nada malo.",
+   "Lluvia a las cuatro, sol a las cinco. Mi caparazón nunca se equivoca.",
+   "¿Eso es azúcar? Ay, ay. Se me ha olvidado por completo lo que estaba diciendo.",
+   "El duende de la leche derramada ha vuelto a pasar por aquí. ¡Mira mi platito!"
+  ],
+  "Zorro de lengua de plata": [
+   "No puedo mentir, así que, por favor, no me preguntes si te queda bien el sombrero.",
+   "En este camino se rompió una promesa. Lo huelo.",
+   "Cumple tu palabra, {hero}. El mundo está hecho de palabras cumplidas.",
+   "El chacal del eco roba juramentos. Yo voy y los traigo de vuelta."
+  ],
+  "Duende de biblioteca": [
+   "¡Chis! Los libros duermen. Bueno, casi todos.",
+   "Este libro era para ti. Me lo ha dicho él.",
+   "Alguien ha dejado una historia a medias. No lo soporto.",
+   "¿Has visto un libro azul con una esquina doblada? Se ha ido de paseo."
+  ],
+  "Diablillo de cardo": [
+   "¡Bu! ¡Ja! Has dado un brinco. La vida es mejor riendo.",
+   "Para y huele el trébol. No, en serio. Ahora mismo.",
+   "Le he atado un cascabel al sombrero de la alcaldesa. No se lo digas a nadie.",
+   "Te veo cara de preocupación, {hero}. Ven a rodar colina abajo conmigo."
+  ],
+  "Spriggan de almohada": [
+   "Uaaah. Perdona. Es que antes me han dado un abrazo.",
+   "¿Pesadillas? Déjamelas a mí. Las doblo bien pequeñitas.",
+   "La Preocupación Desvelada anda por ahí. Deja una vela encendida esta noche.",
+   "Todo el mundo merece despertarse sintiéndose a salvo."
+  ],
+  "Tanglekin": [
+   "¡Uy, un hilo suelto! ¿Puedo? ¿Un tironcito nada más?",
+   "Todos los nudos se pueden deshacer. Algunos solo necesitan paciencia y galletas.",
+   "Los del Círculo Tejido en el Hogar no paran de ordenarme. Qué maleducados.",
+   "Dame un acertijo, {hero}, y yo te doy una tarde entera."
+  ],
+  "Puddlekin": [
+   "¡Primero se salpica y luego se pregunta!",
+   "Si paso mucho rato bajo techo me seco. ¡Vamos fuera!",
+   "Un día de lluvia es un regalo con el lazo todavía puesto.",
+   "La Nube Gruñona está otra vez enfurruñada detrás de la colina. ¿La animamos?"
+  ],
+  "Ganso ligado al hogar": [
+   "¡CUAC! Perdón. ¿Te has enterado de la noticia?",
+   "Han visto a la panadera y al herrero compartiendo una tarta. Ahí lo dejo.",
+   "Los secretos no son más que historias que aún no se han contado.",
+   "¿Quién es ese forastero? Cuac. Ya lo averiguaré."
+  ],
+  "El chacal del eco (entidad única)": [
+   "Hay cosas que deberían seguir perdidas. Y palabras también.",
+   "Di tu nombre. Venga. Me gustaría tomarlo prestado.",
+   "Yo no puedo decir el mío. Qué pena, ¿verdad?",
+   "Todas las historias terminan. Yo solo les echo una mano."
+  ]
+ },
+ "hooks": {
+  "dramatic": [
+   "{who} {#arrive} a tu puerta con una cesta, cara de preocupación y una historia que no puede esperar.",
+   "La Niebla Silenciosa entra en {place}, y {who} no ha vuelto a casa.",
+   "Una tormenta pasa por {place} y desperdiga todos los faroles del camino.",
+   "{faction} necesita ayuda esta noche, y justo la clase de amabilidad que tú tienes.",
+   "Tu {lost} aparece en el escaparate de una tienda curiosa. Quien la atiende solo acepta una historia a cambio.",
+   "{who} se ha peleado con una amistad de toda la vida, y la aldea entera está tomando partido.",
+   "Todos los relojes de {place} se han parado en el mismo minuto, y {who} cree tener la culpa.",
+   "Te llega una carta con la letra de {who}, pero {who} jura que nunca la escribió.",
+   "La fiesta es mañana, y {thread} sigue sin resolverse.",
+   "{ally} te manda una nota urgente manchada de harina: {trouble}.",
+   "El chacal del eco le ha robado una palabra a {who}, y era una palabra importante.",
+   "El camino a casa ha desaparecido de todos los mapas, y {who} se ha quedado al otro lado.",
+   "{nemesis} ha abierto un salón de té rival al otro lado de la plaza. Los ánimos están caldeados.",
+   "Las flores de luna de {place} se marchitan, y los jardineros dicen que solo tú puedes ayudar.",
+   "Un espíritu pequeñito y asustado se ha metido en tu mochila y no piensa salir hasta que {thread} se arregle."
+  ],
+  "quiet": [
+   "{who} se pasa a verte con una olla de sopa y se queda un buen rato de charla.",
+   "{ally} te ha dejado una bufanda calentita en la puerta, con una nota.",
+   "Con una taza de té en la mano, {who} te cuenta algo nuevo sobre {thread}.",
+   "Un guardián de faroles de paso por {place} trae noticias: {rumour}.",
+   "Pasas una tarde lenta en {place}, y te sienta de maravilla.",
+   "{who} te pide ayuda con una receta de mermelada, y acabáis riendo toda la tarde.",
+   "Una encuadernadora ha encontrado una historia sobre {place} que nadie recuerda haber escrito.",
+   "Alguien de la aldea guarda tu {lost} en un paño de cocina, a buen recaudo.",
+   "{faction} te invita a una de sus reuniones. Su ilusión, dicen: {goal}.",
+   "Una relojera de {place} oye un recuerdo latiendo dentro de un reloj viejo. Es de {who}.",
+   "{who} te enseña el mejor sitio para ver ponerse el sol sobre {place}.",
+   "El ganso de la aldea se ha enterado de algo sobre {thread}, y va graznándolo por ahí."
+  ]
+ },
+ "lines": {
+  "rumour": [
+   "¿Te has enterado? {X}. ¿A que es precioso?",
+   "Lo oí por encima de la valla del jardín: {x}.",
+   "{X}. El ganso se lo contó a todo el mundo antes del desayuno.",
+   "No se lo cuentes a nadie, pero {x}.",
+   "Los guardianes de faroles dicen que {x}.",
+   "{#word} {x}. ¡Quién lo iba a decir!"
+  ],
+  "any": [
+   "La tetera está al fuego. Siempre lo está, la verdad.",
+   "No hay nada que no arreglen un trozo de tarta y una buena charla.",
+   "Mi huerto crece mejor cuando le canto. Aunque desafine.",
+   "Si los faroles parpadean, hay alguien cerca que necesita una mano.",
+   "{#oath}, ¿ya es esta hora? ¡El pan!",
+   "El viejo sauce se sabe los secretos de todo el mundo. Un árbol precioso. Un chismoso tremendo.",
+   "{#weather} Ideal para un libro y una manta.",
+   "Deja una luz en la ventana. Puede que esta noche alguien se pierda."
+  ],
+  "enemy": [
+   "Hmpf. No tengo nada que hablar contigo.",
+   "Me has embarrado el umbral y la tarde.",
+   "Fuera, fuera. Ve a ser amable a otra parte.",
+   "Sé muy bien qué hiciste con lo que quedaba de mermelada."
+  ]
+ },
+ "symbols": {
+  "sign": [
+   "un rastro de migas que lleva a alguna parte",
+   "un farol encendido bajo la lluvia",
+   "un hilo suelto enganchado en una verja",
+   "una flor prensada entre las páginas de un libro"
+  ],
+  "danger": [
+   "una nube enfurruñada",
+   "una corriente traviesa que apaga las velas",
+   "una zarza que se engancha en las mangas",
+   "la Niebla Silenciosa que se acerca"
+  ],
+  "offer": [
+   "una taza de té que sabe a casa",
+   "una semilla que nunca deja de crecer",
+   "una bufanda que se remienda sola",
+   "un mapa que dibuja sus propios caminos"
+  ],
+  "oath": [
+   "Por todos mis botones",
+   "Canela y estrellas",
+   "Por el viejo sauce",
+   "Ay, madre mía"
+  ],
+  "saying": [
+   "Con un té delante no pasa nada malo.",
+   "Una palabra amable es un farol en un camino oscuro.",
+   "Paso lento también llega.",
+   "Todo lo roto se puede remendar, con tiempo."
+  ],
+  "weather": [
+   "Huele a lluvia y a pan recién hecho. Mi favorito.",
+   "La niebla vuelve a tararear. Tiempo de nanas.",
+   "Esta noche helará. Hay que meter los geranios.",
+   "Ha salido el sol. Hasta el ganso parece contento."
+  ],
+  "word": [
+   "Los guardianes de faroles dicen que",
+   "Por encima de las vallas se comenta que",
+   "El ganso va graznando que",
+   "En el salón de té se susurra que"
+  ],
+  "mood": [
+   "con harina en la nariz",
+   "tarareando una cancioncilla",
+   "con una cesta de algo calentito",
+   "con las botas llenas de barro y una gran sonrisa",
+   "bostezando, pero con ganas de verte",
+   "con un lazo mal atado",
+   "con el bolsillo lleno de bellotas",
+   "sin aliento de tanto correr",
+   "con una lista muy importante en la mano",
+   "con un gato dormido al hombro"
+  ]
+ },
+ "twist": [
+  "{X} forma parte de una historia que los encuadernadores de Everword llevan tiempo buscando.",
+  "Alguien ha ido dejando regalitos, y todos tienen que ver con {x}.",
+  "Un reloj viejo del taller de la Sociedad Everclock volvió a funcionar el día en que salió a relucir {x}."
+ ],
+ "gentle": true,
+ "own": [
+  "hooks",
+  "twist",
+  "lines.enemy",
+  "symbols.sign",
+  "symbols.danger",
+  "symbols.mood",
+  "symbols.oath",
+  "symbols.saying"
+ ]
+}

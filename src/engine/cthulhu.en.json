@@ -1,0 +1,219 @@
+{
+  "tables": {
+    "place": [
+      "A speakeasy behind a barbershop, where the band plays in a minor key",
+      "The restricted stacks of the Miskatonic University library",
+      "A fog-bound wharf in Kingsport at low tide",
+      "A Dunwich farmhouse with its upper windows boarded from the inside",
+      "An Innsmouth boarding house where the landlord never blinks",
+      "The reading room of a gentlemen's club with a locked upper floor",
+      "A dusty antiquarian bookshop in Providence, smelling of mildew and pipe smoke",
+      "A newspaper morgue full of yellowed clippings",
+      "A lighthouse whose keeper writes letters to nobody",
+      "A sanatorium ward where the patients all draw the same symbol",
+      "A station waiting room on a branch line closed in 1912",
+      "A university observatory, its telescope trained on an empty patch of sky",
+      "A flooded crypt beneath a colonial church",
+      "A Blackwood Foundation warehouse full of crated expedition finds",
+      "A seaside hotel out of season, every room empty but yours",
+      "A cellar laboratory with chalk equations covering every wall",
+      "A hill crowned with standing stones above a dying village",
+      "A steamship cabin on a crossing that takes one day too long",
+      "A Bureau of Investigation field office with the blinds always drawn",
+      "A pawnbroker's back room full of objects nobody ever pawned",
+      "An abandoned textile mill where the looms still clatter at night",
+      "A cliff-top mansion with an observatory for stars no catalogue lists",
+      "A dockside chapel of the Esoteric Order of Dagon, its windows painted over",
+      "A Boston jazz club where nobody knows who wrote the singer's songs",
+      "A marsh at dusk, where lights move just above the water",
+      "A museum storeroom, its crates stamped with the seal of an estate that no longer exists",
+      "An old cemetery whose oldest stones are older than the town",
+      "A hospital records office, its drawers labelled with diseases that don't exist",
+      "A Starry Wisdom meeting hall disguised as a lecture society",
+      "A roadside diner at a crossroads that appears on no map"
+    ],
+    "trouble": [
+      "A witness you questioned yesterday turns up floating in the harbour, smiling.",
+      "The book you borrowed has rewritten its last chapter, and your name is in it.",
+      "Hooded figures follow you from the station, never closer, never farther.",
+      "The police decide that every clue points at you.",
+      "Your hands start drawing the angular symbol without your permission.",
+      "The tide comes in far too fast, and something swims in with it.",
+      "A gentleman of the Silver Twilight offers you membership, and declining is not an option.",
+      "The stars outside your window are in the wrong places."
+    ],
+    "quiet": [
+      "A kindly librarian makes you tea and asks no questions about the restricted section.",
+      "You spend an evening at the pictures, laughing at a comedy, and almost forget.",
+      "A letter from an old friend arrives, full of ordinary news.",
+      "A fisherman teaches you the old knots and never mentions the reef.",
+      "Snow falls on Arkham, and the town looks like a postcard.",
+      "You find a pressed flower in a forbidden book, and a love note dated 1789.",
+      "A jazz band plays until dawn, and for a while the world is only music.",
+      "A Blackwood Foundation clerk quietly slips you a cheque and a warning."
+    ],
+    "weather": [
+      "Sea fog creeping up the streets of the harbour town",
+      "A cold drizzle that tastes of salt",
+      "A sky too clear, with too many stars",
+      "Heavy summer heat that smells of the marsh",
+      "Wind moaning over the hills, almost with a voice",
+      "Snow muffling every footstep",
+      "Thunder over the hills, and no rain",
+      "A greenish twilight that lasts too long",
+      "A low, swollen moon above the reef",
+      "Autumn leaves skittering behind you like something following",
+      "A grey Atlantic swell hammering the breakwater",
+      "Air so still you can hear the sea from miles inland"
+    ]
+  },
+  "cast": {
+    "Cultist Acolyte": [
+      "When the stars are right, you'll wish you had listened.",
+      "The Order takes care of its own. Do you have anyone, {hero}?",
+      "I was a clerk once. Now I have a purpose.",
+      "Leave the book. Walk away. That's the only kindness I'm allowed."
+    ],
+    "Deep One": [
+      "The sea remembers. The sea is patient.",
+      "Your blood smells of salt, {hero}. Have you looked closely at your family tree?",
+      "Come down to the reef. Below the cold, the water is warm.",
+      "We were here before your harbours. We will be here after."
+    ],
+    "Ghoul": [
+      "Fresh air is overrated. Come down. We have stories.",
+      "The dead tell us things. Most of them complain.",
+      "Don't run, {hero}. We know every tunnel under this town.",
+      "We were human once. Some of us still are, on Sundays."
+    ],
+    "Yith": [
+      "This body is borrowed. I will return it, mostly intact.",
+      "I have read your future in our archive. It is a short entry.",
+      "Your century is so loud. And so brief.",
+      "Do not be alarmed, {hero}. Your mind is merely being catalogued."
+    ],
+    "Mi-Go": [
+      "Your brain is a remarkable instrument. We would like to borrow it.",
+      "We have travelled very far to study you. Do hold still.",
+      "Imitating your speech is difficult. Your screams are easier.",
+      "The cold between the stars is pleasant. You could see it, from inside a canister."
+    ],
+    "Migo Surgeon": [
+      "The procedure is painless. The aftermath is a matter of perspective.",
+      "Please lie down. The first incision is always the most interesting.",
+      "Another subject escaped before completion. Unacceptable.",
+      "Your consciousness will be preserved, {hero}. The rest is optional."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, clutching a book that should not exist.",
+      "A ship docks at {place} with no crew, and the manifest lists a single passenger: {who}.",
+      "{foe} has found your notes, and now every page bears the same symbol.",
+      "{faction} gathers {#when}. In the chanting, you finally understand: {goal}.",
+      "{faction} buys the building you live in. The new lease has a clause: {goal}.",
+      "The stars align over {place} tonight, and the one standing in the circle is {who}.",
+      "{nemesis} sends you a parcel: pages in your own handwriting, dated next week.",
+      "{who} wakes up speaking a language no living person knows.",
+      "{ally} telephones from a booth in Innsmouth, and the line fills with the sound of water: {trouble}",
+      "Your {lost} comes back by post, from an address that burned down in 1890.",
+      "A Miskatonic professor dies mid-lecture, and the last words were about {thread}.",
+      "The tide goes out at {place} and doesn't come back. Something stands on the sand.",
+      "{who} has started visiting a gentlemen's club, and comes home smelling of incense and seawater.",
+      "The Bureau of Investigation asks you about {who}. They already know the answers.",
+      "Every clock in town stops {#when}: {trouble}"
+    ],
+    "quiet": [
+      "A Miskatonic librarian slips you an index card about {thread}, then pretends not to know you.",
+      "{who} writes from abroad. The postmark is from a city that sank centuries ago.",
+      "An old photograph of {place} shows a building that isn't there today.",
+      "{faction} places a coded advertisement in the morning paper: {goal}.",
+      "At the speakeasy, the talk keeps turning to one thing: {rumour}",
+      "An antiquarian dealer has your {lost} in the catalogue, listed as a museum piece.",
+      "You dream of {place} beneath the sea, and wake with salt on your lips.",
+      "{who} sends you flowers. The card is signed in a hand you don't recognise.",
+      "A margin note in a library book mentions {who} by name, in ink from 1820.",
+      "The radio plays a tune {who} used to whistle, then only static.",
+      "Someone with very neat handwriting has reordered your notes on {thread}.",
+      "A quiet evening, but you can't stop thinking about {thread}."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. The papers won't print it.",
+      "A sailor down at the docks swears {x}.",
+      "The faculty dining room went silent when someone mentioned it: {x}.",
+      "Keep your voice down. {X}.",
+      "{X}. The Bureau is already sniffing around.",
+      "A letter came from Dunwich. It says {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Some books are better left on the shelf. Most of them, really.",
+      "Don't go down to the shore after dark.",
+      "The world is older than the professors admit.",
+      "{#weather} Stay in tonight, if you're wise.",
+      "I stopped reading the stars. They started reading back.",
+      "Prohibition is the least of this town's secrets.",
+      "{#oath}, did you hear that?"
+    ],
+    "enemy": [
+      "You've read too much, {hero}. It shows in your eyes.",
+      "The Order sends its regards. And its knife.",
+      "Ask one more question, and the stars will answer instead.",
+      "Nobody will find you. The sea is very deep."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a wet footprint with webbed toes",
+      "a chalk symbol that hurts to look at",
+      "a page torn from an old grimoire",
+      "sand in a room far from the sea",
+      "a star chart with one star circled in red"
+    ],
+    "danger": [
+      "a cultist with a hidden blade",
+      "a tide that comes in too fast",
+      "a book that reads you back",
+      "a hooded procession in the fog",
+      "something vast beneath the reef"
+    ],
+    "offer": [
+      "a key to the restricted stacks",
+      "a translation nobody else could finish",
+      "a ticket out of Innsmouth",
+      "a protective amulet of uncertain origin",
+      "a letter of introduction to the Order"
+    ],
+    "oath": [
+      "Heaven preserve us",
+      "Merciful God",
+      "By all that's holy",
+      "Lord have mercy"
+    ],
+    "saying": [
+      "Some doors are locked for a reason.",
+      "The sea gives back nothing it wants to keep.",
+      "What the stars know, no one should.",
+      "Curiosity buries more than cats."
+    ],
+    "weather": [
+      "Fog off the harbour again. Keep your doors bolted.",
+      "Too many stars tonight. Draw the curtains.",
+      "The tide's wrong this week. The fishermen won't go out.",
+      "Thunder over Dunwich, and not a drop of rain."
+    ],
+    "word": [
+      "Down at the docks they say",
+      "The faculty whisper",
+      "An unsigned letter claims",
+      "The old families say"
+    ]
+  },
+  "twist": [
+    "{X} appears in a book written centuries ago.",
+    "Somehow, everything about {x} hangs on the alignment of the stars.",
+    "The Blackwood Foundation has been quietly paying for everything around {x}."
+  ]
+}

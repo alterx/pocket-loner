@@ -1,0 +1,284 @@
+{
+  "tables": {
+    "place": [
+      "Un salón donde el pianista solo se sabe una canción",
+      "El lecho seco de un arroyo, sembrado de huesos de vaca",
+      "Un campamento ferroviario de tiendas y cajas de dinamita",
+      "Una escuela de una sola aula que los martes hace de juzgado",
+      "La oficina del sheriff, con el armero vacío",
+      "El porche de una granja con un rifle apoyado junto a la puerta",
+      "Una posta de diligencias con caballos frescos y café rancio",
+      "Un cañón ciego con una sola salida",
+      "La oficina de telégrafos, donde el telegrafista lee todos los mensajes",
+      "Una iglesia quemada a las afueras del pueblo",
+      "Un campamento de agrimensores del sindicato de los ferroviarios, lleno de banderines rojos",
+      "Un hito de los caminantes del polvo, piedras antiguas puestas en fila con cuidado",
+      "Un cementerio en la colina con demasiadas tumbas recientes",
+      "Unas caballerizas que huelen a heno y a pólvora",
+      "Una barbería que también hace de consulta médica",
+      "Un almacén con las paredes empapeladas de carteles de SE BUSCA",
+      "Un vado que ya se ha tragado más de un carro",
+      "La cárcel de los portadores de la placa: una celda y tres presos",
+      "Una misión abandonada cuya campana aún suena con el viento",
+      "Un campamento de los saqueadores de la frontera tras una cresta de roca roja",
+      "El carro cocina de una conducción de ganado, al ponerse el sol",
+      "Una casa de juego en Refugio del Polvo donde la banca siempre gana",
+      "Un depósito de agua junto a las vías nuevas",
+      "La cabaña de un trampero en lo alto del pinar",
+      "Un granero a medio levantar por la unión de los colonos",
+      "Un árbol de la horca en el cruce de caminos",
+      "Una casa de baños detrás del hotel, con el vapor subiendo en el frío",
+      "Una oficina de ensayo de plata con rejas en las ventanas",
+      "Un pueblo fantasma donde las puertas aún se balancean",
+      "Un vagón de tren detenido en plena pradera, con las puertas forzadas"
+    ],
+    "trouble": [
+      "Alguien en la barra reconoce tu cara de un cartel de SE BUSCA.",
+      "Asaltan la diligencia en el Paso de la Espina del Diablo.",
+      "Tu caballo pierde una herradura a un día de camino de cualquier parte.",
+      "El sheriff te nombra ayudante sin preguntar, y la partida ya está cabalgando.",
+      "Una partida de cartas se tuerce cuando aparece un as en la manga equivocada.",
+      "El sindicato de los ferroviarios vuela el paso con dinamita, y el desprendimiento deja el pueblo aislado.",
+      "Unos cuatreros meten un rebaño robado en plena noche por en medio de tu campamento.",
+      "Resulta que el único pozo del pueblo está envenenado.",
+      "Llegan las cicatrices del territorio, y todas las puertas de la calle mayor se cierran de golpe.",
+      "Un cazarrecompensas te confunde con alguien que vale mucho más.",
+      "Tu cantimplora se raja en medio de las salinas.",
+      "Un incendio de pradera corre con el viento hacia las granjas.",
+      "Atracan el banco mientras estás dentro.",
+      "Un pistolero te desafía a salir a la calle a mediodía.",
+      "La galería de la mina se hunde a tu espalda, y al farol le queda poco aceite.",
+      "Los portadores de la placa suben tu nivel de busca y captura por algo que no has hecho.",
+      "Una riada repentina llena la rambla en cuestión de minutos.",
+      "Alguien ha cortado el cable del telégrafo, y la ayuda está a tres días.",
+      "El barquero te exige el doble a mitad del río.",
+      "Una serpiente de cascabel ataca cuando metes la mano en la alforja.",
+      "Los saqueadores de la frontera toman la posta y retienen a los pasajeros.",
+      "Llega un agente de tierras con una escritura que da al ferrocarril el rancho de una persona amiga.",
+      "Encuentran el revólver de tu socio junto a un cadáver.",
+      "Un predicador convierte al pueblo en una turba con una soga, y vienen a por ti.",
+      "Una tormenta de polvo se traga el camino, y cuando escampa ya no hay huellas.",
+      "El caballo que compraste era robado, y su dueño lo reconoce.",
+      "Un disparo desde el borde del cañón astilla la rueda de un carro.",
+      "Llegan soldados del Fuerte Redención buscando desertores, y encajas con la descripción.",
+      "El whisky estaba aguado, las cartas marcadas, y tu dinero ha volado.",
+      "Los lobos rondan el campamento, un poco más cerca cada noche."
+    ],
+    "quiet": [
+      "Un coyote canta desde la cresta, y otro le responde a lo lejos.",
+      "Un viejo trampero comparte sus frijoles y una historia sobre una veta de plata perdida.",
+      "Arreglas una cerca para una familia de colonos que te paga con tarta.",
+      "El telégrafo trae la noticia: el ferrocarril llegará al pueblo en primavera.",
+      "Una anciana de los caminantes del polvo te enseña dónde encuentra agua el viejo camino.",
+      "El piano del salón toca algo lento, y en toda la noche no hay ni una pelea.",
+      "Encuentras un ferrotipo en un carro abandonado.",
+      "Un espectáculo ambulante de elixires se instala en la plaza, todo color y mentiras.",
+      "La unión de los colonos te invita a un baile en el granero.",
+      "Con un café delante, un ayudante del sheriff admite que su jefe se deja sobornar.",
+      "Tu caballo encuentra el camino de vuelta en la oscuridad sin ninguna ayuda.",
+      "En correos te espera una carta de hace meses, de alguien que creías que te había olvidado.",
+      "Un chaparrón rompe la sequía, y todo el pueblo sale a mojarse entre risas.",
+      "Cambias un buen cuchillo por un mapa mejor.",
+      "Un crío te pide ver tu revólver, y en vez de eso le enseñas a limpiarlo.",
+      "Un viajero deja una botella de buen whisky en tu mesa y sigue su camino.",
+      "Hay tantas estrellas sobre la llanura que podrías leer a su luz.",
+      "La vieja estrella de hojalata de un portador de la placa aparece en el escaparate de una casa de empeños.",
+      "La maestra te pide que cuentes a la clase cómo son los territorios.",
+      "Ves cruzar el valle al alba una manada de caballos salvajes.",
+      "Un agrimensor del ferrocarril comparte su café y deja caer por dónde irá la vía.",
+      "Una cruz en el camino lleva un nombre que conoces.",
+      "El herrero te arregla las espuelas y no quiere cobrarte.",
+      "Un tahúr te enseña un truco de cartas y te hace jurar que nunca lo usarás.",
+      "La nieve espolvorea las cumbres, este año antes de tiempo.",
+      "Alguien que desertó de las cicatrices del territorio te pide un plato de comida y nada más.",
+      "Te bañas en una fuente termal que nadie más parece conocer.",
+      "El pueblo celebra un entierro, y va todo el mundo, hasta los forajidos.",
+      "Un buhonero te vende un remedio para todo que resulta ser casi todo melaza.",
+      "Te sientas en la pasarela de tablones a ver ponerse el sol tras la mesa."
+    ],
+    "weather": [
+      "Un viento seco cargado de arenilla",
+      "Un sol abrasador sobre la roca desnuda",
+      "Una tormenta que avanza por la pradera",
+      "Remolinos de polvo bailando en el llano",
+      "Una noche fría y clara bajo un millón de estrellas",
+      "Calima temblando sobre la salina",
+      "Nieve temprana en los pasos altos",
+      "Una llovizna gris que convierte el camino en barro",
+      "Relámpagos en el horizonte, y ni una gota",
+      "Escarcha matinal sobre la silla de montar",
+      "Un ocaso rojo a través del humo",
+      "La calma pesada que precede a la tormenta"
+    ]
+  },
+  "cast": {
+    "Jack «Polvo Negro» McLean": [
+      "Te apuesto este pueblo a que desenfundo antes. ¿Aceptas?",
+      "Todo rey necesita tierra. Yo me la voy quedando pueblo a pueblo.",
+      "Whitlock y yo tenemos un acuerdo: uno de los dos muere.",
+      "Cabalga conmigo, {hero}, o apártate del polvo que levanto."
+    ],
+    "Belle «Diente de Latón» Calderón": [
+      "Las manos donde pueda verlas, y el reloj donde pueda quitártelo.",
+      "Cada placa de recompensa de esta pulsera es de alguien que creyó que me atraparía.",
+      "Ya me traicionaron una vez. No pienso convertirlo en costumbre.",
+      "La infamia es mejor que un pasado. A quien tiene fama nadie le pregunta de dónde viene."
+    ],
+    "«Doc» Vance Holloway": [
+      "Dame cartas. No tengo mejor sitio al que ir, ni mucho tiempo para llegar.",
+      "La muerte y yo jugamos a las cartas cada noche. De momento voy ganando.",
+      "Eso no es sangre, es filosofía. Pásame el whisky.",
+      "La lealtad es la única apuesta que merece la pena, {hero}. Lo demás son fichas."
+    ],
+    "Mary «Diligencia» Fields": [
+      "Todo el que sube a mi diligencia llega respirando. Es la única regla.",
+      "Atravieso bandidos, ventiscas y al mismísimo diablo. Ríos, no.",
+      "Estas mulas tienen más sentido común que la mayoría de los senadores.",
+      "Sube o apártate del camino. Salimos al alba de todas formas."
+    ],
+    "Caleb «El Predicador» Johnson": [
+      "El Señor perdona. Mi Colt lleva las cuentas.",
+      "Veo el juicio en cada sombra, {hero}. La tuya está muy larga esta noche.",
+      "Este pueblo puede salvarse, o puede arder. Traigo lo necesario para ambas cosas.",
+      "Arrepiéntete antes del ocaso. Después, ya no está en mis manos."
+    ],
+    "Lydia «La Viuda» Duvall": [
+      "Visto de negro por quien perdí. El rifle es para Bloody Bill Davidson.",
+      "La paciencia es una bala que todavía no se ha disparado.",
+      "Una copa más, para no olvidar esa cara.",
+      "No confundas el luto con debilidad, {hero}."
+    ],
+    "El Quijada de Polvo": [
+      "La bolsa o la vida. Sinceramente, me quedaría con las dos.",
+      "La partida me dejó en una zanja para que me pudriera. Desde entonces no le tengo miedo a nada.",
+      "Un asalto más a la diligencia y me largo al sur para siempre.",
+      "Yo no huyo. Huir es para quien tiene algo que perder."
+    ],
+    "Francotirador del Cañón Pintado": [
+      "No te odio. Alguien ha pagado, eso es todo.",
+      "Desde ahí arriba, todo el mundo parece del mismo tamaño.",
+      "Con un ojo basta si sabes adónde mirar.",
+      "Si devuelves el fuego, lo volverás personal. Prefiero que siga siendo un negocio."
+    ],
+    "Cuatreros del Lecho del Arroyo": [
+      "Estas vacas andaban perdidas. Solo las ayudamos a perderse un poco más.",
+      "¿Hierros? Lo curioso de los hierros es que cambian.",
+      "Cabalgamos a la luz de la luna. Más te vale dormir mientras tanto.",
+      "No has visto nada, ¿verdad? Bien. Que siga así."
+    ],
+    "Viuda del Rancho Amargo": [
+      "Esta tierra es mía. Mi marido está enterrado en ella, y yo también lo estaré antes de irme.",
+      "Di a qué vienes desde donde estás. Si te acercas, disparo.",
+      "El agente de tierras falsificó una escritura. Mi rifle opina otra cosa.",
+      "No me queda paciencia, y el gatillo es más suave de lo que parece."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, con una partida a tres horas de distancia.",
+      "{foe} te desafía a salir a la calle a mediodía.",
+      "En {place} cuelgan un cartel de SE BUSCA con tu cara y una recompensa demasiado alta.",
+      "{faction} entra en el pueblo con los rifles a la vista. El objetivo: {goal}.",
+      "{faction} quema una granja, {#when}, como advertencia. El objetivo: {goal}.",
+      "{ally} está en el calabozo, y la horca está prevista para el alba.",
+      "{nemesis} ha comprado al sheriff, al juez y al verdugo.",
+      "La diligencia hacia {place} nunca llega. Los caballos vuelven solos.",
+      "Llega un jinete con noticias sobre {thread} y se desploma de la silla con una bala en la espalda.",
+      "Tu nivel de busca y captura sube: {who} ha dicho a los portadores de la placa dónde duermes.",
+      "El silbato de un tren chilla en la oscuridad: {trouble}",
+      "En {place}, {#when}: {trouble}",
+      "{foe} se ha quedado con la única agua en ochenta kilómetros.",
+      "El concejo te ofrece la placa. Nadie más la quiere: {trouble}",
+      "Estalla un tiroteo en la mesa de juego, y {who} queda en medio."
+    ],
+    "quiet": [
+      "{who} comparte contigo el fuego y una cafetera, y te pregunta adónde vas.",
+      "{ally} te deja arreos nuevos en el establo, sin nota.",
+      "En la oficina de correos te espera una carta polvorienta sobre {thread}.",
+      "La tarde está tranquila en {place}. Desde un porche llega el son de una armónica.",
+      "{who} {#wants}, y antes te sirve un whisky.",
+      "{#word}: {rumour}",
+      "Acampas bajo las estrellas y escuchas pastar a los caballos.",
+      "{ally} te enseña la canción que cantan los vaqueros para calmar al ganado.",
+      "En {place}, alguien con muchos años a cuestas te cuenta cómo era todo antes del ferrocarril.",
+      "Encuentras en el camino los restos de una hoguera y una talla que menciona {thread}.",
+      "{who} cabalga a tu lado un rato sin decir nada, y luego se desvía en la bifurcación.",
+      "Un domingo en el pueblo: campanas, pan recién hecho, y nadie desenfunda."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Lo oí en el salón: {x}.",
+      "{#word}: {x}. El telégrafo lo ha confirmado, más o menos.",
+      "{X}. Acuérdate de lo que te digo: habrá tiros antes de que acabe.",
+      "Un arriero que iba de paso juró que {x}.",
+      "{X}. Y apuesto a que el ferrocarril anda detrás.",
+      "Que no salga de aquí: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Aquí es la tierra la que decide quién se queda.",
+      "Nunca preguntes a un forastero de dónde viene. A lo mejor te lo cuenta.",
+      "El whisky cuesta cinco centavos y los consejos son gratis, y las dos cosas hacen daño.",
+      "He enterrado a gente mejor que tú, y peor.",
+      "¡{#oath}! Hace calor como para freír un huevo sobre una lápida.",
+      "Llega el ferrocarril, y nada volverá a ser igual.",
+      "Ten el arma limpia y las botas secas. Es toda la sabiduría que tengo."
+    ],
+    "enemy": [
+      "Ahí fuera hay una soga con tu nombre.",
+      "Desenfunda, o sal del pueblo a rastras.",
+      "Vales más con los pies por delante, y me hace falta el dinero.",
+      "Aquí nadie te cavará una tumba. Ya se encargarán los buitres."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "huellas frescas de cascos junto al arroyo",
+      "un casquillo en el polvo",
+      "un pañuelo rasgado en un espino",
+      "las cenizas de la hoguera de anoche, aún calientes"
+    ],
+    "danger": [
+      "un rifle que brilla en la cresta",
+      "una serpiente de cascabel bajo las piedras",
+      "una turba con una soga",
+      "forajidos vigilando el camino"
+    ],
+    "offer": [
+      "un caballo de refresco",
+      "un sitio en la partida",
+      "una parte de la concesión",
+      "un indulto del gobernador del territorio"
+    ],
+    "oath": [
+      "Rayos",
+      "Por todos los diablos",
+      "Válgame Dios",
+      "Maldición"
+    ],
+    "saying": [
+      "Nunca te agaches con las espuelas puestas.",
+      "Fía en Dios, pero ata el caballo.",
+      "Cuanto más grande el sombrero, más pequeño el rebaño.",
+      "Todo camino acaba en algún sitio; casi siempre, en una tumba."
+    ],
+    "weather": [
+      "Seco como un hueso. No llueve desde la primavera.",
+      "Baja tormenta de las montañas. Recoge el ganado.",
+      "Sopla del oeste. Huele a problemas.",
+      "Viene una noche fría. Los coyotes tendrán hambre."
+    ],
+    "word": [
+      "En el salón se comenta",
+      "Dice el telégrafo",
+      "Jura un arriero",
+      "La gente anda diciendo"
+    ]
+  },
+  "twist": [
+    "Detrás de todo lo relacionado con {x} hay dinero del ferrocarril.",
+    "Un viejo rencor de la guerra lleva directamente a {x}.",
+    "La escritura de esas tierras tiene que ver con {x}."
+  ]
+}

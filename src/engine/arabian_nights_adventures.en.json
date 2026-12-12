@@ -1,0 +1,237 @@
+{
+  "tables": {
+    "place": [
+      "A rooftop above the dyers' quarter, wet cloth snapping in the wind",
+      "A caravanserai courtyard crowded with camels and quarrels",
+      "A copying hall of the Scribe's Quill, ink drying on every table",
+      "A hammam where the steam hides faces and loosens tongues",
+      "A dry well at the edge of a salt flat",
+      "The deck of a dhow anchored off a nameless island",
+      "A perfumer's stall deep in the covered souk",
+      "The vizier's garden, all fountains and listening hedges"
+    ],
+    "trouble": [
+      "Agents of the Whispering Veil have sold your description to three buyers at once.",
+      "A black feather of the Desert Shadows is pressed into your palm: someone has paid for a death.",
+      "The Gilded Crescent doubles the price of water at the oasis, and the caravan blames you.",
+      "The lamp you bought in the souk is warm to the touch, and something inside is laughing.",
+      "Mercenaries of the Iron Fist shut the city gates and demand a toll in gold or blood.",
+      "A ritual of the Mystic Circle goes wrong, and the street fills with smoke that remembers faces.",
+      "The guide swears the stars have moved, and the caravan is two days from any water.",
+      "A palace guard finds the sultan's stolen seal in your bag."
+    ],
+    "quiet": [
+      "A storyteller in the square begins a tale about you.",
+      "A scribe of the Scribe's Quill asks to copy your map.",
+      "Dates and mint tea are set before you without a word.",
+      "A child sells you a blue charm against the evil eye.",
+      "A caravan arrives from Samarkand with silk and gossip.",
+      "The call to prayer drifts over the rooftops at dusk.",
+      "A falconer lets you hold a bird in a jewelled hood.",
+      "You find a line of poetry carved inside a well."
+    ],
+    "weather": [
+      "Heat shimmering off the dunes",
+      "A cold desert night under a sky crowded with stars",
+      "A hot south wind full of grit",
+      "Sea mist rolling into the harbour at dawn",
+      "Still air heavy with jasmine",
+      "A sudden downpour that floods the wadi",
+      "A dust-red sun that never quite rises",
+      "A sea breeze rattling the shutters",
+      "Haze so thick the minarets disappear",
+      "A thin crescent moon and frost on the sand",
+      "Thunderheads over the mountains and no rain below",
+      "Sweltering noon; even the flies rest"
+    ]
+  },
+  "cast": {
+    "Assassin Cult": [
+      "We are already inside your house. We always have been.",
+      "A name is written. A name is crossed out. That is all we do.",
+      "Drink nothing you did not pour yourself, {hero}.",
+      "The master on the mountain sends greetings. You will not enjoy the reply."
+    ],
+    "Cyclops": [
+      "One eye is enough. And it sees you.",
+      "I forged that blade. Every blade worth stealing here is mine.",
+      "Gold first. Then we talk. Then maybe you leave.",
+      "What's your name? Your real one. Nobody fools me twice."
+    ],
+    "Djinn (Genie)": [
+      "Three wishes is a story for children. One wish, carefully worded. Think.",
+      "Ten thousand years in a lamp, and you ask for gold? How small.",
+      "Free me, {hero}, and I will owe you what no sultan can pay.",
+      "Careful. I can hear the wish you didn't say out loud."
+    ],
+    "Efreet Sultan": [
+      "Kneel on the brass floor. It is only a little warm.",
+      "My city of fire has room for one more servant.",
+      "Water spirits beg. Fire spirits command. Learn the difference.",
+      "Bring me the Marid's pearl and your caravan may pass unburnt."
+    ],
+    "Ghul": [
+      "Over here! There's water this way. Follow my voice.",
+      "I wore your guide's face for three days. You never noticed.",
+      "The desert is generous. It always sends me someone.",
+      "Don't look at my feet. Look at the oasis. Isn't it lovely?"
+    ],
+    "Hashshashin": [
+      "I was told to watch you, not to kill you. Yet.",
+      "Paradise was promised to me. You are only an errand.",
+      "I can wait in a rafter for three nights. Can you stay awake that long?",
+      "Who sent me? Ask the last person you made angry."
+    ],
+    "Ifrit": [
+      "Smell that? Something of yours is already burning.",
+      "I love a city at night. So many lamps. So many curtains.",
+      "Bind me with words, if you know the right ones. You don't.",
+      "Every fire you light, {hero}, is a door I can walk through."
+    ],
+    "Jinn-Vampire": [
+      "Look into my eyes. Only for a moment. There.",
+      "Dawn is so far away, and you are so tired.",
+      "I danced at the old sultan's wedding. Two hundred years ago.",
+      "Invite me in. The words are simple. Say them."
+    ],
+    "Lamia": [
+      "Such pretty jewels. Would you like to wear them? Everyone does, in the end.",
+      "Come closer. My voice is softer up close.",
+      "Priests have tried to drive me out. I keep their prayer beads in a box.",
+      "Whoever leaves my garden comes back. Always."
+    ],
+    "Marid": [
+      "Every well in this land drinks by my leave.",
+      "You drank from my spring without asking. That is a debt.",
+      "The nomads curse my name and then pray for rain. Amusing.",
+      "Bring me a gift worthy of the sea, and you may cross dry-shod."
+    ],
+    "Mummy Lord": [
+      "I ruled before your tongue had a word for king.",
+      "Your thieves' lamp woke me. Thank them, before they die.",
+      "Every grain of sand in this tomb is counted. You moved three.",
+      "Kneel, and perhaps your bones will serve me well."
+    ],
+    "Naga": [
+      "This temple has one door, and I keep it. Answer, or turn back.",
+      "The water remembers who poisoned it. So do I.",
+      "I have watched over this place for nine generations of your kind.",
+      "Take off your sandals. You stand on holy stone."
+    ],
+    "Nephilim": [
+      "I am the judgement your elders warned you about.",
+      "My blood fell from heaven. I mean to climb back.",
+      "Kneeling or standing, you are the same height to me.",
+      "Your sins are small, {hero}. That is the worst thing about them."
+    ],
+    "Peri": [
+      "Rest. The roses here keep bad dreams away.",
+      "I can mend the wound, but not the reason for it.",
+      "In the desert, a kind deed is louder than any prayer.",
+      "The dark sorcerer is near. Hide the lamp and keep your heart honest."
+    ],
+    "Qareen": [
+      "I know what you were about to say. I was about to say it too.",
+      "We were born on the same night, {hero}. Didn't you know?",
+      "Every lie you tell, I tell better.",
+      "Raise your left hand. See? So do I."
+    ],
+    "Rakshasa": [
+      "Such a charming face. I think I'll borrow it for a while.",
+      "The holy one you sent is still my guest. The visit goes on.",
+      "Silver? How rude. And I was being so polite.",
+      "Every court has one of us, wearing somebody's robes."
+    ],
+    "Shaitan (Demon)": [
+      "I never make you do anything. I only whisper first.",
+      "Anger is a fine lamp. Let me trim the wick.",
+      "You'll thank me later. Everyone does, at the very end.",
+      "Show me a holy symbol. I've seen so many they bore me."
+    ],
+    "Simurgh": [
+      "I have seen this world end three times. Sit, little one.",
+      "Take a feather. Burn it if you need me.",
+      "Thirty birds once came looking for a king. Only the looking mattered.",
+      "What you seek, {hero}, is seeking you as well."
+    ],
+    "Sphinx": [
+      "Answer, and pass. Fail, and stay. Forever is a long stay.",
+      "What has a mouth but never speaks, and a bed but never sleeps? Think.",
+      "I guard what the scholars want. They are always so polite at first.",
+      "Clever answers bore me. Give me a true one."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} with a brass lamp wrapped in rags, and begs you not to touch it.",
+      "A blade of the Desert Shadows pins a note to your door. It names {who}.",
+      "{foe} has bought the caravan master. You find out halfway across the dunes.",
+      "{foe} {#arrive} wearing the sultan's seal, {#when}. The guards obey.",
+      "{ally} made a wish on your behalf. The jinn has come to collect.",
+      "A sandstorm swallows the road to {place}, and out of it comes trouble: {trouble}",
+      "{who} is accused of theft in the souk, and the judge is looking at you.",
+      "{faction} offers you a seat at its table. Its aim is no secret: {goal}.",
+      "Your {lost} turns up for sale in the bazaar, and the seller knows your name.",
+      "{nemesis} has whispered your name to a jinn.",
+      "A storyteller in the square tells your story, and it ends with your death. Who paid?",
+      "The vizier summons you {#when}. The matter is {thread}.",
+      "{who} {#wants}, and swears it on a lamp. Jinn take such oaths seriously.",
+      "The Whispering Veil is selling {thread} to the highest bidder. You are not the highest.",
+      "{foe} offers {#offer}, sealed in wax and scented with poison."
+    ],
+    "quiet": [
+      "Over sweet tea, a nomad elder tells you how {thread} began, long ago.",
+      "{who} sends a basket of figs. Under the figs, a folded note.",
+      "A scribe of the Scribe's Quill writes down all you know of {thread}.",
+      "In the hammam, between the steam and the gossip: {rumour}",
+      "{ally} teaches you a few words of the desert tongue. They will matter later.",
+      "You sleep under the stars by the oasis and dream of {place}.",
+      "A poet in the coffee house recites a verse about {thread}. Coincidence?",
+      "{who} shows you a tattered map. One corner is missing.",
+      "A caravan arrives from {place} with silk, spices and news of {who}.",
+      "The night market is quiet. A charm-seller offers {#offer}.",
+      "You find {#sign} in the dust of the courtyard. Someone was here first.",
+      "{#word}: {faction} is buying every camel in the city. Why?"
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "In the bazaar they say {x}.",
+      "A camel driver swore it to me: {x}.",
+      "The coffee house talks of nothing else: {x}.",
+      "My cousin heard it from the vizier's cook: {x}.",
+      "The Whispering Veil sold me this one cheap: {x}.",
+      "{#word} {x}. May it be true."
+    ],
+    "any": [
+      "Sit. In this house a guest eats before asking.",
+      "The desert keeps no secrets. It only buries them for later.",
+      "Every tale has another tale inside it. Which one do you want?",
+      "Gold opens doors. Kindness opens more of them, only slower.",
+      "{#weather} The camels knew before we did.",
+      "I have a cousin for that. I have a cousin for everything.",
+      "Not here. The walls of this city have ears, and the ears have owners.",
+      "Ask me again after the third cup of tea."
+    ],
+    "enemy": [
+      "The desert is wide, {hero}, and nobody will look for you in it.",
+      "My blades are paid for. Yours are not.",
+      "Leave the city by dawn, or leave it in a sack.",
+      "I know which caravanserai you sleep in."
+    ]
+  },
+  "symbols": {
+    "sign": ["a scorpion pinned to a door", "fresh henna on a sleeping guard's hand", "the scent of sandalwood where none should be", "a blue bead cracked in two"],
+    "danger": ["a jinn's bargain", "hired blades of the Iron Fist", "quicksand under a smooth crust", "a poisoned cup at a feast"],
+    "offer": ["a ride on a flying carpet", "a seat at the vizier's table", "a map to a city under the sand", "water, the dearest coin of all"],
+    "oath": ["By the seven sands", "By my father's beard", "Lamp and ring", "By Solomon's seal"],
+    "saying": ["Trust your luck, but tie your camel.", "The dogs bark, but the caravan moves on.", "A tale never ends; it only waits for the next night.", "Patience is the key to every lock."],
+    "weather": ["The wind is talking. A sandstorm by dusk.", "Hot enough to bake bread on the stones.", "Clouds over the mountains. The wadis will run tonight.", "The stars are sharp. A cold night ahead."],
+    "word": ["In the bazaar they say", "The storytellers say", "The camel drivers say", "Word from the palace is"]
+  },
+  "twist": [
+    "It was foretold in a tale that nobody finished: {x}.",
+    "A jinn has a hand in it, and in {x}.",
+    "The thread runs back to the bazaar, and to {x}."
+  ]
+}

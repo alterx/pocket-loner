@@ -1,0 +1,265 @@
+{
+ "tables": {
+  "place": [
+   "A mushroom forest where the caps glow softly",
+   "A treehouse village joined by rope bridges",
+   "A pirate ship floating in the clouds",
+   "A castle built out of stacked storybooks",
+   "The bottom of a friendly lake, full of bubbles",
+   "A goblin market under a big stone bridge",
+   "A candy-striped lighthouse on a tiny island",
+   "A dragon's cave, warm and full of shiny buttons",
+   "A meadow where the flowers hum",
+   "An attic full of old toys that whisper",
+   "A giant's kitchen, where the spoons are bigger than you",
+   "A snowy hill with a bakery inside an igloo",
+   "A jungle where the vines make perfect swings",
+   "A city in the sky with balloon houses",
+   "A wobbly bridge over a river of jelly",
+   "The inside of a hollow tree, full of tiny doors",
+   "A sunken pirate ship covered in starfish",
+   "A wizard's tower with stairs that go the wrong way",
+   "A circus tent where the music never stops",
+   "A little moon station with a bouncy floor",
+   "A garden maze with talking hedges",
+   "A train that runs along a track of stars",
+   "A beach where the shells sing when you hold them",
+   "A troll's bridge, very tidy, with a welcome mat",
+   "A library where the books fly around like birds",
+   "A desert of warm cinnamon sand",
+   "A volcano that puffs out bubbles instead of smoke",
+   "A hidden valley full of sleepy dinosaurs",
+   "An owl post office in the tallest tree",
+   "A secret room behind the bookshelf"
+  ],
+  "trouble": [
+   "The bridge turns into wobbly jelly halfway across!",
+   "A mischievous goblin snatches your special item and runs off giggling.",
+   "A big gust of wind blows the map right out of your hands.",
+   "A grumpy troll says nobody may pass without telling a joke.",
+   "The floor is suddenly covered in slippery soap bubbles.",
+   "A baby dragon sneezes, and sparks fly everywhere!",
+   "The door is locked, and the keyhole is shaped like a star.",
+   "A cloud of giggling fireflies hides the path.",
+   "Your boots get stuck in sticky toffee mud.",
+   "The talking parrot keeps telling everyone your secret plan.",
+   "A little rain cloud follows you around and rains only on you.",
+   "The stairs start moving the wrong way.",
+   "A sleepy giant rolls over and blocks the path.",
+   "The treasure chest grows legs and runs away!",
+   "The gate won't open until someone solves its riddle.",
+   "The river is too fast to cross, and the raft has a hole in it.",
+   "Poof! You shrink to the size of a mouse!",
+   "A grumpy goose chases you, honking as loud as it can.",
+   "The lights go out, and something squeaks in the dark.",
+   "A spell goes wrong and turns everything polka-dotted.",
+   "A pirate parrot steals the last piece of the map.",
+   "The ice under your feet starts to crack.",
+   "Somebody has tied all the boats together in one big knot.",
+   "The goblin's trap scoops you up in a net hanging from a tree.",
+   "The witch's cat sits in the doorway and will not budge.",
+   "The bubbles you are riding start to pop, one by one.",
+   "The castle drawbridge slams shut with a BANG!",
+   "You hear a growl, and it's getting closer!",
+   "A sleepy spell makes the whole village nod off, except you.",
+   "Your shoes start dancing on their own and won't stop."
+  ],
+  "quiet": [
+   "A talking squirrel offers you a tiny golden key.",
+   "A wise old owl hoots a clue from a branch.",
+   "You find a picnic basket with your name on it.",
+   "A friendly frog shows you a shortcut.",
+   "A rainbow appears, pointing the way.",
+   "A shy little dragon wants to be your friend.",
+   "You find a glowing berry that gives back a heart.",
+   "A tiny fairy has lost a shoe and asks for help.",
+   "The stars spell out a secret word.",
+   "A gentle turtle offers you a ride across the pond.",
+   "You hear music coming from under the ground.",
+   "A friendly robot wants to learn how to laugh.",
+   "A bunny leaves footprints that glow in the dark.",
+   "You find a bottle with a message inside.",
+   "A kind giant shares an enormous cookie.",
+   "The trees whisper the name of the next place to visit.",
+   "A lost puppy follows you, wagging its tail.",
+   "A tea party is set in the woods, with one empty chair.",
+   "You find a drawing of yourself in an old book.",
+   "A cloud takes the shape of a big arrow.",
+   "The goblin says sorry and gives back a button.",
+   "A wishing well asks for a story instead of a coin.",
+   "Fireflies light up a hidden path.",
+   "A friendly ghost just wants to play hide-and-seek.",
+   "The village bakes a cake in your honour.",
+   "A seagull drops a shiny shell at your feet.",
+   "A mouse knight bows and offers to help.",
+   "Your backpack whispers some good advice.",
+   "A snail delivers a very, very slow letter.",
+   "Everyone stops to watch a shooting star."
+  ],
+  "weather": [
+   "Sunshine and a few fluffy clouds",
+   "A gentle rain that smells like strawberries",
+   "Snowflakes as big as cookies",
+   "A breezy day, perfect for kites",
+   "Fog as thick as whipped cream",
+   "A rainbow right after the rain",
+   "Warm sun and buzzing bees",
+   "A sky full of twinkly stars",
+   "A silly wind that steals hats",
+   "Puddles everywhere, perfect for jumping",
+   "A thunderstorm that grumbles like a hungry tummy",
+   "Golden autumn leaves twirling down"
+  ]
+ },
+ "hooks": {
+  "dramatic": [
+   "{who} runs up, out of breath: the goblin has taken {#tumble_thing}!",
+   "{foe} has built a wall of pillows across the only path. How do you get past?",
+   "{foe} challenges you to a race. Whoever loses has to do a silly dance!",
+   "{ally} is stuck at the top of a very tall tree and can't get down!",
+   "A spell went wrong, and {who} has been turned into a frog. Can you help?",
+   "The ground shakes. Something big is coming, and it's looking for {who}!",
+   "Your {lost} is on the other side of a river of bubbling jelly.",
+   "{foe} {#arrive}, and this time has brought three friends!",
+   "The clue to {thread} is inside a cave, but the cave is snoring.",
+   "A sneaky shadow grabs the map to {thread} and runs into the woods!",
+   "{who} needs help right now: {trouble}",
+   "{nemesis} has put up posters everywhere saying you're a big fibber!",
+   "Just as you reach {place}, all the lights go out. Something squeaks!",
+   "{foe} will give back your {lost}, but only if you can answer a riddle.",
+   "{#tumble_critter} pops out and says {thread} is in big trouble!"
+  ],
+  "quiet": [
+   "{who} shares a picnic and tells you a story about {thread}.",
+   "A wise old owl knows something about {thread}. It costs one good joke.",
+   "{ally} draws you a map. It's a bit wobbly, but it helps!",
+   "You rest under a big tree and get a heart back. Then you hear something: {rumour}",
+   "{#tumble_critter} wants to come along on your adventure.",
+   "{who} has baked a cake, and there's a clue inside!",
+   "Back at {place}, everyone wants to hear about {thread}.",
+   "You find {#tumble_sign} on the path. Somebody small went this way!",
+   "{who} teaches you a song that opens secret doors.",
+   "The stars twinkle in a pattern. It looks like a clue to {thread}.",
+   "{foe} sends you a letter that says SORRY. Is it a trick?",
+   "Someone has left {#tumble_thing} by your door, with a note that says THANK YOU."
+  ]
+ },
+ "lines": {
+  "rumour": [
+   "Guess what! {X}!",
+   "The squirrels are all chattering about it: {x}.",
+   "Shh, it's a secret: {x}.",
+   "The owl told me, and the owl knows everything: {x}.",
+   "My granny says {x}. Grannies are always right.",
+   "Psst! {X}. Pass it on!"
+  ],
+  "any": [
+   "Why did the dragon cross the road? To get to the other cave!",
+   "Heroes always find another way!",
+   "I'm a little bit scared. Are you a little bit scared too?",
+   "Don't worry. Every good story has a tricky bit in the middle.",
+   "Want to share my snack?",
+   "{#weather} That's what my nose says.",
+   "Be brave, be kind, and always look under the rocks.",
+   "If you ever get lost, follow the fireflies."
+  ],
+  "enemy": [
+   "Nyah nyah! You'll never catch me, {hero}!",
+   "This is MY bridge. Pay with a joke or go around!",
+   "Hmph. You again.",
+   "I'm not grumpy. YOU'RE grumpy!"
+  ]
+ },
+ "symbols": {
+  "sign": [
+   "tiny muddy footprints",
+   "a trail of cookie crumbs",
+   "a feather that glows",
+   "a button someone dropped"
+  ],
+  "danger": [
+   "a sleepy giant who might wake up",
+   "a very wobbly bridge",
+   "a grumpy goose",
+   "a puddle of slippery jelly"
+  ],
+  "offer": [
+   "a ride on a dragon's back",
+   "a magic map",
+   "a jar of friendly fireflies",
+   "a bag of sparkly marbles"
+  ],
+  "oath": [
+   "Great galloping goblins",
+   "Sparkles and sprinkles",
+   "Oh my whiskers",
+   "Jumping jellybeans"
+  ],
+  "saying": [
+   "Heroes always find another way.",
+   "A friend in the woods is worth two maps.",
+   "Even dragons were little once.",
+   "Don't count your cookies before they're baked."
+  ],
+  "weather": [
+   "My nose is tickly. Rain's coming!",
+   "The clouds look like sheep today. That's a good sign!",
+   "The wind is giggling. Better hold on to your hat.",
+   "It's so sunny the frogs are wearing sunglasses."
+  ],
+  "word": [
+   "The squirrels say",
+   "Everybody's whispering",
+   "The owl says",
+   "The little birds say"
+  ],
+  "tumble_thing": [
+   "the golden key",
+   "the very last cookie",
+   "the magic map",
+   "the king's crown",
+   "the baby dragon's blanket"
+  ],
+  "tumble_critter": [
+   "A talking squirrel",
+   "A tiny dragon",
+   "A very polite frog",
+   "A wise old owl",
+   "A goblin with a runny nose"
+  ],
+  "tumble_sign": [
+   "tiny muddy footprints",
+   "a trail of cookie crumbs",
+   "a glowing feather",
+   "a dropped mitten"
+  ],
+  "mood": [
+   "with flour on their nose",
+   "humming a little song",
+   "with a basket of something warm",
+   "with muddy boots and a big smile",
+   "yawning, but happy to see you",
+   "with a ribbon tied on wrong",
+   "with a pocket full of acorns",
+   "a little out of breath from hurrying",
+   "holding a very important list",
+   "with a sleepy cat on one shoulder"
+  ]
+ },
+ "twist": [
+  "The goblin knew about it all along, and so did {x}.",
+  "It all comes from a silly mix-up involving {x}.",
+  "A secret map shows the way to {x}."
+ ],
+ "gentle": true,
+ "own": [
+  "hooks",
+  "twist",
+  "lines.enemy",
+  "symbols.sign",
+  "symbols.danger",
+  "symbols.mood",
+  "symbols.oath",
+  "symbols.saying"
+ ]
+}

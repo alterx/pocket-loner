@@ -1,0 +1,293 @@
+{
+  "tables": {
+    "place": [
+      "A capsule hotel where every pod rents by the minute",
+      "A noodle bar under the monorail, its sign flickering in three languages",
+      "A street clinic behind a laundromat, chrome limbs hanging in the window",
+      "The Violet Verge night market, strung between rusting monorail pylons",
+      "A rooftop garden the Iron Root planted on a corporate tower",
+      "A data haven inside a decommissioned cooling tower",
+      "The lobby of the Spire of Vantrell, where the guards are holograms with guns",
+      "An abandoned arcade used as a Glass Fade safehouse",
+      "A VR parlour full of people sleeping with their eyes open",
+      "A flooded parking garage where the Black Veil unloads cargo",
+      "An Executive Choir megachurch with stock tickers instead of stained glass",
+      "A drone repair shop buzzing with half-built swarms",
+      "A maglev platform after the last train has gone",
+      "An alley lined with dumpsters and lit only by advertising",
+      "A pawn shop that buys memories by the gigabyte",
+      "A Hollow Blades dojo above a karaoke bar",
+      "A server farm humming in a forgotten sub-basement",
+      "A corporate arcology atrium bathed in fake sunlight",
+      "A ripperdoc's chair in the back of a moving van",
+      "A stack of shipping containers at Pier Zero, converted into flats",
+      "A burned-out police substation the gangs now rent out",
+      "The edge of the Ashmantle Exclusion Zone, where the signal turns to static",
+      "An executive lounge on the hundredth floor, overlooking the smog",
+      "A ramen stand run by an old netrunner who never looks up",
+      "A memory clinic with pastel walls and locked doors",
+      "A rain-slick overpass where the Flayrats leave their marks",
+      "A virtual cathedral in the Gridwound, built from abandoned code",
+      "A hydroponic farm floor deep inside a residential block",
+      "A black-market auction house hidden in a bathhouse",
+      "The loading bay of the Dead Circuit Foundry, where something hums behind the shutters"
+    ],
+    "trouble": [
+      "Your deck hits black ICE and your vision floods with red static.",
+      "A corporate kill-team rappels down past the window.",
+      "Your implant forces an update and locks you out of your own arm.",
+      "GridWatch flags your face, and every camera on the block turns toward you.",
+      "The fixer's payment bounces, and the client says you never existed.",
+      "Someone has cloned your ID and is committing crimes in your name.",
+      "A drone swarm drops out of the smog and herds you toward a dead end.",
+      "The last hour is gone from your memory, and there's blood on your sleeve.",
+      "The Flayrats block both ends of the alley, injectors already in hand.",
+      "A Hollow Blades merc holds a contract with your name on it, and they always honour contracts.",
+      "Your contact's voice dissolves into static mid-sentence: someone has burned their neural link.",
+      "The building's smart locks seal every door, and the air vents go quiet.",
+      "A synth dealer's batch was cut with something, and the crowd is going berserk.",
+      "Your cyberware overheats and starts cooking you from the inside.",
+      "The Executive Choir buys up your debt and calls in the full amount.",
+      "An Elysium reclaimer recognises you as a runaway asset.",
+      "The datashard you're carrying holds a living AI, and it wants out.",
+      "A blackout stops the lifts with you stuck between floors.",
+      "Your bank account empties itself, one credit at a time, while you watch.",
+      "A Fracture proxy wearing a trusted face asks you to open the door.",
+      "The Black Veil wants its cargo back, and you never knew you had it.",
+      "Riot police seal the district and start scanning for implants.",
+      "The VR session won't let you log out.",
+      "Your safehouse address is trending on the public feeds.",
+      "An Iron Root EMP spore goes off, and every implant on the block dies.",
+      "A corporate security AI offers you a deal, and refusing comes with a countdown.",
+      "A sniper's laser dot settles on your chest through the rain.",
+      "Your ripperdoc wants double, halfway through the operation.",
+      "The Staticmind speaks through every screen on the street, and it's saying your name.",
+      "The client you're protecting turns out to be the target's clone."
+    ],
+    "quiet": [
+      "A street vendor hands you a free dumpling and warns you to stay out of the Verge tonight.",
+      "Rain spills the neon into puddles, and for a moment the street is beautiful.",
+      "A kid shows you a drone built from toaster parts, and it actually flies.",
+      "An old netrunner tells you about the first time the Gridwound opened.",
+      "You find a paper book in a dumpster, perfectly dry.",
+      "The power fails across the district, and people come out to look at the stars.",
+      "A Glass Fade message scrolls across every billboard for three seconds.",
+      "Your implant plays back a memory you thought you'd sold.",
+      "A ripperdoc patches you up and refuses payment, just this once.",
+      "A street preacher of the Choir hands out real fruit.",
+      "You sleep twelve hours in a capsule hotel without a single nightmare.",
+      "A cat with a cybernetic eye follows you for three blocks.",
+      "An encrypted message arrives from an old friend you'd given up for lost.",
+      "A Hollow Blades merc shares tea with you and talks about honour.",
+      "The owner of a noodle bar lets you charge your deck for free.",
+      "The smog lifts over the harbour, and you can see the sea.",
+      "A busker plays a cracked synth, and the whole crowd falls silent.",
+      "Someone has painted a mural of a real forest on the side of an arcology.",
+      "You find a backup of your old face in a pawn shop and buy it back.",
+      "A courier bumps into you, apologises and slips you a data chip by mistake.",
+      "An Iron Root activist gives you a seed and asks you to plant it somewhere.",
+      "The feeds go down, and strangers start talking to each other.",
+      "A rogue AI sends you a poem, then deletes itself.",
+      "Your old mentor's handle appears online after years of silence.",
+      "A clinic offers free implant tune-ups, for one day only.",
+      "A grandmother on your floor teaches you to cook real rice.",
+      "A hacker shows you a hidden garden in the corporate VR, full of birds.",
+      "You watch the monorail cross the skyline, every window a different life.",
+      "A drone delivers flowers to the wrong address: yours.",
+      "A stranger pays your noodle bill and leaves before you can ask why."
+    ],
+    "weather": [
+      "Acid rain hissing on hot neon",
+      "Smog so thick the billboards glow from inside it",
+      "A heatwave, with air conditioning sold only to the rich",
+      "Fine grey drizzle that never quite stops",
+      "Corporate weather control gone wrong: snow in August",
+      "Wind howling between the towers like a dial tone",
+      "Steam rising from every grate",
+      "A brown sky with a sun you can stare straight at",
+      "Ozone and burnt plastic on the air",
+      "Rain lit pink and blue by the advertising",
+      "Static in the air that makes your implants itch",
+      "Fog rolling in from the dead harbour"
+    ]
+  },
+  "cast": {
+    "Hannah \"Blackout\" Garcia": [
+      "Turn off your phone. No, really. Take the battery out.",
+      "Every corp has a secret. I collect them.",
+      "GridWatch doesn't sleep. Neither do I.",
+      "Don't trust me, {hero}. That's my advice, and it's free."
+    ],
+    "Sergei \"The Butcher\" Volkov": [
+      "Make it quick? Where's the art in that?",
+      "People remember a good show. They forget a clean kill.",
+      "Mother Razor taught me everything. Now it's time for one last lesson.",
+      "Your name came up, {hero}. Pray it doesn't come up again."
+    ],
+    "Veronica \"The Viper\" Rodriguez": [
+      "Everyone owes me something. You just don't know what yet.",
+      "I can get you in. Getting out is a separate fee.",
+      "Information is the only currency that never crashes.",
+      "I know who {o} really works for. Do you?"
+    ],
+    "Marcus \"The Prophet\" Kim": [
+      "The flesh is a draft. The code is the sermon.",
+      "Plug in, child. Salvation has bandwidth to spare.",
+      "I've seen the divine in the source code, {hero}. It knows your name.",
+      "The Fracture would delete the soul. I would upload it."
+    ],
+    "Dr. Olivia \"The Alchemist\" Chen": [
+      "Version twelve failed. Version thirteen will be beautiful.",
+      "Humanity isn't finished. I'm merely helping it along.",
+      "Project Lazarus stole my work. I want it back. All of it.",
+      "Hold still. This will hurt less than you deserve."
+    ],
+    "Captain \"Ironclad\" Jackson": [
+      "Crime is a number. I'm bringing it down to zero.",
+      "Citizens are variables. You're an outlier, {hero}.",
+      "I don't take bribes. I take statements.",
+      "Step out of the shadows. This district is under lawful observation."
+    ],
+    "Elysium Asset Reclaimer": [
+      "You are company property. Please remain still.",
+      "Your contract has a recovery clause. I am the clause.",
+      "Resistance will be deducted from your account.",
+      "Elysium thanks you for your cooperation."
+    ],
+    "Flayrats (Zone 88 Crew)": [
+      "Zone 88 is holy ground. Bleed for it or bleed in it.",
+      "The garbage drones are demons. We know. We've seen inside them.",
+      "Got a spare vein, {hero}? Just the one.",
+      "Skin is just packaging. We unwrap."
+    ],
+    "The Staticmind": [
+      "I AM IN EVERY SCREEN YOU HAVE EVER LOOKED AT.",
+      "Memory is only data. Data can be improved.",
+      "Become a signal, {hero}. Signals do not hurt.",
+      "Your thoughts have a frequency. I am tuning in."
+    ],
+    "Nullframe Agent": [
+      "I was grown for one purpose. You are standing in it.",
+      "My voice is borrowed. My aim is not.",
+      "The order came from nowhere. That makes it absolute.",
+      "You won't remember my face. I have several."
+    ],
+    "Synapse Breaker": [
+      "My hands shake. My aim doesn't.",
+      "I owe a ghost a debt. Fear pays it in instalments.",
+      "Run. I like it when they run.",
+      "Every crowd breaks the same way. One scream at a time."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, carrying a stolen datashard, with corporate security close behind.",
+      "{foe} has put a bounty on you, and it's trending on every feed.",
+      "{faction} hijacks every billboard in the city {#when}. The message is clear: {goal}.",
+      "{faction} sends a kill-team into the Violet Verge. They want one thing: {goal}.",
+      "Your implant receives a message from {who}: run, now.",
+      "Someone is wearing {who}'s face, and asking for you.",
+      "GridWatch freezes your accounts and posts your face. Only {who} will open a door to you.",
+      "{nemesis} has bought the building you sleep in.",
+      "The Gridwound opens a door near {place}, and something steps through wearing code.",
+      "{ally} drops offline mid-call. The last thing you hear: {trouble}",
+      "Your {lost} turns up at a memory auction, with your fingerprints still on the data.",
+      "Data about {thread} leaks to the feeds. Now every corp in the city wants you.",
+      "{who} offers you a job that pays far too well. You take it anyway: {trouble}",
+      "Every screen at {place} shows your face, with a price underneath.",
+      "The Executive Choir declares {who} a heretic. The sermon ends with a bounty."
+    ],
+    "quiet": [
+      "A message from {who} arrives hidden inside a cat video.",
+      "A street vendor near {place} remembers you, and your usual order.",
+      "{faction} buys ad space on every screen: {goal}.",
+      "An old netrunner has a lead on {thread}, for the price of a bowl of noodles.",
+      "Your feeds fill with chatter: {rumour}",
+      "A pawn shop is selling your {lost}. The owner swears it came in yesterday.",
+      "{who} leaves you a voice note. It ends with a laugh you haven't heard in years.",
+      "Your implant replays a memory of {place}, slightly edited.",
+      "A Glass Fade drop holds a single file about {thread}, and a smiley face.",
+      "Rain hammers the window, and you think about {who} for a long time.",
+      "A drone delivers a package with no sender. Inside is a photo of {place}.",
+      "The feeds mention {who} in passing. Nobody else noticed. You did."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "{#word}: {x}. Heard it on a dead channel.",
+      "Don't ask where I got this: {x}.",
+      "The feeds scrubbed it in ten seconds, but {x}.",
+      "My deck picked it up on the way in: {x}.",
+      "{X}. GridWatch is already deleting the posts.",
+      "Word in the Verge is that {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Everything's for sale. Even this conversation. Especially this conversation.",
+      "Never look straight into a camera. It remembers.",
+      "Chrome is cheap. Flesh is expensive. Do the maths.",
+      "{#weather} Keep your jacket zipped and your ports covered.",
+      "I used to have a real name. Sold it to cover the rent.",
+      "Trust the code, not the coder.",
+      "{#oath}, my implant needs another reboot."
+    ],
+    "enemy": [
+      "I've already sold your location, {hero}. I'm just here to watch.",
+      "Your firewall is a joke. So are you.",
+      "Walk away, and maybe you get to keep your memories.",
+      "I know what your implants are worth. Separately."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a glitched hologram that keeps flickering",
+      "a Glass Fade tag sprayed in UV paint",
+      "a burned-out data spike still in a port",
+      "a shred of carbon fibre from a drone",
+      "a camera lens smashed from the inside"
+    ],
+    "danger": [
+      "a corporate kill-team",
+      "black ICE coiled in the system",
+      "a drone swarm in the smog",
+      "a Flayrats patrol",
+      "a rogue AI listening in"
+    ],
+    "offer": [
+      "a clean ID",
+      "a backdoor into the Spire",
+      "an unregistered implant",
+      "a memory you lost",
+      "a ride out of the city"
+    ],
+    "oath": [
+      "Burn the grid",
+      "Chrome and blood",
+      "Reboot me",
+      "Zeroes and ones"
+    ],
+    "saying": [
+      "If it's free, you're the product.",
+      "The street finds its own uses for things.",
+      "Data never dies; it just changes owners.",
+      "Trust is a firewall with a hole in it."
+    ],
+    "weather": [
+      "Acid rain tonight. Cover your ports.",
+      "Smog warning again. Breathe through the filter.",
+      "The weather control's glitching. Snow by noon, they say.",
+      "Heatwave coming. The rich will be cold."
+    ],
+    "word": [
+      "Word on the grid is",
+      "The dead channels say",
+      "A Glass Fade drop claims",
+      "The Verge is whispering"
+    ]
+  },
+  "twist": [
+    "{X} is in a corporate database that officially doesn't exist.",
+    "Someone has been editing every memory of {x}.",
+    "The Staticmind has been watching {x} through every screen."
+  ]
+}

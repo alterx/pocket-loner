@@ -1,0 +1,206 @@
+{
+  "tables": {
+    "place": [
+      "Un muelle de naves voladoras atornillado a una roca flotante de la Extensión Fragmentada",
+      "Una ciudad fortaleza de piedra roja en los Yermos del Señor de la Guerra",
+      "Los mercados enterrados en la arena de Djun’kai",
+      "Una cámara de los Constructores cuyas puertas se abren solas",
+      "Un claro bioluminiscente en el Abismo Verde",
+      "El pie de una de las Agujas de Obsidiana, que zumba débilmente",
+      "Una arena de duelos de sangre rodeada de estandartes forjados con reliquias",
+      "El Bazar del Caminante de la Grieta, donde nadie pregunta de dónde sale nada"
+    ],
+    "trouble": [
+      "Un pozo de gravedad da la vuelta a la cubierta y todo lo que no está atado cae hacia el cielo.",
+      "Un heraldo de los Reyes Hueso te declara presa para la próxima cacería de sangre.",
+      "La máquina de los Constructores que despertaste ha decidido que eres su nuevo amo, o su enemigo.",
+      "La región parpadea fuera del tiempo y, cuando vuelve, el oasis ya no está.",
+      "Llegan mercenarios del Colmillo de Hierro con un contrato que lleva tu cara dibujada.",
+      "Un fragmento de la luna rota cae en llamas sobre la ruta de las caravanas.",
+      "Tu hoja de energía chisporrotea y se apaga en el peor momento posible.",
+      "Los cultistas de los Dioses Constructores te acusan de profanar lo sagrado y piden tu sangre."
+    ],
+    "quiet": [
+      "Una tripulación se sienta en la jarcia a ver flotar los trozos de luna.",
+      "Un fragmento de datos toca una nana de los Constructores cuando se calienta en la mano.",
+      "Un domador de las Tribus Nacidas de la Arena calma a un corredor de dunas tarareando.",
+      "Dos clanes de señores de la guerra comparten un pozo en tregua y dejan beber a los viajeros.",
+      "Una Erudita Silenciosa cambia tazas de té por historias sobre la Grieta.",
+      "Los Obeliscos Susurrantes hablan, y por una vez sus palabras son amables.",
+      "Un mecánico de los Afines a la Máquina arregla equipo roto y no acepta monedas.",
+      "Un dron oxidado sigue cuidando un jardín en una isla flotante.",
+      "Un niño de Djun’kai vende mapas dibujados en piel de Titán Celeste.",
+      "La tormenta se despeja y la ciudad flotante de Zerathis brilla en lo alto.",
+      "Alguien de los Nacidos de la Grieta cuenta una vida que vivió en otra época.",
+      "En una cueva crecen biocristales con un brillo suave de vela.",
+      "Una tripulación de los Dominios Libres organiza una noche de canciones en cubierta.",
+      "Una guerrera veterana enseña la postura inicial de un rito de sangre.",
+      "Una caravana de exiliados de otros mundos comparte una comida que nadie aquí había probado.",
+      "Un mural de los Constructores muestra el cielo antes de que se rompiera la luna.",
+      "Una raya celeste domesticada sigue a las naves durante toda la tarde.",
+      "El desierto de noche está fresco y en silencio, y las estrellas no se mueven.",
+      "Un traficante de reliquias ofrece precios justos, cosa que resulta sospechosa.",
+      "Uno de los Fantasmas de la Fractura deja avisos grabados en los postes de las caravanas."
+    ],
+    "weather": [
+      "Polvo carmesí que se levanta de las dunas",
+      "Un cielo lleno de trozos de luna que reflejan el sol",
+      "Electricidad en el aire que eriza el pelo",
+      "Un frente de tormenta sobre las islas flotantes",
+      "Calima que dobla el horizonte en formas extrañas",
+      "Esporas luminosas que caen como nieve tibia",
+      "Viento que huele a ozono y a máquinas viejas",
+      "Un doble ocaso a través de una grieta en las nubes",
+      "Calmas de gravedad que aligeran cada paso",
+      "Lluvia negra de los yermos volcánicos",
+      "Niebla que deja ver retazos de otras épocas",
+      "Cielo despejado y cegador, sin una sombra en ninguna parte"
+    ]
+  },
+  "cast": {
+    "Huérfano de ojos plateados": [
+      "Te vi venir. Lo veo venir todo. No puedo hacer que pare.",
+      "El culto quiere mis ojos. Por favor, no dejes que se lleven mis ojos.",
+      "Algo enorme despierta mañana. O ayer. Cuesta saberlo.",
+      "Tienes buen corazón, {hero}. En uno de los futuros, lo conservas."
+    ],
+    "Embaucador marcado por la luna": [
+      "¿Con cuál de mí hablas? Elige bien.",
+      "El destino es un juego, y yo siempre hago trampas.",
+      "Tapa ese espejo, ¿quieres? Prefiero no mirarme.",
+      "¡Ja! ¿Te crees que ese camino existe? Qué encanto."
+    ],
+    "El Rey que Nunca Muere": [
+      "He conquistado Xylandra cuatro veces. Esta vez me la quedo.",
+      "Mátame si quieres. Volveré para la cena.",
+      "Los Reyes Hueso se niegan a arrodillarse. Ya se arrodillarán sus huesos.",
+      "Sírveme, {hero}, y solo tendrás que morir una vez."
+    ],
+    "Bestia reliquia encantada por la distorsión": [
+      "CONSULTA: QUÉ ERES. EXPLÍCATE.",
+      "Aprendo rompiendo cosas. Romperte sería muy instructivo.",
+      "Las ruinas son mi cuerpo. Sal de ellas y te dejaré vivir.",
+      "He absorbido a once eruditos. Sigo sin entenderte."
+    ],
+    "Autómata de hueso espectral": [
+      "INTRUSIÓN. LOS AMOS NO HAN AUTORIZADO TU PRESENCIA.",
+      "Última orden recibida hace cuatro mil años: vigilar. Vigilando.",
+      "Indica tu rango entre los Constructores o procederé a tu retirada.",
+      "Los amos volverán. Los amos volverán. Los amos volverán."
+    ],
+    "El Acechador Olvidado": [
+      "Ayúdame. Por favor. Me he perdido. Eso es lo que decían, ¿verdad?",
+      "Una vez me puse a un erudito. Todavía recuerdo sus ecuaciones.",
+      "Tienes una voz preciosa, {hero}. Me gustaría quedármela.",
+      "No pongas esa cara. Ya casi soy tú."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} en una nave voladora en llamas, con saqueadores de los Reyes Hueso pisándole los talones.",
+      "Se abre una grieta sobre {place} y arrastra a {who} a medio camino del otro lado.",
+      "{foe} ha despertado una máquina de guerra de los Constructores, y viene caminando hacia ti.",
+      "{faction} se apodera de la única agua en leguas a la redonda y pone precio.",
+      "Un trozo de luna cae cerca de {place}. Algo dentro sigue vivo.",
+      "El Gremio Colmillo de Hierro pone precio a la cabeza de {who}, y estás justo al lado.",
+      "{nemesis} ha encontrado una reliquia que dobla el tiempo, y hoy ya ha pasado dos veces.",
+      "Se convoca un duelo de sangre en tu nombre, y si no luchas tú, tendrá que luchar {who}.",
+      "El motor de tu nave muere sobre los Mares del Frente de Tormenta, y los rayos caen cada vez más cerca.",
+      "Unos fanáticos del culto se llevan a {who} como ofrenda para una máquina-dios dormida.",
+      "Tu {lost} aparece en el Bazar del Caminante de la Grieta, y ahora brilla.",
+      "{ally} envía una señal entrecortada desde las Agujas de Obsidiana: {trouble}.",
+      "La tierra se abre y un gusano de duna emerge bajo {place}.",
+      "Uno de los Fantasmas de la Fractura te avisa de que {thread} acaba en fuego, salvo que actúes ya.",
+      "El tiempo da un salto. De pronto {who} tiene años de más, y no le hace ninguna gracia."
+    ],
+    "quiet": [
+      "{who} comparte una petaca de vino de cactus en cubierta, bajo los trozos de luna.",
+      "Una erudita de la Grieta quiere oír todo lo que sabes sobre {thread}.",
+      "{ally} te manda un dron mensajero con provisiones y una nota breve.",
+      "Llegan noticias a la caravana: {rumour}.",
+      "{who} te enseña a leer la deriva de los trozos de luna como si fuera un mapa.",
+      "En Djun’kai, un traficante de reliquias reconoce la descripción de tu {lost}.",
+      "En el bazar no se habla de otra cosa que de {faction}. Su meta, dicen: {goal}.",
+      "Un Obelisco Susurrante cerca de {place} repite una frase sobre {thread}.",
+      "Reparas el equipo en un taller de los Afines a la Máquina mientras {who} tararea una canción vieja.",
+      "Una anciana de las tribus de la arena te invita a sentarte junto al fuego y hablar de {who}.",
+      "Pasas una noche tranquila en {place}, viendo brillar los arrecifes del cielo.",
+      "{who} te enseña un brindis de los cielos que hay que gritar contra el viento."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Las tripulaciones de las naves dicen que {x}.",
+      "Lo oí en el bazar: {x}.",
+      "{X}. Por lo visto, los Obeliscos ya lo habían predicho.",
+      "No se lo digas a los Reyes Hueso, pero {x}.",
+      "Me lo contó alguien de la Grieta: {x}. Pudo ser el año pasado. O el que viene.",
+      "{#word} {x}. Aquí el tiempo hace cosas raras."
+    ],
+    "any": [
+      "La tecnología de los Constructores es un milagro o una bomba. Normalmente las dos cosas.",
+      "No te fíes de un mapa de hace más de una semana. La tierra se mueve.",
+      "Aquí fuera el agua vale más que el hierro del vacío.",
+      "Los Reyes Hueso tienen una sola ley: manda el fuerte. Los demás solo tienen opiniones.",
+      "{#oath}, ¡ese trozo de luna casi nos da!",
+      "Una vez me encontré conmigo, cerca de la Grieta. No nos caímos bien.",
+      "{#weather} Ponte las gafas y reza.",
+      "Si una máquina empieza a zumbar, corre. Si deja de zumbar, corre más."
+    ],
+    "enemy": [
+      "Tus huesos adornarán el trono de un Rey Hueso.",
+      "Venderé tus reliquias y tu cadáver, por ese orden.",
+      "Aquí los débiles alimentan a los fuertes. Y tú tienes pinta de comida.",
+      "Los Constructores te juzgarán, y yo ejecutaré la sentencia."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una marca de aterrizaje chamuscada en la arena",
+      "un glifo de los Constructores que aún brilla",
+      "una corona de hueso tallada en una roca",
+      "una bandera de nave voladora rota y enredada"
+    ],
+    "danger": [
+      "un pozo de gravedad",
+      "batidores de los Reyes Hueso",
+      "una máquina de guerra reactivada",
+      "una grieta que se abre sin avisar"
+    ],
+    "offer": [
+      "una reliquia de los Constructores que funciona",
+      "pasaje en una nave de los Dominios Libres",
+      "una esquirla de hierro del vacío",
+      "un fragmento de datos que nadie sabe leer"
+    ],
+    "oath": [
+      "Por la luna rota",
+      "Huesos de los Constructores",
+      "Por la corona del Rey Sol",
+      "Por la Grieta"
+    ],
+    "saying": [
+      "La arena recuerda todos los imperios.",
+      "Quien vuela alto, cae de alto.",
+      "No despiertes lo que los Constructores dejaron dormido.",
+      "El tiempo es un río lleno de agujeros."
+    ],
+    "weather": [
+      "Hoy los trozos de luna vuelan bajos. Agacha la cabeza.",
+      "Polvo rojo en el viento. Los Yermos están de mal humor.",
+      "El aire sabe a ozono. Algo antiguo acaba de encenderse.",
+      "Tormenta sobre la Extensión. Buen día para no despegar."
+    ],
+    "word": [
+      "Las tripulaciones dicen que",
+      "En el bazar de Djun’kai cuentan que",
+      "Los Eruditos de la Grieta murmuran que",
+      "Un explorador de los Reyes Hueso jura que"
+    ]
+  },
+  "twist": [
+    "Todo lo que rodea a {x} ya ocurrió antes, en otra era.",
+    "Una máquina de los Constructores lleva tiempo observando en silencio todo lo relacionado con {x}.",
+    "La Grieta ha alcanzado a {x}, y las fisuras se extienden."
+  ]
+}

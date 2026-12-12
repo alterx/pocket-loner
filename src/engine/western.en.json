@@ -1,0 +1,284 @@
+{
+  "tables": {
+    "place": [
+      "A saloon where the piano player knows only one song",
+      "A dry creek bed lined with cattle bones",
+      "A railhead camp of tents and dynamite crates",
+      "A one-room schoolhouse that serves as courthouse on Tuesdays",
+      "A sheriff's office with an empty gun rack",
+      "A homestead porch with a rifle leaning by the door",
+      "A stagecoach waystation with fresh horses and stale coffee",
+      "A box canyon with only one way out",
+      "A telegraph office where the operator reads every message",
+      "A burned-out church at the edge of town",
+      "A Railmen Syndicate survey camp marked with red flags",
+      "A Dustwalker trail marker, old stones set in a careful line",
+      "A boot hill with too many fresh graves",
+      "A livery stable that smells of hay and gunpowder",
+      "A barbershop that doubles as the town surgery",
+      "A general store papered with wanted posters",
+      "A river crossing that has swallowed wagons before",
+      "A Badge-Bearers' jailhouse with one cell and three prisoners",
+      "An abandoned mission whose bell still rings in the wind",
+      "A Border Marauders' camp behind a ridge of red rock",
+      "A cattle drive's chuckwagon at sundown",
+      "A gambling hall in Dusthaven where the house always wins",
+      "A water tower beside the new railroad tracks",
+      "A trapper's cabin high in the pines",
+      "A Homestead Union barn raising, half finished",
+      "A hanging tree at the crossroads",
+      "A bathhouse behind the hotel, steam rising into the cold",
+      "A silver assay office with bars on the windows",
+      "A ghost town where the doors still swing",
+      "A train car stopped on the open prairie, its doors pried open"
+    ],
+    "trouble": [
+      "A stranger at the bar knows your face from a wanted poster.",
+      "The stagecoach is ambushed in Devil's Spine Pass.",
+      "Your horse throws a shoe a day's ride from anywhere.",
+      "The sheriff deputises you on the spot, and the posse is already riding.",
+      "A card game turns ugly when someone finds an ace up the wrong sleeve.",
+      "The Railmen Syndicate dynamites the pass, and the rockslide cuts off the town.",
+      "Rustlers drive a stolen herd straight through your camp at night.",
+      "The town's only well turns out to be poisoned.",
+      "The Scars of the Territory ride in, and every door on Main Street slams shut.",
+      "A bounty hunter mistakes you for someone worth a great deal more.",
+      "Your canteen springs a leak in the middle of the salt flats.",
+      "A prairie fire races toward the homesteads on the wind.",
+      "The bank is robbed while you're standing in it.",
+      "A gunfighter calls you out into the street at high noon.",
+      "The mine shaft collapses behind you, and the lamp is running low.",
+      "The Badge-Bearers raise your Wanted Level for something you didn't do.",
+      "A flash flood fills the arroyo in minutes.",
+      "Someone has cut the telegraph wire, and help is three days away.",
+      "The ferryman demands double, halfway across the river.",
+      "A rattlesnake strikes as you reach into your saddlebag.",
+      "The Border Marauders take the waystation and hold the passengers hostage.",
+      "A land agent arrives with a deed that hands your friend's ranch to the railroad.",
+      "Your partner's pistol is found beside a body.",
+      "A preacher stirs the town into a lynch mob, and it's headed your way.",
+      "A dust storm swallows the trail, and when it clears the tracks are gone.",
+      "The horse you bought turns out to be stolen, and its owner recognises it.",
+      "A shot from the canyon rim splinters a wagon wheel.",
+      "Soldiers from Fort Redemption come looking for deserters, and you fit the description.",
+      "Your whiskey was watered, the cards were marked, and your money is gone.",
+      "Wolves circle the camp, a little closer each night."
+    ],
+    "quiet": [
+      "A coyote sings from the ridge, and another answers far away.",
+      "An old trapper shares beans and a story about a lost silver vein.",
+      "You mend a fence for a homesteader who pays you in pie.",
+      "The telegraph brings news that the railroad will reach town by spring.",
+      "A Dustwalker elder shows you where the old trail finds water.",
+      "The saloon piano plays something slow, and nobody fights all evening.",
+      "You find a tintype photograph in an abandoned wagon.",
+      "A travelling medicine show sets up in the square, all colour and lies.",
+      "The Homestead Union invites you to a barn dance.",
+      "Over coffee, a deputy admits the sheriff is on the take.",
+      "Your horse finds the trail home in the dark without any help from you.",
+      "A letter waits at the post office, months old, from someone you thought had forgotten you.",
+      "A rainstorm breaks the drought, and the whole town stands in it laughing.",
+      "You trade a good knife for a better map.",
+      "A child asks to see your gun, and you show them how to clean it instead.",
+      "A traveller leaves a bottle of good whiskey on your table and rides on.",
+      "The stars are so thick over the plains you could read by them.",
+      "An old Badge-Bearer's tin star turns up in a pawn shop window.",
+      "The schoolteacher asks you to tell the class about the territories.",
+      "You watch a herd of wild horses cross the valley at dawn.",
+      "A railroad surveyor shares coffee and lets slip where the line will run.",
+      "A grave marker on the trail bears a name you recognise.",
+      "The blacksmith fixes your spurs and won't take money for it.",
+      "A gambler teaches you a card trick and makes you swear never to use it.",
+      "Snow dusts the mountain peaks, early this year.",
+      "A deserter from the Scars of the Territory asks for a meal and nothing else.",
+      "You bathe in a hot spring nobody else seems to know about.",
+      "The town holds a funeral, and everyone turns up, even the outlaws.",
+      "A peddler sells you a cure-all that turns out to be mostly molasses.",
+      "You sit on the boardwalk and watch the sun go down behind the mesa."
+    ],
+    "weather": [
+      "A dry wind full of grit",
+      "Blistering sun on bare rock",
+      "A thunderstorm rolling across the prairie",
+      "Dust devils dancing on the flats",
+      "A cold, clear night under a million stars",
+      "Heat shimmer over the salt pan",
+      "Early snow on the high passes",
+      "Grey drizzle that turns the trail to mud",
+      "Lightning on the far horizon, and no rain",
+      "Morning frost on the saddle",
+      "A red sunset through drifting smoke",
+      "The heavy stillness before a storm"
+    ]
+  },
+  "cast": {
+    "Jack “Black Dust” McLean": [
+      "I'll bet you this town I'm faster. Care to take the wager?",
+      "Every king needs land. I'm taking mine one town at a time.",
+      "Whitlock and I have an understanding. One of us dies.",
+      "Ride with me, {hero}, or get out of the dust I'm kicking up."
+    ],
+    "Belle “Brass Tooth” Calderón": [
+      "Hands where I can see them, and your watch where I can take it.",
+      "Every bounty tag on this bracelet belonged to someone who thought they'd catch me.",
+      "I was betrayed once. I don't plan on making a habit of it.",
+      "Infamy beats a past. Nobody asks where you're from once you're famous."
+    ],
+    "“Doc” Vance Holloway": [
+      "Deal me in. I've nowhere better to be, and not long to be there.",
+      "Death and I play cards every night. So far I'm ahead.",
+      "That's not blood, that's philosophy. Pass the whiskey.",
+      "Loyalty's the only bet worth making, {hero}. The rest is just chips."
+    ],
+    "Mary “Stagecoach” Fields": [
+      "Everybody on my coach arrives breathing. That's the only rule.",
+      "I'll drive through bandits, blizzards and the devil himself. Not rivers.",
+      "These mules have more sense than most senators.",
+      "Climb aboard or get out of the road. We leave at dawn either way."
+    ],
+    "Caleb “The Preacher” Johnson": [
+      "The Lord forgives. My Colt keeps the receipts.",
+      "I see judgment in every shadow, {hero}. Yours is long tonight.",
+      "This town can be saved, or it can burn. I've brought what I need for both.",
+      "Repent by sundown. After that, it's out of my hands."
+    ],
+    "Lydia “The Widow” Duvall": [
+      "I wear black for the one I lost. The rifle is for Bloody Bill Davidson.",
+      "Patience is just a bullet that hasn't been fired yet.",
+      "One more drink, so I don't forget that face.",
+      "Don't mistake mourning for weakness, {hero}."
+    ],
+    "The Dustjaw": [
+      "Your money or your life. Honestly, I'd take both.",
+      "The posse left me in a ditch to rot. Haven't been scared of anything since.",
+      "One more stage, and I'm gone south for good.",
+      "I don't run. Running is for folks with something to lose."
+    ],
+    "Painted Canyon Sniper": [
+      "I don't hate you. Somebody paid, that's all.",
+      "From up there, everybody looks the same size.",
+      "One eye is plenty when you know where to look.",
+      "Fire back and you'll make this personal. I'd rather keep it business."
+    ],
+    "Creekbed Rustlers": [
+      "These cows were wandering. We're just helping them wander further.",
+      "Brands? Funny thing about brands. They change.",
+      "We ride by moonlight. You'd best sleep through it.",
+      "Didn't see a thing, did you? Good. Keep it that way."
+    ],
+    "Bitter Range Widow": [
+      "This is my land. My husband's buried in it, and I'll be in it too before I leave.",
+      "State your business from where you're standing. Any closer gets you shot.",
+      "The land agent forged a deed. My rifle says otherwise.",
+      "I've no patience left, and the trigger's lighter than it looks."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, with a posse three hours behind.",
+      "{foe} calls you out into the street at high noon.",
+      "A wanted poster goes up at {place}, with your face on it and a price far too high.",
+      "{faction} rides into town, rifles out. The aim: {goal}.",
+      "{faction} burns a homestead, {#when}, as a warning. The aim: {goal}.",
+      "{ally} is locked in the jailhouse, and the hanging is set for dawn.",
+      "{nemesis} has bought the sheriff, the judge and the hangman.",
+      "The stagecoach to {place} never arrives. The horses come back alone.",
+      "A rider brings word about {thread}, then slides from the saddle with a bullet in the back.",
+      "Your Wanted Level climbs: {who} has told the Badge-Bearers where you sleep.",
+      "A train whistle screams out of the dark: {trouble}",
+      "At {place}, {#when}: {trouble}",
+      "{foe} has taken the only water for fifty miles.",
+      "The town council offers you the badge. Nobody else will take it: {trouble}",
+      "Gunfire breaks out at the card table, and {who} is caught in the middle."
+    ],
+    "quiet": [
+      "{who} shares a fire and a pot of coffee, and asks where you're headed.",
+      "{ally} leaves new tack in your stall, with no note.",
+      "A dusty letter about {thread} waits for you at the post office.",
+      "The evening is quiet at {place}. A harmonica drifts over from a porch.",
+      "{who} {#wants}, and pours you a whiskey first.",
+      "{#word}: {rumour}",
+      "You camp under the stars and listen to the horses graze.",
+      "{ally} teaches you the song the drovers sing to calm the herd.",
+      "An old-timer at {place} tells you how things were before the railroad.",
+      "You find an old campfire on the trail, and a carving that mentions {thread}.",
+      "{who} rides beside you a while, saying nothing, then turns off at the fork.",
+      "A Sunday in town: church bells, fresh bread, and nobody draws a gun."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Heard it at the saloon: {x}.",
+      "{#word}: {x}. The telegraph confirmed it, near enough.",
+      "{X}. Mark my words, there'll be shooting before it's done.",
+      "A drover passing through swore {x}.",
+      "{X}. And the railroad's behind it, I'd wager.",
+      "Keep it under your hat: {x}."
+    ],
+    "any": [
+      "{#saying}",
+      "Out here, the land decides who stays.",
+      "Never ask a stranger where they came from. They might tell you.",
+      "Whiskey's a nickel, advice is free, and both will hurt you.",
+      "I've buried better than you, and worse.",
+      "{#oath}, it's hot enough to fry an egg on a gravestone.",
+      "The railroad's coming, and nothing will be the same.",
+      "Keep your gun clean and your boots dry. That's all the wisdom I've got."
+    ],
+    "enemy": [
+      "There's a rope out there with your name on it.",
+      "Draw, or crawl out of town.",
+      "You're worth more dead, and I need the money.",
+      "Nobody'll dig you a grave out here. The buzzards will do."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "fresh hoofprints by the creek",
+      "a spent cartridge in the dust",
+      "a torn bandana on a thornbush",
+      "ashes from last night's fire, still warm"
+    ],
+    "danger": [
+      "a rifle glinting on the ridge",
+      "a rattlesnake under the rocks",
+      "a mob with a rope",
+      "outlaws watching the trail"
+    ],
+    "offer": [
+      "a fresh horse",
+      "a place in the posse",
+      "a share of the claim",
+      "a pardon from the territorial governor"
+    ],
+    "oath": [
+      "Tarnation",
+      "Great jumping Jehoshaphat",
+      "Hell's bells",
+      "Lord have mercy"
+    ],
+    "saying": [
+      "Never squat with your spurs on.",
+      "Trust in God, but tie up your horse.",
+      "The bigger the hat, the smaller the herd.",
+      "Every trail ends somewhere, mostly at a grave."
+    ],
+    "weather": [
+      "Dry as a bone. Nobody's seen rain since spring.",
+      "Storm's rolling off the mountains. Get the herd in.",
+      "Wind's from the west. Smells like trouble.",
+      "Cold night coming. The coyotes will be hungry."
+    ],
+    "word": [
+      "Talk at the saloon is",
+      "The telegraph says",
+      "A drover swears",
+      "Folks are saying"
+    ]
+  },
+  "twist": [
+    "Railroad money is behind everything to do with {x}.",
+    "An old grudge from the war leads straight back to {x}.",
+    "The deed to the land has something to do with {x}."
+  ]
+}

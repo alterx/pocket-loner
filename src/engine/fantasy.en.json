@@ -1,0 +1,278 @@
+{
+  "tables": {
+    "place": [
+      "A crowded toll bridge on the road to Eldrida",
+      "The thorn-hedged gate of a provincial keep",
+      "A relic market in the undercity of Eldrida",
+      "A burned monastery of the Hollow Flame",
+      "A moss-cloaked idol deep in Shadowroot",
+      "The collapsed stair of a Rhygir ruin",
+      "A wizard's tower with its upper floors chained shut",
+      "A moonlit marsh full of drowned standing stones",
+      "A roadside shrine to a god nobody names any more",
+      "The flooded catacombs beneath Eldrida",
+      "A halfling inn with low beams and loud songs",
+      "A dwarven waystation cut into the mountainside",
+      "A Wyrmglaive counting-house with barred windows",
+      "A ring of old stumps where the Briar Assembly meets",
+      "A dragon-scorched hillside littered with old armour",
+      "The ballroom of a crumbling noble manor",
+      "A ferry crossing on a black, slow river",
+      "An elven grave-garden overgrown with silver ivy",
+      "A plundered caravan camp at the forest edge",
+      "A watchtower on a border no two lords agree on",
+      "A sealed archive room in the Severed Circle",
+      "A crossroads gallows hung with thorn wreaths",
+      "A frozen pass beneath the Dragon's Spire",
+      "A village green where the maypole has been cut down",
+      "A mill whose wheel turns with no water",
+      "A hedge witch's cottage half-sunk in peat",
+      "A noble's hunting lodge full of mounted heads",
+      "The sinkhole gardens below Blackwood Hollow",
+      "A ruined amphitheatre where the old pacts were sworn",
+      "A cave shrine lit by whisperstones"
+    ],
+    "trouble": [
+      "A noble's household guard decides you are a spy for the Thornless Pact.",
+      "The ground splits open and a Wild Magic surge turns the air to glass.",
+      "Goblins cut the straps of your pack and vanish into the brush.",
+      "A blight spreads from a fresh grave, and the dead begin to stir.",
+      "The bridge you need is burning, and the Crown's soldiers are blamed for it.",
+      "A Wyrmglaive collector claims the relic you carry, and brings witnesses.",
+      "The path through Shadowroot folds back on itself, and the light is fading.",
+      "A pale shape drifts out of the crypt wall and every torch gutters.",
+      "An orc war-horn sounds close by, answered by another behind you.",
+      "Someone poisons the wine at the feast, and every eye turns to you.",
+      "A ward-stone cracks, and something old pushes against the gap.",
+      "The Vault of Echoes has erased the name you were counting on from every ledger.",
+      "A dragon's shadow passes overhead and the horses bolt.",
+      "The floor of the ruin gives way into a hall no map remembers.",
+      "A spell you cast earlier snaps back with interest.",
+      "Inquisitors from the Severed Circle demand to see your hands for spell-marks.",
+      "A statue in the garden has your face, and it is weeping.",
+      "Riders wearing no colours set the village on fire.",
+      "The thorns on the king's banners bleed overnight, and the crowd turns ugly.",
+      "A wall of briars grows across the road in the space of a breath.",
+      "A rival relic hunter reaches the vault first and seals the door behind them.",
+      "Your guide is gone at dawn, and so is half the food.",
+      "A summoned thing slips its circle and goes looking for whoever drew it.",
+      "The river rises black and carries off the only ferry.",
+      "Bandits in stolen Hollow Flame tabards block the pass.",
+      "A curse settles on your gear, and iron rusts at your touch.",
+      "The town bells ring for a lockdown and the gates slam shut.",
+      "A wild-eyed wyrm-blood addict attacks you, begging for a vial.",
+      "Mist rises from the marsh, and every voice in it calls your name.",
+      "The tunnel ahead is full of webs, and they are still trembling."
+    ],
+    "quiet": [
+      "A shepherd shares bread and a story about the Seven Watchers.",
+      "A Hollow Flame sigil is scratched under a bridge, recent and careful.",
+      "A halfling cook sings a song that is said to keep wolves away.",
+      "Children in the square play at King Vaelor and the Thornless Pact.",
+      "An old chapel map shows a road through Shadowroot that no longer exists.",
+      "A dwarf smith mends travellers' gear and refuses payment.",
+      "An elven inscription on a waystone warns against waking the dead.",
+      "A whisperstone found by the road hums softly when held to the ear.",
+      "The bells of Eldrida ring for a royal birth, and the taverns pour for free.",
+      "A fox leads the way to a spring of clean, cold water.",
+      "A pilgrim leaves a candle at a roadside shrine for someone long gone.",
+      "A page torn from a College grimoire turns up with the ink still wet.",
+      "Two noble houses sign a truce at the crossroads in front of the whole village.",
+      "A blind harpist plays an old ballad about Saint Variel.",
+      "The forest falls quiet, and the root-spirits let travellers pass.",
+      "An abandoned camp holds a letter addressed to no one.",
+      "A travelling scholar is copying the runes from every old blade in town.",
+      "At the mill tonight everyone speaks in whispers, and nobody says why.",
+      "A retired knight teaches the village children how to hold a sword.",
+      "A Wyrmglaive merchant pours tea for strangers and hands out friendly warnings.",
+      "The rain clears and the Dragon's Spire shows itself on the horizon.",
+      "Villagers hang thorn wreaths on their doors for the king's name day.",
+      "A goblin child trades shiny buttons for crusts of bread.",
+      "A hidden cellar turns up, stocked with dried herbs and good wine.",
+      "A hedge witch reads palms at the fair and laughs at what the lines say.",
+      "A white stag watches from the treeline and does not run.",
+      "The ferryman keeps a careful tally of everyone who crossed this week.",
+      "A dragon scale lies in a stream, still warm to the touch.",
+      "A monk copies a forbidden book by candlelight and asks no names.",
+      "An old soldier buys a round in memory of a lost friend."
+    ],
+    "weather": [
+      "Thin rain over the moors, smelling of iron",
+      "Low fog hiding the castle towers",
+      "A hot south wind carrying ash from the Spire",
+      "Frost on the thorn hedges at dawn",
+      "Thunder rolling over the mountains, but no rain",
+      "A clear cold night with every star sharp",
+      "Drizzle that never quite stops",
+      "Moonlit mist rising from the marsh",
+      "Leaves falling out of season",
+      "Heavy snow closing the high passes",
+      "A green glow on the horizon after sunset",
+      "Warm, still air that makes the dogs uneasy"
+    ]
+  },
+  "cast": {
+    "King Vaelor the Thornbound": [
+      "The crown cuts. I wear it anyway.",
+      "Bring me peace between the provinces and I will forget you ever stood before me.",
+      "My forebears swore an oath I must keep. Nobody let me read it first.",
+      "{hero}, the Thornless Pact has ears at my own table. Find them."
+    ],
+    "Magister Syrenth of the Umbral Synod": [
+      "The College buried the truth about magic. I intend to dig it up.",
+      "Draw the curtains. Sunlight and I have an agreement: we avoid each other.",
+      "Every memory has a price. Some are cheaper than others.",
+      "The Wild Magic zones are not a curse. They are a door."
+    ],
+    "Sir Kaelen of the Hollow Flame": [
+      "I have seen the fire of Saint Variel. It still burns behind my eyes.",
+      "The Crown razed our monasteries. I remember every name.",
+      "Help me find the relic, and maybe my sins will let me sleep.",
+      "Hold the line. The old gods are watching, even now."
+    ],
+    "Vel Harrowglass": [
+      "Everything has a price. Relics just have better ones.",
+      "Sell it to me, not some hedge-thief. I pay in coin, not promises.",
+      "Don't stare at the vial. A little wyrm ichor keeps the back straight.",
+      "The Compact owns the relic trade. Freelancers end up in the river."
+    ],
+    "Mother Talia of the Briar Assembly": [
+      "The forest remembers the Greywood burning. So do I.",
+      "I cannot follow you under a stone roof. The roots will not allow it.",
+      "Bring down the walls, and the green will do the rest.",
+      "The beasts tell me you have been walking where you shouldn't, {hero}."
+    ],
+    "Keeper Ysryn of the Vault of Echoes": [
+      "Some truths are safest in the dark. I keep a great many.",
+      "The memories I carry belong to someone else. I am only borrowing them.",
+      "Dig too deep and the Vault will notice you.",
+      "Aldorath forgot its past for a reason. Let it stay forgotten."
+    ],
+    "Elder Wyrm": [
+      "I watched the First Age burn. You are a very small spark.",
+      "Speak quickly, little thief. My clutch is sleeping.",
+      "Six of the Seven Watchers are gone. I intend to remain.",
+      "Every crown in my hoard belonged to someone who came asking questions."
+    ],
+    "The Stone-Eyed Matron": [
+      "Don't look up. I would rather talk to you than add you to the garden.",
+      "All I ever wanted was silence. Stone is very quiet.",
+      "Leave your mirrors at the gate.",
+      "The inquisitors keep coming. The garden keeps growing."
+    ],
+    "Bloodfang Orc": [
+      "The clans are hungry. The provinces are fat. Simple.",
+      "Show me a holy sign and I break it, before it breaks me.",
+      "Your nobles burn our steppes and then call us raiders.",
+      "Fight me or feed me. There is no third road."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} in the colours of the Crown of Thorns, carrying a sealed writ with your name on it.",
+      "A thorn-wrapped arrow thuds into the post beside you. {who} wants a meeting before nightfall.",
+      "{foe} has hired Wyrmglaive relic hunters to bring you in.",
+      "The ground shakes. Wild Magic is spilling out near {place}, and {who} is caught in it.",
+      "{faction} moves openly now, and the roads fill with soldiers.",
+      "A roar echoes down from the Dragon's Spire, and suddenly {thread} cannot wait.",
+      "Someone has used a whisperstone to steal a memory from {who}. It was one you shared.",
+      "Briar walls rise around {place} overnight, trapping {who} inside.",
+      "{nemesis} has bought a seat at the king's table. The feast is tonight.",
+      "A blight-risen corpse staggers out of the mist, wearing your {lost}.",
+      "A masked keeper from the Vault of Echoes comes to take back what you learned about {thread}.",
+      "Inquisitors of the Severed Circle arrest {who} for unlicensed spellwork.",
+      "{ally} sends a bloodied message from the Ruins of Rhygir: {trouble}.",
+      "An orc warband burns the farms around {place}, and {who} rides out alone to stop it.",
+      "A royal herald reads a summons in the king's name: {who} is to stand trial, and you are the only witness."
+    ],
+    "quiet": [
+      "{who} invites you to share a fire and a skin of halfling ale.",
+      "A minstrel sings a new song about {place}. You are in it, more or less.",
+      "{ally} sends you a whisperstone. It hums with a friendly message.",
+      "In a chapel of the Hollow Flame, an old monk tells you what they know about {thread}.",
+      "A College scholar heard you lost your {lost}, and knows where things like that turn up.",
+      "{who} leaves a pressed briar rose on your pack, with a note about {thread}.",
+      "Word comes up the road from Eldrida: {rumour}.",
+      "You rest at a dwarven waystation, and {who} is there, mending boots.",
+      "Talk in the tavern is all about {faction}. The aim, they say: {goal}.",
+      "A shepherd points out the road through Shadowroot that {who} took last spring.",
+      "You find a quiet room in {place} and, for once, sleep until noon.",
+      "{who} teaches you an old toast from the days before the crown cracked."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "In Eldrida they're saying {x}.",
+      "A minstrel told me {x}. Minstrels lie, but not about everything.",
+      "{X}. That's what the Briar folk say, anyway.",
+      "Don't repeat this near the king's men: {x}.",
+      "Saw it with my own eyes: {x}.",
+      "{#word} {x}. Make of that what you will."
+    ],
+    "any": [
+      "The king's thorns grow longer every year. Everyone sees it. Nobody says so.",
+      "Keep cold iron on you near Shadowroot. The trees remember.",
+      "I don't trust anything that comes out of the Severed Circle. Least of all the students.",
+      "Relic hunters come through every week. Fewer go home.",
+      "{#oath}, have you seen the price of bread in Eldrida?",
+      "My grandfather saw a Watcher fly over the Spire once. Never slept well again.",
+      "{#weather} Bad for the harvest, good for ghosts.",
+      "If the Vault of Echoes asks about you, you've already said too much."
+    ],
+    "enemy": [
+      "The Crown will hear of this.",
+      "I've buried better adventurers than you in the ruins of Rhygir.",
+      "You carry something that isn't yours. I'll take it now.",
+      "Run back to Eldrida, and pray the thorns don't follow."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "a thorn wreath nailed to a door",
+      "a scorch mark shaped like wings",
+      "a whisperstone dropped in the mud",
+      "a broken Hollow Flame sigil"
+    ],
+    "danger": [
+      "a Wild Magic surge",
+      "Crown pikemen hunting for spies",
+      "a blight-risen in the ditch",
+      "a briar wall closing in"
+    ],
+    "offer": [
+      "a vial of wyrm blood",
+      "a seat at the king's table",
+      "a forged writ of passage",
+      "a page from the Vault of Echoes"
+    ],
+    "oath": [
+      "By the Seven Watchers",
+      "Thorns and blood",
+      "Saint Variel preserve us",
+      "By the Hollow Flame"
+    ],
+    "saying": [
+      "Every crown has thorns. Some hide them better.",
+      "The forest forgives nothing and forgets less.",
+      "Buy a relic, buy its curse.",
+      "Never ask a dragon the time."
+    ],
+    "weather": [
+      "Ash on the wind. The Spire's restless again.",
+      "Fog in Shadowroot means the paths are moving.",
+      "Green lightning last night. Wild Magic weather.",
+      "Frost on the thorns. The king will be in a mood."
+    ],
+    "word": [
+      "The heralds of Eldrida say",
+      "Down in the relic markets they say",
+      "The Briar folk whisper",
+      "A College student swears"
+    ]
+  },
+  "twist": [
+    "The Vault of Echoes has already erased part of the truth about {x}.",
+    "Somehow, {x} is bound up in the king's blood-oath.",
+    "Wild Magic has touched {x}, and it is spreading."
+  ]
+}

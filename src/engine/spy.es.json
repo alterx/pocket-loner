@@ -1,0 +1,296 @@
+{
+  "tables": {
+    "place": [
+      "Una recepción en la embajada, entre humo y un cuarteto de cuerda",
+      "Un paso fronterizo nevado al final de la única carretera",
+      "Un club privado sin placa en la puerta",
+      "Un cuarto alquilado sobre una panadería, con las cortinas siempre echadas",
+      "Un coche cama que cruza la frontera de noche",
+      "La sauna del sótano de un hotel, donde los ministros hablan sin miedo",
+      "Un banco junto a un estanque helado, ideal para buzones muertos",
+      "Un recinto en el desierto tras tres cercos de alambre",
+      "Un cine cerrado que hace de puesto de escucha",
+      "La planta del archivo de la Dirección, con media estantería vacía",
+      "La terraza de un casino sobre un puerto lleno de yates",
+      "La caseta de una estación de números en una colina batida por el viento",
+      "Un pasillo del ministerio con un guardia en cada puerta",
+      "Una granja de servidores que zumba bajo una iglesia en desuso",
+      "Un transbordador con demasiados pasajeros de abrigo gris",
+      "Un cementerio donde una tumba siempre tiene flores frescas",
+      "Una librería que solo vende los mismos doce títulos",
+      "Un tranvía abarrotado en la hora punta de la tarde",
+      "Un refugio de esquí aislado por la primera nevada",
+      "Un bloque de pisos bombardeado en una capital en guerra",
+      "Un ala del hospital reservada a «pacientes diplomáticos»",
+      "La bodega de carga de un puerto que oficialmente nadie usa",
+      "Una azotea erizada de antenas sobre la vieja central telefónica",
+      "El palco de la ópera que la Corte Velada alquila cada temporada",
+      "Una oficina de Soluciones Kestrel sin nadie en recepción",
+      "Una cámara acorazada en un banco que cerró hace décadas",
+      "Un café de carretera donde alguien apunta lo que se dice en cada mesa",
+      "Un hangar de aeródromo con las ventanas pintadas de negro",
+      "Un piso de estudiantes lleno de móviles desechables sin estrenar",
+      "La dacha junto al lago de alguien que oficialmente murió"
+    ],
+    "trouble": [
+      "Tu contacto llega veinte minutos tarde, y alguien con el mismo abrigo lee el mismo periódico.",
+      "El buzón muerto está vacío, y han dejado otra cosa en su lugar.",
+      "El nombre de tu tapadera figura en una lista de personas a detener en la frontera.",
+      "Un control de pasaportes rutinario se convierte en una larga espera en un cuarto sin ventanas.",
+      "Alguien ha estado en tu habitación del hotel y quiere que lo sepas.",
+      "Suena el teléfono del piso franco, y nadie debería tener ese número.",
+      "Hay un coche aparcado enfrente desde hace tres días, con el motor en marcha.",
+      "La voz de tu enlace al teléfono suena tranquila, medida y claramente acompañada.",
+      "La microficha está en blanco: o la cambiaron o nunca contuvo nada.",
+      "Te deslizan bajo la puerta una foto tuya tomada esta misma mañana.",
+      "Las cámaras del Bloque Ascendente reconocen tu cara antes de que llegues a la puerta.",
+      "Ves a un activo de confianza subirse a un coche de Soluciones Kestrel.",
+      "El archivo que venías a registrar ya arde, cortesía del Pacto de Ceniza.",
+      "Un desconocido te saluda con afecto por un nombre que usaste hace años.",
+      "La frontera cierra una hora antes, y te pilla en el lado equivocado.",
+      "Tu móvil desechable recibe un mensaje para alguien de la habitación de al lado.",
+      "El punto rojo de una mira láser se posa en la mesa, entre tu contacto y tú.",
+      "La Dirección te reclama sin explicaciones, y ya hay un coche esperándote.",
+      "Alguien se desploma en pleno brindis, y todas las miradas buscan a quien sirvió la última copa.",
+      "El cifrado ha cambiado durante la noche, y nadie te ha avisado.",
+      "Un informante ofrece el mismo secreto a ti y a un rival: gana la mejor puja antes de medianoche.",
+      "El Eco Subterráneo filtra tu misión a la prensa creyendo que te ayuda.",
+      "La sombra que despistaste hace una hora te espera en tu siguiente parada.",
+      "El ascensor se detiene entre dos plantas y se apagan las luces.",
+      "Tus papeles falsos son perfectos, y eso es justo lo que escama al guardia.",
+      "Alguien de la Corte Velada ha comprado el silencio de tu contacto, y el dinero ya está gastado.",
+      "Un apagón cae sobre el barrio y en la oscuridad empiezan los disparos.",
+      "El desertor que venías a sacar no se va sin su familia, que no entraba en el plan.",
+      "El micrófono que plantaste transmite la conversación de otros: sobre ti.",
+      "Sale una alerta internacional con tu cara real y el nombre de tu tapadera."
+    ],
+    "quiet": [
+      "Un anuncio cifrado en el periódico de la mañana confirma la cita.",
+      "Una marca de tiza en una farola te dice que el buzón está limpio.",
+      "Un antiguo colega te manda una postal con una sola palabra subrayada.",
+      "La radio pone la misma canción dos veces seguidas: esa es la señal.",
+      "Te traen una copa que no has pedido y una caja de cerillas con un número dentro.",
+      "Pasas la tarde memorizando el plano de la ciudad hasta poder recorrerla a ciegas.",
+      "Una emisora de onda corta recita números con voz serena hasta el alba.",
+      "En la portería te dejan sopa caliente en la puerta, sin preguntas.",
+      "Encuentras un doble fondo en el armario del piso franco, ya vacío.",
+      "Un correo de la Dirección te entrega un pasaporte nuevo, aún caliente de la imprenta.",
+      "Un músico callejero toca la melodía que significa que te vigilan.",
+      "Te enteras de que alguien ha destruido sin ruido un viejo expediente sobre ti.",
+      "Llega una invitación de la Corte Velada, con un símbolo en relieve que no reconoces.",
+      "Pasas la tarde en un club de ajedrez, perdiendo a propósito contra la persona adecuada.",
+      "Un funcionario de la embajada deja caer qué planta no cubren las cámaras.",
+      "Cambias de peinado, de andares y de acento, y por fin el espejo se lo cree.",
+      "El Eco Subterráneo publica una lista de agentes quemados; tu nombre no está. Todavía.",
+      "Una carta de casa ha sido abierta y vuelta a cerrar con muchísimo cuidado.",
+      "Ves salir de la ciudad un convoy de Soluciones Kestrel y apuntas las matrículas.",
+      "Una vieja llave de un piso franco sigue abriendo, aunque decían que habían cambiado la cerradura.",
+      "En el escaparate de una librería aparecen las memorias de un desertor, con un capítulo arrancado.",
+      "Una cena tranquila con un agente rival acaba en un brindis y sin un solo disparo.",
+      "Alguien de la limpieza del ministerio sabe de los expedientes más que el propio ministro.",
+      "La nieve borra durante la noche todas las huellas, también las tuyas.",
+      "Un mensaje cifrado se convierte en una receta, y la receta en unas coordenadas.",
+      "Encuentras en el bolsillo del abrigo un billete para el tren nocturno de mañana.",
+      "Alguien ha girado hacia la pared la cámara del Bloque Ascendente de tu calle.",
+      "Aguantas una ópera entera para ver quién visita qué palco en el entreacto.",
+      "De un libro de la biblioteca cae un panfleto del Pacto de Ceniza que cita archivos que ya no existen.",
+      "Aparece una foto de una vieja operación, y alguien ha rayado una de las caras."
+    ],
+    "weather": [
+      "Una niebla helada que se traga las farolas",
+      "Aguanieve que barre de lado el puesto fronterizo",
+      "Llovizna gris sobre una capital gris",
+      "Un viento seco del desierto que se mete en cada lente",
+      "Nieve que cae despacio sobre una frontera en silencio",
+      "Una ola de calor que pega los trajes a la piel",
+      "Nubes bajas que dejan en tierra todos los vuelos",
+      "Una mañana clara y fría de sombras largas",
+      "Truenos sobre el puerto, y aún sin lluvia",
+      "Un humo tan espeso que oculta cualquier seguimiento",
+      "Adoquines mojados que brillan bajo el neón",
+      "Una ventisca que cierra el paso de montaña"
+    ]
+  },
+  "cast": {
+    "Sophia Dubois": [
+      "La diplomacia no es más que mentir con mejores cubiertos.",
+      "Puedo meterte en la recepción. Salir ya es cosa tuya.",
+      "Todas las subastas están amañadas, {hero}. La gracia está en saber quién las amaña.",
+      "Mi pasado es un expediente cerrado. No seas tú quien lo abra, por favor."
+    ],
+    "Jack Zhang": [
+      "Dame diez minutos y un enchufe, y el edificio será mío.",
+      "Cuando se filtre la Bóveda, sabrán quién fue. De eso se trata.",
+      "Tu móvil lleva toda la mañana hablando de ti.",
+      "Un cortafuegos es una sugerencia escrita por gente cansada."
+    ],
+    "Dmitri Volkov": [
+      "No pregunto qué hay en la caja. Por eso sigo respirando.",
+      "Le debo algo a un amigo muerto. Me ayudarás a pagarlo, ¿sí?",
+      "El General aún recuerda mi nombre. Por eso duermo con la luz encendida.",
+      "Las viejas lealtades son como las viejas heridas: duelen cuando cambia el tiempo."
+    ],
+    "Maria Gutierrez": [
+      "He perdido un año de mi vida. Alguien lo tiene apuntado.",
+      "El libro dice que estuve allí. No recuerdo el viaje.",
+      "No te pongas entre la puerta y yo. No es nada personal; es costumbre.",
+      "Alguien me dio órdenes durante doce meses. Me gustaría conocer a esa persona."
+    ],
+    "William Buchanan": [
+      "En mis tiempos teníamos tinta invisible y buenos modales. No queda ni lo uno ni lo otro.",
+      "Oficialmente me he muerto dos veces. Las necrológicas fueron muy amables.",
+      "La misión nunca se canceló, {hero}. Solo se olvidó.",
+      "Los agentes jóvenes tienen todos los cachivaches y ninguna paciencia."
+    ],
+    "Suki Kim": [
+      "Puedo ser cualquiera. Ese es el problema: no sé quién era.",
+      "Dame un uniforme y una carpeta, y se abren todas las puertas.",
+      "A veces llevo una cara tanto tiempo que luego la echo de menos.",
+      "Hay alguien ahí fuera con mis ojos. Pienso dar con esa persona."
+    ],
+    "Redes de chantaje": [
+      "Tenemos fotos. Siempre tenemos fotos.",
+      "Nadie tiene por qué enterarse. Eso depende solo de ti.",
+      "No queremos dinero. Queremos un favor de vez en cuando, para siempre.",
+      "Sonríe, que te estamos grabando."
+    ],
+    "Asesinos a sueldo": [
+      "Nada personal. Alguien ha pagado.",
+      "Tu precio acaba de subir. Enhorabuena.",
+      "Solo fallamos una vez. Luego dejamos de fallar.",
+      "Vete ahora y nunca habrás estado en la lista."
+    ],
+    "Células ciber": [
+      "Ya estamos dentro de tu móvil. Saluda.",
+      "La información quiere ser libre. Igual que nosotros.",
+      "Mañana tus secretos serán tendencia.",
+      "No tenemos líder. Deja de buscarlo."
+    ],
+    "Militantes independientes": [
+      "Cobramos por día; la munición va aparte.",
+      "¿De qué lado estamos? Del último que firmó.",
+      "Granada aturdidora en tres. Cierra los ojos.",
+      "Nos contrataron para sacar a alguien. No eres tú. Todavía."
+    ],
+    "Corredores transfronterizos": [
+      "No abrimos las cajas y no recordamos caras.",
+      "Siempre hay una forma de cruzar. Solo que de noche sale más cara.",
+      "La aduana cambió de turno a medianoche. Sabemos qué bebe el turno nuevo.",
+      "¿Quieres cruzar? Entonces eres carga. Y la carga no habla."
+    ],
+    "Traidores infiltrados": [
+      "¿Lealtad? Claro. Pregunta a cualquiera de la oficina.",
+      "Llevamos tanto tiempo dentro que ya no recordamos qué bando nos contrató.",
+      "Tu expediente pasó por mi mesa esta mañana. Lectura interesante.",
+      "Confía en los controles de seguridad, {hero}. Los redactamos nosotros."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive}, {#mood}, y lo primero que dice es un código de reconocimiento que no oías desde hace años.",
+      "Tu tapadera empieza a resquebrajarse: {who} te reconoce de otra vida.",
+      "{foe} tiene tu verdadero nombre y piensa vendérselo al mejor postor.",
+      "Un coche frena a tu lado y se abre la puerta de atrás. {faction} quiere hablar contigo. Su objetivo: {goal}.",
+      "{faction} quema sus propios activos durante la noche. El objetivo: {goal}.",
+      "El piso franco en {place} ha caído, y {ally} sigue dentro.",
+      "{nemesis} te envía un dossier sobre ti: completo, exacto, y con una página de menos.",
+      "Un mensaje cifrado de {ally} se reduce a una sola palabra: huye.",
+      "El intercambio por {thread} es {#when}, pero la otra parte ha traído francotiradores.",
+      "Alguien ha reescrito tu expediente. Según él, trabajas para {nemesis}.",
+      "Tu cara sale en las noticias de la noche, con un nombre que no es el tuyo: {trouble}",
+      "En la frontera, {#when}: {trouble}",
+      "{foe} te espera en el asiento de atrás de tu coche, fumándose tus cigarrillos.",
+      "Llega un sobre lacrado con tu nombre en clave. Lo manda {faction}: {trouble}",
+      "Tu enlace deja de responder. La última transmisión hablaba de {thread}."
+    ],
+    "quiet": [
+      "{who} deja una marca de tiza donde solo tú mirarías. Una cita, entonces.",
+      "Una postal de {ally}: «Ojalá estuvieras aquí», y unas coordenadas bajo el sello.",
+      "Te cruzas con {who} en una estación abarrotada. Ni un gesto delata que os conocéis.",
+      "En una librería de viejo aparece un antiguo expediente sobre {thread}.",
+      "{ally} te invita a un café y te dice qué calles evitar esta semana.",
+      "La noche está tranquila en {place}. Demasiado para fiarse, lo justo para pensar.",
+      "Un correo te trae tu nueva tapadera: un nombre, un pasado, una bebida favorita.",
+      "Quemas tus viejos papeles en el fregadero y miras cómo se riza la ceniza.",
+      "{who} te manda un libro con un pasaje subrayado. Habla de {thread}.",
+      "Una emisora de onda corta repite una vez tu antiguo indicativo y luego calla.",
+      "{#word}: {rumour}",
+      "Das de comer a las palomas en un parque hasta tener la certeza de que nadie te vigila."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "¿Extraoficialmente? {X}.",
+      "{#word}: {x}. Pero esto no lo has oído de mí.",
+      "Los cables de la embajada dicen que {x}. La mitad de las veces mienten.",
+      "Mi fuente en el ministerio jura que {x}.",
+      "{X}. Y ahora olvida que te lo he dicho.",
+      "Quema esto después de leerlo: {x}."
+    ],
+    "any": [
+      "No te fíes de nadie que pide dos veces la misma copa.",
+      "Todas las salas tienen oídos. Esta tiene dos pares.",
+      "En este oficio, la verdad es solo la mentira que más ha durado.",
+      "{#saying}",
+      "Sonríe. Siempre hay alguien haciendo fotos.",
+      "No te he visto nunca y no te volveré a ver. ¿Entendido?",
+      "El café aquí es horrible. Por eso nadie se queda a escuchar.",
+      "¡{#oath}! Tienes pinta de que te están siguiendo."
+    ],
+    "enemy": [
+      "Tu tapadera se quemó antes de que aterrizaras.",
+      "Hemos leído tu expediente. Es muy fino.",
+      "Nadie va a venir a sacarte de aquí.",
+      "Puedes hablar conmigo, o con la gente del sótano."
+    ]
+  },
+  "symbols": {
+    "sign": [
+      "una colilla apagada a medio fumar",
+      "una marca de tiza en una farola",
+      "un pelo roto en el marco de la puerta",
+      "una caja de cerillas de un club sin nombre"
+    ],
+    "danger": [
+      "un coche al ralentí al otro lado de la calle",
+      "una cámara que gira para seguirte",
+      "un guardia con radio y buena memoria",
+      "un francotirador en la azotea de enfrente"
+    ],
+    "offer": [
+      "un pasaporte limpio",
+      "un asiento en el último avión",
+      "un nombre de dentro de la Dirección",
+      "una extracción sin preguntas"
+    ],
+    "oath": [
+      "Maldita sea",
+      "Por el amor de Dios",
+      "Demonios",
+      "Maldita burocracia"
+    ],
+    "saying": [
+      "Fíate de todos, pero corta la baraja.",
+      "Las paredes oyen, y los oídos tienen amigos.",
+      "Una buena tapadera no miente: solo omite.",
+      "Nunca te cites dos veces en el mismo sitio."
+    ],
+    "weather": [
+      "Niebla esta noche. Buen tiempo para cruzar.",
+      "Nieva en el puerto de montaña. Nadie cruza hasta la primavera.",
+      "Lloverá toda la semana. Con lluvia, las cámaras no ven nada.",
+      "Cielo despejado. Mala noche para que te sigan."
+    ],
+    "word": [
+      "Dicen los cables",
+      "Según una fuente del ministerio",
+      "Extraoficialmente",
+      "Las escuchas apuntan a esto"
+    ]
+  },
+  "twist": [
+    "Todo era una operación de bandera falsa montada en torno a {x}.",
+    "Todo era una prueba, y {x} era el cebo.",
+    "Alguien lleva desde el principio dándote información falsa sobre {x}."
+  ]
+}

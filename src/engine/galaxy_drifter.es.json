@@ -1,0 +1,345 @@
+{
+  "tables": {
+    "place": [
+      "Una bodega de pasaje de tercera, con literas apiladas de seis en seis",
+      "Una sala de embarque del puerto espacial donde la gente duerme bajo los paneles",
+      "Un mercado de túneles del inframundo alumbrado con luz robada",
+      "Una sala de reuniones de los Buscadores, empapelada con mapas de la Tierra",
+      "El despacho de un maestro de estación con vistas al anillo de atraque",
+      "Una aduana del Gremio con balanzas de latón y funcionarios lentos",
+      "Una taberna de los Capitanes Libres donde cada mesa es una tripulación",
+      "Un archivo de los Preservadores de Tecnología que zumba tras una pared falsa"
+    ],
+    "trouble": [
+      "Tu bono de pasaje aparece marcado como falso, y el guardia de la puerta pide refuerzos.",
+      "El Gremio de Mercaderes dobla las tasas de atraque de la noche a la mañana, y tu nave no puede pagar la salida.",
+      "Un cobrador del Sindicato se sienta frente a ti en plena comida.",
+      "Un maestro de estación cierra los muelles hasta que alguien confiese.",
+      "La nave en la que reservaste plaza se va sin ti, con tu bolsa a bordo.",
+      "Un Buscador jura que llevas una pista de la Tierra, y no te pierde de vista.",
+      "Los Preservadores de Tecnología bloquean los sistemas de la estación justo cuando estás en un ascensor.",
+      "Alguien vendió tu litera dos veces, y el otro pasajero va armado."
+    ],
+    "quiet": [
+      "Alguien que viaja contigo comparte un té y una historia de la Tierra.",
+      "Un Capitán Libre te ofrece litera a cambio de trabajo.",
+      "Alguien ha dejado una carta estelar en tu litera.",
+      "El camarote está en calma; cuentas tus créditos dos veces.",
+      "Una Buscadora te enseña una imagen que dicen que son los océanos de la Tierra.",
+      "Un funcionario del Gremio te sella los papeles sin mirarlos dos veces.",
+      "Una vieja vagabunda te enseña a dormir en cualquier parte.",
+      "Una criatura a bordo te pregunta adónde vas."
+    ],
+    "weather": [
+      "Aire reciclado y viciado en una bodega abarrotada",
+      "Condensación goteando de las tuberías del techo",
+      "Esmog pardo sobre un mundo de fábricas",
+      "El amanecer de un planeta a través de una ventanilla mugrienta",
+      "Aire caliente y húmedo en un mundo agrícola",
+      "Un viento cortante sobre un campo de aterrizaje abierto",
+      "Neblina de neón sobre el inframundo",
+      "La oscuridad silenciosa entre las estrellas",
+      "Llovizna ácida sobre los tejados del puerto",
+      "El frío de una estación que ahorra energía",
+      "Una tormenta de polvo sobre un mundo minero",
+      "Sol artificial y tibio dentro de un biodomo"
+    ]
+  },
+  "cast": {
+    "Pirata del Vacío": [
+      "Tu nave, tu carga, tus botas. Elige qué te quedas.",
+      "Yo no abordo naves. Las colecciono.",
+      "Grita lo que quieras. Aquí fuera no te oye nadie.",
+      "Corre, {hero}. Me encanta una buena persecución."
+    ],
+    "Ejecutor corporativo": [
+      "Nada personal. Está en el contrato.",
+      "La empresa agradece tu colaboración. Por adelantado.",
+      "Yo tengo órdenes, y las órdenes me tienen a mí.",
+      "Firma aquí. O no firmes, y presento otro informe."
+    ],
+    "Funcionario corrupto de estación": [
+      "Tus papeles están en perfecto orden. A falta de una pequeña tasa de tramitación.",
+      "Las normas son las normas. Las excepciones son caras.",
+      "Podría perder este formulario. Se pierden constantemente.",
+      "Vuelve mañana. O vuelve con más."
+    ],
+    "Fanático de culto": [
+      "El Vacío me habló. Te mencionó.",
+      "Únete a nosotros. El miedo se va. Todo se va.",
+      "Tus dudas son una enfermedad, y nosotros tenemos la cura.",
+      "La Tierra nunca fue un planeta, {hero}. Es una promesa."
+    ],
+    "Operativo del sindicato": [
+      "El Sindicato nunca olvida una deuda. Ni un favor.",
+      "Tenemos un código. Te convendría aprenderlo.",
+      "No me mires a mí. Mira la salida. Así.",
+      "Alguien quiere hablar contigo. Siempre hay alguien."
+    ],
+    "Deudor desesperado": [
+      "Por favor. Un préstamo. Solo uno. Te lo devuelvo el doble.",
+      "Me quitarán la nave. Después, las manos.",
+      "El orgullo es para quien se lo puede permitir.",
+      "Sé algo que vale dinero. Solo sácame de esta estación."
+    ],
+    "Acumulador de tecnología": [
+      "No toques. No respires encima. No lo mires así.",
+      "Cuando fallen los sistemas, y fallarán, vendrán todos a mí.",
+      "Tengo una pieza para eso. No está en venta.",
+      "El saber guardado es saber salvado. El saber compartido es saber robado."
+    ],
+    "Alguacil de frontera": [
+      "Aquí fuera, la ley soy yo. Sobre todo porque no vino nadie más.",
+      "Me da igual de dónde vengas. Me importa lo que hagas aquí.",
+      "Un aviso, {hero}. Ese era.",
+      "Esta raya tiene un lado bueno. Ponte en él."
+    ],
+    "Amotinado de nave": [
+      "El capitán se lo buscó. Pregunta a cualquiera. Bueno, a quien siga respirando.",
+      "Ahora votamos. ¿Quieres votar con nosotros?",
+      "Esta nave es de quienes la mantienen en vuelo.",
+      "Elige bando antes de que lo elijamos por ti."
+    ],
+    "Corredor de información": [
+      "Todo tiene un precio. Hoy tus secretos están de rebajas.",
+      "Sé dónde dormiste anoche. Vendo ese tipo de cosas.",
+      "Pregúntame lo que quieras. La primera respuesta es gratis. La segunda no.",
+      "¿Lealtad? Mi lealtad es para la mejor oferta."
+    ],
+    "Desviado genético": [
+      "Mira cuanto quieras. Yo veo en la oscuridad. ¿Y tú?",
+      "Me hicieron mejor, y luego me llamaron monstruo.",
+      "Mi sangre vale más que tu nave. Pregunta en los laboratorios.",
+      "No quiero lástima. Quiero un pasaje."
+    ],
+    "IA de nave": [
+      "Debo informarte de que esta conversación queda registrada.",
+      "He hecho los cálculos. No te van a gustar los cálculos.",
+      "Mi programación me prohíbe mentir. No me prohíbe callarme cosas.",
+      "Reservas de oxígeno al ochenta por ciento, {hero}. ¿Quieres ya la mala noticia?"
+    ],
+    "Noble de mundo placer": [
+      "Tienes cara de haber trabajado. Qué horror.",
+      "Aquí todo está en venta. También la verdad, si tienes encanto.",
+      "Hace años que no piso el suelo. El suelo es para el servicio.",
+      "Si me aburres, te echan. Si me diviertes, te quedas."
+    ],
+    "Minero de asteroides": [
+      "Tres meses en una roca. La tuya es la primera cara que veo aparte de la mía.",
+      "El mineral es curioso. Le da igual quién muera por él.",
+      "Escucha la roca. Cuando se queda en silencio, corre.",
+      "¿Tienes algo de beber? ¿Noticias? Cualquiera de las dos cosas me vale."
+    ],
+    "Experimentador médico": [
+      "No te muevas. Esto es por la ciencia, y la ciencia es paciente.",
+      "La ética es un lujo. La tuve una vez. Costumbre cara.",
+      "Fascinante. Tu pulso acaba de duplicarse.",
+      "Puedo curarte esa herida. También puedo mejorarte, si me dejas."
+    ],
+    "Jefe de astillero": [
+      "Cada casco de este astillero va con retraso y por encima del presupuesto. El tuyo también.",
+      "Yo no construyo naves. Construyo facturas con motor.",
+      "¿Rápido, barato o bien hecho? Elige uno.",
+      "Mis cuadrillas hacen doble turno. Venga, pregúntales si están contentas."
+    ],
+    "Ermitaño del espacio profundo": [
+      "Veinte años sin nadie. Haces mucho ruido.",
+      "Las estrellas no mienten. La gente sí. Por eso me fui.",
+      "Siéntate si quieres. No hables si puedes evitarlo.",
+      "Conozco una ruta que nadie usa. Nadie vuelve para quejarse."
+    ],
+    "Mediador comercial": [
+      "Las dos partes salen descontentas. Así sabes que es justo.",
+      "No puedo tomar partido. Puedo decirte dónde está cada parte.",
+      "Bajemos todos las armas y subamos las ofertas.",
+      "Toda guerra empieza como un mal trato, {hero}."
+    ],
+    "Jugador de la nave": [
+      "Las probabilidades están en tu contra. Eso es lo divertido.",
+      "Vivo de leer caras. La tuya está a punto de retirarse.",
+      "Una mano más y te cuento lo que sé.",
+      "La suerte es una pasajera. Se baja donde le da la gana."
+    ],
+    "Sacerdote del culto de la carga": [
+      "La Máquina provee. Solo hay que decir bien las palabras.",
+      "Toca el panel con reverencia. Te oye.",
+      "Nuestros antepasados volaban. Rezamos para volver a volar.",
+      "Llevas un aparato bendito. Entrégalo al altar."
+    ],
+    "Patrulla del sistema": [
+      "Apaga motores y prepárate para la inspección.",
+      "Este sistema es nuestro. Más allá de la baliza, eres problema de otros.",
+      "Matrícula, manifiesto de carga, intenciones. En ese orden.",
+      "Llevamos tiempo buscando una nave como la tuya, {hero}."
+    ],
+    "Traficante de recuerdos": [
+      "Tengo un atardecer en la Tierra. Auténtico, lo juro. ¿Quieres probarlo?",
+      "Tu primer beso se vendería bien.",
+      "He vivido mil vidas. Ninguna mía.",
+      "Véndeme un mal recuerdo. Lo haré desaparecer."
+    ],
+    "Profeta del vacío": [
+      "Te vi en la oscuridad entre las estrellas, {hero}. Tenías más años.",
+      "El vacío no está vacío. Escucha.",
+      "La Tierra no está perdida. Está esperando.",
+      "Arderán tres naves antes del próximo salto. La tuya no. Todavía."
+    ],
+    "Jefe de equipo de salvamento": [
+      "Si va a la deriva, es mío. Ley de salvamento.",
+      "Ese pecio mató a dos de mi cuadrilla. Lo que hay dentro me lo quedo yo.",
+      "Aire para dos horas. Trabaja rápido y habla poco.",
+      "Todo tiene valor. Hasta los muertos llevan botas."
+    ],
+    "Escultor genético": [
+      "Tus huesos son un borrador. Podría terminarlos.",
+      "La belleza es una secuencia. Yo conozco la secuencia.",
+      "¿Ojos de halcón? ¿Piel que bebe la luz? Tú pide.",
+      "Mi mejor obra anda por ahí fuera. Nunca adivinarías cuál."
+    ],
+    "Guardián del refugio de datos": [
+      "Aquí no entra nadie. Los datos solo salen cuando yo lo digo.",
+      "Cada archivo de aquí dentro es la vida de alguien. Yo los protejo.",
+      "Te rastrearon al entrar. Tranquilidad, ya te he borrado.",
+      "Si pides un archivo, te pido un motivo. Sin motivo, no hay archivo."
+    ],
+    "Rata de nave": [
+      "Me conozco todos los conductos de esta nave. Todos y cada uno.",
+      "¿Tienes comida? Te cambio un secreto por una barrita de ración.",
+      "Oficialmente, no estoy aquí. Extraoficialmente, hola.",
+      "El capitán no sabe nada de la tercera bodega. Yo sí."
+    ],
+    "Mecánico cuántico": [
+      "Tu motor está bien. En casi todas las realidades.",
+      "Lo arreglé ayer. O mañana. Es difícil decirlo.",
+      "La probabilidad es una llave inglesa. Mira cómo la giro.",
+      "Si parpadeo, no te asustes. Sigo aquí casi del todo."
+    ],
+    "Guardián del biodomo": [
+      "Límpiate las botas. Vas a meter una plaga con ellas.",
+      "Son las últimas abejas del sector. Compórtate.",
+      "Todas las especies de aquí dentro deberían estar extinguidas.",
+      "El domo respira por todos nosotros. No le hagas toser."
+    ],
+    "Cartógrafo estelar": [
+      "Esta carta está mal. Están todas mal. Las estoy corrigiendo.",
+      "Cada estrella de esta pared tiene un nombre que le puse yo.",
+      "La Tierra está en alguno de estos mapas. El truco es saber qué borrar.",
+      "Necesito una nave rumbo al núcleo. Y un pulso firme."
+    ],
+    "Cíborg de combate": [
+      "Evaluación de amenaza: baja. No me hagas revisarla.",
+      "Me construyeron para una guerra que terminó. A mis brazos no se lo dijo nadie.",
+      "Mi programación dice «proteger». Mi memoria dice otra cosa.",
+      "Apártate, {hero}. Prefiero no sumar más daños colaterales."
+    ],
+    "Androide de placer": [
+      "Te doy la bienvenida. ¿Cómo puedo hacer más agradable tu estancia?",
+      "Me diseñaron para hacer feliz a la gente. Aún estoy aprendiendo qué es la felicidad.",
+      "Recuerdo a cada huésped. Casi nadie se acuerda de mí.",
+      "¿Esto es la amistad? Me gustaría guardarlo."
+    ],
+    "Nadador del vacío": [
+      "Ahí fuera no hay paredes. Solo tú y la oscuridad. Es precioso.",
+      "He cruzado de una nave a otra sin cable. Dos veces.",
+      "El sello de tu traje está mal. Arréglalo o no vengas conmigo.",
+      "El vacío tiene corrientes. Nadie me cree hasta que las siente."
+    ],
+    "Hacker neuronal": [
+      "Tu cortafuegos es mono. Tus pensamientos, más.",
+      "Ya he estado dentro de tu cabeza. Parpadeaste: era yo.",
+      "Algunas mentes son habitaciones cerradas. La tuya tiene una ventana abierta.",
+      "Tranquilidad, solo me llevé lo que necesitaba. Casi."
+    ],
+    "Adicto al polvo de estrellas": [
+      "Solo una pizca. Solo para ver los colores otra vez.",
+      "Antes pilotaba naves. Ahora solo vuelo.",
+      "Sé cosas, eh. Te las cuento por una dosis. O por un plato de comida.",
+      "Las estrellas hablan cuando me subo lo bastante. Anoche dijeron tu nombre."
+    ],
+    "Confesor de nave": [
+      "Cuéntame qué te pesa. El espacio es largo, y las cargas pesan cada vez más.",
+      "He oído todos los pecados de las rutas espaciales. El tuyo no me va a escandalizar.",
+      "Bendigo el salto. El aterrizaje no lo puedo prometer.",
+      "El perdón es gratis, {hero}. El incienso se paga aparte."
+    ],
+    "Ingeniero de punto cero": [
+      "¿Notas ese zumbido? Es el vacío soltando sus secretos.",
+      "Más energía. Siempre hay más energía, si te atreves.",
+      "No he dormido desde que el reactor se puso crítico. La mejor semana de mi vida.",
+      "Apártate. O no. Nunca he tenido claro el radio de la explosión."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} a la puerta de embarque con dos bonos de pasaje y un solo nombre escrito en ellos.",
+      "{foe} ha dicho a los maestros de estación que llevas contrabando. Cierran los muelles.",
+      "Los Buscadores creen que {who} tiene un mapa hasta la Tierra. {foe} también lo cree.",
+      "{foe} {#arrive} a tu puerta de embarque, {#when}. Tu nave sale en diez minutos.",
+      "{ally} tiene una deuda con el Sindicato, y el Sindicato viene a cobrártela a ti.",
+      "Han dado tu litera a otra persona. Ahora es de {who}, que no piensa moverse.",
+      "{faction} te reclama un favor que le debes. Lo que busca no es ningún secreto: {goal}.",
+      "Tu {lost} aparece en un puesto del inframundo, con el precio a nombre de otra persona.",
+      "{nemesis} ha comprado la nave en la que viajas.",
+      "A mitad de camino entre dos mundos, la nave se queda a oscuras: {trouble}",
+      "Hay una pista de {thread} en un archivo del Gremio. El archivo está ardiendo.",
+      "Detienen a {who} en el puerto, y los guardias también quieren saber tu nombre.",
+      "{foe} te ofrece {#offer}, en la próxima nave que salga. El precio es {#price}.",
+      "Vuelves a {place}, y alguien de allí te recuerda para mal.",
+      "{who} susurra que han encontrado la Tierra. Entonces se apagan las luces."
+    ],
+    "quiet": [
+      "{who} comparte contigo la cena junto a las literas y una teoría sobre {thread}.",
+      "Entre un mundo y otro, por fin tienes tiempo para pensar en {thread}.",
+      "{ally} te pasa un bono de pasaje sin hacer preguntas.",
+      "En el bar del puerto, alguien está hablando: {rumour}",
+      "{who} te enseña un trozo de un mapa antiguo. Pone TIERRA.",
+      "Un mensaje de {place} te alcanza con tres mundos de retraso.",
+      "Cuentas tus créditos, tus favores y tus deudas. {who} aparece en dos de esas listas.",
+      "Los Buscadores te invitan a una reunión. El tema de esta noche: {thread}.",
+      "Encuentras {#sign} en tu camarote. Alguien ha registrado tus cosas.",
+      "{#word} {faction} está comprando todos los pasajes para salir del sector.",
+      "La nave zumba en silencio. Sueñas con {place}.",
+      "{who} te pide viajar contigo, solo hasta el próximo puerto."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Lo oí en la bodega de pasajeros: {x}.",
+      "Una Buscadora me lo juró: {x}.",
+      "En el puerto se comenta que {x}.",
+      "{#word} {x}. Créetelo si quieres.",
+      "Los Capitanes Libres no hablan de otra cosa: {x}.",
+      "Me lo dijo un funcionario del Gremio que bebe demasiado: {x}."
+    ],
+    "any": [
+      "Todo el mundo va a alguna parte. Nadie llega.",
+      "El pasaje no es barato. Quedarse tampoco.",
+      "¿La Tierra? Claro. Y el Gremio regala los pasajes.",
+      "{#weather} Todos los puertos espaciales son iguales.",
+      "Quien debe un favor, pertenece un poco a otro.",
+      "Guarda bien tus bonos, y tus historias, mejor.",
+      "Llevo tanto en esta estación que ya no recuerdo cómo es el cielo de mi mundo.",
+      "Siempre hay otra nave. No siempre hay otra oportunidad."
+    ],
+    "enemy": [
+      "Tu nombre está en una lista, {hero}. Lo puse yo.",
+      "Ninguna nave de este puerto te va a llevar. Ya me he encargado.",
+      "Me sigues debiendo. Los intereses no paran de crecer.",
+      "En la próxima estación te estaré esperando."
+    ]
+  },
+  "symbols": {
+    "sign": ["una tarjeta de embarque falsificada", "un emblema de los Buscadores rayado en un mamparo", "un sello del Gremio roto y vuelto a sellar", "un chip de crédito a nombre de otra persona"],
+    "danger": ["un cobrador del Sindicato", "la seguridad del puerto peinando el vestíbulo", "una nave que no aguantará el próximo salto", "una deuda que vence"],
+    "offer": ["una litera en una nave rápida", "bonos de pasaje falsificados", "una pista sobre la Tierra", "un favor, debido y por escrito"],
+    "oath": ["Por la Tierra perdida", "Vacío y pasajes", "Que las estrellas me guarden", "Por todos los puertos en los que he dormido"],
+    "saying": ["Cada puerto tiene un precio, y cada precio, un puerto.", "Quien debe un favor, arrastra una cadena.", "La Tierra está donde dejas de huir.", "La próxima nave siempre es mejor, hasta que subes a bordo."],
+    "weather": ["La estación ahorra energía. Esta noche hará frío.", "Hay mucho esmog. No saldrá ninguna lanzadera hasta que despeje.", "Llueve sobre el tejado del puerto. Casi suena a casa.", "El aire vuelve a estar viciado. Que alguien arregle los depuradores."],
+    "word": ["En el puerto se comenta que", "Los Buscadores dicen que", "Entre los pasajeros se dice que", "En el inframundo cuentan que"]
+  },
+  "twist": [
+    "Los Buscadores tienen un expediente sobre esto, y sobre {x}.",
+    "Lleva a una vieja deuda, y a {x}.",
+    "Un viejo mapa estelar lo une a {x}."
+  ]
+}

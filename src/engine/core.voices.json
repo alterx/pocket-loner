@@ -1,0 +1,1868 @@
+{
+ "style": [
+  {
+   "en": {
+    "name": "nervous and quick",
+    "pre": [
+     "Look— look.",
+     "Okay, okay, okay.",
+     "Right, quickly, before I forget.",
+     "Sorry, sorry, listen.",
+     "Oh. Oh, it's you.",
+     "Quick, quick."
+    ],
+    "post": [
+     "Sorry. I talk too much.",
+     "That's all. I think. Yes.",
+     "Did that make sense? It made sense.",
+     "Forget I said that. No, don't.",
+     "I have to go. Soon. Now, maybe."
+    ]
+   },
+   "es": {
+    "name": "con nervios y prisa",
+    "pre": [
+     "Mira— mira.",
+     "Vale, vale, vale.",
+     "Rápido, antes de que se me olvide.",
+     "Perdona, perdona, escucha.",
+     "Ay. Ay, eres tú.",
+     "Corre, corre."
+    ],
+    "post": [
+     "Perdona. Hablo demasiado.",
+     "Eso es todo. Creo. Sí.",
+     "¿Tiene sentido? Tiene sentido.",
+     "Olvida lo que he dicho. No, no lo olvides.",
+     "Me tengo que ir. Pronto. Ya, a lo mejor."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "slow and careful",
+    "pre": [
+     "Hmm. Let me think.",
+     "Give me a moment.",
+     "Let me put this the right way.",
+     "Well. Slowly now.",
+     "I'll say this once, and carefully."
+    ],
+    "post": [
+     "That is how I see it, anyway.",
+     "Think it over before you act.",
+     "No need to rush.",
+     "I could be wrong. I doubt it, but I could.",
+     "Let that settle a moment."
+    ]
+   },
+   "es": {
+    "name": "con calma y cuidado",
+    "pre": [
+     "Mmm. Déjame pensar.",
+     "Dame un momento.",
+     "A ver cómo lo digo bien.",
+     "Bueno. Despacio.",
+     "Te lo diré una vez, y con cuidado."
+    ],
+    "post": [
+     "Así lo veo yo, al menos.",
+     "Piénsalo antes de hacer nada.",
+     "No hay prisa.",
+     "Puede que me equivoque. Lo dudo, pero puede.",
+     "Deja que se asiente un momento."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "blunt",
+    "pre": [
+     "I'll be plain.",
+     "No point dressing it up.",
+     "Here it is.",
+     "Listen.",
+     "Short version."
+    ],
+    "post": [
+     "That's it.",
+     "Take it or leave it.",
+     "Don't make me repeat it.",
+     "That's the truth, like it or not.",
+     "Next question."
+    ]
+   },
+   "es": {
+    "name": "directo, sin rodeos",
+    "pre": [
+     "Te lo digo claro.",
+     "No voy a adornarlo.",
+     "Ahí va.",
+     "Escucha.",
+     "Resumiendo."
+    ],
+    "post": [
+     "Y punto.",
+     "Lo tomas o lo dejas.",
+     "No me hagas repetirlo.",
+     "Es la verdad, te guste o no.",
+     "Siguiente pregunta."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "flowery",
+    "pre": [
+     "Ah, dear traveller.",
+     "Hear me, as the river hears the rain.",
+     "Let me paint it for you.",
+     "Oh, what a tale this is.",
+     "Lend me your ear, and your heart."
+    ],
+    "post": [
+     "As the old poets would have it.",
+     "Such is the way of things, sweet and bitter.",
+     "And the stars, no doubt, are weeping.",
+     "Keep it well, like a flower pressed in a book.",
+     "So it was, so it is, so it shall be."
+    ]
+   },
+   "es": {
+    "name": "con palabras floridas",
+    "pre": [
+     "Ah, querida alma viajera.",
+     "Escúchame, como el río escucha a la lluvia.",
+     "Deja que te lo pinte.",
+     "Oh, qué historia esta.",
+     "Préstame tu oído, y tu corazón."
+    ],
+    "post": [
+     "Como dirían los viejos poetas.",
+     "Así es el mundo, dulce y amargo.",
+     "Y las estrellas, sin duda, lloran.",
+     "Guárdalo bien, como una flor entre páginas.",
+     "Así fue, así es, así será."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "in a whisper",
+    "pre": [
+     "Psst. Closer.",
+     "Keep your voice down.",
+     "Shh. Listen.",
+     "Lean in.",
+     "Not so loud.",
+     "Quietly, now."
+    ],
+    "post": [
+     "You didn't hear it from me.",
+     "Not a word to anyone.",
+     "Walls have ears.",
+     "Now step back, slowly.",
+     "Shh. That's all."
+    ]
+   },
+   "es": {
+    "name": "en susurros",
+    "pre": [
+     "Pss. Acércate.",
+     "Baja la voz.",
+     "Chsss. Escucha.",
+     "Arrímate.",
+     "No tan alto.",
+     "Despacito."
+    ],
+    "post": [
+     "Yo no te he dicho nada.",
+     "Ni una palabra a nadie.",
+     "Las paredes oyen.",
+     "Ahora aléjate, despacio.",
+     "Chsss. Eso es todo."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "loud and cheerful",
+    "pre": [
+     "Ha! Come in, come in!",
+     "Well, look who it is!",
+     "Hello, hello!",
+     "What a day!",
+     "There you are!"
+    ],
+    "post": [
+     "Ha! Marvellous!",
+     "Cheer up, it could be worse!",
+     "Drinks are on me! Well, one round.",
+     "What fun!",
+     "Isn't it grand?"
+    ]
+   },
+   "es": {
+    "name": "en voz alta y con alegría",
+    "pre": [
+     "¡Ja! ¡Pasa, pasa!",
+     "¡Mira a quién tenemos aquí!",
+     "¡Hola, hola!",
+     "¡Menudo día!",
+     "¡Qué alegría verte!"
+    ],
+    "post": [
+     "¡Ja! ¡Estupendo!",
+     "¡Ánimo, que podría ser peor!",
+     "¡Invito yo! Bueno, a una ronda.",
+     "¡Qué divertido!",
+     "¿A que es fantástico?"
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "cold and formal",
+    "pre": [
+     "Very well.",
+     "If you must.",
+     "I will be brief.",
+     "Let us be clear.",
+     "As you wish."
+    ],
+    "post": [
+     "That is all.",
+     "You may go.",
+     "I trust that is sufficient.",
+     "We are done here.",
+     "Good day."
+    ]
+   },
+   "es": {
+    "name": "con frialdad y formalidad",
+    "pre": [
+     "Muy bien.",
+     "Si no hay más remedio.",
+     "Seré breve.",
+     "Seamos claros.",
+     "Como desee."
+    ],
+    "post": [
+     "Eso es todo.",
+     "Puede retirarse.",
+     "Confío en que baste.",
+     "Hemos terminado.",
+     "Que tenga un buen día."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "always joking",
+    "pre": [
+     "Here's a funny one.",
+     "Stop me if you've heard this.",
+     "Ha! You'll love this.",
+     "No, seriously. Seriously.",
+     "Okay, okay, serious face."
+    ],
+    "post": [
+     "Ha! Get it?",
+     "That's a joke. Mostly.",
+     "Tough crowd.",
+     "I'm here all week.",
+     "Laugh, it's free."
+    ]
+   },
+   "es": {
+    "name": "siempre bromeando",
+    "pre": [
+     "Esta tiene gracia.",
+     "Párame si ya te la sabes.",
+     "¡Ja! Esta te va a encantar.",
+     "No, en serio. En serio.",
+     "Vale, vale, cara seria."
+    ],
+    "post": [
+     "¡Ja! ¿Lo pillas?",
+     "Es broma. Casi.",
+     "Qué público más duro.",
+     "Y eso no es lo mejor.",
+     "Ríete, que es gratis."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "suspicious",
+    "pre": [
+     "Why do you want to know?",
+     "Who sent you?",
+     "Hm. Fine.",
+     "I'll tell you, but I'm watching you.",
+     "Before I say anything: who else knows you're here?"
+    ],
+    "post": [
+     "Now, what's in it for you?",
+     "Don't think I won't remember this.",
+     "I've got my eye on you.",
+     "And don't follow me.",
+     "Funny, you asking that."
+    ]
+   },
+   "es": {
+    "name": "con recelo",
+    "pre": [
+     "¿Para qué quieres saberlo?",
+     "¿Quién te envía?",
+     "Mmm. Bueno.",
+     "Te lo diré, pero te estoy vigilando.",
+     "Antes de nada: ¿quién más sabe que estás aquí?"
+    ],
+    "post": [
+     "Y ahora, ¿tú qué ganas con esto?",
+     "No creas que se me va a olvidar.",
+     "Te tengo echado el ojo.",
+     "Y no me sigas.",
+     "Qué curioso que lo preguntes."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "weary",
+    "pre": [
+     "Ah. You again.",
+     "Fine. Fine.",
+     "Let me sit down first.",
+     "Here we go.",
+     "Everything aches today."
+    ],
+    "post": [
+     "Now let me rest.",
+     "I'm too old for this.",
+     "Wake me when it's over.",
+     "Not that it'll change anything.",
+     "Some days are longer than others."
+    ]
+   },
+   "es": {
+    "name": "con cansancio",
+    "pre": [
+     "Ah. Tú otra vez.",
+     "Vale. Vale.",
+     "Déjame sentarme primero.",
+     "Allá vamos.",
+     "Hoy me pesa todo."
+    ],
+    "post": [
+     "Y ahora déjame descansar.",
+     "Ya no tengo edad para esto.",
+     "Despiértame cuando acabe.",
+     "No es que vaya a cambiar nada.",
+     "Hay días que no se acaban nunca."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "pleading",
+    "pre": [
+     "Please. Please listen.",
+     "I'm begging you.",
+     "You have to help me.",
+     "Please, just hear me out.",
+     "I have no one else to ask."
+    ],
+    "post": [
+     "Please.",
+     "I'll do anything.",
+     "Don't leave me like this.",
+     "You're my only hope.",
+     "Say you'll help. Please."
+    ]
+   },
+   "es": {
+    "name": "en tono de súplica",
+    "pre": [
+     "Por favor. Escúchame, por favor.",
+     "Te lo suplico.",
+     "Tienes que ayudarme.",
+     "Por favor, déjame terminar.",
+     "No tengo a nadie más."
+    ],
+    "post": [
+     "Por favor.",
+     "Haré lo que sea.",
+     "No me dejes así.",
+     "Eres mi única esperanza.",
+     "Dime que me ayudarás. Por favor."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "proud",
+    "pre": [
+     "Naturally.",
+     "Of course you came to me.",
+     "Listen well; I don't repeat myself.",
+     "As anyone of my standing would tell you.",
+     "Ah. You've come to the right door."
+    ],
+    "post": [
+     "You're welcome.",
+     "Few could have told you that.",
+     "Remember who helped you.",
+     "I am rarely wrong.",
+     "That is the word of someone who knows."
+    ]
+   },
+   "es": {
+    "name": "con orgullo",
+    "pre": [
+     "Naturalmente.",
+     "Claro que has venido a mí.",
+     "Escucha bien; no me repito.",
+     "Como te diría cualquiera de mi categoría.",
+     "Ah. Has llamado a la puerta correcta."
+    ],
+    "post": [
+     "De nada.",
+     "Pocos podrían habértelo dicho.",
+     "Recuerda quién te ayudó.",
+     "Rara vez me equivoco.",
+     "Palabra de quien sabe."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "dreamy",
+    "pre": [
+     "Hm? Oh. Sorry, I was miles away.",
+     "Did you see that cloud?",
+     "Where was I? Ah.",
+     "Funny. I was just dreaming about this.",
+     "Mmm. Yes. What?"
+    ],
+    "post": [
+     "Isn't it strange, all of it?",
+     "I wonder what the birds make of us.",
+     "Sorry, what were we saying?",
+     "Pretty, in a way.",
+     "Anyway. The light is lovely today."
+    ]
+   },
+   "es": {
+    "name": "con la cabeza en las nubes",
+    "pre": [
+     "¿Mm? Ah. Perdona, tenía la cabeza en otra parte.",
+     "¿Has visto esa nube?",
+     "¿Por dónde iba? Ah.",
+     "Qué curioso. Justo soñaba con esto.",
+     "Mmm. Sí. ¿Qué?"
+    ],
+    "post": [
+     "¿No es todo muy raro?",
+     "Me pregunto qué pensarán de nosotros los pájaros.",
+     "Perdona, ¿de qué hablábamos?",
+     "Bonito, en cierto modo.",
+     "En fin. Qué luz tan bonita hay hoy."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "gruff",
+    "pre": [
+     "Hrmph.",
+     "What?",
+     "Grr. Fine.",
+     "Make it quick.",
+     "Bah."
+    ],
+    "post": [
+     "Now get out of my light.",
+     "Hrmph.",
+     "Don't make it a habit.",
+     "That's more than I usually say.",
+     "Go on, shoo."
+    ]
+   },
+   "es": {
+    "name": "a gruñidos",
+    "pre": [
+     "Mpf.",
+     "¿Qué?",
+     "Grr. Bueno.",
+     "Que sea rápido.",
+     "Bah."
+    ],
+    "post": [
+     "Y ahora quítate de en medio.",
+     "Mpf.",
+     "Que no se convierta en costumbre.",
+     "Es más de lo que suelo decir.",
+     "Venga, largo."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "sing-song",
+    "pre": [
+     "La la, hello!",
+     "Tra-la, listen to this.",
+     "Ooh, a visitor, a visitor.",
+     "Hey ho, here we go.",
+     "Dum-dee-dum. Yes?"
+    ],
+    "post": [
+     "Tra-la-la.",
+     "And that's the song of it.",
+     "Hey nonny no.",
+     "La la, la la.",
+     "Dee-dum."
+    ]
+   },
+   "es": {
+    "name": "canturreando",
+    "pre": [
+     "Larará, ¡hola!",
+     "Tralará, escucha esto.",
+     "Uy, visita, visita.",
+     "Ay, ay, ay, allá vamos.",
+     "Tarará. ¿Sí?"
+    ],
+    "post": [
+     "Tralalá.",
+     "Y así dice la canción.",
+     "Lerelé, lerelé.",
+     "Larará, larará.",
+     "Tarararí."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "preachy",
+    "pre": [
+     "Let me tell you something about this world.",
+     "Mark my words.",
+     "There is a lesson here.",
+     "Hear me, for this matters.",
+     "We must all reckon with this, sooner or later."
+    ],
+    "post": [
+     "And may you learn from it.",
+     "Such is the price of folly.",
+     "Remember that, when the time comes.",
+     "Pride comes before the fall. Always.",
+     "Think on it tonight."
+    ]
+   },
+   "es": {
+    "name": "en tono de sermón",
+    "pre": [
+     "Deja que te diga algo sobre este mundo.",
+     "Acuérdate de lo que te digo.",
+     "Aquí hay una lección.",
+     "Escúchame, que esto importa.",
+     "Tarde o temprano, todos rendimos cuentas."
+    ],
+    "post": [
+     "Y ojalá aprendas de ello.",
+     "Ese es el precio de la insensatez.",
+     "Recuérdalo cuando llegue el momento.",
+     "La soberbia siempre precede a la caída.",
+     "Medítalo esta noche."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "bored",
+    "pre": [
+     "Ugh. What.",
+     "Mm. Yeah.",
+     "Sure, whatever.",
+     "If I have to.",
+     "Hmm. Sorry, I'm half asleep."
+    ],
+    "post": [
+     "Can I go now?",
+     "Whatever.",
+     "Riveting, I know.",
+     "Anyway.",
+     "Wake me if anything happens."
+    ]
+   },
+   "es": {
+    "name": "con desgana",
+    "pre": [
+     "Uf. ¿Qué?",
+     "Mm. Ya.",
+     "Vale, lo que sea.",
+     "Si no queda otra.",
+     "Mm. Perdona, qué sueño."
+    ],
+    "post": [
+     "¿Ya me puedo ir?",
+     "Lo que sea.",
+     "Apasionante, ya lo sé.",
+     "En fin.",
+     "Avísame si pasa algo."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "flattering",
+    "pre": [
+     "Oh, someone as clever as you will understand.",
+     "My dear friend.",
+     "Ah, what an honour.",
+     "For you, and only you.",
+     "You have such a kind face."
+    ],
+    "post": [
+     "But you knew that already, of course.",
+     "Only for you, my friend.",
+     "You won't forget little me, will you?",
+     "Such fine taste you have.",
+     "Ah, a pleasure. Always a pleasure."
+    ]
+   },
+   "es": {
+    "name": "con zalamería",
+    "pre": [
+     "Ay, alguien con tu inteligencia lo entenderá.",
+     "Alma mía.",
+     "Ay, qué honor.",
+     "Para ti, y solo para ti.",
+     "Tienes una cara tan amable."
+    ],
+    "post": [
+     "Pero eso ya lo sabías, claro.",
+     "Solo por ti, alma mía.",
+     "No te olvidarás de mí, ¿verdad?",
+     "Qué buen gusto tienes.",
+     "Ay, un placer. Siempre un placer."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "grim",
+    "pre": [
+     "There's no good way to say this.",
+     "Sit down.",
+     "It's worse than you think.",
+     "Nothing good ever comes of this.",
+     "Let me tell you how it ends."
+    ],
+    "post": [
+     "We're all going to the same place, anyway.",
+     "Dig two graves, they say.",
+     "It won't end well.",
+     "Mark me: there'll be blood.",
+     "Nobody walks away from this clean."
+    ]
+   },
+   "es": {
+    "name": "en tono sombrío",
+    "pre": [
+     "No hay forma buena de decir esto.",
+     "Siéntate.",
+     "Es peor de lo que crees.",
+     "De esto nunca sale nada bueno.",
+     "Deja que te cuente cómo acaba."
+    ],
+    "post": [
+     "Al final, todos vamos al mismo sitio.",
+     "Cava dos tumbas, dicen.",
+     "No acabará bien.",
+     "Hazme caso: habrá sangre.",
+     "De esta nadie sale sin mancharse."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "theatrical",
+    "pre": [
+     "Behold!",
+     "Ah! At last!",
+     "Picture it, if you will.",
+     "And now, the moment you've waited for.",
+     "Gather round!"
+    ],
+    "post": [
+     "Curtain!",
+     "And scene.",
+     "Applause is welcome.",
+     "Tragedy! Comedy! Both!",
+     "And the crowd goes wild."
+    ]
+   },
+   "es": {
+    "name": "teatral",
+    "pre": [
+     "¡Contempla!",
+     "¡Ah! ¡Por fin!",
+     "Imagínatelo, si puedes.",
+     "Y ahora, el momento que esperabas.",
+     "¡Acercaos, acercaos!"
+    ],
+    "post": [
+     "¡Telón!",
+     "Y fin de la escena.",
+     "Se aceptan aplausos.",
+     "¡Tragedia! ¡Comedia! ¡Las dos!",
+     "Y el público enloquece."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "rambling",
+    "pre": [
+     "Well, it's a long story.",
+     "This reminds me of something else. But one thing at a time.",
+     "Where to begin? Let me go back a bit.",
+     "So, there's this thing, and then there's the other thing.",
+     "Before I get to it, some background."
+    ],
+    "post": [
+     "But that's another story.",
+     "Or something like that. Where was I?",
+     "Anyway, that's the short version.",
+     "And don't get me started on the rest.",
+     "Which brings me back to, um, something."
+    ]
+   },
+   "es": {
+    "name": "dando rodeos",
+    "pre": [
+     "Bueno, es una historia larga.",
+     "Esto me recuerda a otra cosa. Pero vamos por partes.",
+     "¿Por dónde empiezo? Deja que vaya un poco atrás.",
+     "A ver, está esto, y luego está lo otro.",
+     "Antes de nada, un poco de contexto."
+    ],
+    "post": [
+     "Pero eso es otra historia.",
+     "O algo así. ¿Por dónde iba?",
+     "En fin, esa es la versión corta.",
+     "Y del resto mejor ni hablamos.",
+     "Lo cual me lleva otra vez a, eh, algo."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "clipped, like a soldier",
+    "pre": [
+     "Attention.",
+     "Report follows.",
+     "Listen up.",
+     "Facts only.",
+     "Situation as follows."
+    ],
+    "post": [
+     "Over.",
+     "End of report.",
+     "Dismissed.",
+     "Questions? None. Good.",
+     "Move out."
+    ]
+   },
+   "es": {
+    "name": "en tono marcial",
+    "pre": [
+     "Atención.",
+     "Doy parte.",
+     "Escucha bien.",
+     "Solo hechos.",
+     "La situación es la siguiente."
+    ],
+    "post": [
+     "Cambio.",
+     "Fin del parte.",
+     "Rompan filas.",
+     "¿Preguntas? Ninguna. Bien.",
+     "En marcha."
+    ]
+   }
+  }
+ ],
+ "habit": [
+  {
+   "en": {
+    "name": "repeats your name",
+    "pre": [
+     "{hero}. {hero}, listen.",
+     "{hero}, {hero}.",
+     "Ah, {hero}.",
+     "Listen, {hero}."
+    ],
+    "post": [
+     "You hear me, {hero}?",
+     "Right, {hero}?",
+     "{hero}. Remember that.",
+     "Isn't that so, {hero}?"
+    ]
+   },
+   "es": {
+    "name": "repite tu nombre",
+    "pre": [
+     "{hero}. {hero}, escucha.",
+     "{hero}, {hero}.",
+     "Ay, {hero}.",
+     "Escucha, {hero}."
+    ],
+    "post": [
+     "¿Me oyes, {hero}?",
+     "¿Verdad, {hero}?",
+     "{hero}. Recuérdalo.",
+     "¿No es así, {hero}?"
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "answers questions with questions",
+    "mode": "ask",
+    "pre": [
+     "Why do you ask?",
+     "What do you think?",
+     "Does it matter?",
+     "Who wants to know?"
+    ],
+    "post": [
+     "Don't you think?",
+     "Wouldn't you?",
+     "And why would I tell you?",
+     "What would you do?"
+    ]
+   },
+   "es": {
+    "name": "responde con preguntas",
+    "mode": "ask",
+    "pre": [
+     "¿Por qué lo preguntas?",
+     "¿Tú qué crees?",
+     "¿Importa?",
+     "¿Quién lo quiere saber?"
+    ],
+    "post": [
+     "¿No crees?",
+     "¿No harías tú lo mismo?",
+     "¿Y por qué iba a decírtelo?",
+     "¿Tú qué harías?"
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "quotes old sayings",
+    "pre": [
+     "As they say: {#saying}",
+     "My grandmother always said it: {#saying}",
+     "You know the saying. {#saying}",
+     "{#saying}"
+    ],
+    "post": [
+     "{#saying}",
+     "{#saying} Or so they say.",
+     "Like the saying goes: {#saying}",
+     "{#saying} Old words, true words."
+    ]
+   },
+   "es": {
+    "name": "cita viejos refranes",
+    "pre": [
+     "Como dice el refrán: {#saying}",
+     "Mi abuela siempre lo decía: {#saying}",
+     "Ya sabes lo que dicen. {#saying}",
+     "{#saying}"
+    ],
+    "post": [
+     "{#saying}",
+     "{#saying} O eso dicen.",
+     "Ya lo dice el refrán: {#saying}",
+     "{#saying} Palabras viejas, palabras ciertas."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "never finishes a sentence",
+    "mode": "cut",
+    "pre": [],
+    "post": []
+   },
+   "es": {
+    "name": "nunca acaba una frase",
+    "mode": "cut",
+    "pre": [],
+    "post": []
+   }
+  },
+  {
+   "en": {
+    "name": "swears by something odd",
+    "pre": [
+     "{#oath}!",
+     "{#oath}! Listen to this.",
+     "{#oath}, I tell you.",
+     "Oh! {#oath}!"
+    ],
+    "post": [
+     "{#oath}!",
+     "{#oath}, it's true.",
+     "I swear it. {#oath}!",
+     "{#oath}, and I mean it."
+    ]
+   },
+   "es": {
+    "name": "jura por algo raro",
+    "pre": [
+     "¡{#oath}!",
+     "¡{#oath}! Escucha esto.",
+     "{#oath}, te lo digo yo.",
+     "¡Uy! ¡{#oath}!"
+    ],
+    "post": [
+     "¡{#oath}!",
+     "{#oath}, que es verdad.",
+     "Lo juro. ¡{#oath}!",
+     "{#oath}, y lo digo en serio."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "fidgets with something",
+    "pre": [
+     "Hold on, this button is loose.",
+     "Sorry, this strap again.",
+     "Wait, where's my— ah. Here.",
+     "One moment. This knot.",
+     "Sorry. My hands need something to do."
+    ],
+    "post": [
+     "Sorry, I can't keep still.",
+     "Where did that ring go? Never mind.",
+     "There. Fixed. No, it isn't.",
+     "Don't mind my hands.",
+     "Hm. It came apart again."
+    ]
+   },
+   "es": {
+    "name": "juguetea con algo",
+    "pre": [
+     "Espera, este botón está flojo.",
+     "Perdona, otra vez esta correa.",
+     "Espera, ¿dónde está mi…? Ah. Aquí.",
+     "Un momento. Este nudo.",
+     "Perdona. Las manos necesitan algo que hacer."
+    ],
+    "post": [
+     "Perdona, no sé tener las manos quietas.",
+     "¿Dónde ha ido el anillo? Da igual.",
+     "Ya está. Arreglado. Pues no.",
+     "No hagas caso a mis manos.",
+     "Mmm. Se ha vuelto a soltar."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "talks about the weather",
+    "pre": [
+     "{#weather}",
+     "Strange weather, isn't it?",
+     "Have you seen the sky today?",
+     "{#weather} Anyway."
+    ],
+    "post": [
+     "{#weather}",
+     "Anyway. {#weather}",
+     "{#weather} Mark me.",
+     "{#weather} Not that anyone asked."
+    ]
+   },
+   "es": {
+    "name": "habla del tiempo",
+    "pre": [
+     "{#weather}",
+     "Qué tiempo más raro, ¿no?",
+     "¿Has visto el cielo hoy?",
+     "{#weather} En fin."
+    ],
+    "post": [
+     "{#weather}",
+     "En fin. {#weather}",
+     "{#weather} Hazme caso.",
+     "{#weather} Aunque nadie me lo haya preguntado."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "overshares about family",
+    "pre": [
+     "{#family}",
+     "My family would have something to say about this.",
+     "Before I forget: {#family}",
+     "{#family} But never mind."
+    ],
+    "post": [
+     "{#family}",
+     "{#family} But I digress.",
+     "Anyway. {#family}",
+     "{#family} Sorry, you didn't ask."
+    ]
+   },
+   "es": {
+    "name": "cuenta demasiado de su familia",
+    "pre": [
+     "{#family}",
+     "Mi familia tendría mucho que decir de esto.",
+     "Antes de que se me olvide: {#family}",
+     "{#family} Pero bueno."
+    ],
+    "post": [
+     "{#family}",
+     "{#family} Pero me voy por las ramas.",
+     "En fin. {#family}",
+     "{#family} Perdona, no me lo has preguntado."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "lies about small things",
+    "pre": [
+     "I've never been late in my life, by the way.",
+     "I had breakfast with someone very important today.",
+     "I don't even drink, you know.",
+     "I was about to tell you anyway."
+    ],
+    "post": [
+     "I've done this a hundred times.",
+     "I never forget a face.",
+     "I speak seven languages, did you know?",
+     "I've never been wrong about the weather."
+    ]
+   },
+   "es": {
+    "name": "miente en cosas pequeñas",
+    "pre": [
+     "En mi vida he llegado tarde, por cierto.",
+     "Hoy he desayunado con alguien muy importante.",
+     "Yo ni siquiera bebo, ¿sabes?",
+     "Justo te lo iba a contar."
+    ],
+    "post": [
+     "Lo he hecho cien veces.",
+     "Nunca olvido una cara.",
+     "Hablo siete idiomas, ¿lo sabías?",
+     "Nunca me he equivocado con el tiempo."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "laughs nervously",
+    "pre": [
+     "Heh.",
+     "Ha. Ha ha.",
+     "Heh, heh. Sorry.",
+     "Hehe. Um."
+    ],
+    "post": [
+     "Heh.",
+     "Heh heh. Sorry.",
+     "Ha. Ha.",
+     "Hehe. That's funny, right?"
+    ]
+   },
+   "es": {
+    "name": "se ríe con nervios",
+    "pre": [
+     "Je.",
+     "Ja. Ja, ja.",
+     "Je, je. Perdona.",
+     "Jeje. Eh."
+    ],
+    "post": [
+     "Je.",
+     "Je, je. Perdona.",
+     "Ja. Ja.",
+     "Jeje. Tiene gracia, ¿no?"
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "talks about themselves in the third person",
+    "pre": [
+     "{self} will tell you this.",
+     "{self} has something to say.",
+     "Listen to {self}.",
+     "{self} knows."
+    ],
+    "post": [
+     "{self} has said it.",
+     "So says {self}.",
+     "{self} does not lie.",
+     "{self} is done talking."
+    ]
+   },
+   "es": {
+    "name": "habla de sí en tercera persona",
+    "pre": [
+     "{self} te va a decir una cosa.",
+     "{self} tiene algo que decir.",
+     "Escucha a {self}.",
+     "{self} lo sabe."
+    ],
+    "post": [
+     "{self} lo ha dicho.",
+     "Así habla {self}.",
+     "{self} no miente.",
+     "{self} ha terminado de hablar."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "keeps looking over their shoulder",
+    "pre": [
+     "Did you hear that?",
+     "Wait. Is someone there?",
+     "Hold on. I thought I saw something.",
+     "Quick, before they come back."
+    ],
+    "post": [
+     "Don't look now.",
+     "Keep your voice down.",
+     "We're being watched. I'm sure of it.",
+     "I have to go. Now."
+    ]
+   },
+   "es": {
+    "name": "no deja de mirar atrás",
+    "pre": [
+     "¿Has oído eso?",
+     "Espera. ¿Hay alguien ahí?",
+     "Un momento. Me ha parecido ver algo.",
+     "Rápido, antes de que vuelvan."
+    ],
+    "post": [
+     "No mires ahora.",
+     "Baja la voz.",
+     "Nos vigilan. Lo sé.",
+     "Me tengo que ir. Ya."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "hums between sentences",
+    "pre": [
+     "Hm-hm-hmm.",
+     "Mm-hm, hm, hm.",
+     "Hmm hmm. Yes?",
+     "Dum-dum. Right."
+    ],
+    "post": [
+     "Hm-hm-hmm.",
+     "Mm-mm, hmm.",
+     "Hmm. Lovely tune, that.",
+     "Dum-dee-dum."
+    ]
+   },
+   "es": {
+    "name": "tararea entre frases",
+    "pre": [
+     "Mm-mm-mmm.",
+     "Mm-mm, mm, mm.",
+     "Mmm mmm. ¿Sí?",
+     "Tarará. Vale."
+    ],
+    "post": [
+     "Mm-mm-mmm.",
+     "Mm-mm, mmm.",
+     "Mmm. Qué canción tan bonita.",
+     "Tararí, tarará."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "counts things out loud",
+    "pre": [
+     "One, two, three. Right.",
+     "Let me count. Four. No, five.",
+     "That's the third time today.",
+     "Seven steps from the door to here. I counted."
+    ],
+    "post": [
+     "That makes six. Six things.",
+     "Two of them. Maybe three.",
+     "I counted. Twice.",
+     "Eleven. It's always eleven."
+    ]
+   },
+   "es": {
+    "name": "cuenta cosas en voz alta",
+    "pre": [
+     "Uno, dos, tres. Bien.",
+     "Deja que cuente. Cuatro. No, cinco.",
+     "Es la tercera vez hoy.",
+     "Siete pasos de la puerta hasta aquí. Los he contado."
+    ],
+    "post": [
+     "Ya van seis. Seis cosas.",
+     "Dos. Puede que tres.",
+     "Lo he contado. Dos veces.",
+     "Once. Siempre son once."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "always talks about food",
+    "pre": [
+     "Have you eaten? You look like you haven't.",
+     "Mind if I chew while we talk?",
+     "I could eat a whole pot of soup right now.",
+     "Is that bread I smell?"
+    ],
+    "post": [
+     "Anyway. Is there anything to eat?",
+     "Talking makes me hungry.",
+     "I'd say more on a full stomach.",
+     "Bring cheese next time."
+    ]
+   },
+   "es": {
+    "name": "siempre habla de comida",
+    "pre": [
+     "¿Has comido? Tienes cara de no haber comido.",
+     "¿Te importa que mastique mientras hablamos?",
+     "Me comería una olla de sopa ahora mismo.",
+     "¿Eso que huele es pan?"
+    ],
+    "post": [
+     "En fin. ¿Hay algo de comer?",
+     "Hablar me da hambre.",
+     "Con el estómago lleno te diría más.",
+     "La próxima vez trae queso."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "calls you pet names",
+    "pre": [
+     "Listen, sweetheart.",
+     "Oh, my little dove.",
+     "Now then, petal.",
+     "Come here, chick."
+    ],
+    "post": [
+     "Got that, sugar?",
+     "Off you go, duckling.",
+     "Don't fret, love.",
+     "Trust me, my lamb."
+    ]
+   },
+   "es": {
+    "name": "te pone apodos cariñosos",
+    "pre": [
+     "Escucha, tesoro.",
+     "Ay, criatura.",
+     "A ver, corazón.",
+     "Ven aquí, cielo."
+    ],
+    "post": [
+     "¿Entendido, alma de cántaro?",
+     "Venga, a correr, prenda.",
+     "No te preocupes, cariño.",
+     "Fíate de mí, tesoro."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "sighs constantly",
+    "pre": [
+     "Sigh.",
+     "Haaah.",
+     "Ahh. Well.",
+     "Mm. Sigh."
+    ],
+    "post": [
+     "Sigh.",
+     "Haaah. Yes.",
+     "Ah, well.",
+     "Ahh. That's life."
+    ]
+   },
+   "es": {
+    "name": "suspira sin parar",
+    "pre": [
+     "Ay.",
+     "Aaay.",
+     "Uf. Bueno.",
+     "Ay, ay."
+    ],
+    "post": [
+     "Ay.",
+     "Aaay. Pues sí.",
+     "En fin. Uf.",
+     "Ay. Así es la vida."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "always talks about money",
+    "pre": [
+     "Who's paying for this, by the way?",
+     "Time is money, so quickly.",
+     "This will cost you, you know.",
+     "Before anything: is there money in it?"
+    ],
+    "post": [
+     "That one's free. The next one isn't.",
+     "Money talks, friend.",
+     "Everything has a price.",
+     "Remember who told you. And what it's worth."
+    ]
+   },
+   "es": {
+    "name": "siempre habla de dinero",
+    "pre": [
+     "¿Y esto quién lo paga, por cierto?",
+     "El tiempo es dinero, así que rápido.",
+     "Esto te va a costar, ¿sabes?",
+     "Antes de nada: ¿hay dinero de por medio?"
+    ],
+    "post": [
+     "Esta te la regalo. La siguiente, no.",
+     "El dinero manda.",
+     "Todo tiene un precio.",
+     "Acuérdate de quién te lo dijo. Y de lo que vale."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "keeps changing the subject",
+    "pre": [
+     "Never mind that.",
+     "Ahem. Different topic.",
+     "Mm. Let's talk about something else.",
+     "Oh, look at that, a bird."
+    ],
+    "post": [
+     "Anyway. Have you eaten?",
+     "But enough of that. Lovely boots.",
+     "By the way, did you see the moon last night?",
+     "Oh! Did I tell you about my cousin? No? Later."
+    ]
+   },
+   "es": {
+    "name": "cambia de tema sin parar",
+    "pre": [
+     "Olvídalo.",
+     "Ejem. Cambiando de tema.",
+     "Mm. Hablemos de otra cosa.",
+     "Uy, mira, un pájaro."
+    ],
+    "post": [
+     "En fin. ¿Has comido?",
+     "Pero basta de eso. Qué botas tan bonitas.",
+     "Por cierto, ¿viste la luna anoche?",
+     "¡Ah! ¿Te he contado lo de mi primo? ¿No? Luego."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "fills every silence",
+    "pre": [
+     "Well. You know.",
+     "So. Yes. Right.",
+     "Um. Well. Where to start.",
+     "Okay, so, um."
+    ],
+    "post": [
+     "{#filler}",
+     "Well. {#filler}",
+     "Right. {#filler}",
+     "Mm. {#filler}"
+    ]
+   },
+   "es": {
+    "name": "llena cada silencio",
+    "pre": [
+     "Bueno. Ya sabes.",
+     "Pues. Sí. Vale.",
+     "Eh. Bueno. Por dónde empiezo.",
+     "Vale, pues, eh."
+    ],
+    "post": [
+     "{#filler}",
+     "Bueno. {#filler}",
+     "Vale. {#filler}",
+     "Mm. {#filler}"
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "talks to someone who isn't there",
+    "pre": [
+     "Shush, Pip, I'm talking.",
+     "Hear that, Mother? A visitor.",
+     "Hold on. Bran, stop it.",
+     "Look, Pip, we have company."
+    ],
+    "post": [
+     "Isn't that right, Pip? Pip agrees.",
+     "Mother wouldn't like it.",
+     "Bran says you can be trusted. Bran is often wrong.",
+     "Don't look at me like that, Pip."
+    ]
+   },
+   "es": {
+    "name": "habla con alguien que no está",
+    "pre": [
+     "Calla, Pip, que estoy hablando.",
+     "¿Lo oyes, madre? Visita.",
+     "Espera. Bran, para ya.",
+     "Mira, Pip, tenemos compañía."
+    ],
+    "post": [
+     "¿A que sí, Pip? Pip dice que sí.",
+     "A madre no le gustaría.",
+     "Bran dice que eres de fiar. Bran se equivoca a menudo.",
+     "No me mires así, Pip."
+    ]
+   }
+  },
+  {
+   "en": {
+    "name": "makes promises lightly",
+    "pre": [
+     "I promise I'll help. Later.",
+     "Trust me, I promise.",
+     "On my word.",
+     "You have my word. Again."
+    ],
+    "post": [
+     "I promise. I swear it.",
+     "I'll do it tomorrow. Promise.",
+     "That's a promise. Probably.",
+     "Word of honour."
+    ]
+   },
+   "es": {
+    "name": "promete a la ligera",
+    "pre": [
+     "Te lo prometo, te ayudaré. Luego.",
+     "Confía en mí, te lo prometo.",
+     "Palabra.",
+     "Tienes mi palabra. Otra vez."
+    ],
+    "post": [
+     "Te lo prometo. Te lo juro.",
+     "Mañana lo hago. Prometido.",
+     "Es una promesa. Seguramente.",
+     "Palabra de honor."
+    ]
+   }
+  }
+ ],
+ "secret": [
+  {
+   "en": "owes money to someone dangerous",
+   "es": "debe dinero a alguien peligroso"
+  },
+  {
+   "en": "was there when it happened",
+   "es": "estaba allí cuando pasó"
+  },
+  {
+   "en": "is secretly working for someone else",
+   "es": "trabaja en secreto para otra persona"
+  },
+  {
+   "en": "is hiding someone",
+   "es": "esconde a alguien"
+  },
+  {
+   "en": "knows a hidden way in",
+   "es": "conoce una entrada oculta"
+  },
+  {
+   "en": "stole something that matters",
+   "es": "robó algo importante"
+  },
+  {
+   "en": "is sick and hiding it",
+   "es": "arrastra una enfermedad y la oculta"
+  },
+  {
+   "en": "is not who they claim to be",
+   "es": "no es quien dice ser"
+  },
+  {
+   "en": "loves someone they shouldn't",
+   "es": "ama a quien no debe"
+  },
+  {
+   "en": "has seen your nemesis",
+   "es": "ha visto a tu némesis"
+  },
+  {
+   "en": "has a map they won't show",
+   "es": "tiene un mapa que no enseña"
+  },
+  {
+   "en": "is terrified of something here",
+   "es": "le aterra algo de este lugar"
+  },
+  {
+   "en": "has a child no one knows about",
+   "es": "tiene descendencia de la que nadie sabe nada"
+  },
+  {
+   "en": "once killed someone",
+   "es": "mató a alguien una vez"
+  },
+  {
+   "en": "has fallen for you",
+   "es": "se ha enamorado de ti"
+  },
+  {
+   "en": "plans to leave for good, and soon",
+   "es": "planea marcharse para siempre, y pronto"
+  },
+  {
+   "en": "cannot read",
+   "es": "no sabe leer"
+  },
+  {
+   "en": "forged the papers they carry",
+   "es": "falsificó los papeles que lleva"
+  },
+  {
+   "en": "passes information to the authorities",
+   "es": "pasa información a las autoridades"
+  },
+  {
+   "en": "gambled away something that wasn't theirs",
+   "es": "se jugó algo que no era suyo, y lo perdió"
+  },
+  {
+   "en": "descends from a line everyone thinks extinct",
+   "es": "desciende de un linaje que todos creen extinto"
+  },
+  {
+   "en": "hears voices at night",
+   "es": "oye voces por la noche"
+  },
+  {
+   "en": "buried something nearby",
+   "es": "enterró algo cerca de aquí"
+  },
+  {
+   "en": "betrayed someone who trusted them completely",
+   "es": "traicionó a alguien que le confiaba todo"
+  },
+  {
+   "en": "is being blackmailed",
+   "es": "sufre un chantaje"
+  },
+  {
+   "en": "knows who pays your enemies",
+   "es": "sabe quién paga a tus enemigos"
+  },
+  {
+   "en": "broke a sacred promise",
+   "es": "rompió una promesa sagrada"
+  },
+  {
+   "en": "has another name and another life",
+   "es": "tiene otro nombre y otra vida"
+  },
+  {
+   "en": "started the fire everyone talks about",
+   "es": "provocó el incendio del que todos hablan"
+  },
+  {
+   "en": "is running out of time",
+   "es": "se le acaba el tiempo"
+  },
+  {
+   "en": "took the blame for someone else's crime",
+   "es": "cargó con la culpa de un crimen ajeno"
+  },
+  {
+   "en": "dreams things before they happen",
+   "es": "sueña las cosas antes de que pasen"
+  },
+  {
+   "en": "abandoned a post they swore to hold",
+   "es": "abandonó un puesto que juró defender"
+  },
+  {
+   "en": "keeps a letter they never sent",
+   "es": "guarda una carta que nunca envió"
+  },
+  {
+   "en": "owes their life to your nemesis",
+   "es": "le debe la vida a tu némesis"
+  },
+  {
+   "en": "wants to see this place burn",
+   "es": "quiere ver arder este lugar"
+  }
+ ],
+ "symbols": {
+  "en": {
+   "saying": [
+    "Still water runs deep.",
+    "A closed mouth catches no flies.",
+    "The nail that sticks out gets hammered.",
+    "Every road runs two ways.",
+    "Don't sell the hide before you catch the bear.",
+    "A borrowed cloak never keeps you warm.",
+    "The well remembers who poisoned it.",
+    "Even a blind hen finds a grain now and then.",
+    "Who digs a pit for others falls in it.",
+    "Better a lean peace than a fat quarrel.",
+    "The wolf changes its coat, not its heart.",
+    "A small leak sinks a great ship.",
+    "Speak of the devil and the devil appears.",
+    "Fair words butter no bread.",
+    "An empty barrel makes the most noise.",
+    "You can't unring a bell.",
+    "Every fire starts with a spark.",
+    "Rain falls on every roof.",
+    "The quiet dog bites first.",
+    "Don't count your chickens before they hatch.",
+    "Old debts grow teeth.",
+    "Bad news travels fast.",
+    "Guests and fish stink after three days.",
+    "The tallest tree catches the most wind.",
+    "Trust, but count your change.",
+    "Where there's smoke, there's fire.",
+    "What the eye doesn't see, the heart doesn't grieve.",
+    "The early bird catches the worm.",
+    "A rope is only as strong as its weakest strand."
+   ],
+   "oath": [
+    "By my grandmother's teeth",
+    "Stars above",
+    "By the seven hells",
+    "Saints and sparrows",
+    "By my left boot",
+    "Thunder and turnips",
+    "By the old moon",
+    "Blood and buttons",
+    "By all that's salty",
+    "Holy mackerel",
+    "By the bones of my ancestors",
+    "Rot and rust",
+    "By my mother's ladle",
+    "Cats and kettles",
+    "By the cold north wind",
+    "Heavens and hairpins",
+    "By my last good tooth",
+    "Great pickled herrings",
+    "By the nine winds",
+    "Mud and marrow"
+   ],
+   "weather": [
+    "Rain's coming, mark me.",
+    "My knees say a storm is on its way.",
+    "Cold enough to freeze your words in the air.",
+    "Wind's turned. Never a good sign.",
+    "Hot as an oven today, isn't it?",
+    "Fog this thick hides all sorts.",
+    "The sky's gone that ugly yellow again.",
+    "It hasn't rained in weeks. Something's off.",
+    "Feels like snow, though it's too early for it.",
+    "Red sky this morning. You know what that means.",
+    "This damp gets into your bones.",
+    "Not a breath of wind. Too still, if you ask me.",
+    "The swallows flew low today. Rain, for sure.",
+    "Lovely day for it, whatever it is.",
+    "It'll clear up by evening. It never does, but it will.",
+    "Hail last night, the size of eggs.",
+    "The clouds are moving the wrong way."
+   ],
+   "family": [
+    "My sister would know. She knows everything.",
+    "My father said the same thing, right before he fell down the well.",
+    "My cousin owes me money. Has for years.",
+    "My mother still thinks I'm twelve.",
+    "My brother married a stranger from the coast. We don't talk about it.",
+    "My aunt keeps her teeth in a jar by the door.",
+    "My grandfather had eleven children and never learned their names.",
+    "My family hasn't had a peaceful dinner in ten years.",
+    "My uncle swears he was a hero once. Nobody believes him.",
+    "My little brother ran off to see the world. He wrote once.",
+    "My grandmother can still outdrink anyone in this room.",
+    "My eldest won't speak to me. Long story.",
+    "My mother-in-law? Don't get me started.",
+    "Half my family is buried on the hill. The other half should be.",
+    "My twin and I haven't spoken since the wedding.",
+    "My father kept every letter anyone ever sent him. Every one.",
+    "My cousins say I'm the black sheep. Imagine that."
+   ],
+   "filler": [
+    "Not that it matters.",
+    "But what do I know.",
+    "You know how it is.",
+    "Anyway.",
+    "Just saying.",
+    "Or so I hear.",
+    "Make of that what you will.",
+    "Funny old world.",
+    "If you follow me.",
+    "Between you and me.",
+    "For what it's worth.",
+    "Don't quote me.",
+    "Where was I?",
+    "Long story.",
+    "It is what it is.",
+    "Mind you.",
+    "But I digress.",
+    "Who knows, really."
+   ]
+  },
+  "es": {
+   "saying": [
+    "Del agua mansa líbrame Dios, que de la brava me libro yo.",
+    "En boca cerrada no entran moscas.",
+    "No vendas la piel del oso antes de cazarlo.",
+    "Quien siembra vientos recoge tempestades.",
+    "Cría cuervos y te sacarán los ojos.",
+    "Más vale pájaro en mano que ciento volando.",
+    "Perro ladrador, poco mordedor.",
+    "A quien madruga, Dios le ayuda.",
+    "No hay mal que cien años dure.",
+    "Ojos que no ven, corazón que no siente.",
+    "Donde las dan, las toman.",
+    "Cuando el río suena, agua lleva.",
+    "El que avisa no es traidor.",
+    "Hablando del rey de Roma, por la puerta asoma.",
+    "Más vale tarde que nunca.",
+    "A otro perro con ese hueso.",
+    "Dime con quién andas y te diré quién eres.",
+    "No hay peor sordo que el que no quiere oír.",
+    "Quien mal anda, mal acaba.",
+    "Al mal tiempo, buena cara.",
+    "El pez grande se come al chico.",
+    "Las cuentas claras y el chocolate espeso.",
+    "Más sabe el diablo por viejo que por diablo.",
+    "Cada loco con su tema.",
+    "De noche, todos los gatos son pardos.",
+    "Quien a hierro mata, a hierro muere.",
+    "Agua pasada no mueve molino.",
+    "El muerto al hoyo y el vivo al bollo.",
+    "Ni tanto ni tan calvo."
+   ],
+   "oath": [
+    "Por las barbas de mi abuela",
+    "Cielo santo",
+    "Por los siete infiernos",
+    "Rayos y truenos",
+    "Por mi bota izquierda",
+    "Por todos los santos",
+    "Por la luna vieja",
+    "Recórcholis",
+    "Por los huesos de mis antepasados",
+    "Cáspita",
+    "Por el cucharón de mi madre",
+    "Sapos y culebras",
+    "Por el viento del norte",
+    "Por mi último diente sano",
+    "Arenques en escabeche",
+    "Por los nueve vientos",
+    "Diantres",
+    "Por las pulgas de mi perro",
+    "Caracoles",
+    "Por la sal de la tierra"
+   ],
+   "weather": [
+    "Va a llover, ya verás.",
+    "Me duelen las rodillas: viene tormenta.",
+    "Hace un frío que se te congelan las palabras.",
+    "Ha cambiado el viento. Mala señal.",
+    "Hoy hace un calor de horno, ¿eh?",
+    "Con esta niebla tan espesa, cualquiera sabe qué hay ahí fuera.",
+    "El cielo vuelve a tener ese color amarillo tan feo.",
+    "Lleva semanas sin llover. Algo pasa.",
+    "Huele a nieve, aunque es pronto para eso.",
+    "Esta mañana el cielo estaba rojo. Ya sabes lo que significa.",
+    "Esta humedad se te mete en los huesos.",
+    "No corre ni gota de aire. Demasiada calma, si me preguntas.",
+    "Hoy las golondrinas volaban bajo. Lloverá, seguro.",
+    "Qué día tan bueno hace para lo que sea.",
+    "Por la tarde despejará. Nunca despeja, pero esta vez sí.",
+    "Anoche cayó granizo del tamaño de un huevo.",
+    "Las nubes van en la dirección equivocada."
+   ],
+   "family": [
+    "Mi hermana lo sabría. Lo sabe todo.",
+    "Mi padre decía lo mismo, justo antes de caerse al pozo.",
+    "Mi primo me debe dinero. Desde hace años.",
+    "Mi madre todavía cree que tengo doce años.",
+    "Mi hermano se casó con alguien de la costa. De eso no se habla.",
+    "Mi tía guarda los dientes en un tarro junto a la puerta.",
+    "Mi abuelo tuvo once hijos y nunca se aprendió sus nombres.",
+    "En mi familia no hay una cena en paz desde hace diez años.",
+    "Mi tío jura que una vez fue un héroe. No se lo cree nadie.",
+    "Mi hermano pequeño se fue a ver mundo. Escribió una vez.",
+    "Mi abuela todavía bebe más que cualquiera de esta sala.",
+    "Mi hijo mayor no me habla. Es largo de contar.",
+    "¿Mi suegra? Mejor ni hablar.",
+    "Media familia está enterrada en la colina. La otra media debería estarlo.",
+    "Mi hermana gemela y yo no nos hablamos desde la boda.",
+    "Mi padre guardaba todas las cartas que le escribieron. Todas.",
+    "Mis primos dicen que soy la oveja negra. Fíjate tú."
+   ],
+   "filler": [
+    "No es que importe.",
+    "Pero yo qué sé.",
+    "Ya sabes cómo es esto.",
+    "En fin.",
+    "Lo digo por decir.",
+    "O eso me han dicho.",
+    "Tú sabrás qué hacer con eso.",
+    "Qué mundo este.",
+    "No sé si me explico.",
+    "Que quede entre tú y yo.",
+    "Por si sirve de algo.",
+    "No lo vayas diciendo por ahí.",
+    "¿Por dónde iba?",
+    "Es largo de contar.",
+    "Es lo que hay.",
+    "Ojo, ¿eh?",
+    "Pero me voy por las ramas.",
+    "Quién sabe."
+   ]
+  }
+ }
+}

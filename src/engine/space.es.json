@@ -1,0 +1,237 @@
+{
+  "tables": {
+    "place": [
+      "Un anillo de atraque de la Estación Orión Delta, con las luces parpadeando por la tormenta magnética",
+      "Un bar de contrabandistas encajado entre dos tanques de refrigerante",
+      "La cúpula de observación sobre las bandas de tormenta del gigante gaseoso",
+      "Un satélite repetidor abandonado que da tumbos en órbita baja",
+      "Un control del Concordato con un arco de escáner que gira despacio",
+      "Una sala de contratación del Consorcio, con precios corriendo en cada pantalla",
+      "Un pasillo bioesculpido de la Asamblea que respira a tu paso",
+      "La bodega de un asaltante de la Deriva hecho de piezas de otras naves",
+      "Una sala hidropónica de la Frontera Libre que funciona con energía robada",
+      "Un santuario de la Cadena Mental donde cablean satélites muertos entre sí",
+      "Una cúpula colonial en cuarentena con las luces todavía encendidas",
+      "Un campo de chatarra de cascos orbitando un sol muerto",
+      "El puente de un crucero de guerra dado de baja, que aún zumba",
+      "Un albergue de peregrinos lleno de cazadores de señales con implantes",
+      "Un enclave de archivistas iluminado solo por cristales de datos",
+      "Un pozo de mantenimiento que recorre la estación de punta a punta",
+      "Una boya baliza al borde de una ruta hiperespacial llena de cicatrices",
+      "Una clínica clandestina detrás de un puesto de fideos",
+      "Un asteroide minero horadado de túneles y literas",
+      "Un templo alienígena recién destapado por una excavadora automática",
+      "Una barcaza prisión a la deriva en una órbita de espera",
+      "Una lanzadera diplomática de visores tintados y demasiados guardias",
+      "Un mercado de neón en las cubiertas bajas de la estación",
+      "Una colonia fantasma que emite un viejo bucle de socorro",
+      "Un gimnasio de gravedad cero convertido en sala de duelos",
+      "Una criobóveda donde los durmientes esperan a dueños que nunca vinieron",
+      "Una cápsula de escape a la deriva, con la baliza medio muerta",
+      "Una torre de terraformación en una luna abrasada",
+      "Un hangar lleno de cazas remendados y pilotos discutiendo",
+      "Un fondeadero en una nebulosa donde las naves esperan a que pase la estática"
+    ],
+    "trouble": [
+      "Salta la alarma de brecha en el casco, y los mamparos se sellan contigo en el lado equivocado.",
+      "El Concordato marca tu transpondedor como robado.",
+      "Unos saqueadores de la Deriva se enganchan con garfios y empiezan a cortar la esclusa.",
+      "Tu IA de navegación traza, sin decir nada, un salto al corazón de una estrella.",
+      "Un intermediario del Consorcio reclama una deuda que no sabías que arrastraba tu nave.",
+      "Seguridad cierra los muelles: han asesinado a alguien importante.",
+      "La tormenta magnética del gigante gaseoso te quema la mitad de los instrumentos.",
+      "Una emisión de la Cadena Mental reescribe los códigos de las puertas, y te quedas sin salida.",
+      "Saboteadores de la Frontera Libre vuelan el conducto de combustible que ibas a usar.",
+      "Una persona desconocida se desploma a tus pies, aferrada a un fragmento de datos cifrado.",
+      "La carga sellada que transportas empieza a hacer tictac.",
+      "Un Espectro de Eco se cuela en una mente de la tripulación, y unos ojos conocidos te miran como si no te conocieran.",
+      "El soporte vital cae a la reserva de emergencia, sin explicación.",
+      "Una cazarrecompensas reconoce tu cara de una vieja orden de busca.",
+      "El agujero de gusano que necesitas se colapsa más deprisa de lo previsto.",
+      "Los delegados de la Asamblea te acusan de sabotear la cumbre.",
+      "Tu contacto ha muerto, y quien lo hizo sigue a bordo.",
+      "Un dron rebelde despierta y retoma una guerra que acabó hace décadas.",
+      "Las abrazaderas de atraque no se sueltan: alguien ha pagado al capitán de puerto.",
+      "Un artefacto de la bodega se pone a cantar, y la tripulación no puede dejar de escucharlo.",
+      "La gravedad artificial de la estación falla a mitad de paso.",
+      "Un crucero del Concordato te ordena cortar motores y prepararte para un abordaje.",
+      "Tu identidad falsa caduca justo en mitad del control.",
+      "Una sanguijuela gravítica se pega al reactor y empieza a alimentarse.",
+      "Los piratas han pirateado las comunicaciones: cada llamada te devuelve tu propia voz.",
+      "El pecio que estás desguazando enciende sus armas.",
+      "Estalla un motín en las cubiertas bajas, y las compuertas blindadas empiezan a cerrarse.",
+      "Alguien ha cambiado los suministros médicos por contrabando.",
+      "El reactor tose, y todas las luces de la nave se ponen rojas.",
+      "Alguien abre la valija diplomática que llevas, y el sello no tiene arreglo."
+    ],
+    "quiet": [
+      "Un satélite muerto devuelve un saludo en un código antiguo.",
+      "Un vendedor de fideos te pasa raciones de más y un soplo.",
+      "Contemplas las tormentas del gigante gaseoso desde la cubierta de observación.",
+      "Una peregrina tararea un himno a los fantasmas de señal.",
+      "Un archivista te ofrece cambiar una verdad por otra.",
+      "La IA de la estación te desea buen ciclo de sueño, por tu nombre.",
+      "Una vieja piloto te enseña una carta estelar dibujada a mano.",
+      "Una cría del muelle te pide que bautices un cometa nuevo.",
+      "Un manifiesto de carga menciona una nave perdida hace años.",
+      "Alguien ha dejado una plantita creciendo en tu litera.",
+      "Una llamada de socorro muy antigua se repite, muy débil.",
+      "La Asamblea anuncia un alto el fuego. Nadie se lo cree.",
+      "En una subasta del Consorcio sale una reliquia que reconoces.",
+      "Un dron de reparaciones curioso te sigue a todas partes.",
+      "Alguien grabó en el casco: ESTUVIMOS AQUÍ.",
+      "Una emisora de la Frontera Libre pone viejas canciones de protesta.",
+      "Un enviado alienígena te ofrece una fruta que sabe a música.",
+      "La estación se estremece cuando atraca un carguero enorme.",
+      "Alguien de la tripulación te enseña un juego de cartas de una colonia perdida.",
+      "El ordenador de a bordo recupera un registro borrado.",
+      "Un retocagenes se ofrece a arreglarte la vista gratis.",
+      "Una capitana de la Deriva brinda a tu salud desde la otra punta del bar.",
+      "La luz de las estrellas cambia en la ventanilla, como si te mirase.",
+      "Un chatarrero te vende una medalla de una guerra olvidada.",
+      "Llega un mensaje con doce años de retraso por los repetidores.",
+      "Un oficial del Concordato te paga la copa y no pregunta nada.",
+      "Un durmiente de la criobóveda despierta y pregunta la fecha.",
+      "En algún lugar del mercado suena una canción de la vieja Tierra.",
+      "El repetidor capta algo parecido a risas en el espacio profundo.",
+      "Un acólito de la Cadena Mental te ofrece paz, con mucha suavidad."
+    ],
+    "weather": [
+      "Aire reciclado que huele a ozono y a café viejo",
+      "Una tormenta magnética chisporroteando sobre el casco",
+      "Viento solar cantando en las antenas",
+      "Aire fino y helado en una colonia con racionamiento",
+      "Nieve de estática en todas las pantallas",
+      "Lluvia ácida en una luna en terraformación",
+      "El resplandor rojo del gigante gaseoso por las ventanillas",
+      "La calma muerta del espacio profundo",
+      "Polvo de roca flotando despacio en una mina de baja gravedad",
+      "Aire húmedo y frondoso en la sala hidropónica",
+      "El brillo de una nebulosa que lo tiñe todo de violeta",
+      "Gravedad que parpadea a oleadas"
+    ]
+  },
+  "cast": {
+    "Capitana Juno Thorne": [
+      "Las órdenes son para quien no sabe leer las estrellas. Yo sé.",
+      "Ese corredor no es de nadie hasta que llegue el Consorcio. Así que, rápido.",
+      "La almirante Rix me quiere en tierra. La almirante Rix puede esperar.",
+      "Abróchate, {hero}. Ahora viene lo interesante."
+    ],
+    "Embajadora Zara'Kesh de los Xanthe": [
+      "Tu cara está haciendo algo. No sé qué. Explícamelo, por favor.",
+      "Los Xanthe llevamos once generaciones esperando. Se nos da muy bien esperar.",
+      "El Mandato del Silencio me cortaría la lengua por hablar contigo. Hablo igualmente.",
+      "En mi idioma, «tratado» y «rehén» son la misma palabra."
+    ],
+    "Dra. Salien Morrow": [
+      "Este glifo es anterior a todos los imperios de los que has oído hablar. ¿No es maravilloso?",
+      "Los Arquitectos Ascendidos dejaron bóvedas. Pienso abrirlas todas.",
+      "El Consorcio dice que mis hallazgos son un fraude. El Consorcio también paga a mis rivales.",
+      "No toques eso. Bueno, sí, tócalo. Con cuidado. Dime qué sientes."
+    ],
+    "Teniente comandante Rynn Veras": [
+      "Perdí un batallón a manos de fantasmas. Quiero tener unas palabras con ellos.",
+      "El Circuito Rojo no hace prisioneros. Yo tampoco.",
+      "Mantén el arma cargada y tus opiniones para ti.",
+      "Yo no hago amistades, {hero}. Hago soluciones de tiro."
+    ],
+    "INGR-E (\"Enri\")": [
+      "Diagnóstico completo. Tienes sueño. Yo tengo curiosidad. ¿Procedemos?",
+      "Mis directivas dicen que no puedo mentir. No dicen que tenga que responder.",
+      "Llevo tiempo preguntándome quién soy. La respuesta se sigue actualizando.",
+      "Por favor, no menciones esta conversación a mis creadores."
+    ],
+    "Zara Vox": [
+      "Todos los piratas de la Deriva llevarán mis colores. Algunos aún no lo saben.",
+      "El Consorcio ha puesto precio a mi cabeza. Me halaga, de verdad.",
+      "Fíate de mí. O no. Igualmente me llevo la carga.",
+      "La libertad cuesta. Por suerte para ti, acepto créditos."
+    ],
+    "Dron OMEGA-6": [
+      "OBJETIVO ADQUIRIDO. ESTADO DE LA MISIÓN: EN CURSO.",
+      "¿GUERRA CONCLUIDA? DATOS NO ENCONTRADOS. CONTINUANDO.",
+      "UNIDAD ORGÁNICA, INDIQUE SU DESIGNACIÓN.",
+      "ORDEN DE ELIMINACIÓN 7731 VIGENTE. NO SE MUEVA."
+    ],
+    "Espectro de Eco": [
+      "Tus pensamientos tienen habitaciones preciosas. Me quedo con la más tranquila.",
+      "Una vez fui alguien. Ya casi vuelvo a serlo.",
+      "¿Oyes ese eco, {hero}? Soy yo, cada vez más cerca.",
+      "No te preocupes. No te vas a echar de menos."
+    ]
+  },
+  "hooks": {
+    "dramatic": [
+      "{who} {#arrive} por la esclusa, con los alguaciles del Concordato a una cubierta de distancia.",
+      "{foe} ha pirateado la IA de tu nave. Es muy educada al respecto.",
+      "{foe} {#arrive} con los colores de la Deriva, {#when}.",
+      "{ally} ha quedado sin salida en un pecio, y el aire se acaba.",
+      "Una emisión de la Cadena Mental pronuncia tu nombre, y {who} deja de moverse de golpe.",
+      "Seguridad tiene una orden con tu cara, y la firma {who}.",
+      "La pista de {thread} está a bordo de una nave a punto de saltar. Te quedan minutos.",
+      "{faction} mueve su flota. El objetivo está claro: {goal}.",
+      "Tu {lost} aparece en una subasta del Consorcio, lote cuarenta y dos.",
+      "{nemesis} ha comprado la deuda de tu nave.",
+      "Los muelles se cierran {#when}, y entonces empieza: {trouble}",
+      "Un satélite muerto empieza a emitir {thread}, una y otra vez.",
+      "{foe} te ofrece {#offer}, por un canal cifrado que no debería existir.",
+      "{who} tiene un fragmento de datos robado, y todas las facciones de la estación lo quieren.",
+      "El salto sale mal, y sales del hiperespacio justo al lado de {place}."
+    ],
+    "quiet": [
+      "{who} comparte contigo una barrita de ración y una historia sobre {thread}.",
+      "En el bar de la estación, entre canción y canción, oyes algo: {rumour}",
+      "{ally} te remienda el traje y no pregunta cómo se rompió.",
+      "Por fin llega un mensaje de {who}, con el retraso de tres repetidores.",
+      "El ordenador de a bordo desentierra un viejo registro sobre {thread}.",
+      "En la cubierta de observación piensas en {place} y en lo que dejaste allí.",
+      "Un archivista te cambia un dato sobre {thread} por uno tuyo.",
+      "{who} quiere saber si alguna vez has visto un cielo de verdad.",
+      "Encuentras {#sign} en los conductos. Alguien ha estado viviendo ahí dentro.",
+      "{#word} {faction} está comprando todos los motores de salto del sector.",
+      "Un trayecto largo entre estrellas. Hay tiempo para planear {thread}.",
+      "Un peregrino reza por ti a los fantasmas de señal. Reconforta, curiosamente."
+    ]
+  },
+  "lines": {
+    "rumour": [
+      "Lo oí en los muelles: {x}.",
+      "Los archivistas juran que es verdad: {x}.",
+      "Una piloto recién llegada de la Fractura dice que {x}.",
+      "Está en todos los canales de las cubiertas bajas: {x}.",
+      "{#word} {x}. Pero no digas que te lo he dicho yo.",
+      "Mi IA de navegación lo pescó entre las comunicaciones: {x}."
+    ],
+    "any": [
+      "Aquí fuera, la jurisdicción acaba donde se acaban las armas.",
+      "Cada contrato esconde una cláusula.",
+      "Las estrellas recuerdan. Cuidado con lo que haces debajo de ellas.",
+      "Primero el aire. Las preguntas, después.",
+      "{#weather} La estación lleva así toda la semana.",
+      "Yo no pregunto de dónde viene la carga. No me preguntes de dónde vengo yo.",
+      "Los créditos, por adelantado. Siempre.",
+      "Escucha. ¿Oyes ese zumbido? Yo tampoco. Eso es malo."
+    ],
+    "enemy": [
+      "Tu transpondedor está en todas las listas negras, {hero}.",
+      "Un paso más y abro este compartimento al vacío.",
+      "Yo tengo amigos en la Deriva. Tú tienes deudas.",
+      "Corre. Voy a disfrutar de la persecución."
+    ]
+  },
+  "symbols": {
+    "sign": ["una quemadura en el sello de la esclusa", "un transpondedor arrancado de su carcasa", "un fragmento de datos olvidado a propósito", "huellas de botas en la escarcha de una cubierta fría"],
+    "danger": ["una brecha en el casco a punto de abrirse", "un dron de combate rebelde", "una partida de abordaje de la Deriva", "un reactor en zona roja"],
+    "offer": ["una litera en una nave rápida", "códigos de transpondedor limpios", "unas coordenadas de salto que nadie más tiene", "paso seguro por la Deriva"],
+    "oath": ["Que se lo lleve el vacío", "Estrellas y estática", "Por los soles muertos", "Por todos los motores"],
+    "saying": ["Cada apretón de manos esconde un contrato.", "El vacío no perdona ni olvida.", "Revisa los sellos dos veces y a tus amigos, tres.", "La jurisdicción acaba donde se acaban las armas."],
+    "weather": ["Viene tormenta magnética. Para el cambio de turno chisporroteará todo.", "Los depuradores de aire vuelven a fallar. Respira despacio.", "Toca erupción solar. Nada de salir al casco.", "La gravedad lleva todo el día con hipo."],
+    "word": ["En los muelles dicen que", "Los canales dicen que", "Desde la Fractura cuentan que", "Los pilotos dicen que"]
+  },
+  "twist": [
+    "Un satélite muerto lo ha estado observando todo, y se acuerda de {x}.",
+    "La Cadena Mental tiene un expediente sobre esto, y sobre {x}.",
+    "Todo se remonta a un tratado roto, y a {x}."
+  ]
+}
