@@ -187,6 +187,28 @@ def check(eng: dict):
         print(f"  … and {len(warn) - 40} more warnings")
 
 
+# Meters whose pack rules name a check question and say how far each answer moves the meter.
+# Asking that question (or tapping the meter's check button) moves it for you.
+CHECKS = {
+    ("cthulhu", "sanity"): {"en": "Do I maintain my composure?", "es": "¿Mantengo la compostura?",
+                            "d": {"yes_but": 1, "no_but": 1, "no": 1, "no_and": 2}},
+    ("horror", "sanity"): {"en": "Does my mind withstand the encounter?", "es": "¿Resiste mi mente el encuentro?",
+                           "d": {"no_but": -1, "no": -2, "no_and": -3}},
+    ("kwaidan_revised", "chi"): {"en": "Does my chi hold?", "es": "¿Resiste mi chi?",
+                                 "d": {"yes_and": 1, "yes_but": -1, "no_but": -1, "no": -2, "no_and": -3}},
+    ("kwaidan_revised", "corruption"): {"en": "Do I resist the corruption?", "es": "¿Resisto la corrupción?",
+                                        "d": {"yes_and": -1, "yes_but": 1, "no": 2, "no_and": 3}},
+}
+
+
+def add_checks(pack: dict, lang: str) -> dict:
+    for m in pack["meters"]:
+        c = CHECKS.get((pack["key"], m["key"]))
+        if c:
+            m["check"] = {"q": c[lang], "d": c["d"]}
+    return pack
+
+
 def main():
     meters = yaml.safe_load((PACKS / "meters.yaml").read_text()) or {}
     packs = {"en": [], "es": []}
@@ -196,14 +218,14 @@ def main():
         pack = json.loads(path.read_text())
         mt = meters.get(pack["key"], [])
         en = slim(pack, mt)
-        packs["en"].append(en)
+        packs["en"].append(add_checks(en, "en"))
         es_path = path.with_name(path.stem + ".es.json")
         if es_path.exists():
             es = slim(translate(pack, json.loads(es_path.read_text())), meters_es(mt))
             es["tables"] = [dict(t, en=pt["name"]) for t, pt in zip(es["tables"], pack["tables"])]
         else:
             es = en
-        packs["es"].append(es)
+        packs["es"].append(add_checks(json.loads(json.dumps(es)), "es"))
     data = json.dumps(packs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = (HERE / "src/app.html").read_text().replace("/*PACKS*/{}", data)
     eng = json.dumps(engine(), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

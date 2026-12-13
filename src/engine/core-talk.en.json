@@ -244,7 +244,7 @@
   "yes_and.lead": [
    "A real lead on {thread}",
    "You learn something that moves {thread} forward",
-   "This brings you closer on {thread}",
+   "This brings you closer to {thread}",
    "A piece falls into place for {thread}",
    "You spot a clue that pushes {thread} along",
    "Progress on {thread}: you know where to look next"

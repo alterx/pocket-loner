@@ -456,7 +456,7 @@ function askBits(e){const bits=[];
   if(e.tw)bits.push(`<b>${tx('Doubles','Dobles')}:</b> ${tx('Twist counter','contador de Giro')} ${e.tw}/3${e.tw>=3?tx(' — Twist!',' — ¡Giro!'):'.'}`);
   if(e.hm||e.harm)bits.push(`<b>${esc(e.hm?harmText(e.hm):e.harm)}</b>`);if(e.note)bits.push(esc(e.note));
   if(e.clv||e.cl)bits.push(`<b>${esc(e.clv?clText(e.clv):e.cl)}</b>`);
-  if(e.tpv)bits.push(`<b>${esc(e.tpv)}</b>`);if(e.sec)bits.push(`<b>${tx('Secret','Secreto')}:</b> ${esc(e.sec)}.`);
+  if(e.tpv)bits.push(`<b>${esc(e.tpv)}</b>`);if(e.mtv)bits.push(`<b>${esc(e.mtv)}</b>`);if(e.sec)bits.push(`<b>${tx('Secret','Secreto')}:</b> ${esc(e.sec)}.`);
   if(e.rm)bits.push(esc(e.rmAtt?tx(`${e.rm} is now ${attWord(e.rmAtt)}, and will remember this.`,`${e.rm} es ahora ${attWord(e.rmAtt)}, y lo recordará.`):e.rm.includes(' is now ')?e.rm+' will remember this.':tx(`${e.rm} will remember this.`,`${e.rm} lo recordará.`)));
   return bits}
 function oracle(st){
@@ -500,25 +500,35 @@ function worldQ(g,q){
  if(!q||g.conf)return false;
  const s=plain(q).toLowerCase().replace(/^[\s¿¡"“«(]+/,''),hn=String(g.hero.name||'').split(/\s+/)[0].toLowerCase().replace(/[^\p{L}]/gu,'');
  const me=`(i|we${hn.length>2?'|'+hn:''})`;
- if(new RegExp(`^(${me}\\b|(can|could|do|did|does|will|would|should|may|might|shall)\\s+${me}\\b)`,'u').test(s))return false;
+ if(new RegExp(`^${me}\\b|(^|[,;:.!?]\\s*)(can|could|do|did|does|will|would|should|may|might|shall)\\s+${me}\\b`,'u').test(s))return false;
  if(/\b(i|we)\s+(try|attempt|manage|want|go|use|get)\b/.test(s)||/\b(intento|intentamos|trato de|tratamos de)\b/.test(s))return false;
  if(hn.length>2&&s.startsWith(hn+' '))return false;
- const w=s.replace(/^no\s+/,'').replace(/^((me|te|lo|la|le|los|las|les|se|nos)\s+)+/,'').split(/[\s,?!.]/)[0]||'';
+ const w=s.slice(s.lastIndexOf('¿')+1).trim().replace(/^no\s+/,'').replace(/^((me|te|lo|la|le|los|las|les|se|nos)\s+)+/,'').split(/[\s,?!.]/)[0]||'';
  if(/^(puedo|podemos|consigo|conseguimos|logro|logramos|estoy|soy|voy|doy|estamos|somos|vamos)$/.test(w))return false;
  if((ES()||q.includes('¿'))&&w.length>=3&&!ES_NOTV.has(w)&&/(o|amos|emos|imos)$/.test(w))return false;
  return true}
 const OSUB_W={yes_and:['Yes, and more than that.','Sí, y hay más.'],yes:['A plain yes.','Sí, sin más.'],yes_but:['Yes, but with a catch.','Sí, pero con una pega.'],no_but:['No, but not entirely.','No, pero no del todo.'],no:['A plain no.','No, sin más.'],no_and:['No, and something worse.','No, y algo peor.']};
+function meterCheck(g,q,pend){const ms=(pack()?.meters||[]).filter(m=>m.check);if(!ms.length)return null;
+ if(pend?.meter)return ms.find(m=>m.key===pend.meter)||null;const n=x=>String(x).toLowerCase().replace(/[¿?¡!.,;:"“”«»]/g,'').replace(/\s+/g,' ').trim(),nq=n(q);
+ return nq?ms.find(m=>nq.includes(n(m.check.q)))||null:null}
+const mText=(m,v)=>`${m.label}: ${v}${m.steps?' · '+(m.steps[v-(m.min||0)]||''):''}`;
 const outSub=e=>e.qw?OSUB_W[e.out][LX()]:OUT()[e.out][1];
+/* The cast member a question is about: the one named first, by full name or by first name. */
+function castIn(g,q){const lq=String(q||'').toLowerCase();let best=null,bi=1e9;
+ for(const c of g.cast){const n=c.name.toLowerCase(),f=n.split(' ')[0];let i=n.length>3?lq.indexOf(n):-1;
+  if(i<0&&n.includes(' ')&&f.length>3&&!/^(the|el|la|los|las|les|der|die|das)$/.test(f)){const m=new RegExp(`(?<![\\p{L}\\p{N}])${f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}(?![\\p{L}\\p{N}])`,'u').exec(lq);i=m?m.index:-1}
+  if(i>=0&&i<bi){bi=i;best=c}}
+ return best}
 function doAsk(){
- const q=$('#txt').value.trim();const ok=openKind(q);if(ok){const g=G(),ql=findLinks(g,q).find(l=>l.t==='c'&&l.id),lq=q.toLowerCase(),who=ql?g.cast.find(c=>c.id===ql.id):g.cast.find(c=>c.name.length>3&&(lq.includes(c.name.toLowerCase())||(c.name.includes(' ')&&c.name.split(' ')[0].length>3&&lq.includes(c.name.split(' ')[0].toLowerCase()))));
+ const q=$('#txt').value.trim();const ok=openKind(q);if(ok){const g=G(),ql=findLinks(g,q).find(l=>l.t==='c'&&l.id),who=ql?g.cast.find(c=>c.id===ql.id):castIn(g,q);
   if(who&&/\b(say|says|said|tell|tells|think|thinks|want|wants|reply|replies|answer|answers|know|knows)\b|dice|cuenta|piensa|quiere|responde|contesta|opina|sabe/i.test(q)){ui.pending=null;return doTalk(who.id,q)}
   ui.pending=null;return doOpen(q,ok)}
  const st=ui.stance,tag=ui.tag,pend=ui.pending;ui.pending=null;keepSafe();
  act('',g=>{
   g.clocks??=[];
-  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});if(worldQ(g,q))e.qw=1;
+  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});const mc=!g.conf&&meterCheck(g,q,pend);if(mc){const dv=mc.check.d[o.out]||0,v0=g.meters[mc.key]??mc.start??0,v=Math.max(mc.min??0,Math.min(mc.max??99,v0+dv));g.meters[mc.key]=v;e.mtv=mText(mc,v)+(v!==v0?` (${v>v0?'+':'−'}${Math.abs(v-v0)})`:tx(' (no change)',' (sin cambios)'))}else if(worldQ(g,q))e.qw=1;
   const ql=findLinks(g,q).filter(l=>l.id);if(ql.length)e.links=ql.map(({t,id,at,len})=>({t,id,at,len}));
-  const lq=q.toLowerCase(),lc=ql.find(l=>l.t==='c'),target=pend?.who?g.cast.find(c=>c.id===pend.who):lc?g.cast.find(c=>c.id===lc.id):g.cast.find(c=>c.name.length>3&&lq.includes(c.name.toLowerCase()));
+  const lc=ql.find(l=>l.t==='c'),target=pend?.who?g.cast.find(c=>c.id===pend.who):lc?g.cast.find(c=>c.id===lc.id):castIn(g,q);
   if(!g.conf)tense(g,o.out);
   if(target&&!g.conf&&o.out==='yes_and'&&(pend?.social||ql.length)&&target.kind!=='faction')revealSecret(g,target,e);
   if(pend?.thread&&!g.conf&&/^yes/.test(o.out)){const t=g.threads.find(x=>x.id===pend.thread);if(t)e.tpv=tprog(g,t,o.out==='yes_and'?2:1)}
@@ -530,7 +540,7 @@ function doAsk(){
    const [who,n]=HARM[o.out];
    if(who){g.conf.foe=Math.max(0,g.conf.foe-n);e.hm={foe:g.conf.name,n,left:g.conf.foe}}
    else{g.hero.luck=Math.max(0,g.hero.luck-n);e.hm={n,left:g.hero.luck}}
-   if(g.conf.foe===0||g.hero.luck===0){const won=g.conf.foe===0;push(g,{k:'sys',text:won?tx(`${g.conf.name} is beaten. The conflict is won. They will remember.`,`${g.conf.name}: derrotado. Ganas el conflicto. Lo recordará.`):tx('Out of Luck. The conflict is lost: knocked out, cornered, disarmed or forced to concede.','Sin Suerte. Pierdes el conflicto: noqueado, acorralado, desarmado u obligado a ceder.')});endConflict(g,won)}
+   if(g.conf.foe===0||g.hero.luck===0){const won=g.conf.foe===0;push(g,{k:'sys',text:won?tx(`Victory over ${g.conf.name}. The conflict is won, and it will be remembered.`,`Victoria sobre ${g.conf.name}. Ganas el conflicto, y eso no se olvida.`):tx('Out of Luck. The conflict is lost: knocked out, cornered, disarmed or forced to concede.','Sin Suerte. Pierdes el conflicto: noqueado, acorralado, desarmado u obligado a ceder.')});endConflict(g,won)}
   }else if(o.dbl){
    g.twist++;e.tw=g.twist;
    if(g.twist>=3){g.twist=0;const tw=push(g,{k:'twist',text:twistText()});if(g.clocks.length&&rnd(2)){const cl=pick(g.clocks);if(advance(g,cl,1,tw))fireClock(g,cl)}}
@@ -577,7 +587,7 @@ function showTray(e){
 function skipTray(){const t=$('#tray');if(!t.classList.contains('rolling')||t.classList.contains('done'))return false;trayT.forEach(clearTimeout);trayT=[];t._settle?.();t.classList.add('done');return true}
 function closeTray(focusTxt){const t=$('#tray');if(!t.classList.contains('on'))return;trayT.forEach(clearTimeout);trayT=[];t.className='';t.innerHTML='';
  if(focusTxt)$('#txt').focus();else trayBack?.focus?.({preventScroll:true});trayBack=null}
-const harmText=h=>h.foe?tx(`${h.foe} loses ${h.n} Luck (${h.left} left).`,`${h.foe} pierde ${h.n} de Suerte (le quedan ${h.left}).`):tx(`You lose ${h.n} Luck (${h.left} left).`,`Pierdes ${h.n} de Suerte (te quedan ${h.left}).`);
+const harmText=h=>h.foe?tx(`${h.foe}: −${h.n} Luck (${h.left} left).`,`${h.foe}: −${h.n} de Suerte (quedan ${h.left}).`):tx(`You lose ${h.n} Luck (${h.left} left).`,`Pierdes ${h.n} de Suerte (te quedan ${h.left}).`);
 const clText=c=>c.d>0?tx(`${c.name}’s plans advance: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} avanzan: ${c.seg}/${c.max}.`):tx(`${c.name}’s plans are set back: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} retroceden: ${c.seg}/${c.max}.`);
 let toastMsg='';
 function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ');const of=proseOffers(g,t);if(of.length)push(g,{k:'offer',opts:of})});$('#txt').value='';oqMode();suggest();fit()}
@@ -586,8 +596,8 @@ function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus()
 const pick=a=>a[rnd(a.length)];
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 const split=s=>String(s||'').split(/[,;\n]/).map(x=>x.trim()).filter(Boolean);
-const short=t=>{const s=String(t).split(/ — | - |: |\. /)[0];return s.length>60?s.slice(0,57)+'…':s};
-const snip=t=>{t=String(t).replace(/\s+/g,' ').trim();return t.length>110?t.slice(0,107)+'…':t};
+const short=t=>{const s=String(t).split(/ — | - |: |\. /)[0];if(s.length<=60)return s;let c=s.slice(0,57);const sp=c.lastIndexOf(' ');if(sp>30)c=c.slice(0,sp);return c.replace(/[\s,;:]+$/,'')+'…'};
+const snip=t=>{t=String(t).replace(/\s+/g,' ').trim();if(t.length<=110)return t;let c=t.slice(0,107);const sp=c.lastIndexOf(' ');if(sp>60)c=c.slice(0,sp);return c.replace(/[\s,;:—-]+$/,'')+'…'};
 const tagOf=(c,k)=>new RegExp(k+': ([^;]+)').exec(c?.tags||'')?.[1]||'';
 /* Pack tables are matched by their English names (Spanish tables keep it in "en"). */
 const CAT={place:[/locat|places?\b|district|settlement|sacred site|ruins|forgotten cit|hidden (reach|place)|communit/i,/rumou?r|whisper|treasure|name/i],
@@ -739,7 +749,7 @@ function linkSheet(t,id){const g=G();
 const ENG=JSON.parse(document.getElementById('engine').textContent||'{}');
 const LX=()=>ES()?1:0;
 const fill=(t,o)=>t.replace(/\{(\w+)\}/g,(m,k)=>o[k]??m).replace(/([?!][”»"]?)[?.]/g,'$1');
-const qt=t=>tx(`“${t}”`,`«${t}»`);
+const qt=t=>{t=String(t).replace(/^(Use what you know|Usa lo que sabes): /,'');return tx(`“${t}”`,`«${t}»`)};
 const up=t=>String(t??'').replace(/^\p{Ll}/u,m=>m.toUpperCase());
 const lcFirst=t=>String(t||'').replace(/^\p{Lu}(?!\p{Lu})/u,c=>c.toLowerCase());
 const openTh=g=>(g.threads||[]).filter(t=>!t.done);
@@ -753,7 +763,7 @@ const famOf=g=>PK[g?.pack]?.family||'';
 const facS=n=>{const a=art(n);return ES()&&/^(los|las) /i.test(a)?'la facción de '+a:a};
 const midS=t=>String(t||'').replace(/^(A|An|The|Some|Un|Una|Unos|Unas|El|La|Los|Las|Algún|Alguna) /,m=>m.toLowerCase());
 /* A found thing with its article. */
-const withArt=t=>{t=lcFirst(untitle(String(t||'').trim().replace(/\.$/,'')));if(/^(a|an|the|some|\d+|un|una|unos|unas|el|la|los|las|\p{Lu})/u.test(t))return t;return ES()?(/a$|ión$|dad$/.test(t.split(/[ ,]/)[0])?'una ':'un ')+t:(/^[aeiou]/i.test(t)?'an ':'a ')+t};
+const withArt=t=>{t=lcFirst(untitle(String(t||'').trim().replace(/\.$/,'')));if(/^(a|an|the|some|\d+|un|una|unos|unas|el|la|los|las|\p{Lu})/u.test(t))return t;if(!ES()&&/(^|\s)(equipment|gear|supplies|clothing|ammunition|food|water|rations|money|medicine|evidence|information|research|machinery|luggage|jewelry|jewellery|furniture|cash)(\s|,|$)/i.test(t.split(/ (with|of|from|for|that|which) /)[0]))return 'some '+t;return ES()?(/a$|ión$|dad$/.test(t.split(/[ ,]/)[0])?'una ':'un ')+t:(/^[aeiou]/i.test(t)?'an ':'a ')+t};
 const EK=g=>LANG()+'/'+(g?.pack||'')+'|';
 function mergeW(a,b){const o=Array.isArray(a)?[...a]:{...a};for(const[k,v]of Object.entries(b||{}))o[k]=Array.isArray(v)?[...(o[k]||[]),...v]:v&&typeof v==='object'?mergeW(o[k]||{},v):v;return o}
 /* The pools for this story: core words, plus its genre family's and its pack's, in the current language. */
@@ -844,7 +854,8 @@ function revealSecret(g,c,e){if(!c||c.secretKnown)return;const v=voiceOf(c);c.se
 /* Conditions: lasting harm that gives a roll its Risk die until you rest. */
 const CONDS=[["Hurt","Herido"],["Exhausted","Agotado"],["Shaken","Conmocionado"],["Exposed","Expuesto"],["Lost","Perdido"],["Hunted","Perseguido"],["In debt","Endeudado"],["Poisoned","Envenenado"]];
 const FINDS=[["a key","una llave"],["a map fragment","un trozo de mapa"],["a weapon","un arma"],["a purse of coins","una bolsa de monedas"],["a sealed letter","una carta sellada"],["medicine","medicinas"],["a lantern","un farol"],["rope","una cuerda"],["a disguise","un disfraz"],["food and water","comida y agua"],["a strange token","una ficha extraña"],["a good tool","una buena herramienta"]];
-function findItem(g){const p=PK[g.pack],t=p?.traits?.gear&&findT(p,p.traits.gear);return t?withArt(draw(g,p,t)):pick(FINDS)[LX()]}
+function findItem(g){const p=PK[g.pack],t=p?.traits?.gear&&findT(p,p.traits.gear),bare=x=>String(x).replace(/^(a|an|some|the|un|una|unos|unas|el|la|los|las) /i,'').toLowerCase(),have=new Set(gearList(g).map(bare));
+ for(let i=0;;i++){const it=t?withArt(draw(g,p,t)):pick(FINDS)[LX()];if(!have.has(bare(it))||i>=5)return it}}
 
 /* Readings: concrete ways to take a "but" or an "and", built from the scene. Each one changes the state when chosen. */
 /* A reading's words: from the pool for its key, or the built-in sentence. Readings are buttons: no final stop. */
@@ -920,7 +931,7 @@ function applyFx(g,fx,e){const cast=id=>g.cast.find(x=>x.id===id);let msg='';
  if(fx.clock){const cl=g.clocks.find(x=>x.id===fx.clock);if(cl){const z={};if(advance(g,cl,fx.d,z))fireClock(g,cl);msg=clText(z.clv)}}
  if(fx.att){const c=cast(fx.att);if(c){c.att=fx.v;remember(g,c,e?.q||'',fx.v);msg=tx(`${c.name} is now ${attWord(fx.v)}`,`${c.name} es ahora ${attWord(fx.v)}`)}}
  if(fx.mem){const c=cast(fx.mem);if(c){remember(g,c,e?.q||e?.read||'');msg=tx(`${c.name} will remember`,`${c.name} lo recordará`)}}
- if(fx.secret){const c=cast(fx.secret);if(c){revealSecret(g,c,null);msg=`${c.name} ${voiceOf(c).secret}`}}
+ if(fx.secret){const c=cast(fx.secret);if(c){revealSecret(g,c,e?.k==='ask'?e:null);msg=`${c.name} ${voiceOf(c).secret}`}}
  if(fx.thread){g.threads.push({id:uid(),text:fx.thread,done:false});msg=tx('New thread','Hilo nuevo')}
  if(fx.tp){const t=g.threads.find(x=>x.id===fx.tp);if(t)msg=tprog(g,t,fx.n||1)}
  if(fx.adv){ui.stance=1;ui.tag=null;msg=tx('Your next roll has advantage','Tu próxima tirada tiene ventaja')}
@@ -969,7 +980,7 @@ function recapSheet(){const g=G(),L=g.log;if(!L.length)return;
  const now=Date.now(),lastTs=L[L.length-1].ts||now,i0=now-lastTs>GAP?lastSessionStart(g):Math.max(0,L.map(e=>e.k).lastIndexOf('scene',L.map(e=>e.k).lastIndexOf('scene')-1));
  const part=L.slice(i0),sc=part.filter(e=>e.k==='scene'),B=[],S2=[];
  const list=(a,n=4,more=tx('others','más'))=>{a=[...new Set(a)];if(a.length>n){const k=a.length-n+1;a=a.slice(0,n-1).concat(tx(`${k} ${more}`,`${k} ${more}`))}return a.length<2?a.join(''):a.slice(0,-1).join(', ')+tx(' and ',' y ')+a[a.length-1]};
- if(sc.length){const pls0=sc.map(e=>e.place).filter(Boolean),pls=[...new Set(pls0)].filter(x=>x.length<=40&&!x.endsWith('…')).concat([...new Set(pls0)].filter(x=>x.length>40||x.endsWith('…')).length?[tx('other places','otros lugares')]:[]);B.push(sc.length>1?tx(`You played scenes ${roman(sc[0].n)} to ${roman(sc[sc.length-1].n)}`,`Jugaste las escenas ${roman(sc[0].n)} a ${roman(sc[sc.length-1].n)}`)+(pls.length?tx(`, at ${list(pls,4,'more places')}.`,`, en ${list(pls,4,'lugares más')}.`):'.'):tx(`You played scene ${roman(sc[0].n)}`,`Jugaste la escena ${roman(sc[0].n)}`)+(pls.length?tx(` at ${pls[0]}.`,` en ${pls[0]}.`):'.'))}
+ if(sc.length){const pls0=sc.map(e=>midS(e.place)).filter(Boolean),pls=[...new Set(pls0)].filter(x=>x.length<=40&&!x.endsWith('…')).concat([...new Set(pls0)].filter(x=>x.length>40||x.endsWith('…')).length?[tx('other places','otros lugares')]:[]);B.push(sc.length>1?tx(`You played scenes ${roman(sc[0].n)} to ${roman(sc[sc.length-1].n)}`,`Jugaste las escenas ${roman(sc[0].n)} a ${roman(sc[sc.length-1].n)}`)+(pls.length?tx(`, at ${list(pls,4,'more places')}.`,`, en ${list(pls,4,'lugares más')}.`):'.'):tx(`You played scene ${roman(sc[0].n)}`,`Jugaste la escena ${roman(sc[0].n)}`)+(pls.length?tx(` at ${pls[0]}.`,` en ${pls[0]}.`):'.'))}
  const n0=sc[0]?.n??g.scene,met=g.cast.filter(c=>(c.met??-1)>=n0&&c.kind!=='faction').map(c=>c.name);if(met.length)B.push(tx(`You met ${list(met)}.`,`Conociste a ${list(met)}.`));
  for(const e of part){if(e.k==='ask'&&e.rmAtt)B.push(tx(`${e.rm} became ${attWord(e.rmAtt)}.`,`${e.rm} se convirtió en ${attWord(e.rmAtt)}.`))}
  const big=part.filter(e=>e.k==='ask'&&e.q&&/_and$/.test(e.out)).slice(-2);for(const e of big)B.push(`${qt(plain(e.q))} — <b>${OUT()[e.out][0]}</b>${e.read?' '+esc(e.read.toLowerCase()):''}`);
@@ -991,7 +1002,7 @@ function recapSheet(){const g=G(),L=g.log;if(!L.length)return;
 function maybeRecap(){const g=G(),L=g?.log||[];if(!L.length||!g.scene)return;const t=L[L.length-1].ts||0;if(Date.now()-t>GAP&&(g.recapAt||0)<t)recapSheet()}
 
 /* Memory: what the world remembers about people and places. */
-function remember(g,x,text,att){if(!x)return;x.mem=[...(x.mem||[]),{n:g.scene,text:snip(plain(text))}].slice(-6);if(att)x.att=att;x.seen=g.scene}
+function remember(g,x,text,att){if(!x)return;const t=snip(plain(text));if(!(x.mem||[]).some(m=>m.n===g.scene&&m.text===t))x.mem=[...(x.mem||[]),{n:g.scene,text:t}].slice(-6);if(att)x.att=att;x.seen=g.scene}
 const lastMem=x=>{const m=x?.mem?.[x.mem.length-1];return m?`${tx('Scene','Escena')} ${m.n}: ${m.text}`:''};
 function meet(g,pc,n){
  let c=g.cast.find(x=>x.name===pc.name);
@@ -1153,7 +1164,7 @@ function whatNow(){
  ${g.cast.length?`<h3>${tx('Seek out…','Buscar a…')}</h3><div class="row">${g.cast.map(c=>`<button class="btn ghost" data-seek="${c.id}">${esc(c.name)}</button>`).join('')}</div>`:''}
  ${th.length?`<h3>${tx('Chase a thread','Seguir un hilo')}</h3><div class="stack">${th.map(t=>`<button class="btn ghost" data-chase="${t.id}" style="text-align:left">${esc(t.text)}</button>`).join('')}</div>`:''}`);
 }
-function prefill(q,o={}){closeSheet();ui.tab='story';ui.stance=o.st||0;ui.tag=o.tag||null;ui.tagAuto=false;ui.pending=(o.who||o.clock||o.thread)?o:null;render();const t=$('#txt');t.value=q;fit();t.focus();t.setSelectionRange(q.length,q.length)}
+function prefill(q,o={}){closeSheet();ui.tab='story';ui.stance=o.st||0;ui.tag=o.tag||null;ui.tagAuto=false;ui.pending=(o.who||o.clock||o.thread||o.meter)?o:null;render();const t=$('#txt');t.value=q;fit();t.focus();t.setSelectionRange(q.length,q.length)}
 function resolveThread(id){
  act('',g=>{const t=g.threads.find(x=>x.id===id);t.done=!t.done;if(!t.done)return;
   push(g,{k:'sys',text:tx(`Milestone: “${t.text}” is resolved.`,`Hito: «${t.text}» queda resuelto.`)});
@@ -1226,8 +1237,10 @@ function entryHTML(e,i){
   const from=x=>x?` <span class="small">(${tx('from','de')} ${esc(x)})</span>`:'';
   const card=(lab,name,body,cls,tape)=>`<div class="tcard ${cls||''}"><i class="tape ${tape||''}"></i><span class="lab">${lab}</span>${name?`<b>${esc(name)}</b>`:''}${body||''}</div>`;
   const cards=[];
-  let pt=e.ptext&&e.ptext!==e.place?e.ptext:'';const base=String(e.place||'').replace(/…$/,'');if(pt.startsWith(base))pt=pt.slice(base.length).replace(/^[\s—:.\-…)(]+/,'');
-  if(e.place)cards.push(card(tx('Where','Dónde'),e.place,`${pt?`<span class="tx">${esc(snip(pt))}</span>`:''}${from(e.pfrom)}${e.pmem?`<span class="hand">${tx('last time','la última vez')}: ${esc(e.pmem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`));
+  // a name saved cut mid-word (older saves): show it up to the last whole word
+  let pnm=String(e.place||'');{const b=pnm.replace(/…$/,''),f=e.ptext||'';if(pnm.endsWith('…')&&f.startsWith(b)&&/[\p{L}\p{N}]/u.test(f[b.length]||'')){const sp=b.lastIndexOf(' ');if(sp>20)pnm=b.slice(0,sp).replace(/[\s,;:]+$/,'')+'…'}}
+  let pt=e.ptext&&e.ptext!==e.place?e.ptext:'';const base=pnm.replace(/…$/,'');if(pt.startsWith(base))pt=pt.slice(base.length).replace(/^[\s—:.,;\-…)(]+/,'');
+  if(e.place)cards.push(card(tx('Where','Dónde'),pnm,`${pt?`<span class="tx">${esc(snip(pt))}</span>`:''}${from(e.pfrom)}${e.pmem?`<span class="hand">${tx('last time','la última vez')}: ${esc(e.pmem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`));
   if(e.who){const foe=e.att==='enemy',al=e.att==='ally';cards.push(card(`${tx('Who','Quién')}${foe?' · '+tx('Enemy','Enemigo'):al?' · '+tx('Ally','Aliado'):''}`,e.who,`${e.back?`<span class="tx">${tx('Returns.','Vuelve.')}</span>`:''}${e.mem?`<span class="hand">${esc(e.mem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`,foe?'foe':al?'ally':'','y'))}
   if(e.hook){const s=short(e.hook),nm=s.endsWith('…')||s.length>40?'':s,rest=nm?e.hook.slice(s.length).replace(/^[\s—:.\-]+/,''):e.hook;
    cards.push(card(e.kind==='dramatic'?tx('Trouble','Problema'):e.kind==='quiet'?tx('Here','Aquí'):tx('Meanwhile','Mientras tanto'),nm,`${rest?`<span class="tx">${esc(rest)}</span>`:''}${from(e.from)}${e.clv||e.cl?`<span class="hand">${esc(e.clv?clText(e.clv):e.cl)}</span>`:''}`,'',''))}
@@ -1268,7 +1281,7 @@ function renderHero(){
   <div class="fld" style="margin:12px 0 0"><label>${tx('Luck','Suerte')}</label><div class="luck">${Array.from({length:7},(_,i)=>`<button data-luck="${i}" class="${i<=h.luck&&i>0?'on':''}">${i}</button>`).join('')}</div><span class="hand" style="font-size:17px">${tx('starts at 6 for each conflict and resets after','empieza en 6 en cada conflicto y se repone al terminar')}</span></div></div>
  <div class="row" style="margin-bottom:14px">${p&&tr.concept?`<button class="btn blue" id="rollHero">${tx('Roll a whole hero','Tirar un héroe completo')}</button>`:''}<span class="small">${tx('No stats: just tags. Skills and gear help a roll, a frailty hurts it.','Sin atributos: solo etiquetas. Las habilidades y el equipo ayudan en una tirada; la debilidad la perjudica.')}</span></div>
  ${F.map(([k])=>fld(k)).join('')}
- ${(p?.meters||[]).map(m=>{const v=g.meters[m.key]??m.start??0;return`<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(m.label)}</b><div class="row"><button class="btn ghost" data-m="${m.key}" data-d="-1" aria-label="${tx('Lower','Bajar')}">−</button><b style="font-size:22px">${v}${m.steps?' · '+esc(m.steps[v-(m.min||0)]||''):''}</b><button class="btn ghost" data-m="${m.key}" data-d="1" aria-label="${tx('Raise','Subir')}">+</button></div></div><p class="small" style="margin:6px 0 0">${esc(m.note||'')}</p></div>`}).join('')}
+ ${(p?.meters||[]).map(m=>{const v=g.meters[m.key]??m.start??0;return`<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(m.label)}</b><div class="row"><button class="btn ghost" data-m="${m.key}" data-d="-1" aria-label="${tx('Lower','Bajar')}">−</button><b style="font-size:22px">${v}${m.steps?' · '+esc(m.steps[v-(m.min||0)]||''):''}</b><button class="btn ghost" data-m="${m.key}" data-d="1" aria-label="${tx('Raise','Subir')}">+</button></div></div><p class="small" style="margin:6px 0 0">${esc(m.note||'')}</p>${m.check?`<button class="btn ghost" style="margin-top:8px" data-mchk="${m.key}">${tx('Roll the check','Tirar la prueba')}: ${esc(m.check.q)}</button>`:''}</div>`}).join('')}
  <h3>${tx('Conditions','Estados')}</h3><p class="small">${tx('Lasting harm. Each one is a Risk die when it bears on a roll. Resting clears them.','Daños que duran. Cada uno es un dado de Riesgo cuando influye en una tirada. Descansar los quita.')}</p>
  ${(g.conds||[]).map(c=>`<div class="trk"><span class="tx"><b style="color:var(--red)">${esc(c.text)}</b></span><button class="mini" data-cond="${c.id}" aria-label="${tx('Clear','Quitar')} ${esc(c.text)}">×</button></div>`).join('')||`<p class="hand" style="color:var(--soft)">${tx('none, for now','ninguno, por ahora')}</p>`}
  <div class="row" style="margin:8px 0 18px">${CONDS.map(c=>c[LX()]).filter(t=>!(g.conds||[]).some(x=>x.text===t)).slice(0,5).map(t=>`<button class="btn ghost" data-condadd="${esc(t)}" style="min-height:36px;padding:0 10px;font-size:14px">+ ${esc(t)}</button>`).join('')}</div>
@@ -1392,7 +1405,7 @@ function journalMD(g){
   if(e.k==='open')return `> ${e.q?e.q+' ':''}**${e.a}**${e.sub?' — '+e.sub:''}\n`;
   if(e.k==='talk')return `> **${e.who}** (${e.style}): “${e.line}”\n`;
   if(e.k==='offer')return '';
-  if(e.k==='ask')return `> ${e.q?e.q+' ':''}**${O[e.out][0]}** (${tx('Chance','Suerte')} ${e.C.join('/')} · ${tx('Risk','Riesgo')} ${e.R.join('/')})${e.hm?' — '+harmText(e.hm):e.harm?' — '+e.harm:''}\n`;
+  if(e.k==='ask')return `> ${e.q?e.q+' ':''}**${O[e.out][0]}** (${tx('Chance','Suerte')} ${e.C.join('/')} · ${tx('Risk','Riesgo')} ${e.R.join('/')})${e.hm?' — '+harmText(e.hm):e.harm?' — '+e.harm:''}`+[e.read&&`→ ${e.read}`,e.sec&&`*${tx('Secret','Secreto')}:* ${e.sec}.`,e.tpv,e.mtv].filter(Boolean).map(x=>`\n>\n> ${x}`).join('')+'\n';
   if(e.k==='twist')return `> **${tx('Twist','Giro')}:** ${e.text}\n`;
   if(e.k==='clock')return `> **${tx(`${e.name} achieves their goal:`,`${e.name} logra su objetivo:`)}** ${e.goal}. ${e.text}\n`;
   if(e.k==='scene')return `## ${tx('Scene','Escena')} ${e.n} · ${SCENE()[e.kind][0]}\n`;
@@ -1434,7 +1447,7 @@ function lonelog(g,only){
    const mod=e.st?`${e.st>0?'+':'-'}[${e.tag||(e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja'))}] `:'';
    if(e.q)blk.push(`? ${one(plain(e.q))}`);
    blk.push(`d: ${mod}${tx('Chance','Suerte')} ${e.C.join(',')} vs ${tx('Risk','Riesgo')} ${e.R.join(',')} -> ${O[e.out][0].replace(/…/g,'...')}`);
-   if(e.read)blk.push(`=> ${one(e.read)}`);if(e.sec)blk.push(`=> ${tx('Secret','Secreto')}: ${one(e.sec)}`);if(e.tpv)blk.push(`=> ${one(e.tpv)}`);
+   if(e.read)blk.push(`=> ${one(e.read)}`);if(e.sec)blk.push(`=> ${tx('Secret','Secreto')}: ${one(e.sec)}`);if(e.tpv)blk.push(`=> ${one(e.tpv)}`);if(e.mtv)blk.push(`=> ${one(e.mtv)}`);
    if(e.tw)blk.push(`=> ${tg('Track',`${tx('Twist','Giro')} ${e.tw}/3`)}`);
    if(e.hm)blk.push(`=> ${e.hm.foe?tg('N',e.hm.foe,`${tx('Luck','Suerte')} ${e.hm.left}`):tg('PC',pcName,`${tx('Luck','Suerte')} ${e.hm.left}`)}`);
    else if(e.harm)blk.push(`=> ${one(e.harm)}`);
@@ -1683,6 +1696,7 @@ document.addEventListener('click',e=>{
   save();render();return}
  if(b.id==='rollHero'){rollHeroInto(G().hero,pack());save();render();return toast(tx('A new hero','Un héroe nuevo'))}
  if(d.luck!==undefined){G().hero.luck=+d.luck;save();return render()}
+ if(d.mchk){const m=pack().meters.find(x=>x.key===d.mchk);return prefill(m.check.q,{meter:m.key})}
  if(d.m&&d.d){const g=G(),m=pack().meters.find(x=>x.key===d.m);g.meters[d.m]=Math.max(m.min??0,Math.min(m.max??99,(g.meters[d.m]??m.start??0)+ +d.d));save();return render()}
  // world
  if(d.th){if(d.a==='done')return resolveThread(d.th);return act(tx('Thread deleted','Hilo borrado'),g=>g.threads=g.threads.filter(x=>x.id!==d.th),{scroll:false})}
