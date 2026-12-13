@@ -208,7 +208,7 @@
         "Al fijarte mejor en {focus}, descubres algo fácil de pasar por alto: {detail}. Alrededor, {#gm_sight}.",
         "De cerca, {focus} cuenta una historia más precisa: {detail}. En el aire notas {#gm_smell}.",
         "Examinas {focus} con atención. {Detail}. Por un instante, {#gm_sound}.",
-        "{Focus} no es tan corriente como parecía: {detail}. Alguien estuvo aquí hace poco.",
+        "Nada en {focus} es tan corriente como parecía: {detail}. Alguien estuvo aquí hace poco.",
         "Tu vista atrapa un detalle en {focus}: {detail}. Parece encajar con algo más grande ya en marcha."
       ],
       "search": [
@@ -462,7 +462,7 @@
     "open": {
       "what_contents": [
         "Dentro de {focus}: {item}, envuelto junto a {#gm_clue_form}.",
-        "{Focus} guarda {item} y, en el fondo, algo que apunta hacia {detail}.",
+        "En {focus} hay {item} y, en el fondo, algo que apunta hacia {detail}.",
         "Sobre todo polvo y restos, salvo una cosa fuera de lugar: {item}.",
         "Alguien escondió {item} en {focus}, junto con {#sign}.",
         "Menos de lo que esperabas, más extraño de lo previsto: {#gm_clue_form} y {item}."
@@ -505,7 +505,7 @@
       "Mucho antes de tu llegada, {focus} estuvo ligado a {detail}.",
       "Los lugareños aún hablan en voz baja de {focus}: dicen que {detail}.",
       "Los registros solo mencionan {focus} dos veces, ambas junto a {detail}.",
-      "Quienes saben del asunto afirman que {focus} oculta {detail}, aunque probarlo cuesta {#price}."
+      "Quienes saben del asunto afirman que en {focus} hay algo oculto: {detail}, aunque probarlo cuesta {#price}."
     ]
   }
 }

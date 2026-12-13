@@ -206,9 +206,9 @@
     "react": {
       "inspect": [
         "Looking closer at {focus}, you notice something easy to miss: {detail}. Around you, {#gm_sight}.",
-        "Up close, {focus} tells a sharper story: {detail}. Just beneath the surface, you catch {#gm_smell}.",
+        "Up close, there is a sharper story in {focus}: {detail}. Just beneath the surface, you catch {#gm_smell}.",
         "You study {focus} carefully. {Detail}. For a moment, {#gm_sound}.",
-        "{Focus} isn't as ordinary as it first looked: {detail}. Someone was here before you, and not long ago.",
+        "Nothing about {focus} is as ordinary as it first looked: {detail}. Someone was here before you, and not long ago.",
         "Your eyes catch a tell on {focus}: {detail}. It feels tied to something larger already in motion."
       ],
       "search": [
@@ -216,7 +216,7 @@
         "Searching {focus} turns up {#sign}—and beside it, {detail}.",
         "Someone already rummaged through {focus}, but they missed something: {detail}.",
         "Beneath the clutter of {focus}, your fingers find {detail}. Somewhere nearby, {#gm_sound}.",
-        "It takes a tense minute, but {focus} gives up a secret: {detail}."
+        "It takes a tense minute, but you get a secret out of {focus}: {detail}."
       ],
       "listen": [
         "You hold still and let the room settle. {#gm_sound}. Beneath it, you catch {detail}.",
@@ -462,7 +462,7 @@
     "open": {
       "what_contents": [
         "Inside {focus}: {item}, wrapped beside {#gm_clue_form}.",
-        "{Focus} holds {item}—and tucked at the bottom, something pointing toward {detail}.",
+        "Inside {focus}: {item}—and tucked at the bottom, something pointing toward {detail}.",
         "Mostly dust and scraps, except for one thing that doesn't belong: {item}.",
         "Someone stashed {item} inside {focus}, along with {#sign}.",
         "Less than you hoped, stranger than you expected: {#gm_clue_form} and {item}."
@@ -502,10 +502,10 @@
       "an overlooked detail connecting {place} to {who}'s real motive"
     ],
     "lore": [
-      "Long before you arrived, {focus} was tied to {detail}.",
+      "Long before you arrived, the story of {focus} was tied to {detail}.",
       "Locals still speak softly of {focus}—they say {detail}.",
       "Records mention {focus} only twice, both times beside {detail}.",
-      "Those in the know claim {focus} hides {detail}, though proving it costs {#price}."
+      "Those in the know claim there is more to {focus}: {detail}, though proving it costs {#price}."
     ]
   }
 }

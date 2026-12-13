@@ -549,10 +549,12 @@ function doAsk(){
  const st=ui.stance,tag=ui.tag,pend=ui.pending;ui.pending=null;keepSafe();
  act('',g=>{
   g.clocks??=[];
-  const pr=parseInput(g,q);
+  const pr=parseInput(g,q),inConf=!!g.conf;
   const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,dom:pr.domain,...o});const mc=!g.conf&&meterCheck(g,q,pend);if(mc){const dv=mc.check.d[o.out]||0,v0=g.meters[mc.key]??mc.start??0,v=Math.max(mc.min??0,Math.min(mc.max??99,v0+dv));g.meters[mc.key]=v;e.mtv=mText(mc,v)+(v!==v0?` (${v>v0?'+':'−'}${Math.abs(v-v0)})`:tx(' (no change)',' (sin cambios)'))}else if(worldQ(g,q))e.qw=1;
   const ql=findLinks(g,q).filter(l=>l.id);if(ql.length)e.links=ql.map(({t,id,at,len})=>({t,id,at,len}));
   const lc=ql.find(l=>l.t==='c'),target=pend?.who?g.cast.find(c=>c.id===pend.who):lc?g.cast.find(c=>c.id===lc.id):castIn(g,q);
+  // you pressed for a secret and got a Yes: it comes out (a "but" still adds its cost through the readings)
+  if(pend?.secret&&target&&/^yes/.test(o.out)&&!g.conf)revealSecret(g,target,e);
   if(!g.conf)tense(g,o.out);
   if(target&&!g.conf&&o.out==='yes_and'&&(pend?.social||ql.length)&&target.kind!=='faction')revealSecret(g,target,e);
   if(pend?.thread&&!g.conf&&/^yes/.test(o.out)){const t=g.threads.find(x=>x.id===pend.thread);if(t)e.tpv=tprog(g,t,o.out==='yes_and'?2:1)}
@@ -564,14 +566,15 @@ function doAsk(){
    const [who,n]=HARM[o.out];
    if(who){g.conf.foe=Math.max(0,g.conf.foe-n);e.hm={foe:g.conf.name,n,left:g.conf.foe}}
    else{g.hero.luck=Math.max(0,g.hero.luck-n);e.hm={n,left:g.hero.luck}}
-   if(g.conf.foe===0||g.hero.luck===0){const won=g.conf.foe===0;push(g,{k:'sys',text:won?tx(`Victory over ${g.conf.name}. The conflict is won, and it will be remembered.`,`Victoria sobre ${g.conf.name}. Ganas el conflicto, y eso no se olvida.`):tx('Out of Luck. The conflict is lost: knocked out, cornered, disarmed or forced to concede.','Sin Suerte. Pierdes el conflicto: noqueado, acorralado, desarmado u obligado a ceder.')});endConflict(g,won)}
+   if(g.conf.foe===0||g.hero.luck===0){const won=g.conf.foe===0;push(g,{k:'sys',text:won?tx(`Victory over ${lcArt(g.conf.name)}. The conflict is won, and it will be remembered.`,`Victoria sobre ${g.conf.name}. Ganas el conflicto, y eso no se olvida.`):tx('Out of Luck. The conflict is lost: knocked out, cornered, disarmed or forced to concede.','Sin Suerte. Pierdes el conflicto: noqueado, acorralado, desarmado u obligado a ceder.')});endConflict(g,won)}
   }else if(o.dbl){
    g.twist++;e.tw=g.twist;
    if(g.twist>=3){g.twist=0;const tw=push(g,{k:'twist',text:twistText()});if(g.clocks.length&&rnd(2)){const cl=pick(g.clocks);if(advance(g,cl,1,tw))fireClock(g,cl)}}
   }
   // narrate what the hero tried; questions about the world and meter checks already say what they mean
-  if((q||g.conf)&&!e.qw&&!e.mtv){e.narr=narrateOracle(g,e,target,pr)}
-  const ro=readOpts(g,e,target,pr);if(ro?.length)e.opts=ro;
+  if((q||inConf)&&!e.qw&&!e.mtv){e.narr=narrateOracle(g,e,target,pr)}
+  // a roll inside a conflict is read by its Luck, even the blow that ends it: no readings after the fact
+  const ro=inConf?null:readOpts(g,e,target,pr);if(ro?.length)e.opts=ro;
   toastMsg=OUT()[o.out][0]+(e.hm?' · '+harmText(e.hm):'');
  });
  $('#txt').value='';ui.stance=0;ui.tag=null;ui.tagAuto=false;oqMode();suggest();renderDock();fit();
@@ -617,7 +620,7 @@ function closeTray(focusTxt){const t=$('#tray');if(!t.classList.contains('on'))r
 const harmText=h=>h.foe?tx(`${h.foe}: −${h.n} Luck (${h.left} left).`,`${h.foe}: −${h.n} de Suerte (quedan ${h.left}).`):tx(`You lose ${h.n} Luck (${h.left} left).`,`Pierdes ${h.n} de Suerte (te quedan ${h.left}).`);
 const clText=c=>c.d>0?tx(`${c.name}’s plans advance: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} avanzan: ${c.seg}/${c.max}.`):tx(`${c.name}’s plans are set back: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} retroceden: ${c.seg}/${c.max}.`);
 let toastMsg='';
-function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ');const of=proseOffers(g,t);if(of.length)push(g,{k:'offer',opts:of});if(GM_ON())gmRespond(g,e)});$('#txt').value='';oqMode();suggest();fit()}
+function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ');const of=proseOffers(g,t);if(of.length)push(g,{k:'offer',opts:of});if(GM_ON()&&!g.conf)gmRespond(g,e)});$('#txt').value='';oqMode();suggest();fit()}
 
 /* ---------- the director: frames each scene from the pack so the world keeps moving ---------- */
 const pick=a=>a[rnd(a.length)];
@@ -722,11 +725,17 @@ function openAnswer(g,kind,q=''){
   return{a,sub:tx('Written message','Mensaje escrito'),clue:a};
  }
  if(sub==='what_weakness'){
-  const tgt=c,rawDet=tgt&&(tagOf(tgt,'frailty')||tagOf(tgt,'wants'))||(tgt&&!tgt.secretKnown&&rnd(2)?voiceOf(tgt).secret:synthDetail(g,'rel',{who:tgt,place:pl}));
-  const det=String(rawDet||'').replace(/^(?:afraid of |fears? |scared of |le da miedo |teme a? )/i,'').trim()||rawDet;
-  const tpl=deal(g,EK(g)+'gm:ww',gmData(g).open?.what_weakness||[])||tx('Press them on {detail} and their guard breaks.','Aprieta en {detail} y su guardia se rompe.');
-  const a=finish(expand(g,tpl,k=>k==='detail'?lcKeep(g,det):k==='Detail'?up(det):null));
-  return{a,sub:tgt?tgt.name:tx('A telling weakness','Un punto débil'),clue:tgt?`${tgt.name}: ${a}`:a};
+  // a frailty or a want is a phrase of its own ("Fails to ask the obvious", "to find someone lost"): it gets a sentence built
+  // around it rather than a slot in a template that expects a noun
+  const tgt=c,nm=tgt?.name,fr=tgt&&tagOf(tgt,'frailty'),wa=tgt&&tagOf(tgt,'wants');
+  const FEAR=/^(?:afraid of |fears? |scared of |terrified of |vulnerable to |weak (?:to|against) |susceptible to |allergic to |le da miedo |le teme a |teme a? |tiene miedo (?:a|de) |vulnerable (?:a|al|ante) |débil (?:ante|contra|frente a) |sensible a )/i;
+  let a;
+  if(fr&&FEAR.test(fr)){const x=lcFirst(fr.replace(FEAR,'').trim());a=tx(`${nm} fears ${x} more than they let on. Bring it close and their guard breaks.`,`A ${nm} le asusta ${x} más de lo que deja ver. Acércale eso y su guardia cae.`)}
+  else if(fr)a=tx(`${nm}’s weak spot: ${lcFirst(fr)}. Press there and their guard breaks.`,`El punto débil de ${nm}: ${lcFirst(fr)}. Aprieta ahí y su guardia cae.`);
+  else if(wa)a=tx(`${nm} wants ${lcFirst(wa)}. Offer them that and you can win them over.`,`${nm} quiere ${lcFirst(wa)}. Ofréceselo y le tendrás de tu lado.`);
+  else{const det=synthDetail(g,'rel',{who:tgt,place:pl});a=tx(`Press them on ${det} and their guard breaks.`,`Aprieta con ${det} y su guardia cae.`)}
+  a=finish(a);
+  return{a,sub:nm||tx('A telling weakness','Un punto débil'),clue:nm&&!a.startsWith(nm)?`${nm}: ${a}`:a};
  }
  if(sub==='what_lore'){
   const topic=pr.focus||pr.who?.name||pr.place?.name||thPlain(openTh(g)[0]?.text)||tx('this place','este lugar');
@@ -767,7 +776,7 @@ function doOpen(q,kind){act('',g=>{const r=openAnswer(g,kind,q);const e=push(g,{
 /* Tags you mention in a question are picked for you (a skill or gear gives advantage; a frailty or condition, a Risk die). */
 function autoTag(){if(ui.tag&&!ui.tagAuto)return;const v=$('#txt').value.toLowerCase(),h=G().hero,sp=s=>split(s);
  const cand=[...sp(h.skills),...sp(h.gear),...sp(h.concept)].map(t=>[t,1]).concat([...sp(h.frailty),...(G().conds||[]).map(c=>c.text)].map(t=>[t,-1]));
- const hit=v.length>6&&cand.find(([t])=>sigWords(t).some(w=>v.includes(w)));
+ const hit=v.length>6&&cand.find(([t])=>sigWords(t).some(w=>hasW(v,w)));
  if(hit){if(ui.tag!==hit[0]){ui.tag=hit[0];ui.stance=hit[1];ui.tagAuto=true;renderDock()}}else if(ui.tagAuto){ui.tag=null;ui.stance=0;ui.tagAuto=false;renderDock()}}
 function oqMode(){const t=$('#txt'),k=openKind(t.value);$('#dock').classList.toggle('oq',!!k);$('#oqHint').textContent=k?tx(`Open question (${OQL(k).toLowerCase()}): the oracle answers in words, not yes or no.`,`Pregunta abierta (${OQL(k).toLowerCase()}): el oráculo responde con palabras, no con sí o no.`):''}
 
@@ -821,7 +830,7 @@ function linkSheet(t,id){const g=G();
   return sheet(`<h2>${esc(c.name)}</h2><div class="tcard ${c.att==='enemy'?'foe':c.att==='ally'?'ally':''}" style="margin:4px 0 8px"><span class="lab">${A[c.att||'neutral']}${mood}${tx(' · met in scene ',' · conocido en la escena ')}${roman(c.met||0)}</span>${castTagsHTML(c.tags)||`<span class="tx">${tx('No tags yet. Add them on the World tab.','Aún sin etiquetas.')}</span>`}</div>${relH}${mem(c)}${ment}
   ${c.kind!=='faction'?(()=>{const v=voiceOf(c);return`<p class="small"><b>${tx('Talks','Habla')}:</b> ${esc(v.style)}; ${esc(v.habit)}.${c.secretKnown?` <b>${tx('Secret','Secreto')}:</b> ${esc(v.secret)}.`:''}</p>`})():''}
   <div class="row" style="margin-top:14px">${c.kind!=='faction'?`<button class="btn blue" data-talk="${c.id}">${tx('What do they say?','¿Qué dice?')}</button>`:''}<button class="btn ghost" data-seek="${c.id}">${tx('Seek them out','Buscarle')}</button><button class="btn ghost" data-att="${c.id}">${tx('Change attitude','Cambiar actitud')}</button></div>`,false)}
- if(t==='p'){const x=(g.places||[]).find(y=>y.id===id);if(!x)return;if(!x.sense){ensurePlace(g,x);save()}
+ if(t==='p'){const x=(g.places||[]).find(y=>y.id===id);if(!x)return;if(!x.byLang?.[LANG()]){ensurePlace(g,x);save()}
   const sn=x.sense?`<p class="small"><b>${tx('Atmosphere','Ambiente')}:</b> ${esc(up(x.sense.sight))}. ${esc(up(x.sense.sound))}. ${x.sense.smell?esc(up(x.sense.smell))+'.':''}</p>`:'';
   const ft=(x.feats||[]).length?`<h3>${tx('Notable details','Detalles notables')}</h3><div class="row">${x.feats.map(f=>`<button class="btn ghost" data-insp="${esc(f)}" style="min-height:36px;font-size:14px">${esc(up(f))}</button>`).join('')}</div>`:'';
   return sheet(`<h2>${esc(x.name)}</h2>${x.state?`<p><span class="pill">${esc(x.state)}</span></p>`:''}${x.text?`<p>${esc(x.text)}</p>`:''}${sn}${ft}<p class="small" style="margin-top:8px">${x.visits?tx(`Visited ${x.visits}×`,`Visitado ${x.visits}×`):''}</p>${mem(x)}${ment}<div class="row" style="margin-top:14px"><button class="btn blue" data-goto="${x.id}">${tx('Go there','Ir allí')}</button></div>`,false)}
@@ -871,7 +880,7 @@ function expand(g,t,slot,depth=0){return String(t??'').replace(/\{(#?)(\w+)\}/g,
  if(h){const sy=W(g).symbols?.[k];return sy?.length&&depth<6?expand(g,deal(g,EK(g)+'s:'+k,sy),slot,depth+1):''}
  const v=slot(k);return v==null?'':v})}
 /* Tidy what the grammar made: spacing, doubled stops, capitals at the start of sentences. */
-const finish=t=>String(t).replace(/[ \t]{2,}/g,' ').replace(/\s+([,.;:!?…])/g,'$1').replace(/([?!…][”»"]?)\./g,'$1').replace(/([?!][”»"]?)\?/g,'$1').replace(/,\./g,'.').replace(/\.\.(?!\.)/g,'.')
+const finish=t=>String(t).replace(/(\p{L})s['’]s(?!\p{L})/gu,'$1s’').replace(/[ \t]{2,}/g,' ').replace(/\s+([,.;:!?…])/g,'$1').replace(/([?!…][”»"]?)\./g,'$1').replace(/([?!][”»"]?)\?/g,'$1').replace(/,\./g,'.').replace(/\.\.(?!\.)/g,'.')
  .replace(/^([¿¡«“"(]*)(\p{Ll})/u,(m,a,b)=>a+b.toUpperCase()).replace(/([.!?…]\s+[¿¡«“"]*)(\p{Ll})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(a|de) el (?=\p{Ll})/gu,(m,p)=>p==='a'?'al ':'del ').trim();
 /* What the story holds right now, for templates to name. Each slot is chosen once per template. */
 function storyCtx(g,c){
@@ -1053,6 +1062,8 @@ const GM_ON=()=>G()?.gm===true;
 const setGM=on=>{const g=G();if(g){g.gm=on;save()}};
 const gmData=g=>W(g).gm||{};
 const gmSym=(g,k)=>finish(expand(g,`{#${k}}`,()=>null));
+/* lower-case only a leading article, so "The cellar" reads "the cellar" mid-sentence and "Fennick Lane" keeps its capitals */
+const lcArt=t=>String(t||'').replace(/^(The|A|An|This|That|My|His|Her|Their|El|La|Los|Las|Un|Una|Este|Esta|Ese|Esa|Mi|Su) /,m=>m.toLowerCase());
 /* lower-case a detail's first letter to put it mid-sentence, unless it starts with a name ("Margaret Derby fears…") */
 const lcKeep=(g,t)=>[...g.cast,...(g.places||[])].some(x=>x.name&&String(t||'').startsWith(x.name))?t:lcFirst(t);
 
@@ -1064,7 +1075,8 @@ function packMine(p){
  if(!p)return{item:[],creature:[],clue:[],faction:[],lore:[]};
  const ck=LANG()+'/'+p.key;if(PM_CACHE[ck])return PM_CACHE[ck];
  const M={item:[],creature:[],clue:[],faction:[],lore:[]};
- const add=(arr,t)=>{for(const r of t.rows||[])if(r[2])arr.push(r[2])};
+ // whole rows short enough to sit inside a sentence: a cut-off row reads like a glitch
+ const add=(arr,t)=>{for(const r of t.rows||[]){const x=String(r[2]||'').trim().replace(/\.$/,'');if(x&&x.length<=70&&!/[.!?]\s/.test(x))arr.push(x)}};
  for(const t of p.tables||[]){
   const nm=String(t.en||t.name||'');
   if(/gear|item|loot|artifact|artefact|weapon|relic|treasure|trinket|equip|tool|tech|gadget|cyber|cargo|object/i.test(nm))add(M.item,t);
@@ -1075,7 +1087,7 @@ function packMine(p){
  for(const s of p.sections||[]){
   if(/how to|rules|creation|character|making|oracle|twist|conflict|luck|reglas|creación|personaje|oráculo|conflicto/i.test(s.name||''))continue;
   for(const raw of String(s.text||'').replace(/[#*_`>|]/g,' ').split(/(?<=[.!?])\s+/)){
-   const l=raw.replace(/\s+/g,' ').trim();
+   const l=raw.replace(/\s+/g,' ').trim().replace(/^[-–•·]\s*/,'');
    if(l.length>=32&&l.length<=155&&!PM_RULES.test(l)&&!/^\d/.test(l))M.lore.push(l);
   }
  }
@@ -1088,29 +1100,36 @@ function minePick(g,bucket){
  for(const q of kin){const ka=packMine(q)[bucket]||[];if(ka.length)return deal(g,EK(g)+'pmk:'+q.key+':'+bucket,ka)}
  return'';
 }
-/* Recurring motifs from the player's own journal notes so the world echoes your own inventions. */
+/* Common words that say nothing about a tag or a thread. */
 const STOP_W=new Set('about,after,again,against,almost,along,already,also,always,another,around,away,back,because,been,before,behind,being,below,between,both,came,come,could,down,each,even,every,find,first,found,from,give,goes,going,gone,good,hand,hands,have,head,hear,here,into,just,keep,kept,know,last,left,like,little,long,look,looked,looking,made,make,many,might,more,most,move,much,must,name,near,need,never,next,night,nothing,once,only,open,other,over,part,past,place,pull,push,quiet,right,room,said,same,says,seen,seems,should,side,since,some,someone,something,still,stood,such,take,tell,than,that,their,them,then,there,these,they,thing,things,think,this,those,though,through,time,told,took,toward,turn,turned,under,until,upon,very,voice,wait,walk,want,wants,watch,water,well,went,were,what,when,where,which,while,white,will,with,without,word,words,work,would,your,abre,ahora,algo,alguien,allí,antes,aquí,aunque,bajo,bien,buen,busca,cada,casi,cerca,como,cómo,contra,cosa,cosas,creo,cuando,cuándo,decir,desde,después,dice,dijo,donde,dónde,ellas,ellos,entre,está,estaba,están,estar,este,esto,hace,hacer,hacia,hasta,hecho,igual,lado,lejos,luego,lugar,mano,manos,más,menos,mientras,mira,mismo,mucho,nada,nadie,noche,nosotros,nuevo,nunca,ojos,otra,otro,para,parece,parte,pasa,paso,pero,poco,poder,porque,primero,puede,puedo,pues,quien,quién,quiere,quiero,sabe,saber,salir,seguro,siempre,sigue,sobre,solo,sólo,somos,suyo,también,tampoco,tanto,tengo,tiene,tiempo,toda,todo,todos,tras,través,unas,unos,vamos,veces,venir,verdad,vista,volver,vuelve'.split(','));
-function storyMotifs(g){
- const counts={};
- for(const e of g.log.filter(x=>x.k==='note').slice(-18)){
-  for(const w of plain(e.text).toLowerCase().split(/[^\p{L}]+/u)){
-   if(w.length>=4&&!STOP_W.has(w))counts[w]=(counts[w]||0)+1;
-  }
- }
- return Object.entries(counts).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).slice(0,10).map(x=>x[0]);
-}
 
 /* World Graph: persistent place anatomy, directed NPC/faction relationships, clues, and canon lore. */
 function sceneOf(g){return[...g.log].reverse().find(x=>x.k==='scene')||null}
 function scenePlace(g){const sc=sceneOf(g);return(sc?.pid&&(g.places||[]).find(x=>x.id===sc.pid))||(g.places||[])[(g.places||[]).length-1]||null}
-function sceneNPC(g){const sc=sceneOf(g);return(sc?.wid&&g.cast.find(x=>x.id===sc.wid))||null}
+/* Who is here: people the player has named or spoken to since the scene began, latest first.
+   The scene frame's WHO is only a suggestion until you bring them in. */
+function sceneCast(g){
+ const i=g.log.map(x=>x.k).lastIndexOf('scene'),out=[];
+ for(const x of g.log.slice(i+1).reverse()){
+  if(!['note','ask','talk','open'].includes(x.k))continue;
+  const txt=String(x.k==='note'?x.text:x.q||'').toLowerCase();
+  for(const c of g.cast)if(c.kind!=='faction'&&!out.includes(c)&&((x.links||[]).some(l=>l.id===c.id)||(x.k==='talk'&&x.wid===c.id)||(c.name.length>2&&txt.includes(c.name.toLowerCase()))))out.push(c);
+ }
+ if(g.conf){const f=g.cast.find(c=>c.id===g.conf.cid||c.name===g.conf.name);if(f&&!out.includes(f))out.unshift(f)}
+ return out}
+function sceneNPC(g){return sceneCast(g)[0]||null}
 function ensurePlace(g,pl){
  if(!pl)return null;
- // made once, in the language of the moment, and kept: like what you wrote, a place's details don't change with the language
- if(!pl.sense){
+ // made once per language and kept: switching language shows that language's details, and switching back finds the old ones
+ pl.byLang??={};
+ if(pl.sense&&!Object.keys(pl.byLang).length)pl.byLang[pl.sLang||LANG()]={sense:pl.sense,feats:pl.feats||[]};
+ const L=LANG(),have=pl.byLang[L];
+ if(have){pl.sense=have.sense;pl.feats=have.feats}
+ else{
   pl.sense={sight:lcFirst(gmSym(g,'gm_sight')),sound:lcFirst(gmSym(g,'gm_sound')),smell:lcFirst(gmSym(g,'gm_smell'))};
   const f1=lcFirst(gmSym(g,'gm_feature')),f2=lcFirst(gmSym(g,'gm_feature')),ex=lcFirst(gmSym(g,'gm_exit'));
   pl.feats=[...new Set([f1,f2,ex].filter(Boolean))];
+  pl.byLang[L]={sense:pl.sense,feats:pl.feats};pl.sLang=L;
  }
  return pl;
 }
@@ -1119,7 +1138,8 @@ function ensureRel(g,c){
  if(!c||g.cast.length<2)return null;
  const has=g.rels.some(r=>r.a===c.id||r.b===c.id);
  if(has)return g.rels.find(r=>r.a===c.id||r.b===c.id);
- const others=g.cast.filter(x=>x.id!==c.id);if(!others.length)return null;
+ if(c.kind==='threat')return null;
+ const others=g.cast.filter(x=>x.id!==c.id&&x.kind!=='threat');if(!others.length)return null;
  const o=pick(others),pool=gmData(g).rels||[];if(!pool.length)return null;
  const r={id:uid(),a:c.id,b:o.id,r:rnd(pool.length)};
  g.rels.push(r);return r;
@@ -1163,6 +1183,8 @@ const DOM_RX=[
  ['craft',rxW('pick the lock|lockpick|unlock|pry|force open|repair|fix|build|rig|hotwire|disarm|defuse|craft|forge|mend|splice|jam|sabotage|break open',['cerradura','ganzúa','forzar','fuerzo!','repar[oaé]','reparar','arregl','desactiv','sabote','hacer un puente','abrir a la fuerza','palanca'])],
  ['survival',rxW('climb|jump|leap|swim|run|outrun|flee|escape|chase|endure|brace|weather|navigate|shelter|heal|treat|bandag|forage|hunt|ride|pilot|steer|drive',['escalo!','escalar','salto!','saltar','nado!','nadar','corro!','correr','huir','huyo!','escap','persig','persegu','aguant','resisto!','resistir','refugi','curar','curo!','vendar','vendo la','naveg','piloto!','pilotar','conduzco!','conducir','cabalg'])]
 ];
+/* small things to search: a pocket holds a letter, not a cart */
+const SMALL_RX=rxW('pocket|pockets|purse|wallet|glove|boot|sleeve|lining|locket|envelope|letter|book|notebook|diary|drawer|box|tin|pouch|hat|collar|hem|bag',['bolsillo','monedero','cartera','guante','bota','manga','forro','relicario','sobre!','carta','libro','libreta','diario','cajón','caja','lata','bolsa','sombrero','cuello','dobladillo']);
 const SPEECH_RX=[
  ['threat',rxW("threaten|warn|intimidate|or else|kill you|hurt you|hand it over|don't test me|shut up|back off|draw my|point my",['amenaz','intimid','o si no','te mato!','entrégalo','cállate','apunto con','saco mi'])],
  ['bargain',rxW('offer|deal|trade|bribe|pay|coin|credits|gold|price|exchange|favor|favour|split|hire|buy|sell|what do you want',['trato!','ofrezc','soborn','pago!','pagar','te pago','moneda','crédito','oro!','precio','cambio!','a cambio','favor','contrat','compro!','comprar','vendo!','vender','qué quieres'])],
@@ -1177,8 +1199,8 @@ const SPEECH_RX=[
 function extractFocus(raw){
  const s=plain(raw).replace(/[“"«][^”"»]*[”"»]/g,' ').trim();
  const pats=[
-  /\b(?:examine|inspect|study|check|look at|look inside|look in|look under|peer into|read|open|search|rummage through|unlock|pry open|touch|grab|take|follow|approach|enter|head (?:down |up |back |over )?(?:to|into)|go (?:down |up |back )?(?:to|into)|walk (?:down |up )?(?:to|into)|climb (?:up |down )?|return to|know about|remember about|tell me about|listen to|listen at|inside|behind|under|beneath|about|into|in|on|within)\s+((?:the |a |an |this |that |my |his |her |their )?[a-z][\w' -]{2,34}?)(?=[.,;!?]|\s+(?:and|but|for|with|to|from|while|before|after|because|so|in order|quietly|carefully)\b|$)/i,
-  /\b(?:examino|inspecciono|observo|miro|leo|abro|registro|busco en|rebusco en|toco|cojo|sigo|me acerco a|entro en|voy (?:hacia|a)|camino hacia|bajo a|bajo al|subo a|subo al|vuelvo a|vuelvo al|sé sobre|recuerdo de|háblame de|escucho en|escucho|dentro del|dentro de|detrás del|detrás de|bajo|sobre|en)\s+((?:el |la |los |las |un |una |este |esta |ese |esa |mi )?[\p{L}][\p{L}' -]{2,34}?)(?=[.,;!?]|\s+(?:y|pero|para|con|desde|mientras|antes|después|porque|sin|en busca)\b|$)/iu
+  /\b(?:examine|inspect|study|check|look at|look inside|look in|look under|peer into|read|open|search|rummage through|unlock|pry open|touch|grab|take|follow|approach|enter|head (?:down |up |back |over )?(?:to|into)|go (?:down |up |back )?(?:to|into)|walk (?:down |up )?(?:to|into)|climb (?:up |down )?|return to|know about|remember about|tell me about|listen to|listen at|inside|behind|under|beneath|about|into|in|on|within)\s+((?:the |a |an |this |that |my |his |her |their )?[a-z][\w' -]{2,58}?)(?=[.,;!?]|\s+(?:and|but|for|with|to|from|while|before|after|because|so|in order|quietly|carefully)\b|$)/i,
+  /\b(?:examino|inspecciono|observo|miro|leo|abro|registro|busco en|rebusco en|toco|cojo|sigo|me acerco a|entro en|voy (?:hacia|a)|camino hacia|bajo a|bajo al|subo a|subo al|vuelvo a|vuelvo al|sé sobre|recuerdo de|háblame de|escucho en|escucho|dentro del|dentro de|detrás del|detrás de|bajo|sobre|en)\s+((?:el |la |los |las |un |una |este |esta |ese |esa |mi )?[\p{L}][\p{L}' -]{2,58}?)(?=[.,;!?]|\s+(?:y|pero|para|con|desde|mientras|antes|después|porque|sin|en busca)\b|$)/iu
  ];
  for(const re of pats){const m=re.exec(s);if(m){let f=m[1].trim().replace(/\s+/g,' ');
   if(ES()&&/\b(del|al)\s*$/i.test(m[0].slice(0,m[0].length-m[1].length))&&!/^(el|la|los|las|un|una)\s/i.test(f))f='el '+f;
@@ -1192,7 +1214,7 @@ function placeIn(g,q){
 }
 function threadIn(g,q){
  const lq=plain(q).toLowerCase();
- return openTh(g).find(t=>sigWords(t.text).filter(w=>lq.includes(w)).length>=2)||null;
+ return openTh(g).find(t=>sigWords(t.text).filter(w=>hasW(lq,w)).length>=2)||null;
 }
 function parseInput(g,raw){
  const text=String(raw||'').trim(),pText=plain(text),low=pText.toLowerCase();
@@ -1203,26 +1225,24 @@ function parseInput(g,raw){
  const who=(lCast&&g.cast.find(c=>c.id===lCast.id))||castIn(g,pText)||null;
  const place=(lPlace&&(g.places||[]).find(p=>p.id===lPlace.id))||placeIn(g,pText)||null;
  const thread=(lThread&&g.threads.find(t=>t.id===lThread.id))||threadIn(g,pText)||null;
- const focus=extractFocus(pText);
  let domain='general';
  for(const[d,re]of DOM_RX)if(re.test(low)){domain=d;break}
  let speechAct=null;
  const spSrc=quoted||pText;
  for(const[a,re]of SPEECH_RX)if(re.test(spSrc)){speechAct=a;break}
- const talkVerb=rxW('say|says|tell|ask|whisper|shout|call out|speak|reply|answer|warn|greet|thank|apologize|offer|bribe|threaten|accuse|confront|persuade|convince|lie to|bluff',['digo!','le digo','pregunto!','susurro!','grito!','hablo!','respondo!','contesto!','advierto','saludo!','ofrezco','soborno!','amenazo!','acuso!','convenzo!','miento a']);
+ // talking means the hero's own words: "I say / I ask…" (Spanish verbs here are already first person); "she says" is narration
+ const talkVerb=rxW("i (?:\\w+ly )?(?:say|ask|tell|whisper|shout|call out|speak|reply|answer|warn|greet|thank|apologi[sz]e|offer|bribe|threaten|accuse|confront|persuade|convince|lie to|bluff|plead|beg)",['digo!','le digo','pregunto!','le pregunto','susurro!','grito!','hablo!','respondo!','contesto!','le advierto','saludo!','le ofrezco','soborno!','amenazo!','acuso!','convenzo!','le miento','suplico!']);
  const inspectVerb=rxW('examine|inspect|look at|look around|look closely|study|check|read|peer|observe|survey|describe|scan',['examino!','inspecciono!','miro!','observo!','estudio!','leo (?:el|la|los|las|un|una)','compruebo!','describ','echo un vistazo']);
  const searchVerb=rxW('search|rummage|ransack|dig|open|unlock|loot|check inside|look inside|look under|look behind|pat down',['busco!','registro!','rebusco!','abro!','escudriño!','reviso']);
  const listenVerb=rxW('listen|eavesdrop|hear|smell|sniff|sense|feel the air',['escucho!','oigo!','huelo!','presto oído','pego la oreja']);
  const moveVerb=rxW('go (?:down |up |back )?(?:to|into)|head (?:down |up |back |over )?(?:to|into)|walk (?:down |up )?(?:to|into)|enter|step into|cross into|leave|exit|return to|travel to|climb|descend|follow|slip into|sneak into',['voy (?:al|a la|a los|a las|hacia)!','me dirijo','entro en','cruzo!','salgo!','vuelvo (?:al|a la)!','bajo (?:al|a la)!','subo (?:al|a la)!','me acerco a']);
  const loreVerb=rxW('what do i know|do i remember|do i recall|recall|history of|lore|tell me about|what is the story',['qué sé (?:sobre|de)','recuerdo (?:algo )?(?:sobre|de)','historia de','háblame de','cuéntame sobre']);
- let intent='quiet_note';
- if(loreVerb.test(low))intent='lore';
- else if(quoted||(talkVerb.test(low)&&(who||sceneNPC(g))))intent='dialogue';
- else if(searchVerb.test(low))intent='search';
- else if(listenVerb.test(low))intent='listen';
- else if(inspectVerb.test(low))intent='inspect';
- else if(moveVerb.test(low))intent='move';
- else if(domain!=='general')intent='risky_action';
+ // what the hero does: the last sentence with an action in it (earlier ones usually set the scene: "The landlady says… I go up.")
+ const sents=pText.replace(/[“"«][^”"»]*[”"»]/g,' ').split(/(?<=[.!?;])\s+/).map(x=>x.trim()).filter(Boolean);
+ const intentOf=l=>loreVerb.test(l)?'lore':searchVerb.test(l)?'search':listenVerb.test(l)?'listen':inspectVerb.test(l)?'inspect':moveVerb.test(l)?'move':DOM_RX.some(([,re])=>re.test(l))?'risky_action':'';
+ let intent='quiet_note',actS='';
+ for(const x of sents){const it=intentOf(x.toLowerCase());if(it){intent=it;actS=x}}
+ if(/^\s*[“"«]/.test(text)||talkVerb.test(low))intent='dialogue';
  // open-question sub-intent
  let openSub=openKind(pText);
  if(!openSub&&/^(describe|tell me about|explain|what's|whats|háblame de|descríbeme|cuéntame)\b/i.test(low))openSub='what';
@@ -1235,6 +1255,8 @@ function parseInput(g,raw){
   else if(rxW('inside|in it|in there|pocket|chest|box|drawer|bag|crate|safe|locker|contain|contains|carry|carrying',['dentro','caja','cajón','bolsillo','cofre','bolsa','maleta','baúl','contiene','lleva!','llevan!']).test(low))openSub='what_contents';
   else if(rxW('know|remember|recall|history|legend|rumou?r|reputation|origin|about',['sé!','sabe!','sabemos!','recuerdo!','historia','leyenda','rumor','origen','sobre!']).test(low))openSub='what_lore';
  }
+ const focus=extractFocus(actS||pText);
+ if(actS){const ad=DOM_RX.find(([,re])=>re.test(actS.toLowerCase()));if(ad)domain=ad[0]}
  return{raw:text,plain:pText,low,quoted,who,place,thread,focus,domain,speechAct,intent,openSub};
 }
 
@@ -1243,22 +1265,24 @@ function parseInput(g,raw){
 function synthDetail(g,mode,ctx={}){
  const pl=ensurePlace(g,ctx.place||scenePlace(g)),c=ctx.who||sceneNPC(g),th=openTh(g),cand=[];
  const pushC=x=>{if(x&&typeof x==='string'){const t=finish(x).replace(/\.$/,'');if(t.length>=4)cand.push(lcKeep(g,t))}};
- if(mode==='rel'||mode==='clue'||mode==='inspect'){
-  const rs=c?relsOf(g,c.id):(g.rels||[]);
-  if(rs.length){const r=pick(rs);const rt=relText(g,r,c?.id);if(rt)pushC(rt)}
+ // ties are hearsay until you confirm them, and only come up when a person is the subject
+ if((mode==='rel'||mode==='clue')&&ctx.who){
+  const rs=relsOf(g,ctx.who.id);
+  if(rs.length){const rt=relText(g,pick(rs),ctx.who.id);if(rt)pushC(tx(`word is that ${rt}`,`se dice que ${rt}`))}
  }
  if(th.length&&(mode==='clue'||mode==='inspect'||mode==='shift')){
-  const t=pick(th),clt=deal(g,EK(g)+'gm:clt',gmData(g).clues||[],x=>fits(x,storyCtx(g,{who:c}).has,{focus:!!ctx.focus}));
-  if(clt){const sc=storyCtx(g,{who:c});pushC(expand(g,clt,k=>k==='focus'?(ctx.focus||pl?.name||tx('it','esto')):sc.slot(k)))}
-  else pushC(tx(`a trace leading back to ${qt(t.text)}`,`un rastro que lleva de vuelta a ${qt(t.text)}`));
+  // clue templates that would quote a thread's title are left out: the world doesn't know what you call your threads
+  const clt=deal(g,EK(g)+'gm:clt',gmData(g).clues||[],x=>fits(x,storyCtx(g,{who:c}).has,{focus:!!ctx.focus,thread:false}));
+  if(clt){const sc=storyCtx(g,{who:c});pushC(expand(g,clt,k=>k==='focus'?lcArt(ctx.focus||pl?.name||tx('it','esto')):sc.slot(k)))}
+  else pushC(tx('a trace that ties back to what you are chasing','un rastro que conecta con lo que persigues'));
  }
  if(mode==='clue'||mode==='inspect'){
-  const pm=minePick(g,'clue');if(pm)pushC(short(pm));
-  const lm=minePick(g,'lore');if(lm&&mode==='inspect')pushC(lm);
+  const pm=minePick(g,'clue');if(pm)pushC(pm);
  }
  if(mode==='search'||mode==='inspect'){
-  const it=minePick(g,'item');if(it)pushC(withArt(short(it)));
-  if(pl?.feats?.length)pushC(tx(`something tucked near ${pick(pl.feats)}`,`algo oculto cerca de ${pick(pl.feats)}`));
+  const own=gearList(g).map(x=>x.toLowerCase()),it=minePick(g,'item');if(it&&!own.some(o=>o.includes(it.toLowerCase())||it.toLowerCase().includes(o))&&!(ctx.focus&&SMALL_RX.test(ctx.focus)&&it.length>30))pushC(withArt(it));
+  // "hidden near the hearth" only when you search the room, not a pocket
+  if(pl?.feats?.length&&!ctx.focus)pushC(tx(`something tucked near ${pick(pl.feats)}`,`algo oculto cerca de ${pick(pl.feats)}`));
  }
  if(mode==='shift'||mode==='listen'){
   const cl=(g.clocks||[]).filter(x=>x.seg>0);
@@ -1266,8 +1290,6 @@ function synthDetail(g,mode,ctx={}){
   const ru=catRoll(g,'quiet');if(ru?.text)pushC(short(ru.text));
   const tr=catRoll(g,'trouble');if(tr?.text&&(g.tension??4)>=5)pushC(short(tr.text));
  }
- const mots=storyMotifs(g);
- if(mots.length&&rnd(3)===0){const mw=pick(mots);pushC(tx(`a mark or whisper tied to “${mw}”`,`una marca o susurro ligado a «${mw}»`))}
  if((g.lost||[]).length&&rnd(4)===0)pushC(tx(`a sign of your missing ${pick(g.lost)}`,`un rastro de tu ${pick(g.lost)}`));
  if(!cand.length)pushC(gmSym(g,'gm_clue_form'));
  return pick(cand);
@@ -1354,13 +1376,12 @@ function converseNPC(g,c,raw=''){
  c.chat.turns=(c.chat.turns||0)+1;c.chat.lastAct=act;c.chat.mood=npcMood(c);
  const v=voiceOf(c,g),C2=storyCtx(g,{self:c}),others=g.cast.filter(y=>y.id!==c.id&&y.kind!=='faction');
  const o=others.length?stale(others,g.scene).name:'';
- // never their own secret as a topic, and threads go in quoted, without the game's prefixes
- const okTh=t=>t&&!t.text.includes(c.name),th0=openTh(g).find(okTh);
- const topic=(okTh(pr.thread)?qt(pr.thread.text):'')||pr.place?.name||(pr.who&&pr.who.id!==c.id?pr.who.name:'')||pr.focus||(th0?qt(th0.text):'')||pl?.name||tx('this','esto');
+ // what you asked about, in your words; never a thread's title (people in the story can't read your journal)
+ const topic=pr.place?.name||(pr.who&&pr.who.id!==c.id?pr.who.name:'')||pr.focus||(pl&&pl.name.length<=32?midS(pl.name):'')||tx('all this','todo esto');
  if(topic&&!c.chat.asked.includes(topic))c.chat.asked=c.chat.asked.concat(topic).slice(-8);
  const want=tagOf(c,'wants')||tagOf(c,'goal')||draw(g,ANY,anyT('want'));
  const det=synthDetail(g,act==='ask_info'||act==='accuse'?'clue':'rel',{who:c,place:pl,focus:topic});
- const slot=s=>({topic:lcFirst(topic),Topic:up(topic),detail:det,Detail:up(det),want:lcFirst(want).replace(/^que le /,'que me '),x:lcFirst(topic),X:up(topic),o:o||tx('someone else','otra persona'),self:c.name,hero:g.hero.name||tx('friend','amigo'),place:pl?midS(pl.name):tx('this place','este lugar')})[s]??C2.slot(s);
+ const slot=s=>({topic:lcArt(topic),Topic:up(topic),detail:det,Detail:up(det),want:lcFirst(want).replace(/^que le /,'que me '),x:lcArt(topic),X:up(topic),o:o||tx('someone else','otra persona'),self:c.name,hero:g.hero.name||tx('friend','amigo'),place:pl?midS(pl.name):tx('this place','este lugar')})[s]??C2.slot(s);
  const bodyKey=c.chat.trust>=1||c.att==='ally'?'gm_body_warm':c.chat.trust<=-1||c.att==='enemy'?'gm_body_cold':'gm_body';
  const body=finish(`${c.name} ${lcFirst(gmSym(g,bodyKey))}.`);
  let line='',clueOut='';
@@ -1399,7 +1420,7 @@ function converseNPC(g,c,raw=''){
   chips.push({t:tx('Roll for it','Tirar por ello'),k:'roll',q:rq,o:{who:c.id,social:1}});
  }
  if(act!=='bargain')chips.push({t:tx(`Offer ${c.name} a deal`,`Ofrecer un trato a ${c.name}`),k:'draft',v:tx(`I offer @${c.name} a deal: `,`Le propongo un trato a @${c.name}: `)});
- if(!c.secretKnown&&c.kind!=='faction')chips.push({t:tx('Press for their secret','Presionar por su secreto'),k:'roll',q:tx(`Does ${c.name} let their secret slip?`,`¿Deja escapar ${c.name} su secreto?`),o:{who:c.id,social:1}});
+ if(!c.secretKnown&&c.kind!=='faction')chips.push({t:tx('Press for their secret','Presionar por su secreto'),k:'roll',q:tx(`Does ${c.name} let their secret slip?`,`¿Deja escapar ${c.name} su secreto?`),o:{who:c.id,social:1,secret:1}});
  if(clueOut)chips.push({t:tx('Save as clue','Guardar pista'),k:'clue',v:clueOut,wid:c.id});
  return{who:c.name,wid:c.id,style:v.style,habit:v.habit,mood:c.chat.mood,body,line,fup,chips:chips.slice(0,3)};
 }
@@ -1414,7 +1435,7 @@ function pushTalk(g,c,q){
 /* Intent-aware Oracle Narration: gives every roll a vivid in-world consequence beat tailored to
    what the player actually tried (stealth, combat, social, investigate, arcane, survival, craft). */
 function narrateOracle(g,e,target,pr){
- const dom=g.conf?'combat':(pr?.domain||'general');
+ const dom=g.conf||e.hm?'combat':(pr?.domain||'general');
  const pool=gmData(g).oracle?.[dom]?.[e.out]||gmData(g).oracle?.general?.[e.out]||[];
  if(!pool.length)return'';
  const pl=ensurePlace(g,pr?.place||scenePlace(g)),c=target||pr?.who||sceneNPC(g);
@@ -1432,13 +1453,16 @@ function gmCompose(g,raw,forceMode){
  const C2=storyCtx(g,{who:c}),th=openTh(g);
  // Dialogue -> stateful NPC reply!
  if(mode==='dialogue'&&!forceMode){
-  const speaker=c||(pl&&g.cast.find(x=>x.kind!=='faction'));
-  if(speaker&&speaker.kind!=='faction')return{asTalk:true,speaker,q:pr.quoted||raw};
+  // only someone you named or who is already in the scene answers; talking to the room gets no invented reply
+  if(c&&c.kind!=='faction')return{asTalk:true,speaker:c,q:pr.quoted||raw};
+  return null;
  }
+ // plain narration is yours: the GM answers what you do (look, search, listen, move, risk), or when you tap React
+ if(mode==='quiet_note'&&!forceMode)return null;
  const focus=pr.focus||(pl?.feats?.length?pick(pl.feats):'')||pl?.name||tx('your surroundings','lo que te rodea');
  const detMode=mode==='search'?'search':mode==='inspect'||mode==='lore'?'clue':mode==='listen'||mode==='move'?'shift':'shift';
  const det=synthDetail(g,detMode,{who:c,place:pl,focus});
- const slot=k=>({focus:lcFirst(focus),Focus:up(focus),detail:det,Detail:up(det),place:pl?midS(pl.name):tx('this place','este lugar'),hero:g.hero.name||tx('you','tú')})[k]??C2.slot(k);
+ const slot=k=>({focus:lcArt(focus),Focus:up(focus),detail:det,Detail:up(det),place:pl?midS(pl.name):tx('this place','este lugar'),hero:g.hero.name||tx('you','tú')})[k]??C2.slot(k);
  const chips=[];
  let label=tx('The world responds','El mundo responde'),text='',sub='',clue='',item='';
  if(mode==='lore'){
@@ -1454,7 +1478,7 @@ function gmCompose(g,raw,forceMode){
   text=finish(expand(g,tpl,slot));
   clue=det;
   chips.push({t:tx('Save as clue','Guardar pista'),k:'clue',v:det,wid:c?.id||'',pid:pl?.id||''});
-  if(mode==='search'){item=findItem(g);sub=tx(`Also spotted: ${item}`,`También ves: ${item}`);chips.push({t:tx(`Take ${item}`,`Coger ${item}`),k:'gain',v:item})}
+  if(mode==='search'&&!SMALL_RX.test(focus)){item=findItem(g);sub=tx(`Also spotted: ${item}`,`También ves: ${item}`);chips.push({t:tx(`Take ${item}`,`Coger ${item}`),k:'gain',v:item})}
   else if(pl?.feats?.length){const other=pl.feats.find(f=>f.toLowerCase()!==focus.toLowerCase())||pl.feats[0];if(other)chips.push({t:tx(`Check ${short(other)}`,`Mirar ${short(other)}`),k:'act',v:tx(`I examine ${other}.`,`Examino ${other}.`)})}
   chips.push({t:tx('Dig deeper (Roll)','Indagar más (Tirada)'),k:'roll',q:tx(`Do I uncover something hidden in ${focus}?`,`¿Descubro algo oculto en ${focus}?`),o:{thread:th[0]?.id||''}});
  }else if(mode==='move'){
@@ -1467,7 +1491,7 @@ function gmCompose(g,raw,forceMode){
   text=finish(expand(g,tpl,k=>k==='focus'?(targetPl?targetPl.name:focus):k==='Focus'?up(targetPl?targetPl.name:focus):slot(k)));
   if(targetPl?.sense)sub=`${up(targetPl.sense.sight)}.`;
   chips.push({t:tx('Look around','Mirar alrededor'),k:'open',q:tx('What do I see here?','¿Qué veo aquí?')});
-  chips.push({t:tx('Frame full scene here','Plantear escena aquí'),k:'scene',pid:targetPl?.id||''});
+  chips.push({t:tx('Frame full scene here','Plantear escena aquí'),k:'scene',pid:targetPl?.id||'',pname:targetPl?'':up(focus)});
   chips.push({t:tx('Anyone waiting? (Roll)','¿Hay alguien? (Tirada)'),k:'roll',q:tx(`Is someone waiting for me at ${targetPl?targetPl.name:focus}?`,`¿Hay alguien esperándome en ${targetPl?targetPl.name:focus}?`),o:{}});
  }else if(mode==='risky_action'){
   label=tx('Stakes rise','Sube la tensión');
@@ -1476,7 +1500,7 @@ function gmCompose(g,raw,forceMode){
   text=finish(expand(g,tpl,slot));
   // Auto-match best hero tag for the suggested roll
   const h=g.hero,cand=[...split(h.skills),...split(h.gear),...split(h.concept)];
-  const hit=cand.find(t=>sigWords(t).some(w=>pr.low.includes(w)));
+  const hit=cand.find(t=>sigWords(t).some(w=>hasW(pr.low,w)));
   const domQ={
    stealth:tx(`Do I slip past without being noticed?`,`¿Consigo colarme sin que me vean?`),
    combat:tx(`Do I get the upper hand?`,`¿Consigo llevar la iniciativa?`),
@@ -1502,6 +1526,7 @@ function gmCompose(g,raw,forceMode){
 }
 function gmRespond(g,noteEntry,forceMode){
  const r=gmCompose(g,noteEntry?.text||'',forceMode);
+ if(!r)return null;
  if(r.asTalk)return pushTalk(g,r.speaker,r.q);
  const e=push(g,r);
  const lk=implicitLinks(g,e.text,[]);if(lk.length)e.links=lk;
@@ -1521,9 +1546,13 @@ const RX={loss:/\b(lose|loses|lost|drop|drops|dropped|break|breaks|broke|broken|
  poison:/\bpoison\w*|envenen/i,tired:/\bexhausted|\bworn out|agotad|extenuad/i,
  find:/\b(?:find|found|pick up|picked up|take|took|grab|grabbed|pocket|pocketed|steal|stole)\s+(?:a|an|the|some)\s+([a-z][\w' -]{2,24}?)(?=[.,;!?]|\s+(?:and|but|from|off|out|that|which|with|in|on)\b|$)/i,
  findEs:/(?:encuentro|encontré|recojo|cojo|cogí|tomo|tomé|me guardo|guardo|robo|robé)\s+(?:un|una|unos|unas|el|la|los|las)\s+(\p{L}[\p{L}' -]{2,24}?)(?=[.,;!?]|\s+(?:y|pero|de|del|que|con|en)\b|$)/iu};
-const sigWords=t=>String(t).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>3);
+/* the words in a tag or thread that mean something ("Hears footsteps no one else does" → hears, footsteps), and a match
+   that starts at a word, so "else" never fires inside "elsewhere" and "does" never in a question */
+const SIG_STOP=new Set('does,doesn,didn,else,isn,wasn,aren,weren,won,can,cannot,couldn,would,should,will,shall,must,with,from,that,this,than,then,they,them,their,there,these,those,have,has,into,onto,over,some,what,when,where,which,while,your,yours,just,only,very,each,every,also,never,always,ever,still,even,once,much,many,more,most,less,like,about,anyone,someone,nobody,no one,para,pero,como,cuando,donde,desde,hasta,sobre,entre,tiene,tienen,está,están,esta,este,esto,nunca,siempre,nada,nadie,algo,alguien,todo,toda,todos,cada,otro,otra,muy,más,menos'.split(','));
+const sigWords=t=>String(t).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>3&&!SIG_STOP.has(w));
+const hasW=(t,w)=>new RegExp('(?<![\\p{L}\\p{N}])'+w,'u').test(t);
 function proseOffers(g,text){const O=[],low=text.toLowerCase(),sent=low.split(/[.!?;\n]+/);
- for(const it of gearList(g)){const ws=sigWords(it);if(ws.length&&sent.some(s=>ws.some(w=>s.includes(w))&&RX.loss.test(s)))O.push({t:tx(`Mark ${it} as lost`,`Marcar ${it} como perdido`),fx:{lose:it}})}
+ for(const it of gearList(g)){const ws=sigWords(it);if(ws.length&&sent.some(s=>ws.some(w=>hasW(s,w))&&RX.loss.test(s)))O.push({t:tx(`Mark ${it} as lost`,`Marcar ${it} como perdido`),fx:{lose:it}})}
  const has=n=>(g.conds||[]).some(x=>x.text===n);
  const cn=RX.poison.test(low)?CONDS[7]:RX.tired.test(low)?CONDS[1]:RX.wound.test(low)?CONDS[0]:null;
  if(cn&&!has(cn[LX()]))O.push({t:tx(`Mark a condition: ${cn[LX()]}`,`Marcar un estado: ${cn[LX()]}`),fx:{cond:cn[LX()]}});
@@ -1591,7 +1620,10 @@ function genNPC(g,hostile){
 function unmet(g,kinds){
  const{p,kin}=sources(g),has=x=>g.cast.some(c=>c.name===x.name);
  const own=(p?.cast||[]).filter(x=>kinds.includes(x.kind)&&!has(x));
- return own.length?own:kin.flatMap(q=>q.cast).filter(x=>kinds.includes(x.kind)&&!has(x));
+ // a pack with people of its own (a gaslight mystery) doesn't borrow named monsters from its neighbours: the caller makes
+ // a native foe instead. Packs with no cast at all still borrow.
+ if(own.length||(p?.cast||[]).length)return own;
+ return kin.flatMap(q=>q.cast).filter(x=>kinds.includes(x.kind)&&!has(x));
 }
 /* Prefer people not seen for a while. */
 const stale=(list,n)=>{if(!list.length)return null;const w=list.map(c=>Math.max(1,n-(c.seen??c.met??0)));let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<list.length;i++)if((r-=w[i])<0)return list[i];return list[0]};
@@ -1647,7 +1679,7 @@ function frame(g,opt={}){
  if(kind==='dramatic'){
   const foes=g.cast.filter(x=>x.att==='enemy'&&x.seen!==n-1);
   if(foes.length&&r<30)c=stale(foes,n);
-  else if(r<65){const u=unmet(g,['threat']);if(u.length)c=meet(g,pick(u),n)}
+  else if(r<65){const u=unmet(g,['threat']);c=meet(g,u.length?pick(u):genNPC(g,true),n)}
   else if(r<80)c=meet(g,genNPC(g,true),n);
   if(!bt){const cb=rnd(100)<35?callback(g,'dramatic',c):null;if(cb){e.hook=cb.text;e.cb=1;if(!c&&cb.who)c=cb.who;if(cb.tid)e.tid=cb.tid}else{const t=catRoll(g,'trouble');e.hook=t.text;e.from=t.from}}
  }else{
@@ -1676,7 +1708,10 @@ function closeScene(g){
  if(c&&word&&notes.some(nn=>nn.text.toLowerCase().includes(word)))remember(g,c,last.text);
 }
 function doScene(opt={}){
- act('',g=>{closeScene(g);g.scene++;const e=push(g,frame(g,opt));
+ act('',g=>{closeScene(g);g.scene++;
+  // a place you headed for in your own words becomes a place in the world when you frame a scene there
+  if(opt.pname&&!opt.place){const r={id:uid(),name:opt.pname,text:'',mem:[]};(g.places??=[]).push(r);ensurePlace(g,r);opt={...opt,place:r}}
+  const e=push(g,frame(g,opt));
   if(e.fire){const cl=g.clocks.find(x=>x.id===e.fire);delete e.fire;fireClock(g,cl)}
   toastMsg=`${tx('Scene','Escena')} ${g.scene}: ${SCENE()[e.kind][0]}${e.place?tx(' at ',' en ')+e.place:''}`});
  $('#txt').placeholder=tx('What do you do?','¿Qué haces?');
@@ -2216,7 +2251,7 @@ document.addEventListener('click',e=>{
  if(d.addclue!==undefined){const e=G().log[+d.addclue];if(!e?.clue)return;return act(tx('Clue recorded','Pista guardada'),g=>addClue(g,e.clue),{scroll:false})}
  if(d.additem!==undefined){const i=+d.additem,e=G().log[i];if(!e?.item)return;return act(tx(`Added ${e.item}`,`Añadido: ${e.item}`),g=>{g.log[i].itemAdded=1;applyFx(g,{gain:1,item:e.item})},{scroll:false})}
  if(d.riff!==undefined){const i=+d.riff,en=G().log[i];if(!en||en.k!=='gm')return;
-  return act(tx('New angle','Otro ángulo'),g=>{const r=gmCompose(g,en.src||'',en.mode==='dialogue'?'pulse':en.mode);if(!r.asTalk){const lk=implicitLinks(g,r.text,[]);g.log[i]={...g.log[i],...r,links:lk.length?lk:undefined}}},{scroll:false})}
+  return act(tx('New angle','Otro ángulo'),g=>{const r=gmCompose(g,en.src||'',en.mode==='dialogue'?'pulse':en.mode);if(r&&!r.asTalk){const lk=implicitLinks(g,r.text,[]);g.log[i]={...g.log[i],...r,links:lk.length?lk:undefined}}},{scroll:false})}
  if(d.gmc){const[i,j]=d.gmc.split(':'),en=G().log[+i],ch=en?.chips?.[+j];if(!ch)return;
   if(ch.k==='roll')return prefill(ch.q,ch.o||{});
   if(ch.k==='draft'){const t=$('#txt');t.value=ch.v;fit();t.focus();t.setSelectionRange(t.value.length,t.value.length);return}
@@ -2224,7 +2259,7 @@ document.addEventListener('click',e=>{
   if(ch.k==='open')return doOpen(ch.q,openKind(ch.q)||'what');
   if(ch.k==='clue')return act(tx('Clue recorded','Pista guardada'),g=>{addClue(g,ch.v,{wid:ch.wid,pid:ch.pid});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)},{scroll:false});
   if(ch.k==='gain')return act(tx('Added to gear','Añadido al equipo'),g=>{applyFx(g,{gain:1,item:ch.v});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)},{scroll:false});
-  if(ch.k==='scene'){const pl=ch.pid&&(G().places||[]).find(x=>x.id===ch.pid);return doScene(pl?{place:pl}:{})}
+  if(ch.k==='scene'){const pl=ch.pid&&(G().places||[]).find(x=>x.id===ch.pid);return doScene(pl?{place:pl}:ch.pname?{pname:ch.pname}:{})}
   if(ch.k==='act')return act('',g=>{const n=push(g,{k:'note',text:ch.v});applyLinks(g,n);gmRespond(g,n)});
  }
  if(d.insp){const f=d.insp;closeSheet();ui.tab='story';return act('',g=>{const n=push(g,{k:'note',text:tx(`I examine ${f}.`,`Examino ${f}.`)});applyLinks(g,n);gmRespond(g,n,'inspect')})}
@@ -2273,7 +2308,7 @@ document.addEventListener('click',e=>{
  if(d.mv){const m=d.mv,x=d.x;let o={};try{o=JSON.parse(d.o||'{}')}catch{}
   if(d.pk!==undefined){const sc=[...G().log].reverse().find(z=>z.k==='scene');if(sc){sc.picked??=[];if(!sc.picked.includes(+d.pk))sc.picked.push(+d.pk);save()}b.classList.add('done')}
   if(m==='now')return whatNow();
-  if(m==='fight'){closeSheet();return act('',g=>{g.conf={name:x,foe:6,cid:o.who};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${x}. Both sides at 6 Luck.`,`Conflicto con ${art(x)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side: “Do I land it?”','¡Conflicto! Pregunta desde tu lado: «¿Lo acierto?»')})}
+  if(m==='fight'){closeSheet();return act('',g=>{g.conf={name:x,foe:6,cid:o.who};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${lcArt(x)}. Both sides at 6 Luck.`,`Conflicto con ${art(x)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side: “Do I land it?”','¡Conflicto! Pregunta desde tu lado: «¿Lo acierto?»')})}
   if(m==='ask')return prefill(x,o);
   if(m==='talk')return doTalk(x);
   if(m==='resolve'){closeSheet();return resolveThread(x)}
@@ -2355,7 +2390,7 @@ document.addEventListener('submit',e=>{
  if(f.id==='fThread'){const v=$('#nThread').value.trim();if(!v)return;G().threads.push({id:uid(),text:v,done:false});save();render();$('#nThread').focus()}
  if(f.id==='fCast'){const n=$('#nCast').value.trim();if(!n)return;G().cast.push({id:uid(),name:n,tags:$('#tCast').value.trim(),att:'neutral',met:G().scene,mem:[]});save();render()}
  if(f.id==='fClock'){const n=$('#nClock').value.trim();if(!n)return;const g=G();let c=g.cast.find(x=>x.name===n);if(!c){c={id:uid(),name:n,kind:'faction',tags:'',att:'neutral',met:g.scene,mem:[]};g.cast.push(c)}(g.clocks??=[]).push({id:uid(),cid:c.id,name:n,goal:$('#gClock').value.trim()||tx('something only they understand','algo que solo ellos entienden'),seg:0,max:4});save();render()}
- if(f.id==='fConf'){const n=$('#cName').value.trim()||tx('The opposition','La oposición');closeSheet();act('',g=>{g.conf={name:n,foe:6,cid:g.cast.find(c=>c.name===n)?.id};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${n}. Both sides at 6 Luck.`,`Conflicto con ${art(n)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side.','¡Conflicto! Pregunta desde tu lado.')})}
+ if(f.id==='fConf'){const n=$('#cName').value.trim()||tx('The opposition','La oposición');closeSheet();act('',g=>{g.conf={name:n,foe:6,cid:g.cast.find(c=>c.name===n)?.id};g.hero.luck=6;push(g,{k:'sys',text:tx(`Conflict with ${lcArt(n)}. Both sides at 6 Luck.`,`Conflicto con ${art(n)}. Ambos bandos con 6 de Suerte.`)});toastMsg=tx('Conflict! Ask from your side.','¡Conflicto! Pregunta desde tu lado.')})}
  if(f.id==='fRen'){G().name=$('#rn').value.trim()||G().name;save();closeSheet();render()}
  if(f.id==='fPack'){const g=G(),k=$('#pk').value;g.pack=k;for(const m of PK[k]?.meters||[])g.meters[m.key]??=m.start??m.min??0;ui.filter='';save();closeSheet();render()}
  if(f.id==='fEdit'){const i=+f.dataset.i,t=$('#ed').value;closeSheet();act(tx('Edited','Editado'),g=>{g.log[i].text=t;applyLinks(g,g.log[i],false)},{scroll:false})}
