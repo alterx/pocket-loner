@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "a flickering strip of cyan neon paints the deck",
+      "status LEDs blink amber in a steady, uneasy pattern",
+      "condensation beads along the ribbed bulkhead",
+      "scuff marks show where heavy cargo was dragged recently",
+      "a dead holo-display still ghosts an old warning",
+      "fine metallic dust catches in the vent stream"
+    ],
+    "gm_sound": [
+      "the air recyclers cough and drop half a pitch",
+      "a mag-lock cycles somewhere down the corridor",
+      "static crackles briefly over an open comm channel",
+      "a cooling fan whines, then slows to a rattle",
+      "magnetic boots thud softly on the deck above"
+    ],
+    "gm_smell": [
+      "ozone, hot solder, and recycled air",
+      "hydraulic oil and burnt wiring",
+      "cheap synth-coffee and metallic dust",
+      "antiseptic mist and wet concrete"
+    ],
+    "gm_feature": [
+      "a locked maintenance terminal still humming on standby",
+      "a bolted deck grate over a service conduit",
+      "a battered cryo-locker with frost around the seal",
+      "a cracked viewport looking out over the lower rings",
+      "a wall safe disguised as a breaker panel"
+    ],
+    "gm_exit": [
+      "a cramped maintenance crawlway",
+      "a freight lift locked on manual override",
+      "an unmonitored airlock service corridor",
+      "a catwalk spanning the reactor bay"
+    ],
+    "gm_clue_form": [
+      "an encrypted data shard with a scratched serial",
+      "a printed manifest with one cargo pod blacked out",
+      "a burnt comm-chip still holding a partial log",
+      "a corporate keycard with cleared clearance codes"
+    ]
+  }
+}

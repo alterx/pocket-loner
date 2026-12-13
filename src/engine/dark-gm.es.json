@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "las sombras parecen tardar medio segundo de más en seguir a la luz",
+      "el papel pintado se despega y se riza como piel seca",
+      "un reflejo pálido persiste en el cristal oscuro",
+      "barro seco y ceniza pálida trazan una línea hacia la esquina",
+      "un reloj detenido muestra las agujas ligeramente torcidas",
+      "la escarcha dibuja plumas por dentro del cristal"
+    ],
+    "gm_sound": [
+      "algo se desplaza despacio detrás del yeso",
+      "un reloj lejano hace tictac fuera de compás",
+      "la casa cruje con un suspiro largo y cansado",
+      "la lluvia golpea el vidrio como dedos pacientes",
+      "cruje una tabla en una habitación vacía de arriba"
+    ],
+    "gm_smell": [
+      "tierra mojada, lirios marchitos y cera fría",
+      "piedra de sótano húmeda e incienso rancio",
+      "papel viejo, cobre y moho",
+      "sal marina, yodo y agua estancada"
+    ],
+    "gm_feature": [
+      "una vitrina con pestillo de latón y olor a alcanfor",
+      "un retrato con el marco ligeramente torcido",
+      "una puerta de sótano cerrada con cerrojo desde fuera",
+      "una pila de expedientes y recortes combados por la humedad",
+      "un estrecho montaplatos que se hunde en la oscuridad"
+    ],
+    "gm_exit": [
+      "una escalera de sótano con olor a tierra húmeda",
+      "una verja de jardín descolgada entre la niebla",
+      "una escalera de incendios resbaladiza por la lluvia",
+      "un pasillo oscuro flanqueado por puertas cerradas"
+    ],
+    "gm_clue_form": [
+      "una fotografía amarillenta con un rostro tachado",
+      "una hoja de diario arrancada con tinta temblorosa",
+      "un recorte de prensa húmedo rodeado en lápiz rojo",
+      "un guardapelo de plata con una lista doblada de nombres"
+    ]
+  }
+}

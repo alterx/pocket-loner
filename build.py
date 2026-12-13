@@ -11,8 +11,6 @@ import pathlib
 import re
 import shutil
 
-import yaml
-
 HERE = pathlib.Path(__file__).parent
 PACKS = HERE.parent / "aigm/data/rulesets/loner4e/packs"
 DIST = HERE / "dist"
@@ -95,6 +93,7 @@ HOOK_SLOTS = {"who", "foe", "ally", "thread", "place", "lost", "faction", "goal"
 LINE_SLOTS = HOOK_SLOTS | {"x", "X", "o", "self"}
 READ_SLOTS = {"item", "gear", "who", "faction", "thread", "cond", "track", "trouble"}
 VOICE_SLOTS = {"hero", "self"}
+GM_SLOTS = LINE_SLOTS | {"focus", "Focus", "detail", "Detail", "topic", "Topic", "want", "item"}
 
 
 def merge(a, b):
@@ -166,6 +165,15 @@ def check(eng: dict):
                 scan(f"cast.{name}", vals, LINE_SLOTS)
             for kind, vals in d.get("tables", {}).items():
                 scan(f"tables.{kind}", vals, set())
+            gm = d.get("gm", {})
+            for grp in ("speech", "react", "open"):
+                for kind, vals in gm.get(grp, {}).items():
+                    scan(f"gm.{grp}.{kind}", vals, GM_SLOTS)
+            for dom, outcomes in gm.get("oracle", {}).items():
+                for outk, vals in outcomes.items():
+                    scan(f"gm.oracle.{dom}.{outk}", vals, GM_SLOTS)
+            for grp in ("clues", "lore"):
+                scan(f"gm.{grp}", gm.get(grp, []), GM_SLOTS)
     for group, d in eng["voices"].items():
         for k in ("style", "habit"):
             for i, v in enumerate(d.get(k, [])):
@@ -209,23 +217,40 @@ def add_checks(pack: dict, lang: str) -> dict:
     return pack
 
 
+def load_packs() -> dict:
+    try:
+        can_read = PACKS.exists() and (PACKS / "meters.yaml").exists()
+    except OSError:
+        can_read = False
+    if can_read:
+        import yaml
+        meters = yaml.safe_load((PACKS / "meters.yaml").read_text()) or {}
+        packs = {"en": [], "es": []}
+        for path in sorted(PACKS.glob("*.json")):
+            if ".es." in path.name:
+                continue
+            pack = json.loads(path.read_text())
+            mt = meters.get(pack["key"], [])
+            en = slim(pack, mt)
+            packs["en"].append(add_checks(en, "en"))
+            es_path = path.with_name(path.stem + ".es.json")
+            if es_path.exists():
+                es = slim(translate(pack, json.loads(es_path.read_text())), meters_es(mt))
+                es["tables"] = [dict(t, en=pt["name"]) for t, pt in zip(es["tables"], pack["tables"])]
+            else:
+                es = en
+            packs["es"].append(add_checks(json.loads(json.dumps(es)), "es"))
+        return packs
+    prev = DIST / "index.html"
+    if prev.exists():
+        m = re.search(r'<script type="application/json" id="packs">(.*?)</script>', prev.read_text(), re.S)
+        if m:
+            return json.loads(m.group(1).replace("<\\/", "</"))
+    raise FileNotFoundError(f"Could not read packs from {PACKS} or existing {prev}")
+
+
 def main():
-    meters = yaml.safe_load((PACKS / "meters.yaml").read_text()) or {}
-    packs = {"en": [], "es": []}
-    for path in sorted(PACKS.glob("*.json")):
-        if ".es." in path.name:
-            continue
-        pack = json.loads(path.read_text())
-        mt = meters.get(pack["key"], [])
-        en = slim(pack, mt)
-        packs["en"].append(add_checks(en, "en"))
-        es_path = path.with_name(path.stem + ".es.json")
-        if es_path.exists():
-            es = slim(translate(pack, json.loads(es_path.read_text())), meters_es(mt))
-            es["tables"] = [dict(t, en=pt["name"]) for t, pt in zip(es["tables"], pack["tables"])]
-        else:
-            es = en
-        packs["es"].append(add_checks(json.loads(json.dumps(es)), "es"))
+    packs = load_packs()
     data = json.dumps(packs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = (HERE / "src/app.html").read_text().replace("/*PACKS*/{}", data)
     eng = json.dumps(engine(), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

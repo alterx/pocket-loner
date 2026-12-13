@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "el humo del tabaco cuelga en cintas lentas bajo la lámpara",
+      "la luz corta las persianas en barras afiladas",
+      "el latón rozado y las manchas de grasa delatan una prisa reciente",
+      "una huella fresca de bota o rueda cruza el umbral",
+      "astillas de cristal brillan apenas bajo los muebles",
+      "un vaso a medias descansa junto a un círculo de ceniza"
+    ],
+    "gm_sound": [
+      "un motor ronronea fuera de vista y luego se apaga",
+      "sirenas o bocinas de puerto resuenan a lo lejos",
+      "una persiana golpea suavemente con la brisa",
+      "el murmullo de una radio baja tras una puerta cerrada",
+      "unas botas crujen con cuidado sobre la grava fuera"
+    ],
+    "gm_smell": [
+      "aceite de armas, tabaco barato y asfalto mojado",
+      "diésel, latón caliente y café",
+      "salitre, brea y ron especiado",
+      "cuero, polvo y pólvora quemada"
+    ],
+    "gm_feature": [
+      "un archivador abollado con la cerradura forzada",
+      "un reservado con cortina que vigila la calle",
+      "una caja pesada sellada en un puerto extranjero",
+      "un mapa mural lleno de chinchetas rojas y cordel",
+      "una tabla suelta bajo la alfombra"
+    ],
+    "gm_exit": [
+      "una escalera de incendios sobre el callejón",
+      "un muelle de carga con olor a aceite y lluvia",
+      "una cornisa estrecha hacia el edificio vecino",
+      "una trampilla de sótano que da cerca de la calle"
+    ],
+    "gm_clue_form": [
+      "una caja de cerillas con una dirección garabateada dentro",
+      "un telegrama doblado en torno a un resguardo de latón",
+      "un sello de pasaporte que no cuadra con las fechas",
+      "un albarán roto manchado de aceite de motor"
+    ]
+  }
+}

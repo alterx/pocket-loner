@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "la luz de las antorchas vacila sobre la piedra tallada",
+      "un musgo pálido trepa por las junturas",
+      "el hierro viejo muestra óxido bajo aceite reciente",
+      "gotas de cera marcan dónde alguien hizo guardia",
+      "los estandartes cuelgan inmóviles en el aire viciado",
+      "barro fresco de botas cruza las losas"
+    ],
+    "gm_sound": [
+      "acero roza suavemente contra cuero muy cerca",
+      "las brasas chasquean y se hunden en el hogar",
+      "unos postigos pesados golpean una vez contra la piedra",
+      "un cuervo grazna desde el alero",
+      "unas cadenas tintinean débilmente más abajo"
+    ],
+    "gm_smell": [
+      "humo de leña, lana húmeda y sebo",
+      "pino mojado, cuero y hierro",
+      "salvia seca, vino viejo y polvo de piedra",
+      "roble quemado y hierbas amargas"
+    ],
+    "gm_feature": [
+      "una chimenea tallada con una piedra suelta",
+      "un arcón herrado encadenado al suelo",
+      "un tapiz gastado que oculta una hornacina",
+      "un pequeño altar cubierto de ofrendas humildes",
+      "un altillo de madera al que sube una escalera crujiente"
+    ],
+    "gm_exit": [
+      "un postigo hundido en el muro",
+      "una escalera húmeda de musgo que baja al subsuelo",
+      "el patio de las cuadras abierto al camino",
+      "una escalera angosta tras el revestimiento"
+    ],
+    "gm_clue_form": [
+      "un pergamino con el sello de lacre roto",
+      "un anillo de plata envuelto en lino manchado",
+      "una vara de cuentas tallada con muescas en clave",
+      "una esquina de mapa marcada al carbón"
+    ]
+  }
+}

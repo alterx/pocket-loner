@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "the shadows seem half a second slower to move than the light",
+      "peeling wallpaper curls away like dried skin",
+      "a pale reflection lingers in the darkened glass",
+      "dried mud and pale ash trace a line toward the corner",
+      "a clock face stands frozen, its hands bent slightly inward",
+      "frost feathers across the inside of the pane"
+    ],
+    "gm_sound": [
+      "something shifts slowly behind the plaster",
+      "a distant clock ticks out of time with itself",
+      "the house settles with a long, tired sigh",
+      "rain taps the glass like patient fingers",
+      "a floorboard creaks in an empty room overhead"
+    ],
+    "gm_smell": [
+      "wet earth, dead lilies, and cold candle wax",
+      "damp cellar stone and stale incense",
+      "old newsprint, copper, and mildew",
+      "sea salt, iodine, and stagnant water"
+    ],
+    "gm_feature": [
+      "a brass-latched cabinet smelling of camphor",
+      "a portrait whose frame sits slightly crooked",
+      "a cellar door bolted from the outside",
+      "a stack of water-warped case files and clippings",
+      "a narrow dumbwaiter shaft disappearing into darkness"
+    ],
+    "gm_exit": [
+      "a narrow cellar stair smelling of wet earth",
+      "a fog-bound garden gate off its hinge",
+      "a fire escape slick with cold rain",
+      "a darkened hallway lined with shut doors"
+    ],
+    "gm_clue_form": [
+      "a yellowed photograph with one face scratched out",
+      "a torn diary page written in cramped, shaky ink",
+      "a damp newspaper clipping circled in red pencil",
+      "a silver locket stuffed with a folded list of names"
+    ]
+  }
+}

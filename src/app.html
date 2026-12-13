@@ -222,6 +222,24 @@ nav button[aria-current=true]{color:var(--ivory);border-bottom-color:var(--brass
 li.offer{background:color-mix(in srgb,var(--hi) 22%,var(--card));border:1px dashed var(--rule);border-radius:8px;padding:8px 12px;cursor:default}
 li.offer .lab{display:block;margin-bottom:2px}
 li.talk q{font:600 18px/1.35 var(--serif);quotes:"“" "”" "‘" "’"}
+li.talk .body{font:italic 14.5px/1.35 var(--serif);color:var(--soft);margin-bottom:2px}
+li.talk .fup{font:italic 15.5px/1.35 var(--serif);color:var(--ink);margin-top:3px}
+li.gm{border-left:3px solid var(--felt);background:color-mix(in srgb,var(--card) 92%,var(--felt) 8%);padding:13px 14px 10px}
+li.gm .gmh{display:flex;align-items:center;justify-content:space-between;gap:8px}
+li.gm .gmt{font:16.5px/1.48 var(--serif);color:var(--ink);white-space:pre-wrap}
+li.gm .gms{font:italic 14.5px/1.35 var(--serif);color:var(--soft);margin-top:2px}
+.riff{min-height:30px;min-width:30px;padding:0 8px;font:700 13px var(--cond);text-transform:uppercase;letter-spacing:.04em;color:var(--soft);border:1px dashed var(--rule);border-radius:99px}
+.riff:hover{color:var(--ink);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips button{min-height:34px;padding:0 11px;font:600 13.5px var(--cond);letter-spacing:.02em;border:1.5px solid var(--rule);border-radius:99px;background:var(--paper);color:var(--ink)}
+.chips button:hover{border-color:var(--blue);color:var(--blue)}
+.chips button.roll{border-color:var(--brass2);background:color-mix(in srgb,var(--brass) 22%,var(--paper));color:var(--ink)}
+.chips button.clue{border-style:dashed;border-color:var(--felt);color:var(--felt)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button.clue{border-color:var(--mint);color:var(--mint)}}
+.narr{margin-top:4px;font:italic 15.5px/1.4 var(--serif);color:var(--ink)}
+#tray .narr{color:var(--ivory);text-align:center;font:italic 16.5px/1.4 var(--serif);margin:10px auto 0;max-width:30em}
+#quick button[hidden]{display:none}
+.pill{display:inline-block;font:700 11.5px var(--cond);text-transform:uppercase;letter-spacing:.05em;padding:1px 7px;border-radius:99px;background:var(--line);color:var(--soft);margin-right:4px}
 .pips6{display:inline-flex;gap:3px;vertical-align:middle;margin-left:6px}.pips6 i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--brass2)}.pips6 i.on{background:var(--brass2)}
 .tens{display:flex;gap:4px;align-items:center;margin:6px 0}.tens i{width:16px;height:10px;border-radius:2px;background:var(--line)}.tens i.on{background:var(--red)}
 .recap ul{margin:0;padding-left:18px}.recap li{margin:4px 0;line-height:1.4}
@@ -329,7 +347,7 @@ summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
   <ol id="log"></ol>
   <div id="dock">
    <div id="quick">
-    <button id="qNow" class="hot2"></button><button id="qScene"></button><button id="qInspire"></button><button id="qTwist"></button><button id="qConflict"></button><button id="qDead"></button>
+    <button id="qNow" class="hot2"></button><button id="qScene"></button><button id="qReact"></button><button id="qInspire"></button><button id="qTwist"></button><button id="qConflict"></button><button id="qDead"></button>
    </div>
    <div id="opt"><div id="sugg"></div><div id="tags"></div>
    <div class="seg" role="group" id="segDice"><button data-s="-1"></button><button data-s="0"></button><button data-s="1"></button></div><div id="oqHint"></div></div>
@@ -444,7 +462,7 @@ function newGame(name,packKey){
  return {id:uid(),name:name||tx('Untitled story','Historia sin título'),pack:packKey||'',made:Date.now(),
   hero:{name:'',concept:'',skills:'',frailty:'',gear:'',goal:'',motive:'',nemesis:'',notes:'',luck:6},
   meters:Object.fromEntries((PK[packKey]?.meters||[]).map(m=>[m.key,m.start??m.min??0])),
-  twist:0,scene:0,conf:null,threads:[],cast:[],log:[]};
+  twist:0,scene:0,conf:null,threads:[],cast:[],clues:[],rels:[],lore:[],log:[],gm:true};
 }
 function push(g,e){e.id=uid();e.ts=Date.now();g.log.push(e);return e}
 
@@ -520,13 +538,19 @@ function castIn(g,q){const lq=String(q||'').toLowerCase();let best=null,bi=1e9;
   if(i>=0&&i<bi){bi=i;best=c}}
  return best}
 function doAsk(){
- const q=$('#txt').value.trim();const ok=openKind(q);if(ok){const g=G(),ql=findLinks(g,q).find(l=>l.t==='c'&&l.id),who=ql?g.cast.find(c=>c.id===ql.id):castIn(g,q);
+ const q=$('#txt').value.trim();
+ const g0=G(),p0=parseInput(g0,q);
+ const ok=openKind(q)||(p0.openSub&&!q.endsWith('?')&&/^(describe|tell me about|explain|háblame de|descríbeme|cuéntame)\b/i.test(p0.low)?'what':'');
+ if(ok){
+  const ql=findLinks(g0,q).find(l=>l.t==='c'&&l.id),who=ql?g0.cast.find(c=>c.id===ql.id):castIn(g0,q);
   if(who&&/\b(say|says|said|tell|tells|think|thinks|want|wants|reply|replies|answer|answers|know|knows)\b|dice|cuenta|piensa|quiere|responde|contesta|opina|sabe/i.test(q)){ui.pending=null;return doTalk(who.id,q)}
-  ui.pending=null;return doOpen(q,ok)}
+  ui.pending=null;return doOpen(q,ok);
+ }
  const st=ui.stance,tag=ui.tag,pend=ui.pending;ui.pending=null;keepSafe();
  act('',g=>{
   g.clocks??=[];
-  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,...o});const mc=!g.conf&&meterCheck(g,q,pend);if(mc){const dv=mc.check.d[o.out]||0,v0=g.meters[mc.key]??mc.start??0,v=Math.max(mc.min??0,Math.min(mc.max??99,v0+dv));g.meters[mc.key]=v;e.mtv=mText(mc,v)+(v!==v0?` (${v>v0?'+':'−'}${Math.abs(v-v0)})`:tx(' (no change)',' (sin cambios)'))}else if(worldQ(g,q))e.qw=1;
+  const pr=parseInput(g,q);
+  const o=oracle(st);const e=push(g,{k:'ask',q,st,tag,dom:pr.domain,...o});const mc=!g.conf&&meterCheck(g,q,pend);if(mc){const dv=mc.check.d[o.out]||0,v0=g.meters[mc.key]??mc.start??0,v=Math.max(mc.min??0,Math.min(mc.max??99,v0+dv));g.meters[mc.key]=v;e.mtv=mText(mc,v)+(v!==v0?` (${v>v0?'+':'−'}${Math.abs(v-v0)})`:tx(' (no change)',' (sin cambios)'))}else if(worldQ(g,q))e.qw=1;
   const ql=findLinks(g,q).filter(l=>l.id);if(ql.length)e.links=ql.map(({t,id,at,len})=>({t,id,at,len}));
   const lc=ql.find(l=>l.t==='c'),target=pend?.who?g.cast.find(c=>c.id===pend.who):lc?g.cast.find(c=>c.id===lc.id):castIn(g,q);
   if(!g.conf)tense(g,o.out);
@@ -545,7 +569,9 @@ function doAsk(){
    g.twist++;e.tw=g.twist;
    if(g.twist>=3){g.twist=0;const tw=push(g,{k:'twist',text:twistText()});if(g.clocks.length&&rnd(2)){const cl=pick(g.clocks);if(advance(g,cl,1,tw))fireClock(g,cl)}}
   }
-  const ro=readOpts(g,e,target);if(ro?.length)e.opts=ro;
+  // narrate what the hero tried; questions about the world and meter checks already say what they mean
+  if((q||g.conf)&&!e.qw&&!e.mtv){e.narr=narrateOracle(g,e,target,pr)}
+  const ro=readOpts(g,e,target,pr);if(ro?.length)e.opts=ro;
   toastMsg=OUT()[o.out][0]+(e.hm?' · '+harmText(e.hm):'');
  });
  $('#txt').value='';ui.stance=0;ui.tag=null;ui.tagAuto=false;oqMode();suggest();renderDock();fit();
@@ -572,6 +598,7 @@ function showTray(e){
   <p class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">${dice.filter(d=>!d.off).map(d=>(d.k==='c'?tx('Chance','Suerte'):tx('Risk','Riesgo'))+' '+d.v).join(', ')}</p>
   <div class="verdict${no?' no':''}" id="trOut">${O[0]}</div>
   <div class="flav">${esc(outSub(e).toLowerCase())}</div>
+  ${e.narr?`<div class="narr">${esc(e.narr)}</div>`:''}
   ${bits.length?`<div class="bits">${bits.join(' ')}</div>`:''}
   <div class="ra"><button class="go" data-tray="write">${tx('Write what happens','Escribir lo que pasa')}</button><button class="gh" data-tray="undo">${tx('Undo','Deshacer')}</button></div></div>`;
  trayT.forEach(clearTimeout);trayT=[];
@@ -590,7 +617,7 @@ function closeTray(focusTxt){const t=$('#tray');if(!t.classList.contains('on'))r
 const harmText=h=>h.foe?tx(`${h.foe}: −${h.n} Luck (${h.left} left).`,`${h.foe}: −${h.n} de Suerte (quedan ${h.left}).`):tx(`You lose ${h.n} Luck (${h.left} left).`,`Pierdes ${h.n} de Suerte (te quedan ${h.left}).`);
 const clText=c=>c.d>0?tx(`${c.name}’s plans advance: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} avanzan: ${c.seg}/${c.max}.`):tx(`${c.name}’s plans are set back: ${c.seg}/${c.max}.`,`Los planes de ${art(c.name)} retroceden: ${c.seg}/${c.max}.`);
 let toastMsg='';
-function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ');const of=proseOffers(g,t);if(of.length)push(g,{k:'offer',opts:of})});$('#txt').value='';oqMode();suggest();fit()}
+function doWrite(){const t=$('#txt').value.trim();if(!t)return $('#txt').focus();keepSafe();act(tx('Written','Escrito'),g=>{const e=push(g,{k:'note',text:t});const made=applyLinks(g,e);if(made.length)toastMsg=tx('Written · new: ','Escrito · nuevo: ')+made.join(', ');const of=proseOffers(g,t);if(of.length)push(g,{k:'offer',opts:of});if(GM_ON())gmRespond(g,e)});$('#txt').value='';oqMode();suggest();fit()}
 
 /* ---------- the director: frames each scene from the pack so the world keeps moving ---------- */
 const pick=a=>a[rnd(a.length)];
@@ -672,19 +699,71 @@ const OPEN_T={
  when:[["Right now","Ahora mismo"],["Any moment now","En cualquier momento"],["Tonight","Esta noche"],["At first light","Al amanecer"],["In a few days","En unos días"],["When you least expect it","Cuando menos te lo esperes"],["At the worst possible moment","En el peor momento posible"],["Only after something else happens","Solo después de que pase otra cosa"],["It already happened","Ya ha pasado"],["Much later than you'd like","Mucho más tarde de lo que querrías"],["At a gathering, with people watching","En una reunión, con gente mirando"],["When you are alone","Cuando estés a solas"]],
  which:[["The obvious one","La obvia"],["The one closest to you","La que tienes más cerca"],["The least likely one","La menos probable"],["The most dangerous one","La más peligrosa"],["The one you'd prefer","La que tú preferirías"],["None of them: something you missed","Ninguna: algo que se te pasó"],["The one someone else wants","La que quiere otra persona"],["The oldest one","La más antigua"],["The newest one","La más nueva"],["The hidden one","La que está oculta"],["Two of them, together","Dos de ellas, juntas"],["The one that costs the most","La que más cuesta"]],
  many:[["None, or almost none","Nada, o casi nada"],["Very little","Muy poco"],["Less than you'd hope","Menos de lo que esperabas"],["About what you'd expect","Más o menos lo esperado"],["More than you'd expect","Más de lo que esperabas"],["A great deal","Muchísimo"]]};
-function openAnswer(g,kind){
- const L=ES()?1:0,T=k=>pick(OPEN_T[k])[L];
- if(kind==='what')return{a:inspire(),sub:tx('Read these words into the scene','Interpreta estas palabras en la escena')};
- if(kind==='how'||kind==='when'||kind==='which')return{a:T(kind)};
+function openAnswer(g,kind,q=''){
+ const L=ES()?1:0,T=k=>pick(OPEN_T[k])[L],pr=parseInput(g,q),sub=pr.openSub||kind,pl=ensurePlace(g,pr.place||scenePlace(g)),c=pr.who||sceneNPC(g);
+ if(sub==='what_see'){
+  const bits=[];
+  if(pl?.sense){bits.push(up(pl.sense.sight)+'.');bits.push(up(pl.sense.sound)+'.');if(pl.sense.smell)bits.push(tx('On the air: ','En el aire: ')+pl.sense.smell+'.')}
+  else bits.push(up(gmSym(g,'gm_sight'))+'. '+up(gmSym(g,'gm_sound'))+'.');
+  const ft=pl?.feats?.length?pick(pl.feats):gmSym(g,'gm_feature');
+  const note=c?tx(`${c.name} is here, watching how you move.`,`${c.name} está aquí, observando cómo te mueves.`):tx(`Your eye catches ${ft}.`,`Tu vista repara en ${ft}.`);
+  return{a:bits.join(' '),sub:note,detail:ft};
+ }
+ if(sub==='what_contents'){
+  const focus=pr.focus||(pl?.feats?.[0])||tx('it','ello'),it=findItem(g),det=synthDetail(g,'clue',{focus,who:c,place:pl});
+  const tpl=deal(g,EK(g)+'gm:wc',gmData(g).open?.what_contents||[])||tx('Inside {focus}: {item}, beside {#gm_clue_form}.','Dentro de {focus}: {item}, junto a {#gm_clue_form}.');
+  const a=finish(expand(g,tpl,k=>({focus,Focus:up(focus),item:it,detail:det,Detail:up(det)})[k]??null));
+  return{a,sub:tx('Found inside','Encontrado dentro'),item:it,clue:det};
+ }
+ if(sub==='what_text'){
+  const det=synthDetail(g,'clue',{who:c,place:pl}),C2=storyCtx(g,{who:c});
+  const tpl=deal(g,EK(g)+'gm:wt',gmData(g).open?.what_text||[])||tx('A hurried warning about {detail}.','Una advertencia apresurada sobre {detail}.');
+  const a=finish(expand(g,tpl,k=>k==='detail'?det:k==='Detail'?up(det):C2.slot(k)||tx('someone close','alguien cercano')));
+  return{a,sub:tx('Written message','Mensaje escrito'),clue:a};
+ }
+ if(sub==='what_weakness'){
+  const tgt=c,rawDet=tgt&&(tagOf(tgt,'frailty')||tagOf(tgt,'wants'))||(tgt&&!tgt.secretKnown&&rnd(2)?voiceOf(tgt).secret:synthDetail(g,'rel',{who:tgt,place:pl}));
+  const det=String(rawDet||'').replace(/^(?:afraid of |fears? |scared of |le da miedo |teme a? )/i,'').trim()||rawDet;
+  const tpl=deal(g,EK(g)+'gm:ww',gmData(g).open?.what_weakness||[])||tx('Press them on {detail} and their guard breaks.','Aprieta en {detail} y su guardia se rompe.');
+  const a=finish(expand(g,tpl,k=>k==='detail'?lcKeep(g,det):k==='Detail'?up(det):null));
+  return{a,sub:tgt?tgt.name:tx('A telling weakness','Un punto débil'),clue:tgt?`${tgt.name}: ${a}`:a};
+ }
+ if(sub==='what_lore'){
+  const topic=pr.focus||pr.who?.name||pr.place?.name||thPlain(openTh(g)[0]?.text)||tx('this place','este lugar');
+  const r=synthLore(g,topic);
+  return{a:r.text,sub:r.known?tx('Established lore','Historia conocida'):tx('New lore recorded','Nueva historia guardada'),lore:{topic,text:r.text}};
+ }
+ if(sub==='what_happen'){
+  const det=synthDetail(g,'shift',{who:c,place:pl});
+  const tpl=deal(g,EK(g)+'gm:wh',gmData(g).open?.what_happen||[])||tx('For a heartbeat nothing moves—then {#gm_sound}, and {detail}.','Durante un latido nada se mueve; luego {#gm_sound}, y {detail}.');
+  const a=finish(expand(g,tpl,k=>k==='detail'?det:k==='Detail'?up(det):null));
+  return{a,sub:tx('The scene moves','La escena se mueve')};
+ }
+ if(kind==='what'){
+  const det=synthDetail(g,'inspect',{focus:pr.focus,who:c,place:pl});
+  return{a:up(det)+'.',sub:`${tx('Inspiration','Inspiración')}: ${inspire()}`,clue:det};
+ }
+ if(kind==='how'||kind==='when'||kind==='which'){
+  const base=T(kind),tie=kind==='how'&&pr.who?tx(` — ${pr.who.name} had a hand in it`,` — ${pr.who.name} tuvo parte en ello`):kind==='when'&&g.clocks?.length?tx(` — before ${facS(pick(g.clocks).name)} finishes`,` — antes de que ${facS(pick(g.clocks).name)} termine`):'';
+  return{a:base+tie};
+ }
  if(kind==='many'){const r=d6();return{a:OPEN_T.many[r-1][L],sub:`d6 ${r}`}}
- if(kind==='why')return{a:`${C().SETUP.Why[rnd(6)]}: ${draw(g,ANY,anyT('want'))}`,sub:tx('The reason, and what they want','El motivo, y lo que quieren')};
- if(kind==='where'){const kn=g.places||[];if(kn.length&&rnd(5)<2){const x=stale(kn,g.scene);return{a:x.name,sub:tx('Somewhere you have been','Un lugar donde ya estuviste')}}
-  const r=catRoll(g,'place');return{a:short(r.text),sub:[r.text!==short(r.text)?snip(r.text):'',r.from&&tx('from ','de ')+r.from].filter(Boolean).join(' · ')}}
+ if(kind==='why'){
+  const rel=c&&relsOf(g,c.id)[0];
+  if(rel&&rnd(2))return{a:up(relText(g,rel,c.id))+'.',sub:tx('From their ties in the world','Por sus vínculos en el mundo')};
+  const th=openTh(g)[0];
+  return{a:`${C().SETUP.Why[rnd(6)]}: ${draw(g,ANY,anyT('want'))}`,sub:th?tx(`Tied to ${qt(th.text)}`,`Ligado a ${qt(th.text)}`):tx('The reason, and what they want','El motivo, y lo que quieren')};
+ }
+ if(kind==='where'){
+  if(pl?.feats?.length&&/\b(here|room|hide|hidden|exit|out|way|aquí|salida|escond)\b/i.test(q))return{a:up(pick(pl.feats)),sub:pl.name};
+  const kn=g.places||[];if(kn.length&&rnd(5)<2){const x=stale(kn,g.scene);return{a:x.name,sub:tx('Somewhere you have been','Un lugar donde ya estuviste')}}
+  const r=catRoll(g,'place');return{a:short(r.text),sub:[r.text!==short(r.text)?snip(r.text):'',r.from&&tx('from ','de ')+r.from].filter(Boolean).join(' · ')}
+ }
  const known=g.cast.filter(x=>x.kind!=='faction');
- if(known.length&&rnd(2)){const x=stale(known,g.scene);return{a:x.name,sub:tx('Someone you know','Alguien que conoces')+(x.att==='enemy'?tx(' · an enemy',' · un enemigo'):x.att==='ally'?tx(' · an ally',' · un aliado'):'')}}
+ if(known.length&&rnd(2)){const x=stale(known,g.scene);const rl=relsOf(g,x.id)[0];return{a:x.name,sub:[tx('Someone you know','Alguien que conoces'),x.att==='enemy'?tx('an enemy','un enemigo'):x.att==='ally'?tx('an ally','un aliado'):'',rl?relText(g,rl,x.id):''].filter(Boolean).join(' · ')}}
  const n=genNPC(g,false);return{a:n.name,sub:[n.tags.concept,n.tags.wants&&tx('wants ','quiere ')+n.tags.wants].filter(Boolean).join(' · ')||tx('Someone new','Alguien nuevo'),npc:n};
 }
-function doOpen(q,kind){act('',g=>{const r=openAnswer(g,kind);push(g,{k:'open',q,kind,...r});toastMsg=r.a;ui.last={title:`${tx('Open question','Pregunta abierta')} · ${OQL(kind)}`,roll:'',text:r.a+(r.sub?'\n'+r.sub:'')}});renderLast();$('#txt').value='';ui.stance=0;ui.tag=null;oqMode();renderDock();fit();keepSafe()}
+function doOpen(q,kind){act('',g=>{const r=openAnswer(g,kind,q);const e=push(g,{k:'open',q,kind,...r});if(r.lore)addLore(g,r.lore.topic,r.lore.text);const lk=implicitLinks(g,e.a,[]);if(lk.length)e.links=lk;toastMsg=short(r.a);ui.last={title:`${tx('Open question','Pregunta abierta')} · ${OQL(kind)}`,roll:'',text:r.a+(r.sub?'\n'+r.sub:'')}});renderLast();$('#txt').value='';ui.stance=0;ui.tag=null;oqMode();renderDock();fit();keepSafe()}
 /* Tags you mention in a question are picked for you (a skill or gear gives advantage; a frailty or condition, a Risk die). */
 function autoTag(){if(ui.tag&&!ui.tagAuto)return;const v=$('#txt').value.toLowerCase(),h=G().hero,sp=s=>split(s);
  const cand=[...sp(h.skills),...sp(h.gear),...sp(h.concept)].map(t=>[t,1]).concat([...sp(h.frailty),...(G().conds||[]).map(c=>c.text)].map(t=>[t,-1]));
@@ -736,20 +815,29 @@ function linkSheet(t,id){const g=G();
  const ment=refs.length?`<h3>${tx('In your journal','En tu diario')}</h3><ul class="list">${refs.map(([e,i])=>`<li><span class="tx"><span class="small">${tx('Scene','Escena')} ${roman(scOf(i))} · </span>${esc(snip(plain(e.text||e.q)))}</span></li>`).join('')}</ul>`:'';
  const mem=x=>(x.mem||[]).length?`<h3>${tx('Remembers','Recuerda')}</h3><ul class="list">${x.mem.slice().reverse().map(m=>`<li><span class="tx"><span class="small">${tx('Scene','Escena')} ${roman(m.n)} · </span>${esc(m.text)}</span></li>`).join('')}</ul>`:'';
  if(t==='c'){const c=g.cast.find(x=>x.id===id);if(!c)return;const A={ally:tx('Ally','Aliado'),enemy:tx('Enemy','Enemigo'),neutral:tx('Neutral','Neutral')};
-  return sheet(`<h2>${esc(c.name)}</h2><div class="tcard ${c.att==='enemy'?'foe':c.att==='ally'?'ally':''}" style="margin:4px 0 8px"><span class="lab">${A[c.att||'neutral']}${tx(' · met in scene ',' · conocido en la escena ')}${roman(c.met||0)}</span>${castTagsHTML(c.tags)||`<span class="tx">${tx('No tags yet. Add them on the World tab.','Aún sin etiquetas.')}</span>`}</div>${mem(c)}${ment}
+  const rs=relsOf(g,c.id).map(r=>relText(g,r,c.id)).filter(Boolean);
+  const relH=rs.length?`<h3>${tx('Ties','Vínculos')}</h3><ul class="list">${rs.map(r=>`<li><span class="tx">${esc(up(r))}</span></li>`).join('')}</ul>`:'';
+  const mood=c.chat?` · ${esc(npcMood(c))}`:'';
+  return sheet(`<h2>${esc(c.name)}</h2><div class="tcard ${c.att==='enemy'?'foe':c.att==='ally'?'ally':''}" style="margin:4px 0 8px"><span class="lab">${A[c.att||'neutral']}${mood}${tx(' · met in scene ',' · conocido en la escena ')}${roman(c.met||0)}</span>${castTagsHTML(c.tags)||`<span class="tx">${tx('No tags yet. Add them on the World tab.','Aún sin etiquetas.')}</span>`}</div>${relH}${mem(c)}${ment}
   ${c.kind!=='faction'?(()=>{const v=voiceOf(c);return`<p class="small"><b>${tx('Talks','Habla')}:</b> ${esc(v.style)}; ${esc(v.habit)}.${c.secretKnown?` <b>${tx('Secret','Secreto')}:</b> ${esc(v.secret)}.`:''}</p>`})():''}
   <div class="row" style="margin-top:14px">${c.kind!=='faction'?`<button class="btn blue" data-talk="${c.id}">${tx('What do they say?','¿Qué dice?')}</button>`:''}<button class="btn ghost" data-seek="${c.id}">${tx('Seek them out','Buscarle')}</button><button class="btn ghost" data-att="${c.id}">${tx('Change attitude','Cambiar actitud')}</button></div>`,false)}
- if(t==='p'){const x=(g.places||[]).find(y=>y.id===id);if(!x)return;
-  return sheet(`<h2>${esc(x.name)}</h2>${x.text?`<p>${esc(x.text)}</p>`:''}<p class="small">${x.visits?tx(`Visited ${x.visits}×`,`Visitado ${x.visits}×`):''}</p>${mem(x)}${ment}<div class="row" style="margin-top:14px"><button class="btn blue" data-goto="${x.id}">${tx('Go there','Ir allí')}</button></div>`,false)}
+ if(t==='p'){const x=(g.places||[]).find(y=>y.id===id);if(!x)return;if(!x.sense){ensurePlace(g,x);save()}
+  const sn=x.sense?`<p class="small"><b>${tx('Atmosphere','Ambiente')}:</b> ${esc(up(x.sense.sight))}. ${esc(up(x.sense.sound))}. ${x.sense.smell?esc(up(x.sense.smell))+'.':''}</p>`:'';
+  const ft=(x.feats||[]).length?`<h3>${tx('Notable details','Detalles notables')}</h3><div class="row">${x.feats.map(f=>`<button class="btn ghost" data-insp="${esc(f)}" style="min-height:36px;font-size:14px">${esc(up(f))}</button>`).join('')}</div>`:'';
+  return sheet(`<h2>${esc(x.name)}</h2>${x.state?`<p><span class="pill">${esc(x.state)}</span></p>`:''}${x.text?`<p>${esc(x.text)}</p>`:''}${sn}${ft}<p class="small" style="margin-top:8px">${x.visits?tx(`Visited ${x.visits}×`,`Visitado ${x.visits}×`):''}</p>${mem(x)}${ment}<div class="row" style="margin-top:14px"><button class="btn blue" data-goto="${x.id}">${tx('Go there','Ir allí')}</button></div>`,false)}
  const th=g.threads.find(y=>y.id===id);if(!th)return;
- sheet(`<h2>${tx('Thread','Hilo')}</h2><p style="font-size:18px">${esc(th.text)}</p><p class="small">${th.done?tx('Resolved','Resuelto'):tx('Open','Abierto')+' · '+tx('progress','avance')+` ${th.p||0}/${TMAX}`+pips6(th.p)}</p>${ment}<div class="row" style="margin-top:14px">${th.done?'':`<button class="btn blue" data-chase="${th.id}">${tx('Chase it','Seguirlo')}</button>`}<button class="btn ghost" data-th="${th.id}" data-a="done">${th.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button></div>`,false)}
+ const cl=(g.clues||[]).filter(x=>x.tid===th.id);
+ const clH=cl.length?`<h3>${tx('Clues','Pistas')}</h3><ul class="list">${cl.map(x=>`<li><span class="tx">${esc(x.text)}</span></li>`).join('')}</ul>`:'';
+ sheet(`<h2>${tx('Thread','Hilo')}</h2><p style="font-size:18px">${esc(th.text)}</p><p class="small">${th.done?tx('Resolved','Resuelto'):tx('Open','Abierto')+' · '+tx('progress','avance')+` ${th.p||0}/${TMAX}`+pips6(th.p)}</p>${clH}${ment}<div class="row" style="margin-top:14px">${th.done?'':`<button class="btn blue" data-chase="${th.id}">${tx('Chase it','Seguirlo')}</button>`}<button class="btn ghost" data-th="${th.id}" data-a="done">${th.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button></div>`,false)}
 
 /* ---------- the story engine: callbacks, voices, readings, pacing (Pocket Loner's own, CC BY-SA 4.0) ----------
    Its words live in src/engine/*.json (see the README there): pools of templates with {slots} and {#symbols}. */
 const ENG=JSON.parse(document.getElementById('engine').textContent||'{}');
 const LX=()=>ES()?1:0;
 const fill=(t,o)=>t.replace(/\{(\w+)\}/g,(m,k)=>o[k]??m).replace(/([?!][”»"]?)[?.]/g,'$1');
-const qt=t=>{t=String(t).replace(/^(Use what you know|Usa lo que sabes): /,'');return tx(`“${t}”`,`«${t}»`)};
+/* A thread quoted inside a sentence: without the game's own prefixes, and with any quote inside it turned into an inner quote. */
+const thPlain=t=>String(t||'').replace(/^(Use what you know|Usa lo que sabes|Deal with the fallout|Afronta las consecuencias): /,'');
+const qt=t=>{t=thPlain(t);t=ES()?t.replace(/[«»]/g,m=>m==='«'?'“':'”'):t.replace(/[“”]/g,m=>m==='“'?'‘':'’');return tx(`“${t}”`,`«${t}»`)};
 const up=t=>String(t??'').replace(/^\p{Ll}/u,m=>m.toUpperCase());
 const lcFirst=t=>String(t||'').replace(/^\p{Lu}(?!\p{Lu})/u,c=>c.toLowerCase());
 const openTh=g=>(g.threads||[]).filter(t=>!t.done);
@@ -763,7 +851,7 @@ const famOf=g=>PK[g?.pack]?.family||'';
 const facS=n=>{const a=art(n);return ES()&&/^(los|las) /i.test(a)?'la facción de '+a:a};
 const midS=t=>String(t||'').replace(/^(A|An|The|Some|Un|Una|Unos|Unas|El|La|Los|Las|Algún|Alguna) /,m=>m.toLowerCase());
 /* A found thing with its article. */
-const withArt=t=>{t=lcFirst(untitle(String(t||'').trim().replace(/\.$/,'')));if(/^(a|an|the|some|\d+|un|una|unos|unas|el|la|los|las|\p{Lu})/u.test(t))return t;if(!ES()&&/(^|\s)(equipment|gear|supplies|clothing|ammunition|food|water|rations|money|medicine|evidence|information|research|machinery|luggage|jewelry|jewellery|furniture|cash)(\s|,|$)/i.test(t.split(/ (with|of|from|for|that|which) /)[0]))return 'some '+t;return ES()?(/a$|ión$|dad$/.test(t.split(/[ ,]/)[0])?'una ':'un ')+t:(/^[aeiou]/i.test(t)?'an ':'a ')+t};
+const withArt=t=>{t=lcFirst(untitle(String(t||'').trim().replace(/\.$/,'')));if(/^((a|an|the|some|un|una|unos|unas|el|la|los|las)(?!\p{L})|\d|\p{Lu})/u.test(t))return t;if(!ES()&&/(^|\s)(equipment|gear|supplies|clothing|ammunition|food|water|rations|money|medicine|evidence|information|research|machinery|luggage|jewelry|jewellery|furniture|cash)(\s|,|$)/i.test(t.split(/ (with|of|from|for|that|which) /)[0]))return 'some '+t;return ES()?(/a$|ión$|dad$/.test(t.split(/[ ,]/)[0])?'una ':'un ')+t:(/^([aeiou]|h(?:eir|our|onest|onou?r))/i.test(t)&&!/^(uni|use|usu|uto|eu|one\b)/i.test(t)?'an ':'a ')+t};
 const EK=g=>LANG()+'/'+(g?.pack||'')+'|';
 function mergeW(a,b){const o=Array.isArray(a)?[...a]:{...a};for(const[k,v]of Object.entries(b||{}))o[k]=Array.isArray(v)?[...(o[k]||[]),...v]:v&&typeof v==='object'?mergeW(o[k]||{},v):v;return o}
 /* The pools for this story: core words, plus its genre family's and its pack's, in the current language. */
@@ -846,7 +934,7 @@ function talkLine(g,c,q=''){
  if(c.att==='ally'&&rnd(2)){const hi=deal(g,EK(g)+'l:ally',lines.ally||[]);if(hi)line=finish(expand(g,hi,slot))+' '+line}
  return line}
 function doTalk(id,q){const c=G().cast.find(x=>x.id===id);if(!c)return;closeSheet();
- act('',g=>{const cc=g.cast.find(x=>x.id===id),v=voiceOf(cc),line=talkLine(g,cc,q);push(g,{k:'talk',q:q||'',who:cc.name,wid:cc.id,style:v.style,habit:v.habit,line});remember(g,cc,tx(`Said: “${line}”`,`Dijo: «${line}»`));toastMsg=cc.name});
+ act('',g=>{const cc=g.cast.find(x=>x.id===id);pushTalk(g,cc,q||'');toastMsg=cc.name});
  $('#txt').value='';oqMode();fit()}
 function revealSecret(g,c,e){if(!c||c.secretKnown)return;const v=voiceOf(c);c.secretKnown=1;
  const text=`${c.name} ${v.secret}`;g.threads.push({id:uid(),text:tx(`Use what you know: ${text}`,`Usa lo que sabes: ${text}`),done:false});if(e)e.sec=text;remember(g,c,tx(`You learned their secret: ${v.secret}`,`Descubriste su secreto: ${v.secret}`))}
@@ -860,12 +948,21 @@ function findItem(g){const p=PK[g.pack],t=p?.traits?.gear&&findT(p,p.traits.gear
 /* Readings: concrete ways to take a "but" or an "and", built from the scene. Each one changes the state when chosen. */
 /* A reading's words: from the pool for its key, or the built-in sentence. Readings are buttons: no final stop. */
 function say(g,key,o,en,es){const t=deal(g,EK(g)+'r:'+key,W(g).reads?.[key]||[])||tx(en,es);return finish(expand(g,t,k=>o[k]??null)).replace(/(?<!\.)\.$/,'')}
-function readOpts(g,e,target){
+function readOpts(g,e,target,pr){
  if(g.conf||!/_and|_but/.test(e.out))return null;
- const sc=[...g.log].reverse().find(x=>x.k==='scene'),c=target||(sc?.wid&&g.cast.find(x=>x.id===sc.wid)),w=c?.name,
+ const sc=[...g.log].reverse().find(x=>x.k==='scene'),c=target||(sc?.wid&&g.cast.find(x=>x.id===sc.wid)),w=c?.name,dom=pr?.domain||e.dom||'general',pl=scenePlace(g),
   cl=(g.clocks||[]).find(x=>x.cid===c?.id)||((g.clocks||[]).length?pick(g.clocks):null),gear=gearList(g),th=openTh(g),trk=(g.tracks||[]).filter(t=>t.v>0),conds=g.conds||[],L=LX();
  const O=[],add=(t,fx)=>O.push({t,fx});
  const cond=pick(CONDS.slice(0,6)),cn=cond[L];
+ // domain-tailored first option so rolls feel grounded in what you actually tried
+ if(!e.qw){
+  if(e.out==='yes_and'&&(dom==='investigate'||dom==='arcane')){const det=synthDetail(g,'clue',{who:c,place:pl,focus:pr?.focus});add(tx(`Uncover a real clue: ${short(det)}`,`Descubres una pista real: ${short(det)}`),{clue:det,tid:th[0]?.id||''})}
+  else if(e.out==='yes_and'&&dom==='social'&&c&&c.kind!=='faction'){add(tx(`${w} opens up and trusts you more`,`${w} se abre y confía más en ti`),{trust:c.id,d:2})}
+  else if(e.out==='yes_but'&&dom==='stealth'&&pl){add(tx(`You leave a trace: ${pl.name} is now watched`,`Dejas rastro: ${pl.name} queda bajo vigilancia`),{pstate:pl.id,v:tx('watched','bajo vigilancia')})}
+  else if(e.out==='yes_but'&&dom==='social'&&c&&c.kind!=='faction'){add(tx(`${w} agrees, but remembers what you owe`,`${w} acepta, pero recordará lo que le debes`),{trust:c.id,d:-1,mem:c.id})}
+  else if(e.out==='no_but'&&dom==='investigate'){const det=synthDetail(g,'clue',{who:c,place:pl,focus:pr?.focus});add(tx(`You still spot a clue: ${short(det)}`,`Aun así ves una pista: ${short(det)}`),{clue:det,tid:th[0]?.id||''})}
+  else if(e.out==='no_and'&&dom==='stealth'&&pl){add(tx(`Cover blown: ${pl.name} goes on edge`,`Te descubren: ${pl.name} se pone en alerta`),{pstate:pl.id,v:tx('on edge','en alerta')})}
+ }
  if(e.qw){
   const ws=(key,o,en,es)=>say(g,'w.'+key,o,en,es),who=c&&c.kind!=='faction';
   if(e.out==='yes_and'){
@@ -937,7 +1034,10 @@ function applyFx(g,fx,e){const cast=id=>g.cast.find(x=>x.id===id);let msg='';
  if(fx.adv){ui.stance=1;ui.tag=null;msg=tx('Your next roll has advantage','Tu próxima tirada tiene ventaja')}
  if(fx.trouble){push(g,{k:'roll',title:tx('New trouble','Problema nuevo'),roll:'',text:fx.trouble});msg=tx('New trouble','Problema nuevo')}
  if(fx.trk){const t=(g.tracks||[]).find(x=>x.id===fx.trk);if(t){t.v=Math.max(0,t.v+fx.d);msg=`${t.name}: ${t.v}${t.max?'/'+t.max:''}`}}
- if(fx.why){const r=openAnswer(g,'why');push(g,{k:'open',q:e?.qw?tx('Why not?','¿Por qué no?'):tx('Why did it fail?','¿Por qué ha fallado?'),kind:'why',...r});msg=r.a}
+ if(fx.clue){const cl=addClue(g,fx.clue,{tid:fx.tid,wid:fx.wid,pid:fx.pid});msg=cl?tx('Clue recorded','Pista guardada'):tx('Already noted','Ya anotado')}
+ if(fx.trust){const c=cast(fx.trust);if(c){c.chat??={trust:0,mood:'',turns:0,asked:[]};c.chat.trust=Math.max(-3,Math.min(3,(c.chat.trust||0)+(fx.d||0)));if(c.chat.trust>=2&&c.att==='neutral')c.att='ally';if(c.chat.trust<=-2&&c.att==='neutral')c.att='enemy';msg=tx(`${c.name}’s trust shifts`,`Cambia la confianza de ${c.name}`)}}
+ if(fx.pstate){const pl=(g.places||[]).find(x=>x.id===fx.pstate);if(pl){pl.state=fx.v;msg=`${pl.name}: ${fx.v}`}}
+ if(fx.why){const r=openAnswer(g,'why',e?.q||'');push(g,{k:'open',q:e?.qw?tx('Why not?','¿Por qué no?'):tx('Why did it fail?','¿Por qué ha fallado?'),kind:'why',...r});msg=r.a}
  return msg}
 
 /* Pacing: tension rises with bad results and falls with good ones; threads gather progress toward a revelation, then a climax. */
@@ -946,6 +1046,474 @@ function tprog(g,t,n){if(t.done)return'';t.p=Math.min(TMAX,(t.p||0)+n);return tx
 const pips6=p=>`<span class="pips6" aria-label="${p||0}/${TMAX}">${Array.from({length:TMAX},(_,i)=>`<i class="${i<(p||0)?'on':''}"></i>`).join('')}</span>`;
 function tense(g,out){const d={yes_and:-1,yes:-1,no:1,no_and:1}[out]||0;g.tension=Math.max(1,Math.min(9,(g.tension??4)+d))}
 function beatThread(g){const th=openTh(g);return th.find(t=>(t.p||0)>=TMAX&&!t.climax)||th.find(t=>(t.p||0)>=3&&!t.rev)||null}
+
+/* ---------- virtual GM: dynamic pack miner, world graph, bilingual NLU, stateful NPCs & responsive narration ---------- */
+/* The responsive GM is set per story: new stories start with it on; stories from before it existed stay a quiet journal until you switch it on. */
+const GM_ON=()=>G()?.gm===true;
+const setGM=on=>{const g=G();if(g){g.gm=on;save()}};
+const gmData=g=>W(g).gm||{};
+const gmSym=(g,k)=>finish(expand(g,`{#${k}}`,()=>null));
+/* lower-case a detail's first letter to put it mid-sentence, unless it starts with a name ("Margaret Derby fears…") */
+const lcKeep=(g,t)=>[...g.cast,...(g.places||[])].some(x=>x.name&&String(t||'').startsWith(x.name))?t:lcFirst(t);
+
+/* Dynamic Pack Miner: indexes the active pack's tables and lore sections once per pack/language so scenes,
+   inspections, clues, lore, and dialogue draw from the pack's entire vocabulary without repeating. */
+const PM_CACHE={};
+const PM_RULES=/\b(roll|d6|d66|luck|advantage|disadvantage|oracle|twist counter|table|protagonist|scene|conflict|tags?|meter|tirada|suerte|ventaja|desventaja|oráculo|tabla|escena|etiqueta)\b/i;
+function packMine(p){
+ if(!p)return{item:[],creature:[],clue:[],faction:[],lore:[]};
+ const ck=LANG()+'/'+p.key;if(PM_CACHE[ck])return PM_CACHE[ck];
+ const M={item:[],creature:[],clue:[],faction:[],lore:[]};
+ const add=(arr,t)=>{for(const r of t.rows||[])if(r[2])arr.push(r[2])};
+ for(const t of p.tables||[]){
+  const nm=String(t.en||t.name||'');
+  if(/gear|item|loot|artifact|artefact|weapon|relic|treasure|trinket|equip|tool|tech|gadget|cyber|cargo|object/i.test(nm))add(M.item,t);
+  else if(/monster|creature|beast|threat|foe|enemy|enemies|horror|anomal|adversar|villain|bandit|guard|pirate|alien|undead/i.test(nm))add(M.creature,t);
+  else if(/clue|secret|rumou?r|mystery|omen|discover|hook|lead|twist|prophec|artifact|evidence|plot|complicat/i.test(nm))add(M.clue,t);
+  else if(/faction|guild|cult|corp|gang|house|order|syndicate|clan|empire|group|org|society/i.test(nm))add(M.faction,t);
+ }
+ for(const s of p.sections||[]){
+  if(/how to|rules|creation|character|making|oracle|twist|conflict|luck|reglas|creación|personaje|oráculo|conflicto/i.test(s.name||''))continue;
+  for(const raw of String(s.text||'').replace(/[#*_`>|]/g,' ').split(/(?<=[.!?])\s+/)){
+   const l=raw.replace(/\s+/g,' ').trim();
+   if(l.length>=32&&l.length<=155&&!PM_RULES.test(l)&&!/^\d/.test(l))M.lore.push(l);
+  }
+ }
+ return PM_CACHE[ck]=M;
+}
+function minePick(g,bucket){
+ const p=PK[g.pack],M=packMine(p),arr=M[bucket]||[];
+ if(arr.length)return deal(g,EK(g)+'pm:'+bucket,arr);
+ const{kin}=sources(g);
+ for(const q of kin){const ka=packMine(q)[bucket]||[];if(ka.length)return deal(g,EK(g)+'pmk:'+q.key+':'+bucket,ka)}
+ return'';
+}
+/* Recurring motifs from the player's own journal notes so the world echoes your own inventions. */
+const STOP_W=new Set('about,after,again,against,almost,along,already,also,always,another,around,away,back,because,been,before,behind,being,below,between,both,came,come,could,down,each,even,every,find,first,found,from,give,goes,going,gone,good,hand,hands,have,head,hear,here,into,just,keep,kept,know,last,left,like,little,long,look,looked,looking,made,make,many,might,more,most,move,much,must,name,near,need,never,next,night,nothing,once,only,open,other,over,part,past,place,pull,push,quiet,right,room,said,same,says,seen,seems,should,side,since,some,someone,something,still,stood,such,take,tell,than,that,their,them,then,there,these,they,thing,things,think,this,those,though,through,time,told,took,toward,turn,turned,under,until,upon,very,voice,wait,walk,want,wants,watch,water,well,went,were,what,when,where,which,while,white,will,with,without,word,words,work,would,your,abre,ahora,algo,alguien,allí,antes,aquí,aunque,bajo,bien,buen,busca,cada,casi,cerca,como,cómo,contra,cosa,cosas,creo,cuando,cuándo,decir,desde,después,dice,dijo,donde,dónde,ellas,ellos,entre,está,estaba,están,estar,este,esto,hace,hacer,hacia,hasta,hecho,igual,lado,lejos,luego,lugar,mano,manos,más,menos,mientras,mira,mismo,mucho,nada,nadie,noche,nosotros,nuevo,nunca,ojos,otra,otro,para,parece,parte,pasa,paso,pero,poco,poder,porque,primero,puede,puedo,pues,quien,quién,quiere,quiero,sabe,saber,salir,seguro,siempre,sigue,sobre,solo,sólo,somos,suyo,también,tampoco,tanto,tengo,tiene,tiempo,toda,todo,todos,tras,través,unas,unos,vamos,veces,venir,verdad,vista,volver,vuelve'.split(','));
+function storyMotifs(g){
+ const counts={};
+ for(const e of g.log.filter(x=>x.k==='note').slice(-18)){
+  for(const w of plain(e.text).toLowerCase().split(/[^\p{L}]+/u)){
+   if(w.length>=4&&!STOP_W.has(w))counts[w]=(counts[w]||0)+1;
+  }
+ }
+ return Object.entries(counts).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).slice(0,10).map(x=>x[0]);
+}
+
+/* World Graph: persistent place anatomy, directed NPC/faction relationships, clues, and canon lore. */
+function sceneOf(g){return[...g.log].reverse().find(x=>x.k==='scene')||null}
+function scenePlace(g){const sc=sceneOf(g);return(sc?.pid&&(g.places||[]).find(x=>x.id===sc.pid))||(g.places||[])[(g.places||[]).length-1]||null}
+function sceneNPC(g){const sc=sceneOf(g);return(sc?.wid&&g.cast.find(x=>x.id===sc.wid))||null}
+function ensurePlace(g,pl){
+ if(!pl)return null;
+ // made once, in the language of the moment, and kept: like what you wrote, a place's details don't change with the language
+ if(!pl.sense){
+  pl.sense={sight:lcFirst(gmSym(g,'gm_sight')),sound:lcFirst(gmSym(g,'gm_sound')),smell:lcFirst(gmSym(g,'gm_smell'))};
+  const f1=lcFirst(gmSym(g,'gm_feature')),f2=lcFirst(gmSym(g,'gm_feature')),ex=lcFirst(gmSym(g,'gm_exit'));
+  pl.feats=[...new Set([f1,f2,ex].filter(Boolean))];
+ }
+ return pl;
+}
+function ensureRel(g,c){
+ g.rels??=[];
+ if(!c||g.cast.length<2)return null;
+ const has=g.rels.some(r=>r.a===c.id||r.b===c.id);
+ if(has)return g.rels.find(r=>r.a===c.id||r.b===c.id);
+ const others=g.cast.filter(x=>x.id!==c.id);if(!others.length)return null;
+ const o=pick(others),pool=gmData(g).rels||[];if(!pool.length)return null;
+ const r={id:uid(),a:c.id,b:o.id,r:rnd(pool.length)};
+ g.rels.push(r);return r;
+}
+function relsOf(g,id){return(g.rels||[]).filter(r=>r.a===id||r.b===id)}
+function relText(g,rel,fromId){
+ const pool=gmData(g).rels||[];if(!pool.length)return'';
+ const pair=pool[rel.r%pool.length],a=g.cast.find(x=>x.id===rel.a),b=g.cast.find(x=>x.id===rel.b);
+ if(!a||!b)return'';
+ if(fromId===rel.b)return`${b.name} ${pair[1]} ${a.name}`;
+ return`${a.name} ${pair[0]} ${b.name}`;
+}
+function addClue(g,text,opt={}){
+ g.clues??=[];text=finish(text).replace(/\.$/,'');if(!text)return null;
+ if(g.clues.some(x=>x.text.toLowerCase()===text.toLowerCase()))return null;
+ const th=opt.tid?g.threads.find(t=>t.id===opt.tid):openTh(g)[0]||null;
+ const cl={id:uid(),text,tid:th?.id||'',wid:opt.wid||'',pid:opt.pid||scenePlace(g)?.id||'',scene:g.scene||0};
+ g.clues.push(cl);
+ if(th&&th.cs!==g.scene){th.cs=g.scene;tprog(g,th,1)}
+ return cl;
+}
+function addLore(g,topic,text){
+ g.lore??=[];topic=String(topic||'').trim();text=finish(text);
+ if(!topic||!text)return null;
+ const old=g.lore.find(x=>x.topic.toLowerCase()===topic.toLowerCase());
+ if(old){if(!old.text.includes(text))old.text+=' '+text;return old}
+ const lr={id:uid(),topic,text,scene:g.scene||0};g.lore.push(lr);return lr;
+}
+
+/* Bilingual NLU & Intent Parser: understands natural English & Spanish actions, dialogue, inspection,
+   movement, lore queries, speech acts, action domains, and target noun phrases. */
+/* rxW: English words match whole; Spanish stems must start a word (so "ment" never fires inside "basement"),
+   and a stem ending in "!" must also end one. */
+const rxW=(en,es)=>new RegExp((en?`\\b(?:${en})\\b`:'')+(en&&es.length?'|':'')+(es.length?`(?<!\\p{L})(?:${es.map(x=>x.endsWith('!')?x.slice(0,-1)+'(?!\\p{L})':x).join('|')})`:''),'iu');
+const DOM_RX=[
+ ['stealth',rxW('sneak|creep|hide|slip|shadow|stealth|quietly|unseen|unnoticed|duck|tiptoe|blend|ambush|pickpocket|tail',['escond','ocult','colar','cuelo!','sigilo','sin que me vean','escabull','agach'])],
+ ['combat',rxW('fight|attack|strike|slash|shoot|stab|punch|dodge|block|parry|grapple|charge|duel|kill|defend|throw|fire at|swing|tackle|subdue',['atac','golpe','golpeo!','dispar[oaé]','esquiv','bloqueo!','bloquear','pelea','peleo!','luch','apuñal','derrib','defiend','defender','placo!','placar','empuj'])],
+ ['social',rxW('persuade|convince|bluff|lie|deceive|bribe|bargain|haggle|threaten|intimidate|charm|flatter|plead|beg|negotiate|calm|talk .+ down|interrogate|question|ask .+ for',['convenc','persuad','engañ','miento!','mentir','farol','soborn','negoci','regate','amenaz','intimid','seduc','suplic','ruego!','rogar','interrog','calmo!','calmar','tranquiliz'])],
+ ['investigate',rxW('search|investigate|examine|inspect|study|clue|track|deduce|decipher|translate|decode|read|analyze|notice|spot|scan|forensic|autopsy|trace',['investig','examin','inspeccion','pista','rastr','descifr','traduc','deduzc','deducir','analiz','registr','busco!','buscar','observ','leo (?:el|la|los|las|un|una)','leer'])],
+ ['arcane',rxW('cast|spell|ritual|magic|enchant|summon|banish|ward|curse|hex|channel|psychic|hack|decrypt|bypass|jack in|override|uplink|neural|cyber|drone|psi',['hechiz','conjur','ritual','magia','invoc','maldici','psíquic','hacke','piratear','pirateo!','implante'])],
+ ['craft',rxW('pick the lock|lockpick|unlock|pry|force open|repair|fix|build|rig|hotwire|disarm|defuse|craft|forge|mend|splice|jam|sabotage|break open',['cerradura','ganzúa','forzar','fuerzo!','repar[oaé]','reparar','arregl','desactiv','sabote','hacer un puente','abrir a la fuerza','palanca'])],
+ ['survival',rxW('climb|jump|leap|swim|run|outrun|flee|escape|chase|endure|brace|weather|navigate|shelter|heal|treat|bandag|forage|hunt|ride|pilot|steer|drive',['escalo!','escalar','salto!','saltar','nado!','nadar','corro!','correr','huir','huyo!','escap','persig','persegu','aguant','resisto!','resistir','refugi','curar','curo!','vendar','vendo la','naveg','piloto!','pilotar','conduzco!','conducir','cabalg'])]
+];
+const SPEECH_RX=[
+ ['threat',rxW("threaten|warn|intimidate|or else|kill you|hurt you|hand it over|don't test me|shut up|back off|draw my|point my",['amenaz','intimid','o si no','te mato!','entrégalo','cállate','apunto con','saco mi'])],
+ ['bargain',rxW('offer|deal|trade|bribe|pay|coin|credits|gold|price|exchange|favor|favour|split|hire|buy|sell|what do you want',['trato!','ofrezc','soborn','pago!','pagar','te pago','moneda','crédito','oro!','precio','cambio!','a cambio','favor','contrat','compro!','comprar','vendo!','vender','qué quieres'])],
+ ['accuse',rxW('accuse|lied|lying|betray|you killed|you stole|you took|you know|you were there|admit|confess|guilty|your fault|cover up',['acus','mientes!','mentiste','traicion','robaste','mataste','confiesa','admite','culpa','estabas allí'])],
+ ['deceive',rxW('lie|bluff|pretend|claim|fake|make up|tell .+ that i am|disguise|forge',['miento!','engañ','finjo!','farol','me hago pasar','invento!'])],
+ ['comfort',rxW("comfort|reassure|thank|apologize|sorry|help you|trust me|you're safe|you are safe|calm down|promise|here to help|are you okay|tend to",['consuel','tranquil','gracias','perdón','lo siento','ayudarte','confía','a salvo','prometo','estás bien'])],
+ ['persuade',rxW('persuade|convince|please|beg|plead|appeal|reason with|need your help|listen to me|hear me out|we have to|for the sake',['convenc','persuad','por favor','suplic','escúchame','necesito tu ayuda','razona'])],
+ ['farewell',rxW('goodbye|farewell|see you|gotta go|have to leave|walk away|take my leave|bye',['adiós','hasta luego','me voy!','me marcho','nos vemos'])],
+ ['greet',/^\s*[“"«']?\s*(hi|hello|hey|greetings|good evening|good morning|hola|buenas|saludos)(?!\p{L})/iu],
+ ['ask_info',/[?¿]|^\s*(ask|question|inquire|what|who|where|why|how|tell me|do you know)\b|\b(ask)\b|(?<!\p{L})(pregunt|dime(?!\p{L})|sabes(?!\p{L})|cuéntame|qué(?!\p{L})|quién|dónde|por qué|cómo(?!\p{L}))/iu]
+];
+function extractFocus(raw){
+ const s=plain(raw).replace(/[“"«][^”"»]*[”"»]/g,' ').trim();
+ const pats=[
+  /\b(?:examine|inspect|study|check|look at|look inside|look in|look under|peer into|read|open|search|rummage through|unlock|pry open|touch|grab|take|follow|approach|enter|head (?:down |up |back |over )?(?:to|into)|go (?:down |up |back )?(?:to|into)|walk (?:down |up )?(?:to|into)|climb (?:up |down )?|return to|know about|remember about|tell me about|listen to|listen at|inside|behind|under|beneath|about|into|in|on|within)\s+((?:the |a |an |this |that |my |his |her |their )?[a-z][\w' -]{2,34}?)(?=[.,;!?]|\s+(?:and|but|for|with|to|from|while|before|after|because|so|in order|quietly|carefully)\b|$)/i,
+  /\b(?:examino|inspecciono|observo|miro|leo|abro|registro|busco en|rebusco en|toco|cojo|sigo|me acerco a|entro en|voy (?:hacia|a)|camino hacia|bajo a|bajo al|subo a|subo al|vuelvo a|vuelvo al|sé sobre|recuerdo de|háblame de|escucho en|escucho|dentro del|dentro de|detrás del|detrás de|bajo|sobre|en)\s+((?:el |la |los |las |un |una |este |esta |ese |esa |mi )?[\p{L}][\p{L}' -]{2,34}?)(?=[.,;!?]|\s+(?:y|pero|para|con|desde|mientras|antes|después|porque|sin|en busca)\b|$)/iu
+ ];
+ for(const re of pats){const m=re.exec(s);if(m){let f=m[1].trim().replace(/\s+/g,' ');
+  if(ES()&&/\b(del|al)\s*$/i.test(m[0].slice(0,m[0].length-m[1].length))&&!/^(el|la|los|las|un|una)\s/i.test(f))f='el '+f;
+  f=f.replace(/^al\s+/i,'el ').replace(/^del\s+/i,'el ');
+  if(f.length>=2&&!/^(it|them|him|her|me|us|here|there|around|esto|eso|aquí|allí|algo|nada|busca)$/i.test(f))return f}}
+ return'';
+}
+function placeIn(g,q){
+ const lq=plain(q).toLowerCase();
+ return(g.places||[]).slice().sort((a,b)=>b.name.length-a.name.length).find(p=>p.name.length>=4&&lq.includes(p.name.toLowerCase()))||null;
+}
+function threadIn(g,q){
+ const lq=plain(q).toLowerCase();
+ return openTh(g).find(t=>sigWords(t.text).filter(w=>lq.includes(w)).length>=2)||null;
+}
+function parseInput(g,raw){
+ const text=String(raw||'').trim(),pText=plain(text),low=pText.toLowerCase();
+ const qm=/[“"«]([^”"»]{2,220})[”"»]/.exec(text)||/(?:^|\s)'([^']{4,180})'/.exec(text);
+ const quoted=qm?qm[1].trim():'';
+ const links=findLinks(g,text);
+ const lCast=links.find(l=>l.t==='c'&&l.id),lPlace=links.find(l=>l.t==='p'&&l.id),lThread=links.find(l=>l.t==='t'&&l.id);
+ const who=(lCast&&g.cast.find(c=>c.id===lCast.id))||castIn(g,pText)||null;
+ const place=(lPlace&&(g.places||[]).find(p=>p.id===lPlace.id))||placeIn(g,pText)||null;
+ const thread=(lThread&&g.threads.find(t=>t.id===lThread.id))||threadIn(g,pText)||null;
+ const focus=extractFocus(pText);
+ let domain='general';
+ for(const[d,re]of DOM_RX)if(re.test(low)){domain=d;break}
+ let speechAct=null;
+ const spSrc=quoted||pText;
+ for(const[a,re]of SPEECH_RX)if(re.test(spSrc)){speechAct=a;break}
+ const talkVerb=rxW('say|says|tell|ask|whisper|shout|call out|speak|reply|answer|warn|greet|thank|apologize|offer|bribe|threaten|accuse|confront|persuade|convince|lie to|bluff',['digo!','le digo','pregunto!','susurro!','grito!','hablo!','respondo!','contesto!','advierto','saludo!','ofrezco','soborno!','amenazo!','acuso!','convenzo!','miento a']);
+ const inspectVerb=rxW('examine|inspect|look at|look around|look closely|study|check|read|peer|observe|survey|describe|scan',['examino!','inspecciono!','miro!','observo!','estudio!','leo (?:el|la|los|las|un|una)','compruebo!','describ','echo un vistazo']);
+ const searchVerb=rxW('search|rummage|ransack|dig|open|unlock|loot|check inside|look inside|look under|look behind|pat down',['busco!','registro!','rebusco!','abro!','escudriño!','reviso']);
+ const listenVerb=rxW('listen|eavesdrop|hear|smell|sniff|sense|feel the air',['escucho!','oigo!','huelo!','presto oído','pego la oreja']);
+ const moveVerb=rxW('go (?:down |up |back )?(?:to|into)|head (?:down |up |back |over )?(?:to|into)|walk (?:down |up )?(?:to|into)|enter|step into|cross into|leave|exit|return to|travel to|climb|descend|follow|slip into|sneak into',['voy (?:al|a la|a los|a las|hacia)!','me dirijo','entro en','cruzo!','salgo!','vuelvo (?:al|a la)!','bajo (?:al|a la)!','subo (?:al|a la)!','me acerco a']);
+ const loreVerb=rxW('what do i know|do i remember|do i recall|recall|history of|lore|tell me about|what is the story',['qué sé (?:sobre|de)','recuerdo (?:algo )?(?:sobre|de)','historia de','háblame de','cuéntame sobre']);
+ let intent='quiet_note';
+ if(loreVerb.test(low))intent='lore';
+ else if(quoted||(talkVerb.test(low)&&(who||sceneNPC(g))))intent='dialogue';
+ else if(searchVerb.test(low))intent='search';
+ else if(listenVerb.test(low))intent='listen';
+ else if(inspectVerb.test(low))intent='inspect';
+ else if(moveVerb.test(low))intent='move';
+ else if(domain!=='general')intent='risky_action';
+ // open-question sub-intent
+ let openSub=openKind(pText);
+ if(!openSub&&/^(describe|tell me about|explain|what's|whats|háblame de|descríbeme|cuéntame)\b/i.test(low))openSub='what';
+ if(openSub==='what'){
+  // order matters: what you perceive or what is going on beats "what is in…", which only means contents for a container
+  if(rxW('letter|note|page|book|diary|journal|scroll|sign|message|inscription|writing|ledger|written|file|log|record|shard|say|says',['carta','nota!','notas!','página','libro','diario','pergamino','mensaje','inscripción','escrito','registro!','expediente','pone!','dice!']).test(low))openSub='what_text';
+  else if(rxW('weakness|flaw|fear|afraid|hide|hiding|secret|motive|want|plan|lever|leverage|soft spot',['debilidad','punto débil','miedo','teme!','temen!','oculta!','ocultan!','secreto','motivo','quiere!','quieren!','plan!','planes!']).test(low))openSub='what_weakness';
+  else if(rxW('see|hear|smell|feel|notice|look like|around|here|room|place|air|atmosphere',['veo!','ves!','oigo!','huelo!','siento!','noto!','hay aquí','alrededor','aspecto']).test(low))openSub='what_see';
+  else if(rxW('happen|happens|happening|next|going on|wrong',['pasa!','pasando','ocurre','sucede','está pasando']).test(low))openSub='what_happen';
+  else if(rxW('inside|in it|in there|pocket|chest|box|drawer|bag|crate|safe|locker|contain|contains|carry|carrying',['dentro','caja','cajón','bolsillo','cofre','bolsa','maleta','baúl','contiene','lleva!','llevan!']).test(low))openSub='what_contents';
+  else if(rxW('know|remember|recall|history|legend|rumou?r|reputation|origin|about',['sé!','sabe!','sabemos!','recuerdo!','historia','leyenda','rumor','origen','sobre!']).test(low))openSub='what_lore';
+ }
+ return{raw:text,plain:pText,low,quoted,who,place,thread,focus,domain,speechAct,intent,openSub};
+}
+
+/* Grounded detail synthesizer: draws from relationships, clues, threads, place anatomy, pack tables,
+   lore sections, clocks, lost gear, and the player's own recurring motifs. */
+function synthDetail(g,mode,ctx={}){
+ const pl=ensurePlace(g,ctx.place||scenePlace(g)),c=ctx.who||sceneNPC(g),th=openTh(g),cand=[];
+ const pushC=x=>{if(x&&typeof x==='string'){const t=finish(x).replace(/\.$/,'');if(t.length>=4)cand.push(lcKeep(g,t))}};
+ if(mode==='rel'||mode==='clue'||mode==='inspect'){
+  const rs=c?relsOf(g,c.id):(g.rels||[]);
+  if(rs.length){const r=pick(rs);const rt=relText(g,r,c?.id);if(rt)pushC(rt)}
+ }
+ if(th.length&&(mode==='clue'||mode==='inspect'||mode==='shift')){
+  const t=pick(th),clt=deal(g,EK(g)+'gm:clt',gmData(g).clues||[],x=>fits(x,storyCtx(g,{who:c}).has,{focus:!!ctx.focus}));
+  if(clt){const sc=storyCtx(g,{who:c});pushC(expand(g,clt,k=>k==='focus'?(ctx.focus||pl?.name||tx('it','esto')):sc.slot(k)))}
+  else pushC(tx(`a trace leading back to ${qt(t.text)}`,`un rastro que lleva de vuelta a ${qt(t.text)}`));
+ }
+ if(mode==='clue'||mode==='inspect'){
+  const pm=minePick(g,'clue');if(pm)pushC(short(pm));
+  const lm=minePick(g,'lore');if(lm&&mode==='inspect')pushC(lm);
+ }
+ if(mode==='search'||mode==='inspect'){
+  const it=minePick(g,'item');if(it)pushC(withArt(short(it)));
+  if(pl?.feats?.length)pushC(tx(`something tucked near ${pick(pl.feats)}`,`algo oculto cerca de ${pick(pl.feats)}`));
+ }
+ if(mode==='shift'||mode==='listen'){
+  const cl=(g.clocks||[]).filter(x=>x.seg>0);
+  if(cl.length){const k=pick(cl);pushC(tx(`word that ${facS(k.name)} is closer to ${lcFirst(k.goal)}`,`rumores de que ${facS(k.name)} está más cerca de ${lcFirst(k.goal)}`))}
+  const ru=catRoll(g,'quiet');if(ru?.text)pushC(short(ru.text));
+  const tr=catRoll(g,'trouble');if(tr?.text&&(g.tension??4)>=5)pushC(short(tr.text));
+ }
+ const mots=storyMotifs(g);
+ if(mots.length&&rnd(3)===0){const mw=pick(mots);pushC(tx(`a mark or whisper tied to “${mw}”`,`una marca o susurro ligado a «${mw}»`))}
+ if((g.lost||[]).length&&rnd(4)===0)pushC(tx(`a sign of your missing ${pick(g.lost)}`,`un rastro de tu ${pick(g.lost)}`));
+ if(!cand.length)pushC(gmSym(g,'gm_clue_form'));
+ return pick(cand);
+}
+
+/* Canon lore synthesizer: checks existing lore, clues, cast, places, and pack sections first;
+   if the topic is new, invents persistent canon and remembers it for the rest of the story. */
+function synthLore(g,topic){
+ const lt=String(topic||'').trim(),low=lt.toLowerCase();
+ const hit=(g.lore||[]).find(x=>x.topic.toLowerCase()===low||low.includes(x.topic.toLowerCase())||x.topic.toLowerCase().includes(low));
+ if(hit){
+  const extra=minePick(g,'lore')||synthDetail(g,'clue',{focus:lt});
+  return{known:true,text:hit.text+(extra&&!hit.text.includes(extra)?' '+tx('You also recall: ','También recuerdas: ')+up(extra)+'.':'')};
+ }
+ const p=PK[g.pack],M=packMine(p),ws=sigWords(lt);
+ const secHit=ws.length&&M.lore.find(s=>ws.some(w=>s.toLowerCase().includes(w)));
+ const cHit=g.cast.find(x=>x.name.toLowerCase().includes(low)||low.includes(x.name.toLowerCase()));
+ const pHit=(g.places||[]).find(x=>x.name.toLowerCase().includes(low)||low.includes(x.name.toLowerCase()));
+ const cDesc=cHit&&(tagOf(cHit,'concept')||tagOf(cHit,'goal')||relsOf(g,cHit.id).map(r=>relText(g,r,cHit.id)).join('; ')||String(cHit.tags||'').replace(/\b\w+:\s*/g,''));
+ let det=secHit||cDesc||(pHit&&pHit.text)||minePick(g,'lore')||synthDetail(g,'clue',{focus:lt});
+ if(det.length>140)det=snip(det);
+ const tpl=deal(g,EK(g)+'gm:lr',gmData(g).lore||[])||tx('People still speak softly of {focus}—they say {detail}.','Aún se habla en voz baja de {focus}: dicen que {detail}.');
+ const text=finish(expand(g,tpl,k=>({focus:lt,Focus:up(lt),detail:lcKeep(g,det),Detail:up(det)})[k]??null));
+ return{known:false,text};
+}
+
+/* Stateful multi-turn NPC conversation engine: tracks trust, mood, speech acts, world-graph knowledge,
+   persistent voice/habit, body language, follow-up questions, and interactive dialogue chips. */
+function npcMood(c){
+ const t=c.chat?.trust??0;
+ if(c.att==='enemy'||t<=-2)return tx('hostile','hostil');
+ if(t<0)return tx('wary','receloso');
+ if(c.att==='ally'||t>=2)return tx('trusting','confiado');
+ if(t>0)return tx('warming','abierto');
+ return tx('guarded','cauteloso');
+}
+/* first person of a third-person secret, clause by clause ("owes money… and hides it" → "owe money… and hide it") */
+const ME_EN={is:'am',"isn't":'am not',was:'was',has:'have',does:'do',"doesn't":"don't",goes:'go'};
+const ME_ES={tiene:'tengo',sabe:'sé',oye:'oigo',es:'soy',nació:'nací',hizo:'hice',vio:'vi',fue:'fui',está:'estoy',estuvo:'estuve',dio:'di',tuvo:'tuve',va:'voy',hace:'hago',puso:'puse',sale:'salgo',ve:'veo',pidió:'pedí',sigue:'sigo',sirvió:'serví',huye:'huyo',huyó:'huí',construyó:'construí',ha:'he',mantiene:'mantengo',dice:'digo',dijo:'dije',trajo:'traje',vino:'vine',viene:'vengo',quiso:'quise',pudo:'pude',puede:'puedo',supo:'supe',leyó:'leí',cayó:'caí',oyó:'oí',durmió:'dormí',murió:'morí',mintió:'mentí',sintió:'sentí',siente:'siento',cree:'creo',da:'doy',crio:'crie'};
+const NOTV_ES=/^(otra|otras|otro|otros|esta|esa|aquella|cada|toda|todas|alguna|ninguna|mucha|poca|misma|nuestra|grande|madre|padre|parte|gente|noche|tarde|calle|sangre|nombre|nadie|nunca|captura)$/;
+const SKIP_EN=/^(once|still|already|secretly|never|sometimes|often|quietly|really|also|always|only|even|just|privately|then|later)$/;
+const SKIP_ES=/^(le|les|lo|la|los|las|te|no|nunca|ni|ya|aún|también|todavía|siempre|solo|sólo|en|secreto|a|escondidas|veces|una|vez|algunas|noches|cada|noche|de|niño|niña|joven|antes|luego|después|siquiera|realidad|verdad)$/;
+const FEEL_ES=/^(da|dan|gusta|gustan|pesa|cuesta|duele|asusta|aterra|persigue|atormenta)$/;
+function meClause(w,es,later){
+ const inf=i=>{if(es&&/[aei]rse$/.test(w[i+1]||''))w[i+1]=w[i+1].slice(0,-2)+'me'};
+ for(let i=0;i<Math.min(w.length,5);i++){const x=w[i];
+  if(es){
+   if(x==='se'&&w[i+1]==='le'){w[i+1]='me';return}
+   if(x==='se'){if(!/^(lo|la|los|las)$/.test(w[i+1]||''))w[i]='me';continue}
+   if(x==='le'&&(FEEL_ES.test(w[i+1]||'')||/[^i]?[ae]n$/.test(w[i+1]||'')&&!ME_ES[w[i+1]])){w[i]='me';return}
+   if(SKIP_ES.test(x))continue;
+   if(later&&i===0&&NOTV_ES.test(x))return;
+   if(ME_ES[x]){w[i]=ME_ES[x];return inf(i)}
+   if(/(aba|ía)$/.test(x))return;
+   if(/ió$/.test(x)){w[i]=x.slice(0,-2)+'í';return inf(i)}
+   if(/ó$/.test(x)){const s=x.slice(0,-1);w[i]=(/c$/.test(s)?s.slice(0,-1)+'qu':/g$/.test(s)?s+'u':/z$/.test(s)?s.slice(0,-1)+'c':s)+'é';return inf(i)}
+   if(/gue$/.test(x)){w[i]=x.slice(0,-3)+'go';return inf(i)}
+   if(/ge$/.test(x)){w[i]=x.slice(0,-2)+'jo';return inf(i)}
+   if(/[aeiou]ce$/.test(x)){w[i]=x.slice(0,-2)+'zco';return inf(i)}
+   if(/[ae]$/.test(x)&&x.length>2){w[i]=x.slice(0,-1)+'o';return inf(i)}
+   return;
+  }else{
+   if(SKIP_EN.test(x))continue;
+   if(ME_EN[x]){w[i]=ME_EN[x];return}
+   if(/[^aeiou]ies$/.test(x)){w[i]=x.slice(0,-3)+'y';return}
+   if(/(ss|sh|ch|x|o)es$/.test(x)){w[i]=x.slice(0,-2);return}
+   if(/[^su']s$/.test(x)){w[i]=x.slice(0,-1);return}
+   return;
+  }}}
+function meSecret(t,es=ES()){
+ const s=String(t||'').trim().replace(/^\p{Lu}/u,c=>c.toLowerCase());
+ // later clauses only after a conjunction, so ", decades ago" is left alone
+ const parts=s.split(es?/((?<!busca),? y |,? pero )/:/(,? and |,? but )/);
+ let r=parts.map((p,i)=>{if(i%2)return p;const w=p.split(' ');meClause(w,es,i>0);return w.join(' ')}).join('');
+ r=es?r.replace(/(?<!\p{L})suy([oa])(?!\p{L})/gu,(m,a)=>'mí'+a).replace(/ de su vida/g,' de mi vida')
+  :r.replace(/\btheir own\b/g,'my own').replace(/\btheirs\b/g,'mine').replace(/\btheir\b/g,'my').replace(/\bthemselves\b/g,'myself');
+ return r}
+function converseNPC(g,c,raw=''){
+ ensureRel(g,c);
+ c.chat??={trust:c.att==='ally'?1:c.att==='enemy'?-1:0,mood:'',turns:0,asked:[],lastAct:''};
+ const pr=parseInput(g,raw),act=pr.speechAct||(raw?'ask_info':'greet'),pl=ensurePlace(g,scenePlace(g));
+ const dTrust={comfort:1,persuade:1,bargain:0,greet:0,ask_info:0,farewell:0,deceive:0,accuse:-1,threat:-1}[act]||0;
+ c.chat.trust=Math.max(-3,Math.min(3,(c.chat.trust||0)+dTrust));
+ c.chat.turns=(c.chat.turns||0)+1;c.chat.lastAct=act;c.chat.mood=npcMood(c);
+ const v=voiceOf(c,g),C2=storyCtx(g,{self:c}),others=g.cast.filter(y=>y.id!==c.id&&y.kind!=='faction');
+ const o=others.length?stale(others,g.scene).name:'';
+ // never their own secret as a topic, and threads go in quoted, without the game's prefixes
+ const okTh=t=>t&&!t.text.includes(c.name),th0=openTh(g).find(okTh);
+ const topic=(okTh(pr.thread)?qt(pr.thread.text):'')||pr.place?.name||(pr.who&&pr.who.id!==c.id?pr.who.name:'')||pr.focus||(th0?qt(th0.text):'')||pl?.name||tx('this','esto');
+ if(topic&&!c.chat.asked.includes(topic))c.chat.asked=c.chat.asked.concat(topic).slice(-8);
+ const want=tagOf(c,'wants')||tagOf(c,'goal')||draw(g,ANY,anyT('want'));
+ const det=synthDetail(g,act==='ask_info'||act==='accuse'?'clue':'rel',{who:c,place:pl,focus:topic});
+ const slot=s=>({topic:lcFirst(topic),Topic:up(topic),detail:det,Detail:up(det),want:lcFirst(want).replace(/^que le /,'que me '),x:lcFirst(topic),X:up(topic),o:o||tx('someone else','otra persona'),self:c.name,hero:g.hero.name||tx('friend','amigo'),place:pl?midS(pl.name):tx('this place','este lugar')})[s]??C2.slot(s);
+ const bodyKey=c.chat.trust>=1||c.att==='ally'?'gm_body_warm':c.chat.trust<=-1||c.att==='enemy'?'gm_body_cold':'gm_body';
+ const body=finish(`${c.name} ${lcFirst(gmSym(g,bodyKey))}.`);
+ let line='',clueOut='';
+ // 1. Grounded world-graph knowledge if asked directly about another cast member or known place
+ const relHit=pr.who&&pr.who.id!==c.id&&relsOf(g,c.id).find(r=>r.a===pr.who.id||r.b===pr.who.id);
+ if(relHit){
+  line=voiced(g,c,v,tx(`${pr.who.name}? Plain truth: ${relText(g,relHit,c.id)}. Don't repeat where you heard it.`,`¿${pr.who.name}? La verdad sin rodeos: ${relText(g,relHit,c.id)}. No digas quién te lo contó.`),slot);
+  clueOut=relText(g,relHit,c.id);
+ }else if(pr.place&&(pr.place.mem?.length||pr.place.state)){
+  const pm=pr.place.mem?.[pr.place.mem.length-1]?.text||pr.place.state;
+  line=voiced(g,c,v,tx(`${pr.place.name}? Last I heard: ${lcFirst(String(pm).replace(/\.$/,''))}. Watch yourself there.`,`¿${pr.place.name}? Lo último que supe: ${lcFirst(String(pm).replace(/\.$/,''))}. Ten cuidado allí.`),slot);
+ }else if((act==='accuse'||act==='comfort'||c.chat.trust>=2)&&!c.secretKnown&&c.kind!=='faction'&&rnd(3)===0){
+  revealSecret(g,c);
+  line=voiced(g,c,v,tx(`All right—keep your voice down. It's true: I ${meSecret(v.secret)}. Please don't ruin me.`,`Vale… baja la voz. Es verdad: ${meSecret(v.secret)}. Por favor, no me arruines.`),slot);
+ }else{
+  const spPool=gmData(g).speech?.[act]||[];
+  const useSp=spPool.length&&(raw||act!=='greet'||rnd(2));
+  if(useSp){
+   const tpl=deal(g,EK(g)+'gm:sp:'+act,spPool);
+   line=voiced(g,c,v,finish(expand(g,tpl,slot)),slot);
+   if(act==='ask_info'||act==='accuse')clueOut=det;
+  }else{
+   line=talkLine(g,c,raw);
+  }
+ }
+ // Follow-up prompt from the NPC on active turns so the dialogue pulls forward
+ let fup='';
+ if(act!=='farewell'&&rnd(10)<6){
+  const ft=deal(g,EK(g)+'gm:fup',gmData(g).speech?.followup||[]);
+  if(ft)fup=finish(expand(g,ft,slot));
+ }
+ // Contextual reply chips
+ const chips=[];
+ if(act==='threat'||act==='deceive'||act==='persuade'||act==='accuse'){
+  const rq=act==='threat'?tx(`Do I intimidate ${c.name}?`,`¿Consigo intimidar a ${c.name}?`):act==='deceive'?tx(`Does ${c.name} buy my lie?`,`¿Se traga ${c.name} mi mentira?`):act==='accuse'?tx(`Does ${c.name} crack under my accusation?`,`¿Se derrumba ${c.name} ante mi acusación?`):tx(`Do I convince ${c.name}?`,`¿Consigo convencer a ${c.name}?`);
+  chips.push({t:tx('Roll for it','Tirar por ello'),k:'roll',q:rq,o:{who:c.id,social:1}});
+ }
+ if(act!=='bargain')chips.push({t:tx(`Offer ${c.name} a deal`,`Ofrecer un trato a ${c.name}`),k:'draft',v:tx(`I offer @${c.name} a deal: `,`Le propongo un trato a @${c.name}: `)});
+ if(!c.secretKnown&&c.kind!=='faction')chips.push({t:tx('Press for their secret','Presionar por su secreto'),k:'roll',q:tx(`Does ${c.name} let their secret slip?`,`¿Deja escapar ${c.name} su secreto?`),o:{who:c.id,social:1}});
+ if(clueOut)chips.push({t:tx('Save as clue','Guardar pista'),k:'clue',v:clueOut,wid:c.id});
+ return{who:c.name,wid:c.id,style:v.style,habit:v.habit,mood:c.chat.mood,body,line,fup,chips:chips.slice(0,3)};
+}
+function pushTalk(g,c,q){
+ const r=converseNPC(g,c,q);
+ const e=push(g,{k:'talk',q:q||'',...r});
+ const lk=implicitLinks(g,e.line,[]);if(lk.length)e.links=lk;
+ remember(g,c,tx(`Said: “${snip(e.line)}”`,`Dijo: «${snip(e.line)}»`));
+ return e;
+}
+
+/* Intent-aware Oracle Narration: gives every roll a vivid in-world consequence beat tailored to
+   what the player actually tried (stealth, combat, social, investigate, arcane, survival, craft). */
+function narrateOracle(g,e,target,pr){
+ const dom=g.conf?'combat':(pr?.domain||'general');
+ const pool=gmData(g).oracle?.[dom]?.[e.out]||gmData(g).oracle?.general?.[e.out]||[];
+ if(!pool.length)return'';
+ const pl=ensurePlace(g,pr?.place||scenePlace(g)),c=target||pr?.who||sceneNPC(g);
+ const det=synthDetail(g,dom==='investigate'||dom==='arcane'?'clue':'shift',{who:c,place:pl,focus:pr?.focus});
+ const C2=storyCtx(g,{who:c});
+ const tpl=deal(g,EK(g)+'gm:or:'+dom+':'+e.out,pool);
+ return finish(expand(g,tpl,k=>k==='detail'?det:k==='Detail'?up(det):k==='focus'?(pr?.focus||pl?.name||''):C2.slot(k)));
+}
+
+/* Responsive GM Narration Engine: reads what you wrote and composes a crisp, grounded in-world
+   GM beat (sensory texture + causal link + contextual next-move chips), without hijacking your hero. */
+function gmCompose(g,raw,forceMode){
+ const pr=parseInput(g,raw),mode=forceMode||pr.intent;
+ const pl=ensurePlace(g,pr.place||scenePlace(g)),c=pr.who||sceneNPC(g);
+ const C2=storyCtx(g,{who:c}),th=openTh(g);
+ // Dialogue -> stateful NPC reply!
+ if(mode==='dialogue'&&!forceMode){
+  const speaker=c||(pl&&g.cast.find(x=>x.kind!=='faction'));
+  if(speaker&&speaker.kind!=='faction')return{asTalk:true,speaker,q:pr.quoted||raw};
+ }
+ const focus=pr.focus||(pl?.feats?.length?pick(pl.feats):'')||pl?.name||tx('your surroundings','lo que te rodea');
+ const detMode=mode==='search'?'search':mode==='inspect'||mode==='lore'?'clue':mode==='listen'||mode==='move'?'shift':'shift';
+ const det=synthDetail(g,detMode,{who:c,place:pl,focus});
+ const slot=k=>({focus:lcFirst(focus),Focus:up(focus),detail:det,Detail:up(det),place:pl?midS(pl.name):tx('this place','este lugar'),hero:g.hero.name||tx('you','tú')})[k]??C2.slot(k);
+ const chips=[];
+ let label=tx('The world responds','El mundo responde'),text='',sub='',clue='',item='';
+ if(mode==='lore'){
+  label=tx('What you recall','Lo que recuerdas');
+  const lr=synthLore(g,focus);text=lr.text;addLore(g,focus,text);
+  sub=lr.known?tx('From established lore','De lo ya sabido'):tx('Added to World Lore','Añadido a la historia del mundo');
+  chips.push({t:tx(`Ask about ${short(focus)}`,`Preguntar por ${short(focus)}`),k:'open',q:tx(`Who knows more about ${focus}?`,`¿Quién sabe más sobre ${focus}?`)});
+  if(c&&c.kind!=='faction')chips.push({t:tx(`Ask ${c.name}`,`Preguntar a ${c.name}`),k:'talk',id:c.id,q:tx(`What do you know about ${focus}?`,`¿Qué sabes sobre ${focus}?`)});
+ }else if(mode==='inspect'||mode==='search'||mode==='listen'){
+  label=mode==='search'?tx('What you turn up','Lo que encuentras'):mode==='listen'?tx('What you catch','Lo que captas'):tx('Closer look','Más de cerca');
+  const pool=gmData(g).react?.[mode]||gmData(g).react?.inspect||[];
+  const tpl=deal(g,EK(g)+'gm:re:'+mode,pool)||tx('Looking closer at {focus}: {detail}.','Al fijarte en {focus}: {detail}.');
+  text=finish(expand(g,tpl,slot));
+  clue=det;
+  chips.push({t:tx('Save as clue','Guardar pista'),k:'clue',v:det,wid:c?.id||'',pid:pl?.id||''});
+  if(mode==='search'){item=findItem(g);sub=tx(`Also spotted: ${item}`,`También ves: ${item}`);chips.push({t:tx(`Take ${item}`,`Coger ${item}`),k:'gain',v:item})}
+  else if(pl?.feats?.length){const other=pl.feats.find(f=>f.toLowerCase()!==focus.toLowerCase())||pl.feats[0];if(other)chips.push({t:tx(`Check ${short(other)}`,`Mirar ${short(other)}`),k:'act',v:tx(`I examine ${other}.`,`Examino ${other}.`)})}
+  chips.push({t:tx('Dig deeper (Roll)','Indagar más (Tirada)'),k:'roll',q:tx(`Do I uncover something hidden in ${focus}?`,`¿Descubro algo oculto en ${focus}?`),o:{thread:th[0]?.id||''}});
+ }else if(mode==='move'){
+  label=tx('New ground','Nuevo terreno');
+  const dest=pr.place||((g.places||[]).find(p=>focus&&p.name.toLowerCase().includes(focus.toLowerCase())));
+  const targetPl=dest?ensurePlace(g,dest):null;
+  if(targetPl){targetPl.seen=g.scene;targetPl.visits=(targetPl.visits||0)+1}
+  const pool=gmData(g).react?.move||[];
+  const tpl=deal(g,EK(g)+'gm:re:move',pool)||tx('You step into {focus}. {#gm_sight}, and {detail}.','Entras en {focus}. {#gm_sight}, y {detail}.');
+  text=finish(expand(g,tpl,k=>k==='focus'?(targetPl?targetPl.name:focus):k==='Focus'?up(targetPl?targetPl.name:focus):slot(k)));
+  if(targetPl?.sense)sub=`${up(targetPl.sense.sight)}.`;
+  chips.push({t:tx('Look around','Mirar alrededor'),k:'open',q:tx('What do I see here?','¿Qué veo aquí?')});
+  chips.push({t:tx('Frame full scene here','Plantear escena aquí'),k:'scene',pid:targetPl?.id||''});
+  chips.push({t:tx('Anyone waiting? (Roll)','¿Hay alguien? (Tirada)'),k:'roll',q:tx(`Is someone waiting for me at ${targetPl?targetPl.name:focus}?`,`¿Hay alguien esperándome en ${targetPl?targetPl.name:focus}?`),o:{}});
+ }else if(mode==='risky_action'){
+  label=tx('Stakes rise','Sube la tensión');
+  const pool=gmData(g).react?.action_tense||[];
+  const tpl=deal(g,EK(g)+'gm:re:tense',pool)||tx('The moment tightens as you commit. {Detail}.','El momento se tensa al lanzarte. {Detail}.');
+  text=finish(expand(g,tpl,slot));
+  // Auto-match best hero tag for the suggested roll
+  const h=g.hero,cand=[...split(h.skills),...split(h.gear),...split(h.concept)];
+  const hit=cand.find(t=>sigWords(t).some(w=>pr.low.includes(w)));
+  const domQ={
+   stealth:tx(`Do I slip past without being noticed?`,`¿Consigo colarme sin que me vean?`),
+   combat:tx(`Do I get the upper hand?`,`¿Consigo llevar la iniciativa?`),
+   social:c?tx(`Do I sway ${c.name}?`,`¿Consigo convencer a ${c.name}?`):tx(`Do they buy it?`,`¿Se lo tragan?`),
+   investigate:tx(`Do I uncover what I'm looking for?`,`¿Descubro lo que busco?`),
+   arcane:tx(`Does my working hold cleanly?`,`¿Sale limpio mi intento?`),
+   craft:tx(`Do I get ${focus} open cleanly?`,`¿Consigo abrir o arreglar ${focus}?`),
+   survival:tx(`Do I make it through intact?`,`¿Salgo de esta de una pieza?`)
+  }[pr.domain]||tx(`Do I pull this off cleanly?`,`¿Consigo sacarlo adelante?`);
+  chips.push({t:tx('Roll the oracle','Tirar el oráculo'),k:'roll',q:domQ,o:{st:hit?1:0,tag:hit||null,who:c?.id||'',social:pr.domain==='social'?1:0}});
+  if(c&&c.kind!=='faction')chips.push({t:tx(`Hear ${c.name}`,`Oír a ${c.name}`),k:'talk',id:c.id});
+  chips.push({t:tx('What happens next?','¿Qué pasa ahora?'),k:'open',q:tx('What happens next?','¿Qué pasa ahora?')});
+ }else{
+  const pool=mode==='pulse'?(gmData(g).react?.world_pulse||[]):(gmData(g).react?.action_quiet||[]);
+  const tpl=deal(g,EK(g)+'gm:re:'+(mode==='pulse'?'pulse':'quiet'),pool)||tx('The scene shifts around you: {#gm_sound}, and {detail}.','La escena cambia a tu alrededor: {#gm_sound}, y {detail}.');
+  text=finish(expand(g,tpl,slot));
+  if(c&&c.kind!=='faction')chips.push({t:tx(`Talk to ${c.name}`,`Hablar con ${c.name}`),k:'talk',id:c.id});
+  if(pl?.feats?.length)chips.push({t:tx(`Inspect ${short(pl.feats[0])}`,`Mirar ${short(pl.feats[0])}`),k:'act',v:tx(`I examine ${pl.feats[0]}.`,`Examino ${pl.feats[0]}.`)});
+  chips.push({t:tx('Save as clue','Guardar pista'),k:'clue',v:det,wid:c?.id||'',pid:pl?.id||''});
+  chips.push({t:tx('Ask the oracle','Preguntar al oráculo'),k:'roll',q:tx('Does anything interrupt this moment?','¿Interrumpe algo este momento?'),o:{}});
+ }
+ return{k:'gm',mode,label,text,sub,src:raw,chips:chips.slice(0,3)};
+}
+function gmRespond(g,noteEntry,forceMode){
+ const r=gmCompose(g,noteEntry?.text||'',forceMode);
+ if(r.asTalk)return pushTalk(g,r.speaker,r.q);
+ const e=push(g,r);
+ const lk=implicitLinks(g,e.text,[]);if(lk.length)e.links=lk;
+ return e;
+}
+function doReact(){
+ act('',g=>{
+  const lastNote=[...g.log].reverse().find(x=>x.k==='note');
+  const e=gmRespond(g,lastNote,'pulse');
+  toastMsg=e?.label||tx('The world moves','El mundo se mueve');
+ });
+}
 
 /* Reading your prose by rules: name what was lost, hurt or found, and offer to record it. */
 const RX={loss:/\b(lose|loses|lost|drop|drops|dropped|break|breaks|broke|broken|shatters?|shattered|snaps?|snapped|stolen|steals?)\b|pierd|perdí|perdi\b|se me cae|se cae|se rompe|romp|rot[oa]\b|robad|quiebr/i,
@@ -1006,7 +1574,7 @@ function remember(g,x,text,att){if(!x)return;const t=snip(plain(text));if(!(x.me
 const lastMem=x=>{const m=x?.mem?.[x.mem.length-1];return m?`${tx('Scene','Escena')} ${m.n}: ${m.text}`:''};
 function meet(g,pc,n){
  let c=g.cast.find(x=>x.name===pc.name);
- if(!c){c={id:uid(),name:pc.name,tags:typeof pc.tags==='string'?pc.tags:castTags(pc),kind:pc.kind,att:pc.kind==='threat'?'enemy':'neutral',met:n,mem:[]};voiceOf(c);g.cast.push(c)}
+ if(!c){c={id:uid(),name:pc.name,tags:typeof pc.tags==='string'?pc.tags:castTags(pc),kind:pc.kind,att:pc.kind==='threat'?'enemy':'neutral',met:n,mem:[]};voiceOf(c);g.cast.push(c);ensureRel(g,c)}
  if(c.kind==='faction')clockFor(g,c);
  return c;
 }
@@ -1055,7 +1623,7 @@ function newPlace(g){
  else{const r=catRoll(g,'place');pl=r?{name:short(r.text),text:r.text===short(r.text)?'':r.text,from:r.from}:null}
  if(!pl||known.has(pl.name))pl=ES()?{name:`${pick(['El camino','La sala','El mercado','La ruina','La torre','El campamento','El puente','El santuario','La guarida','El puerto','La bodega','El cruce','La taberna','La puerta','La arboleda','El taller'])} ${cell(C().ADJS)}`,text:`Algo aquí tiene que ver con «${cell(C().NOUNS)}».`}
   :{name:`The ${cell(C().ADJS)} ${pick(['road','hall','market','ruin','tower','camp','bridge','shrine','den','harbor','cellar','crossroads','tavern','gate','grove','workshop'])}`,text:`Something here has to do with “${cell(C().NOUNS)}”.`};
- const rec={id:uid(),...pl,mem:[]};(g.places??=[]).push(rec);return rec;
+ const rec={id:uid(),...pl,mem:[]};(g.places??=[]).push(rec);ensurePlace(g,rec);return rec;
 }
 function frame(g,opt={}){
  g.clocks??=[];g.places??=[];
@@ -1183,8 +1751,8 @@ function renderShell(){
  document.documentElement.lang=LANG();
  const set=(s,t)=>{const el=$(s);if(el)el.textContent=t};
  set('#lLuck',tx('Luck','Suerte'));set('#lTwist',tx('Twist','Giro'));
- set('#qNow',tx('What now?','¿Y ahora?'));set('#qScene',tx('Next scene','Siguiente escena'));set('#qInspire',tx('Inspire','Inspiración'));set('#qTwist',tx('Twist','Giro'));set('#qDead',tx('Dead end','Sin salida'));
- const sg=document.querySelectorAll('#segDice button');sg[0].textContent=tx('Disadvantage','Desventaja');sg[1].textContent=tx('Even','Normal');sg[2].textContent=tx('Advantage','Ventaja');
+ set('#qNow',tx('What now?','¿Y ahora?'));set('#qScene',tx('Next scene','Siguiente escena'));set('#qReact',tx('React','Reacción'));set('#qInspire',tx('Inspire','Inspiración'));set('#qTwist',tx('Twist','Giro'));set('#qDead',tx('Dead end','Sin salida'));
+  const sg=document.querySelectorAll('#segDice button');sg[0].textContent=tx('Disadvantage','Desventaja');sg[1].textContent=tx('Even','Normal');sg[2].textContent=tx('Advantage','Ventaja');
  $('#segDice').setAttribute('aria-label',tx('Dice','Dados'));$('#menuBtn').setAttribute('aria-label',tx('Menu','Menú'));
  set('#ask',tx('Ask','Preguntar'));set('#write',tx('Write','Escribir'));set('#toast button',tx('Undo','Deshacer'));
  const tt=$('#txt');if(!tt.value)tt.placeholder=tx('Ask a question, or write what happens. @ names someone, # a thread','Haz una pregunta o escribe lo que pasa. @ nombra a alguien, # un hilo');
@@ -1193,6 +1761,7 @@ function renderShell(){
 }
 function render(){
  const g=G();if(!g)return;const p=pack();
+ {const qr=$('#qReact');if(qr)qr.hidden=!GM_ON()}
  $('#gSub').textContent=[g.name,packTitle(p)].join(' · ');
  $('#gName').innerHTML=g.scene?`${tx('Scene','Escena')} ${roman(g.scene)} <small>· ${esc(SCENE()[g.log.filter(e=>e.k==='scene').pop()?.kind||'quiet'][0].toLowerCase())}</small>`:esc(tx('Before the first scene','Antes de la primera escena'));
  $('#hLuck').innerHTML=Array.from({length:6},(_,i)=>`<i class="${i<g.hero.luck?'on':''}"></i>`).join('');
@@ -1220,16 +1789,23 @@ function renderConf(){
 const ROT=['-1.6deg','1.1deg','-.7deg','1.6deg'];
 function entryHTML(e,i){
  if(e.k==='note')return`<li class="note" data-i="${i}"><p>${linked(e.text,e.links)}</p></li>`;
- if(e.k==='talk')return`<li class="tcard wide talk" data-i="${i}"><i class="tape y"></i><span class="lab">${esc(e.who)} · ${esc(e.style)}</span>${e.q?`<span class="q" style="font-style:italic;color:var(--soft);font-size:15px">${esc(e.q)}</span>`:''}<q>${esc(e.line)}</q><span class="hand">${esc(e.habit)}</span></li>`;
+ if(e.k==='gm'){const ch=(e.chips||[]).length&&i>=G().log.length-2?`<div class="chips">${e.chips.map((c,j)=>`<button class="${c.k==='roll'?'roll':c.k==='clue'?'clue':''}" data-gmc="${i}:${j}">${esc(c.t)}</button>`).join('')}</div>`:'';
+  return`<li class="tcard wide gm" data-i="${i}"><i class="tape"></i><div class="gmh"><span class="lab">${esc(e.label||tx('The world responds','El mundo responde'))}</span><button class="riff" data-riff="${i}" title="${tx('Try another angle','Probar otro ángulo')}">↻ ${tx('Riff','Otro')}</button></div><div class="gmt">${linked(e.text,e.links)}</div>${e.sub?`<span class="gms">${esc(e.sub)}</span>`:''}${ch}</li>`}
+ if(e.k==='talk'){const ch=(e.chips||[]).length&&i>=G().log.length-2?`<div class="chips">${e.chips.map((c,j)=>`<button class="${c.k==='roll'?'roll':c.k==='clue'?'clue':''}" data-gmc="${i}:${j}">${esc(c.t)}</button>`).join('')}</div>`:'';
+  return`<li class="tcard wide talk" data-i="${i}"><i class="tape y"></i><span class="lab">${esc(e.who)} · ${esc(e.style)}${e.mood?' · '+esc(e.mood):''}</span>${e.q?`<span class="q" style="font-style:italic;color:var(--soft);font-size:15px">${esc(e.q)}</span>`:''}${e.body?`<span class="body">${esc(e.body)}</span>`:''}<q>${linked(e.line,e.links)}</q>${e.fup?`<span class="fup">“${esc(e.fup)}”</span>`:''}<span class="hand">${esc(e.habit)}</span>${ch}</li>`}
  if(e.k==='offer'){const open=(e.opts||[]).map((o,j)=>[o,j]).filter(([o])=>!o.done);if(!open.length&&!e.shown)return'';return`<li class="offer" data-i="${i}"><span class="lab">${tx('From what you wrote','Por lo que escribiste')}</span><div class="reads" style="margin:0">${e.opts.map((o,j)=>o.done?`<div class="read">${esc(o.t)}</div>`:o.no?'':`<button data-of="${i}:${j}">${esc(o.t)}</button>`).join('')}${open.some(([o])=>!o.no)?`<button class="skip" data-of="${i}:x">${tx('No, leave it','No, déjalo')}</button>`:''}</div></li>`}
- if(e.k==='open')return`<li class="tcard wide open" data-i="${i}"><i class="tape b"></i><span class="lab">${tx('Open question','Pregunta abierta')} · ${OQL(e.kind)}</span>${e.q?`<span class="q">${esc(e.q)}</span>`:''}<b>${esc(e.a)}</b>${e.sub?`<span class="tx">${esc(e.sub)}</span>`:''}${e.npc&&!G().cast.some(c=>c.name===e.npc.name)?`<button class="addc" data-addnpc="${i}">+ ${tx('Add to cast','Añadir al reparto')}</button>`:''}</li>`;
+ if(e.k==='open'){const btns=[];
+  if(e.npc&&!G().cast.some(c=>c.name===e.npc.name))btns.push(`<button class="addc" data-addnpc="${i}">+ ${tx('Add to cast','Añadir al reparto')}</button>`);
+  if(e.clue&&!(G().clues||[]).some(x=>x.text.toLowerCase()===String(e.clue).toLowerCase()))btns.push(`<button class="addc" data-addclue="${i}">+ ${tx('Save as clue','Guardar pista')}</button>`);
+  if(e.item&&!e.itemAdded)btns.push(`<button class="addc" data-additem="${i}">+ ${tx('Take','Coger')}: ${esc(e.item)}</button>`);
+  return`<li class="tcard wide open" data-i="${i}"><i class="tape b"></i><span class="lab">${tx('Open question','Pregunta abierta')} · ${OQL(e.kind)}</span>${e.q?`<span class="q">${esc(e.q)}</span>`:''}<b>${linked(e.a,e.links)}</b>${e.sub?`<span class="tx">${esc(e.sub)}</span>`:''}${btns.length?`<div class="row">${btns.join('')}</div>`:''}</li>`}
  if(e.k==='ask'){
   const kc=Math.max(...e.C),kr=Math.max(...e.R);let usedC=false,usedR=false;
   const dc=e.C.map(v=>{const off=v!==kc||usedC;if(!off)usedC=true;return die(v,'c'+(off?' off':''))}).join('');
   const dr=e.R.map(v=>{const off=v!==kr||usedR;if(!off)usedR=true;return die(v,'r'+(off?' off':''))}).join('');
   const bits=[outSub(e),...askBits(e)];
   const rd=e.read?`<div class="read">${esc(e.read)}</div>`:e.opts&&i===lastAsk&&!e.skip?`<div class="reads"><span class="hand">${tx('Read it as…','Interprétalo como…')}</span>${e.opts.map((o,j)=>`<button data-ro="${i}:${j}">${esc(o.t)}</button>`).join('')}<button class="skip" data-ro="${i}:x">${tx('…my own reading','…a mi manera')}</button></div>`:'';
-  return`<li class="ask ${e.out.split('_')[0]}" data-i="${i}" style="--r:${ROT[i%4]}">${e.q?`<div class="q">${linked(e.q,e.links)}</div>`:''}<div class="stamp">${dc}${dr}<span class="out">${OUT()[e.out][0]}</span></div><div class="m">${bits.join(' ')}</div>${rd}</li>`;
+  return`<li class="ask ${e.out.split('_')[0]}" data-i="${i}" style="--r:${ROT[i%4]}">${e.q?`<div class="q">${linked(e.q,e.links)}</div>`:''}<div class="stamp">${dc}${dr}<span class="out">${OUT()[e.out][0]}</span></div>${e.narr?`<div class="narr">${esc(e.narr)}</div>`:''}<div class="m">${bits.join(' ')}</div>${rd}</li>`;
  }
  if(e.k==='twist')return`<li class="tcard wide twist" data-i="${i}"><i class="tape y"></i><span class="lab">${tx('Twist','Giro')}</span><b>${esc(e.text)}</b></li>`;
  if(e.k==='scene'){
@@ -1317,7 +1893,12 @@ function renderWorld(){
  <ul class="list">${g.threads.map(t=>`<li class="${t.done?'done':''}"><span class="tx"><a href="#" class="lnk t" data-lk="t:${t.id}" style="text-align:left">${esc(t.text)}</a>${t.done?'':pips6(t.p)}</span><button data-th="${t.id}" data-a="done">${t.done?tx('Reopen','Reabrir'):tx('Resolve','Resolver')}</button><button data-th="${t.id}" data-a="del">${tx('Delete','Borrar')}</button></li>`).join('')||`<li class="none">${tx('No threads yet.','Aún no hay hilos.')}</li>`}</ul>
  <form class="row" id="fThread" style="margin-top:8px"><input id="nThread" placeholder="${tx('Find who sold the map','Descubrir quién vendió el mapa')}" style="flex:1"><button class="btn">${tx('Add','Añadir')}</button><button type="button" class="btn ghost" id="rThread">${tx('Roll','Tirar')}</button></form>
  <h3>${tx('Places I\'ve been','Lugares donde estuve')}</h3>
- <ul class="list">${(g.places||[]).map(x=>`<li><span class="tx"><b><a href="#" class="lnk p" data-lk="p:${x.id}">${esc(x.name)}</a></b>${x.visits?` <span class="small">×${x.visits}</span>`:''}${x.mem?.length?` <span class="hand">${esc(x.mem[x.mem.length-1].text)}</span>`:''}</span><button data-goto="${x.id}">${tx('Go','Ir')}</button></li>`).join('')||`<li class="none">${tx('None yet: tap “What now?” and go somewhere new.','Ninguno todavía: pulsa «¿Y ahora?» y ve a un lugar nuevo.')}</li>`}</ul>
+ <ul class="list">${(g.places||[]).map(x=>`<li><span class="tx"><b><a href="#" class="lnk p" data-lk="p:${x.id}">${esc(x.name)}</a></b>${x.state?` <span class="pill">${esc(x.state)}</span>`:''}${x.visits?` <span class="small">×${x.visits}</span>`:''}${x.mem?.length?` <span class="hand">${esc(x.mem[x.mem.length-1].text)}</span>`:''}</span><button data-goto="${x.id}">${tx('Go','Ir')}</button></li>`).join('')||`<li class="none">${tx('None yet: tap “What now?” and go somewhere new.','Ninguno todavía: pulsa «¿Y ahora?» y ve a un lugar nuevo.')}</li>`}</ul>
+ <h3>${tx('Clues & leads','Pistas e indicios')}</h3>
+ <ul class="list">${(g.clues||[]).slice().reverse().map(cl=>{const th=cl.tid&&g.threads.find(t=>t.id===cl.tid);return`<li><span class="tx">${esc(cl.text)}${th?`<span class="tg">${tx('Thread','Hilo')}: ${esc(short(th.text))}</span>`:''}</span><button data-cldel="${cl.id}">${tx('Delete','Borrar')}</button></li>`}).join('')||`<li class="none">${tx('No clues yet. Inspect things, question people, or roll to investigate.','Aún no hay pistas. Examina objetos, interroga o tira para investigar.')}</li>`}</ul>
+ <h3>${tx('Web of ties','Red de vínculos')}</h3>
+ <ul class="list">${(g.rels||[]).map(r=>{const rt=relText(g,r);return rt?`<li><span class="tx">${esc(up(rt))}</span><button data-rldel="${r.id}">${tx('Delete','Borrar')}</button></li>`:''}).filter(Boolean).join('')||`<li class="none">${tx('Ties form automatically as you meet more people and factions.','Los vínculos surgen solos conforme conoces a más personas y facciones.')}</li>`}</ul>
+ ${(g.lore||[]).length?`<h3>${tx('Established lore','Historia del mundo')}</h3><ul class="list">${g.lore.slice().reverse().map(lr=>`<li><span class="tx"><b>${esc(up(lr.topic))}</b><span class="tg">${esc(lr.text)}</span></span><button data-lrdel="${lr.id}">${tx('Delete','Borrar')}</button></li>`).join('')}</ul>`:''}
  ${p?.places.length?`<h3>${tx('Places in','Lugares de')} ${esc(packTitle(p))}</h3>${p.places.map((pl,i)=>`<details><summary>${esc(pl.name)}</summary><p>${esc(pl.text)}</p><button class="btn ghost" data-pl="${i}">${tx('Go here (add to journal)','Ir aquí (añadir al diario)')}</button></details>`).join('')}`:''}`;
 }
 function renderLast(){const el=$('#last');if(!el)return;const l=ui.last;el.classList.toggle('on',!!l);if(l)el.innerHTML=`<i class="tape y"></i><span class="lab">${esc(l.title)}${l.roll?' · '+esc(l.roll):''}</span><b>${esc(l.text)}</b>`}
@@ -1361,8 +1942,10 @@ function renderRules(){
  ['Conflicto y Suerte',`En una pelea, una persecución o una discusión, ambos bandos empiezan con 6 de Suerte. Pregunta desde tu lado («¿Lo acierto? ¿Lo esquivo?») y el resultado mueve la Suerte:<div class="harm" style="margin-top:6px"><b>${O.yes_and[0]}</b><span>rival −3</span><b>${O.yes[0]}</b><span>rival −2</span><b>${O.yes_but[0]}</b><span>rival −1</span><b>${O.no_but[0]}</b><span>tú −1</span><b>${O.no[0]}</b><span>tú −2</span><b>${O.no_and[0]}</b><span>tú −3</span></div>A 0 se pierde el conflicto: noqueado, acorralado, desarmado u obligado a ceder. Retirarse antes cuesta algo en la historia. Un grupo anónimo comparte una reserva; un rival con nombre tiene la suya.`],
  ['Callejones sin salida','Cuando un camino se hunde, deja de preguntar por él. Pregunta una vez si algo señala un nuevo camino. Cualquier Sí trae un elemento nuevo; No, pero… muestra por qué el camino está cerrado; si no, vuelve al objetivo y prueba otro ángulo.'],
  ['Inspiración','Cuando un sí o un no no basta, tira un adjetivo, un verbo y un sustantivo, e interprétalos con lo que ya hay en la escena.'],
- ['Preguntas abiertas','Empieza una pregunta por <b>quién, qué, dónde, por qué, cómo, cuándo, cuál</b> o <b>cuánto</b> y el oráculo responde con palabras: alguien que conoces o alguien nuevo, un lugar, un motivo, una manera, un momento. Interprétalo como con la Inspiración. <i>(Añadido de Pocket Loner.)</i>'],
- ['El motor de la historia','<i>Añadidos de Pocket Loner.</i> Tras un «y…» o un «pero…», el oráculo propone <b>interpretaciones</b> concretas: elige una y el juego aplica el cambio (pierdes equipo, ganas un estado, avanza un reloj, alguien cambia de bando). Los <b>estados</b> son un dado de Riesgo hasta que descanses. Las escenas a menudo <b>recuperan</b> a quien ya conoces y lo que dejaste a medias. Cada persona tiene una <b>voz</b> y un <b>secreto</b>: pregunta «¿Qué dice…?» o descúbrelo con un «Sí, y…». La <b>tensión</b> sube con los fracasos y trae escenas más duras. Los hilos acumulan <b>avance</b>: a 3 llega una revelación, a 6 el clímax. Al volver tras un descanso, verás un <b>resumen</b>. Todo esto está escrito de antemano, miles de frases ajustadas a cada pack: sin IA y sin conexión. Añade las tuyas con <b>Tus tablas</b> (Escenas que recuerdan, Cosas que dice la gente), o importa tablas escritas por cualquier chatbot.'],
+ ['Preguntas abiertas','Empieza una pregunta por <b>quién, qué, dónde, por qué, cómo, cuándo, cuál</b> o <b>cuánto</b> y el oráculo responde con palabras: alguien que conoces o alguien nuevo, un lugar, un motivo, una manera, un momento. Un «qué» entiende lo que buscas (lo que hay dentro de algo, lo que pone un texto, un punto débil, lo que se sabe de algo, lo que ves o lo que pasa) y responde con un detalle de la escena. Interprétalo como con la Inspiración. <i>(Añadido de Pocket Loner.)</i>'],
+ ['El motor de la historia','<i>Añadidos de Pocket Loner.</i> Tras un «y…» o un «pero…», el oráculo propone <b>interpretaciones</b> concretas: elige una y el juego aplica el cambio (pierdes equipo, ganas un estado, avanza un reloj, alguien cambia de bando). Las tiradas narran el resultado según lo que intentaste (sigilo, combate, diálogo, investigación, arcano, supervivencia, oficio). Los <b>estados</b> son un dado de Riesgo hasta que descanses. Las escenas a menudo <b>recuperan</b> a quien ya conoces y lo que dejaste a medias. Cada persona tiene una <b>voz</b> y un <b>secreto</b>: pregunta «¿Qué dice…?» o descúbrelo con un «Sí, y…». La <b>tensión</b> sube con los fracasos y trae escenas más duras. Los hilos acumulan <b>avance</b>: a 3 llega una revelación, a 6 el clímax. Al volver tras un descanso, verás un <b>resumen</b>. Todo esto está escrito de antemano, miles de frases ajustadas a cada pack: sin IA y sin conexión. Añade las tuyas con <b>Tus tablas</b> (Escenas que recuerdan, Cosas que dice la gente), o importa tablas escritas por cualquier chatbot.'],
+ ['Director de Juego reactivo','<i>Añadido de Pocket Loner.</i> Con el DJ reactivo (se activa por historia en el menú; las historias nuevas empiezan con él), el mundo responde a lo que escribes: examinar o registrar algo, escuchar, moverte o intentar algo arriesgado trae un detalle del lugar y botones con lo siguiente que puedes hacer. Escribe entre comillas para hablar con alguien: cada persona lleva su <b>confianza</b>, su estado de ánimo y sus <b>vínculos</b> con los demás. Pulsa <b>Reacción</b> para que el mundo se mueva por su cuenta. Las <b>pistas</b>, los <b>vínculos</b> y la <b>historia del mundo</b> que vayas fijando se guardan en Mundo. Sin IA y sin conexión: miles de plantillas mezcladas con las tablas y los textos de tu pack.'],
+
  ['Enlaces','Escribe <b>@</b> y un nombre para enlazar a una persona o un lugar: si es nuevo, se une al reparto, y recordará la escena. Escribe <b>#</b> para enlazar un hilo; uno nuevo se abre al escribirlo (termínalo con un punto). Toca un enlace para ver todo lo que sabes de él.'],
  ['El mundo vivo','Cada escena se te plantea: dónde, quién, qué pasa. Las personas y los lugares <b>recuerdan</b>: vence a alguien y volverá como enemigo; ayúdale y puede convertirse en aliado. Cada lugar recuerda cómo acabó tu última visita. <b>Las facciones tienen relojes</b> hacia sus objetivos; cuando uno se llena, el mundo cambia y se abre un hilo nuevo. Los packs pequeños <b>toman prestado</b> material de packs parecidos y de una capa común «cualquier lugar» (puedes desactivarlo en el menú). Las tablas se reparten como una baraja: nada se repite hasta agotar la tabla.'],
  ['Crear un Protagonista','Un nombre, un concepto en una línea, dos habilidades, una debilidad, dos piezas de equipo, un objetivo y un motivo, y si quieres una némesis. Suerte 6. El objetivo, el motivo y la némesis pueden surgir jugando.']]:[
@@ -1374,8 +1957,10 @@ function renderRules(){
  ['Conflict and Luck',`For a fight, chase or argument, both sides start at 6 Luck. Ask from your side ("Do I land it? Do I dodge it?") and the outcome moves Luck:<div class="harm" style="margin-top:6px"><b>Yes, and…</b><span>opponent −3</span><b>Yes</b><span>opponent −2</span><b>Yes, but…</b><span>opponent −1</span><b>No, but…</b><span>you −1</span><b>No</b><span>you −2</span><b>No, and…</b><span>you −3</span></div>At 0 the conflict is lost: knocked out, cornered, disarmed or forced to concede. Withdrawing early costs something in the story. A faceless group shares one pool; a named rival keeps their own.`],
  ['Dead ends','When a path collapses, stop asking about it. Ask once whether something points a new way. Any Yes brings a new element; No, but… shows why the way is closed; otherwise pull back to the goal and try another angle.'],
  ['Inspiration','When yes/no won\'t do, roll an adjective, a verb and a noun, and read them back into what is already in the scene.'],
- ['Open questions','Start a question with <b>who, what, where, why, how, when, which</b> or <b>how much</b> and the oracle answers in words: someone you know or someone new, a place, a reason, a manner, a moment. Read it in like Inspiration. <i>(A Pocket Loner addition.)</i>'],
- ['The story engine','<i>Pocket Loner additions.</i> After an “and…” or a “but…”, the oracle offers concrete <b>readings</b>: pick one and the game makes the change (you lose gear, take a condition, a clock moves, someone changes sides). <b>Conditions</b> are a Risk die until you rest. Scenes often <b>call back</b> people you know and things you left unfinished. Everyone has a <b>voice</b> and a <b>secret</b>: ask “What does… say?” or uncover it with a “Yes, and…”. <b>Tension</b> rises with failures and brings harder scenes. Threads build <b>progress</b>: at 3 a revelation, at 6 the climax. Come back after a break and you get a <b>recap</b>. All of this is written ahead of time, thousands of lines, tuned to each pack: no AI and no connection needed. Add your own with <b>Your tables</b> (Scene callbacks, Things people say), or import tables written by any chatbot.'],
+ ['Open questions','Start a question with <b>who, what, where, why, how, when, which</b> or <b>how much</b> and the oracle answers in words: someone you know or someone new, a place, a reason, a manner, a moment. A “what” works out what you are after (what is inside something, what a text says, a weakness, what is known about something, what you see or what is happening) and answers with a detail from the scene. Read it in like Inspiration. <i>(A Pocket Loner addition.)</i>'],
+ ['The story engine','<i>Pocket Loner additions.</i> After an “and…” or a “but…”, the oracle offers concrete <b>readings</b>: pick one and the game makes the change (you lose gear, take a condition, a clock moves, someone changes sides). Rolls narrate the outcome to suit what you tried (stealth, combat, talk, investigation, the arcane, survival, craft). <b>Conditions</b> are a Risk die until you rest. Scenes often <b>call back</b> people you know and things you left unfinished. Everyone has a <b>voice</b> and a <b>secret</b>: ask “What does… say?” or uncover it with a “Yes, and…”. <b>Tension</b> rises with failures and brings harder scenes. Threads build <b>progress</b>: at 3 a revelation, at 6 the climax. Come back after a break and you get a <b>recap</b>. All of this is written ahead of time, thousands of lines, tuned to each pack: no AI and no connection needed. Add your own with <b>Your tables</b> (Scene callbacks, Things people say), or import tables written by any chatbot.'],
+ ['Responsive GM','<i>A Pocket Loner addition.</i> With the responsive GM (switched per story in the menu; new stories start with it on), the world answers what you write: examining or searching something, listening, moving or trying something risky brings a detail of the place and buttons for what you might do next. Write in quotes to talk to someone: each person keeps their own <b>trust</b>, mood and <b>ties</b> to others. Tap <b>React</b> to let the world move on its own. The <b>clues</b>, <b>ties</b> and <b>lore</b> you settle are kept on the World tab. No AI and no connection: thousands of templates woven with your pack\'s own tables and text.'],
+
  ['Links','Type <b>@</b> and a name to link a person or place: someone new joins the cast, and everyone named remembers the scene. Type <b>#</b> to link a thread; a new one opens as you write it (end it with a full stop). Tap a link to see everything you know about it.'],
  ['The living world','Each scene is framed for you: where, who, what\'s happening. People and places <b>remember</b>: beat someone and they come back as an enemy; help them and they may become an ally. Each place remembers how your last visit ended. <b>Factions run clocks</b> toward their goals; when one fills, the world changes and a new thread opens. Small packs <b>borrow</b> scene material from similar packs and from a shared “anywhere” layer (switch it off in the menu). Tables deal like a deck, so nothing repeats until a table is used up.'],
  ['Making a Protagonist','A name, a one-line concept, two skills, a frailty, two pieces of gear, a goal and motive, and optionally a nemesis. Luck 6. The goal, motive and nemesis can come out of play.']];
@@ -1402,10 +1987,11 @@ function journalMD(g){
  const p=PK[g.pack],h=g.hero,O=OUT();
  return [`# ${g.name}`,p?`*${p.name}*`:'', `**${h.name||tx('Protagonist','Protagonista')}**${h.concept?' — '+h.concept:''}`,'',...g.log.map(e=>{
   if(e.k==='note')return plain(e.text)+'\n';
+  if(e.k==='gm')return `> *${e.label||tx('GM','DJ')}:* ${plain(e.text)}${e.sub?` *(${e.sub})*`:''}\n`;
   if(e.k==='open')return `> ${e.q?e.q+' ':''}**${e.a}**${e.sub?' — '+e.sub:''}\n`;
-  if(e.k==='talk')return `> **${e.who}** (${e.style}): “${e.line}”\n`;
+  if(e.k==='talk')return `> **${e.who}** (${e.style}): ${e.body?`_${e.body}_ `:''}“${e.line}”${e.fup?` “${e.fup}”`:''}\n`;
   if(e.k==='offer')return '';
-  if(e.k==='ask')return `> ${e.q?e.q+' ':''}**${O[e.out][0]}** (${tx('Chance','Suerte')} ${e.C.join('/')} · ${tx('Risk','Riesgo')} ${e.R.join('/')})${e.hm?' — '+harmText(e.hm):e.harm?' — '+e.harm:''}`+[e.read&&`→ ${e.read}`,e.sec&&`*${tx('Secret','Secreto')}:* ${e.sec}.`,e.tpv,e.mtv].filter(Boolean).map(x=>`\n>\n> ${x}`).join('')+'\n';
+  if(e.k==='ask')return `> ${e.q?e.q+' ':''}**${O[e.out][0]}** (${tx('Chance','Suerte')} ${e.C.join('/')} · ${tx('Risk','Riesgo')} ${e.R.join('/')})${e.hm?' — '+harmText(e.hm):e.harm?' — '+e.harm:''}`+[e.narr,e.read&&`→ ${e.read}`,e.sec&&`*${tx('Secret','Secreto')}:* ${e.sec}.`,e.tpv,e.mtv].filter(Boolean).map(x=>`\n>\n> ${x}`).join('')+'\n';
   if(e.k==='twist')return `> **${tx('Twist','Giro')}:** ${e.text}\n`;
   if(e.k==='clock')return `> **${tx(`${e.name} achieves their goal:`,`${e.name} logra su objetivo:`)}** ${e.goal}. ${e.text}\n`;
   if(e.k==='scene')return `## ${tx('Scene','Escena')} ${e.n} · ${SCENE()[e.kind][0]}\n`;
@@ -1440,6 +2026,7 @@ function lonelog(g,only){
    continue}
   if(!on)continue;
   if(e.k==='note'){flush();out.push(plain(e.text),'');continue}
+  if(e.k==='gm'){blk.push(`=> ${one(plain(e.text))}`);continue}
   if(e.k==='talk'){blk.push(`${tg('N',e.who,e.style)} "${one(e.line)}"`);continue}
   if(e.k==='offer')continue;
   if(e.k==='open'){if(e.q)blk.push(`? ${one(e.q)}`);blk.push(`tbl: ${tx('Open question','Pregunta abierta')} (${OQL(e.kind)}) -> ${one(e.a)}${e.sub?'; '+one(e.sub):''}`);continue}
@@ -1447,7 +2034,7 @@ function lonelog(g,only){
    const mod=e.st?`${e.st>0?'+':'-'}[${e.tag||(e.st>0?tx('Advantage','Ventaja'):tx('Disadvantage','Desventaja'))}] `:'';
    if(e.q)blk.push(`? ${one(plain(e.q))}`);
    blk.push(`d: ${mod}${tx('Chance','Suerte')} ${e.C.join(',')} vs ${tx('Risk','Riesgo')} ${e.R.join(',')} -> ${O[e.out][0].replace(/…/g,'...')}`);
-   if(e.read)blk.push(`=> ${one(e.read)}`);if(e.sec)blk.push(`=> ${tx('Secret','Secreto')}: ${one(e.sec)}`);if(e.tpv)blk.push(`=> ${one(e.tpv)}`);if(e.mtv)blk.push(`=> ${one(e.mtv)}`);
+   if(e.narr)blk.push(`=> ${one(e.narr)}`);if(e.read)blk.push(`=> ${one(e.read)}`);if(e.sec)blk.push(`=> ${tx('Secret','Secreto')}: ${one(e.sec)}`);if(e.tpv)blk.push(`=> ${one(e.tpv)}`);if(e.mtv)blk.push(`=> ${one(e.mtv)}`);
    if(e.tw)blk.push(`=> ${tg('Track',`${tx('Twist','Giro')} ${e.tw}/3`)}`);
    if(e.hm)blk.push(`=> ${e.hm.foe?tg('N',e.hm.foe,`${tx('Luck','Suerte')} ${e.hm.left}`):tg('PC',pcName,`${tx('Luck','Suerte')} ${e.hm.left}`)}`);
    else if(e.harm)blk.push(`=> ${one(e.harm)}`);
@@ -1514,6 +2101,7 @@ function menu(keep=false){ui.back=null;
  <h3>${tx('Settings','Ajustes')}</h3>
  <div class="setrow"><span class="lab">Language · Idioma</span>${seg('lang',[['en','English',LANG()==='en'],['es','Español',LANG()==='es']])}<p class="small">${tx('Changes the app, the rules and the pack tables. What you already wrote stays as it is.','Cambia la app, las reglas y las tablas de los packs. Lo que ya escribiste se queda como está.')}</p></div>
  <div class="setrow"><span class="lab">${tx('After you ask','Al preguntar')}</span>${seg('trayset',[['1',tx('Show the roll','Mostrar la tirada'),S.tray!==false],['0',tx('Just stamp it','Solo el sello'),S.tray===false]])}</div>
+ <div class="setrow"><span class="lab">${tx('Storyteller (GM), this story','Director de Juego, en esta historia')}</span>${seg('gmset',[['1',tx('Responsive','Reactivo'),GM_ON()],['0',tx('Quiet journal','Diario silencioso'),!GM_ON()]])}<p class="small">${tx('In Responsive mode, writing actions or dialogue triggers an in-world GM reaction or NPC reply. New stories start Responsive.','En modo Reactivo, escribir acciones o diálogos genera una respuesta del mundo o del PNJ. Las historias nuevas empiezan en Reactivo.')}</p></div>
  <h3>${tx('Saves','Partidas guardadas')}</h3><p class="small">${tx('Everything is stored on this device only. Back up to keep your stories safe or move them to another device.','Todo se guarda solo en este dispositivo. Haz una copia para tenerlas a salvo o pasarlas a otro dispositivo.')} <span id="persistNote"></span></p>
  <div class="list2">${row('export',tx('Back up all stories','Copia de todo'),tx(`last: ${ago(S.lastExport)}`,`última: ${ago(S.lastExport)}`))}<label><span class="k">${tx('Import a save','Importar una partida')}</span><span class="v">.json</span><input type="file" id="impSave" accept=".json,application/json" hidden></label><label><span class="k">${tx('Import a pack','Importar un pack')}</span><span class="v">.json</span><input type="file" id="impPack" accept=".json,application/json" hidden></label></div>
  <h3>${tx('App','App')}</h3>${installBlock()}`,true,keep);
@@ -1625,6 +2213,24 @@ document.addEventListener('click',e=>{
  if(d.sg!==undefined){const t=$('#txt'),m=sugTok();if(m){const pos=t.selectionStart,head=t.value.slice(0,pos-m[3].length),tail=t.value.slice(pos);const ins=d.sg+(/^[\s.,;:!?]/.test(tail)?'':' ');t.value=head+ins+tail;const c=head.length+ins.length;t.focus();t.setSelectionRange(c,c);fit();suggest()}return}
  if(d.lk){e.preventDefault();const [t,id]=d.lk.split(':');return linkSheet(t,id)}
  if(d.addnpc!==undefined){const e=G().log[+d.addnpc];if(!e?.npc)return;return act(tx(`${e.npc.name} joins the cast`,`${e.npc.name} se une al reparto`),g=>meet(g,e.npc,g.scene),{scroll:false})}
+ if(d.addclue!==undefined){const e=G().log[+d.addclue];if(!e?.clue)return;return act(tx('Clue recorded','Pista guardada'),g=>addClue(g,e.clue),{scroll:false})}
+ if(d.additem!==undefined){const i=+d.additem,e=G().log[i];if(!e?.item)return;return act(tx(`Added ${e.item}`,`Añadido: ${e.item}`),g=>{g.log[i].itemAdded=1;applyFx(g,{gain:1,item:e.item})},{scroll:false})}
+ if(d.riff!==undefined){const i=+d.riff,en=G().log[i];if(!en||en.k!=='gm')return;
+  return act(tx('New angle','Otro ángulo'),g=>{const r=gmCompose(g,en.src||'',en.mode==='dialogue'?'pulse':en.mode);if(!r.asTalk){const lk=implicitLinks(g,r.text,[]);g.log[i]={...g.log[i],...r,links:lk.length?lk:undefined}}},{scroll:false})}
+ if(d.gmc){const[i,j]=d.gmc.split(':'),en=G().log[+i],ch=en?.chips?.[+j];if(!ch)return;
+  if(ch.k==='roll')return prefill(ch.q,ch.o||{});
+  if(ch.k==='draft'){const t=$('#txt');t.value=ch.v;fit();t.focus();t.setSelectionRange(t.value.length,t.value.length);return}
+  if(ch.k==='talk')return doTalk(ch.id,ch.q||'');
+  if(ch.k==='open')return doOpen(ch.q,openKind(ch.q)||'what');
+  if(ch.k==='clue')return act(tx('Clue recorded','Pista guardada'),g=>{addClue(g,ch.v,{wid:ch.wid,pid:ch.pid});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)},{scroll:false});
+  if(ch.k==='gain')return act(tx('Added to gear','Añadido al equipo'),g=>{applyFx(g,{gain:1,item:ch.v});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)},{scroll:false});
+  if(ch.k==='scene'){const pl=ch.pid&&(G().places||[]).find(x=>x.id===ch.pid);return doScene(pl?{place:pl}:{})}
+  if(ch.k==='act')return act('',g=>{const n=push(g,{k:'note',text:ch.v});applyLinks(g,n);gmRespond(g,n)});
+ }
+ if(d.insp){const f=d.insp;closeSheet();ui.tab='story';return act('',g=>{const n=push(g,{k:'note',text:tx(`I examine ${f}.`,`Examino ${f}.`)});applyLinks(g,n);gmRespond(g,n,'inspect')})}
+ if(d.cldel)return act(tx('Clue removed','Pista borrada'),g=>g.clues=(g.clues||[]).filter(x=>x.id!==d.cldel),{scroll:false});
+ if(d.rldel)return act(tx('Tie removed','Vínculo borrado'),g=>g.rels=(g.rels||[]).filter(x=>x.id!==d.rldel),{scroll:false});
+ if(d.lrdel)return act(tx('Lore removed','Historia borrada'),g=>g.lore=(g.lore||[]).filter(x=>x.id!==d.lrdel),{scroll:false});
  if(d.moremv!==undefined){const i=+d.moremv,e=G().log[i];ui.moreMv=e.id;const li=b.closest('li');if(li)li.outerHTML=entryHTML(e,i);return}
  if(d.oq)return doOpen('',d.oq);
  if(d.ro){const[i,j]=d.ro.split(':'),e=G().log[+i];if(!e)return;if(j==='x'){e.skip=1;save();return renderLog()}
@@ -1649,7 +2255,8 @@ document.addEventListener('click',e=>{
  if(b.id==='ask')return doAsk();
  if(b.id==='write')return doWrite();
  if(b.id==='qScene')return doScene();
- if(b.id==='qNow')return whatNow();
+ if(b.id==='qReact')return doReact();
+  if(b.id==='qNow')return whatNow();
  if(d.lang){setLang(d.lang);return menu(true)}
  if(d.jf){ui.jfmt=d.jf;return journalSheet(true)}
  if(d.m==='install')return doInstall();
@@ -1661,6 +2268,7 @@ document.addEventListener('click',e=>{
   if(d.anyl!==undefined){g.any=d.anyl==='1';setPressed('anyl',d.anyl)}
   save();borrowMix();return}
  if(d.trayset){S.tray=d.trayset==='1';save();return menu(true)}
+ if(d.gmset){setGM(d.gmset==='1');render();return menu(true)}
  if(d.npk!==undefined){ui.npk=d.npk;for(const x of document.querySelectorAll('[data-npk]'))x.setAttribute('aria-pressed',x.dataset.npk===d.npk);return}
  if(d.mv){const m=d.mv,x=d.x;let o={};try{o=JSON.parse(d.o||'{}')}catch{}
   if(d.pk!==undefined){const sc=[...G().log].reverse().find(z=>z.k==='scene');if(sc){sc.picked??=[];if(!sc.picked.includes(+d.pk))sc.picked.push(+d.pk);save()}b.classList.add('done')}
@@ -1737,9 +2345,9 @@ document.addEventListener('click',e=>{
  // journal entry
  const li=e.target.closest('#log>li[data-i]');
  if(li){const i=+li.dataset.i,en=G().log[i];
-  const KH={note:tx('Your note','Tu nota'),ask:tx('Oracle answer','Respuesta del oráculo'),scene:`${tx('Scene','Escena')} ${roman(en.n||0)}`,twist:tx('Twist','Giro'),clock:tx('A plan comes to pass','Un plan se cumple'),roll:en.title||tx('Table roll','Tirada de tabla'),sys:tx('Note from the game','Nota del juego'),open:tx('Open question','Pregunta abierta'),talk:en.who||'',offer:tx('From what you wrote','Por lo que escribiste')};
+  const KH={note:tx('Your note','Tu nota'),gm:en.label||tx('The world responds','El mundo responde'),ask:tx('Oracle answer','Respuesta del oráculo'),scene:`${tx('Scene','Escena')} ${roman(en.n||0)}`,twist:tx('Twist','Giro'),clock:tx('A plan comes to pass','Un plan se cumple'),roll:en.title||tx('Table roll','Tirada de tabla'),sys:tx('Note from the game','Nota del juego'),open:tx('Open question','Pregunta abierta'),talk:en.who||'',offer:tx('From what you wrote','Por lo que escribiste')};
   const prev=en.k==='ask'?`${en.q?`<p style="font-style:italic;margin:0 0 4px">${esc(en.q)}</p>`:''}<p style="margin:0"><b>${OUT()[en.out][0]}</b> — ${tx('Chance','Suerte')} ${en.C.join(', ')} · ${tx('Risk','Riesgo')} ${en.R.join(', ')}</p>`:en.k==='open'?`${en.q?`<p style="font-style:italic;margin:0 0 4px">${esc(en.q)}</p>`:''}<p style="margin:0"><b>${esc(en.a)}</b>${en.sub?' — '+esc(en.sub):''}</p>`:en.k==='scene'?`<p style="margin:0">${esc([en.place,en.who,en.hook].filter(Boolean).join(' · '))}</p>`:`<p style="margin:0">${esc(en.text||'')}</p>`;
-  sheet(`<h2>${KH[en.k]||tx('Entry','Entrada')}</h2>${en.k==='note'?`<form id="fEdit" class="stack" data-i="${i}"><textarea id="ed" rows="6" style="font-family:var(--serif)">${esc(en.text)}</textarea><button class="btn blue">${tx('Save','Guardar')}</button></form>`:`<div class="card" style="padding:12px 14px">${prev}</div>`}<p class="small" style="margin-top:10px">${en.ts?new Date(en.ts).toLocaleString(LANG(),{dateStyle:'medium',timeStyle:'short'}):''}</p><div class="list2" style="margin-top:6px"><button class="danger" data-del="${i}"><span class="k">${tx('Delete this entry','Borrar esta entrada')}</span><span class="v">${tx('you can undo','se puede deshacer')}</span></button></div>`,false);}
+  sheet(`<h2>${KH[en.k]||tx('Entry','Entrada')}</h2>${en.k==='note'||en.k==='gm'?`<form id="fEdit" class="stack" data-i="${i}"><textarea id="ed" rows="6" style="font-family:var(--serif)">${esc(en.text)}</textarea><button class="btn blue">${tx('Save','Guardar')}</button></form>`:`<div class="card" style="padding:12px 14px">${prev}</div>`}<p class="small" style="margin-top:10px">${en.ts?new Date(en.ts).toLocaleString(LANG(),{dateStyle:'medium',timeStyle:'short'}):''}</p><div class="list2" style="margin-top:6px"><button class="danger" data-del="${i}"><span class="k">${tx('Delete this entry','Borrar esta entrada')}</span><span class="v">${tx('you can undo','se puede deshacer')}</span></button></div>`,false);}
  if(d.del){closeSheet();return act(tx('Entry deleted','Entrada borrada'),g=>g.log.splice(+d.del,1),{scroll:false})}
 });
 document.addEventListener('submit',e=>{
@@ -1816,13 +2424,15 @@ function sample(){
  g.threads=[{id:uid(),text:tx('What woke the moss under Embermere?','¿Qué despertó el musgo bajo Embermere?'),done:false},{id:uid(),text:tx('Who sent the unsigned letter?','¿Quién envió la carta sin firma?'),done:false}];
  const rcn=tx('The Root Choir','El Coro de Raíces'),goal=tx('Wake what sleeps under the chapel','Despertar lo que duerme bajo la capilla');
  const rc={id:uid(),name:rcn,kind:'faction',att:'enemy',met:1,seen:2,tags:tx('concept: Moss-bound villagers who sing underground; goal: ','concept: Aldeanos cubiertos de musgo que cantan bajo tierra; goal: ')+goal,mem:[{n:1,text:tx('Their murmuring ring turned toward you at the well','Su corro murmurante se volvió hacia ti junto al pozo')}]};
- g.cast=[{id:uid(),name:'Reeve Hollin',kind:'npc',att:'neutral',met:1,mem:[],tags:tx('concept: Tired village reeve; frailty: Afraid of the old chapel','concept: Alguacil cansado del pueblo; frailty: Le da miedo la vieja capilla')},rc];
+ const rh={id:uid(),name:'Reeve Hollin',kind:'npc',att:'neutral',met:1,mem:[],tags:tx('concept: Tired village reeve; frailty: Afraid of the old chapel','concept: Alguacil cansado del pueblo; frailty: Le da miedo la vieja capilla')};
+ g.cast=[rh,rc];
+ g.rels=[{id:uid(),a:rh.id,b:rc.id,r:1}];
  g.clocks=[{id:uid(),cid:rc.id,name:rcn,goal,seg:2,max:4}];
  P({k:'sys',text:tx('Sample story: play on, or start your own from the menu.','Historia de ejemplo: sigue jugando o empieza la tuya desde el menú.')});
  P({k:'roll',title:tx('Adventure seed','Semilla de aventura'),roll:'d66 12',text:tx('Investigate the village of Embermere, where townsfolk awaken covered in moss — and speak in tongues.','Investiga el pueblo de Embermere, donde los vecinos despiertan cubiertos de musgo… y hablando en lenguas.')});
  const vt=tx('A marsh village whose people wake covered in moss.','Un pueblo de la ciénaga cuyos vecinos despiertan cubiertos de musgo.');
- g.places=[{id:uid(),name:'Embermere',text:vt}];
- g.scene=1;P({k:'scene',n:1,f:2,kind:'dramatic',place:'Embermere',ptext:vt,hook:tx('The village bell rings at dusk with no one pulling the rope.','La campana del pueblo suena al anochecer sin que nadie tire de la cuerda.'),who:'Reeve Hollin',thread:g.threads[0].text});
+ const ep={id:uid(),name:'Embermere',text:vt};g.places=[ep];ensurePlace(g,ep);
+ g.scene=1;P({k:'scene',n:1,f:2,kind:'dramatic',place:'Embermere',pid:ep.id,ptext:vt,hook:tx('The village bell rings at dusk with no one pulling the rope.','La campana del pueblo suena al anochecer sin que nadie tire de la cuerda.'),who:'Reeve Hollin',wid:rh.id,thread:g.threads[0].text});
  P({k:'note',text:tx('Dusk on the marsh road. Embermere’s bell is ringing with no one pulling the rope. Elara wants to reach her sister’s house before full dark.','Anochece en el camino de la ciénaga. La campana de Embermere suena sin que nadie tire de la cuerda. Elara quiere llegar a casa de su hermana antes de que oscurezca del todo.')});
  P({k:'ask',q:tx('Does she slip through the square without being noticed?','¿Cruza la plaza sin que nadie la vea?'),st:0,C:[5],R:[2],out:'yes',dbl:false});
  P({k:'note',text:tx('The villagers stand in a ring around the well, murmuring in a language she almost knows. Nobody turns.','Los vecinos forman un corro alrededor del pozo y murmuran en una lengua que ella casi reconoce. Nadie se vuelve.')});

@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "una tira parpadeante de neón cian tiñe la cubierta",
+      "unos pilotos ámbar parpadean con un ritmo inquieto",
+      "la condensación resbala por el mamparo acanalado",
+      "las marcas en el suelo delatan una carga arrastrada hace poco",
+      "una holopantalla muerta aún conserva el fantasma de un aviso",
+      "polvo metálico fino flota frente a la rejilla de ventilación"
+    ],
+    "gm_sound": [
+      "los recicladores de aire tosen y bajan de tono",
+      "un cierre magnético se acciona al fondo del pasillo",
+      "la estática chisporrotea un instante en un canal abierto",
+      "un ventilador chirría y reduce la marcha hasta traquetear",
+      "botas magnéticas resuenan sordamente en la cubierta superior"
+    ],
+    "gm_smell": [
+      "ozono, soldadura caliente y aire reciclado",
+      "aceite hidráulico y cableado quemado",
+      "café sintético barato y polvo metálico",
+      "niebla antiséptica y hormigón mojado"
+    ],
+    "gm_feature": [
+      "una terminal de mantenimiento que aún zumba en espera",
+      "una rejilla atornillada sobre un conducto de servicio",
+      "una taquilla criogénica con escarcha en la junta",
+      "un ventanal agrietado sobre los anillos inferiores",
+      "una caja fuerte camuflada como cuadro eléctrico"
+    ],
+    "gm_exit": [
+      "un conducto estrecho de mantenimiento",
+      "un montacargas bloqueado en modo manual",
+      "un corredor de esclusa sin cámaras",
+      "una pasarela sobre la bahía del reactor"
+    ],
+    "gm_clue_form": [
+      "un fragmento de datos cifrado con el número raspado",
+      "un manifiesto impreso con un contenedor tachado",
+      "un chip de comunicaciones quemado con un registro parcial",
+      "una tarjeta corporativa con permisos recién borrados"
+    ]
+  }
+}

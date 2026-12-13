@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "torchlight gutters across carved stone",
+      "pale moss creeps along the mortar",
+      "old ironwork shows rust beneath fresh oil",
+      "wax drippings mark where someone stood watch",
+      "banners hang limp in the stale draft",
+      "fresh boot-mud cuts across the flagstones"
+    ],
+    "gm_sound": [
+      "steel shifts softly against leather nearby",
+      "embers crackle and settle in the hearth",
+      "heavy shutters knock once against the stone",
+      "a crow calls from the eaves above",
+      "chains clink faintly somewhere below"
+    ],
+    "gm_smell": [
+      "woodsmoke, damp wool, and tallow",
+      "wet pine, leather, and iron",
+      "dried sage, old wine, and stone dust",
+      "charred oak and bitter herbs"
+    ],
+    "gm_feature": [
+      "a carved hearthstone with a loose keystone",
+      "an iron-bound chest chained to the floor",
+      "a worn tapestry concealing a narrow niche",
+      "a weathered shrine littered with small offerings",
+      "a timbered loft reached by a creaking ladder"
+    ],
+    "gm_exit": [
+      "a sunken postern gate",
+      "a moss-slick stair winding underground",
+      "a stable yard opening onto the track",
+      "a cramped servant's stair behind the wainscot"
+    ],
+    "gm_clue_form": [
+      "a parchment scroll with a snapped wax seal",
+      "a silver signet wrapped in stained linen",
+      "a carved wooden tally-stick notched in code",
+      "a torn map corner marked in charcoal"
+    ]
+  }
+}

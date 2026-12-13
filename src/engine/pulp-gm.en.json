@@ -1,0 +1,44 @@
+{
+  "symbols": {
+    "gm_sight": [
+      "tobacco smoke hangs in slow ribbons under the lamp",
+      "sunlight slices through slatted blinds in sharp bars",
+      "scuffed brass and grease marks tell of recent haste",
+      "a fresh tire track or boot print cuts across the threshold",
+      "glass splinters glint faintly beneath the furniture",
+      "a half-empty glass sits beside a hurried ring of ash"
+    ],
+    "gm_sound": [
+      "an engine idles somewhere out of sight, then cuts out",
+      "distant sirens or harbor horns echo and fade",
+      "a shutter slaps in the breeze",
+      "the hum of a radio drops behind a closed door",
+      "boots crunch lightly on gravel outside"
+    ],
+    "gm_smell": [
+      "gun oil, cheap tobacco, and wet pavement",
+      "diesel exhaust, hot brass, and coffee",
+      "salt spray, tar, and spiced rum",
+      "leather, dust, and burnt cordite"
+    ],
+    "gm_feature": [
+      "a dented filing cabinet with a pried lock",
+      "a curtained back booth overlooking the street",
+      "a heavy shipping crate stamped with a foreign port",
+      "a wall map bristling with red pins and string",
+      "a loose floor panel beneath the rug"
+    ],
+    "gm_exit": [
+      "a fire-escape landing above the alley",
+      "a loading dock smelling of oil and rain",
+      "a narrow roof ledge linking the next building",
+      "a cellar hatch opening near the street"
+    ],
+    "gm_clue_form": [
+      "a matchbook with an address scrawled inside",
+      "a telegram folded around a brass baggage check",
+      "a passport stamp that doesn't match the dates",
+      "a torn shipping bill stained with engine oil"
+    ]
+  }
+}
