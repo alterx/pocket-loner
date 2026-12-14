@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Pocket Loner",
+  "short_name": "Pocket Loner",
+  "description": "An offline solo role-playing journal on the Loner rules. Un diario de rol en solitario, sin conexión.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f3d3a",
+  "theme_color": "#0f3d3a",
+  "categories": ["games", "entertainment", "books"],
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
