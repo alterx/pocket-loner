@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "lantern light swings across the deck with every roll of the hull",
+   "gulls wheel over a wreck whose ribs show at low tide",
+   "a black flag hangs limp from a masthead on the horizon",
+   "tar bubbles between the deck planks in the noon heat",
+   "a row of gibbet cages creaks above the harbour mouth",
+   "powder smoke still drifts in a low bank over the water",
+   "a careened hull lies on the sand, half its barnacles scraped away",
+   "palm fronds thrash as the wind backs suddenly to the south",
+   "a longboat is drawn up on the beach with its oars still aboard",
+   "candle stubs gutter in bottles on a table scarred with knife cuts"
+  ],
+  "gm_sound": [
+   "rigging creaks and a block knocks against the mast",
+   "a bosun's pipe shrills, and bare feet pound the deck",
+   "surf booms on the reef beyond the point",
+   "a fiddle saws out a jig below decks, then falters",
+   "a single gun fires from the fort, a warning or a welcome",
+   "the anchor cable groans as the ship swings with the tide",
+   "a parrot screeches a curse in three languages",
+   "oars dip softly somewhere in the dark",
+   "a sail cracks like a pistol shot as it fills",
+   "drunken voices bellow a shanty from the tavern up the beach"
+  ],
+  "gm_smell": [
+   "pine tar, salt, and bilge water",
+   "rum, sweat, and burnt powder",
+   "rotting seaweed, fish, and wet sand",
+   "tobacco, tallow candles, and mouldy biscuit",
+   "molasses, woodsmoke, and hot pitch",
+   "gunsmoke, blood, and wet canvas",
+   "frangipani, mud, and spoiled fruit",
+   "hemp rope, vinegar, and stale cask water"
+  ],
+  "gm_feature": [
+   "a sea chest with a broken hasp",
+   "a captain's table spread with charts weighted by pistols",
+   "a rum cask whose spigot runs dry too soon",
+   "a nine-pounder run out with its tompion still in",
+   "a coil of cable big enough to hide behind",
+   "a hammock still swaying, its owner gone",
+   "a ship's lantern hooked to a beam",
+   "a loose plank in the bulkhead",
+   "a barrel of salt pork with the lid pried up",
+   "a carved figurehead propped against the wall",
+   "a cutlass rack with one empty slot",
+   "a powder keg wrapped in oilcloth"
+  ],
+  "gm_exit": [
+   "a ladder down through the hatch to the orlop",
+   "a stern window over the churning wake",
+   "a gangplank down to the quay",
+   "a set of ratlines climbing to the crow's nest",
+   "a sally port in the fort wall above the rocks",
+   "a jungle path up from the beach",
+   "a jolly boat hanging from its davits, ready to lower",
+   "a mangrove channel too narrow for a sloop to follow"
+  ],
+  "gm_clue_form": [
+   "a doubloon with a hole bored through it",
+   "a scrap of chart with the soundings scratched out",
+   "a letter sealed with a governor's wax",
+   "a shard of blue-and-white china from a Spanish galleon",
+   "a brass compass whose needle sticks",
+   "a tally stick notched for shares of plunder",
+   "a page from a ship's log with the last entry torn",
+   "a Navy button cut from a uniform coat",
+   "a powder horn carved with the map of an island",
+   "a lock of hair tied with tarred twine"
+  ],
+  "gm_overheard": [
+   "two hands grumbling that the quartermaster keeps a second ledger",
+   "a fisherman swearing he saw a ship with no crew drift past the point",
+   "a harbour clerk boasting about the governor's new bounty on the Brotherhood",
+   "a tavern keeper saying a Navy officer buys drinks for anyone who talks",
+   "two sailors arguing over whether the treasure was buried on the north beach or the south",
+   "a merchant whispering that the next silver fleet sails early and lightly guarded",
+   "the cook muttering that the water casks were spoiled on purpose",
+   "a Maroon scout warning that soldiers have been seen in the hills",
+   "an old gunner claiming the captain means to sail without paying the shares",
+   "two smugglers haggling over rumours of a Spanish prize run aground on the shoals"
+  ]
+ }
+}

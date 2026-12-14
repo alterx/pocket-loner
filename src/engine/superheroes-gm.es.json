@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un coche está plegado en torno a una farola como por la mano de un gigante",
+   "un dron de noticias flota ante la ventana con su luz roja parpadeando",
+   "unas marcas de quemadura dibujan en el techo una espiral que ningún fuego traza",
+   "un cráter en la acera está acordonado con cinta amarilla",
+   "una pantalla gigante al otro lado de la calle repite a cámara lenta la pelea de anoche",
+   "la escarcha cubre una sola pared de la sala y nada más",
+   "una capa rasgada ondea en un mástil roto",
+   "todas las luces de la manzana parpadean a la vez",
+   "una multitud con los móviles en alto se ha reunido a una distancia prudente",
+   "los cascotes flotan a unos centímetros del suelo, completamente inmóviles"
+  ],
+  "gm_sound": [
+   "una explosión sónica hace vibrar los cristales y saltan las alarmas de los coches",
+   "la voz de un presentador interrumpe la emisión con un directo",
+   "el metal gime en lo alto bajo un peso para el que nunca se construyó",
+   "un zumbido sube por el suelo, demasiado grave para ser maquinaria",
+   "las sirenas convergen desde tres direcciones",
+   "un helicóptero retumba cada vez más cerca, con un cámara asomado",
+   "alguien entre la multitud corea el nombre de un héroe y otro lo abuchea",
+   "una alarma de contención aúlla desde un edificio calle abajo",
+   "llueven cristales desde muy arriba y tintinean en la calzada",
+   "un aterrizaje pesado sacude la azotea y cae polvo del techo"
+  ],
+  "gm_smell": [
+   "ozono, asfalto derretido y plástico quemado",
+   "polvo de hormigón, humo y frenos recalentados",
+   "antiséptico, café y guantes de látex",
+   "lluvia sobre acero caliente, tubos de escape y comida callejera",
+   "azufre, pelo chamuscado y algo parecido a un rayo",
+   "magnesio de gimnasio, sudor y pintura fresca",
+   "agua de alcantarilla, óxido y desinfectante barato",
+   "electrónica recalentada, asfalto mojado y petardos quemados"
+  ],
+  "gm_feature": [
+   "una máquina expendedora aplastada contra la pared",
+   "un portátil abierto en un foro que rastrea avistamientos de héroes",
+   "un brazalete supresor de poderes agrietado en el suelo",
+   "una taquilla con un traje de repuesto y un botiquín",
+   "un panel de control que chisporrotea tras una rejilla retorcida",
+   "una pared de monitores que va pasando las cámaras de la ciudad",
+   "una puerta blindada doblada hacia fuera desde dentro",
+   "una maqueta de la ciudad con tres distritos marcados en círculo",
+   "una columna de carga partida de arriba abajo",
+   "un montón de formularios de registro, la mitad en blanco",
+   "una caja de pruebas con una esquirla de roca que brilla",
+   "una unidad móvil de televisión con la parabólica desplegada"
+  ],
+  "gm_exit": [
+   "una ventana hecha añicos sobre una caída de cuarenta pisos",
+   "un hueco de mantenimiento que sube a la azotea",
+   "un túnel de metro tras una puerta de servicio abollada",
+   "una escalera llena de polvo alumbrada por las luces de emergencia",
+   "un boquete en la pared que da al edificio de al lado",
+   "un montacargas que aún funciona con la corriente de emergencia",
+   "una tapa de alcantarilla en mitad de la calle",
+   "un helipuerto al final de una escalerilla estrecha"
+  ],
+  "gm_clue_form": [
+   "un jirón de tela que brilla cuando lo tocas",
+   "un casquillo de un metal que no reconoces",
+   "un vídeo tembloroso que muestra un rostro un solo fotograma",
+   "una pluma chamuscada en la punta y caliente como una brasa",
+   "una placa de registro con el nombre limado",
+   "una tarjeta de acceso quemada de un laboratorio en quiebra",
+   "una huella de mano fundida en una barandilla de acero",
+   "una pulsera de hospital de la noche del apagón",
+   "un panfleto cifrado que convoca a supers sin registrar",
+   "un fragmento del tamaño de un diente del meteorito del viejo cráter"
+  ],
+  "gm_overheard": [
+   "a dos policías diciendo que tienen orden de no detener esta noche a nadie con máscara",
+   "a una productora de informativos exigiendo imágenes de la pelea, aunque haya que montarlas",
+   "a unos adolescentes discutiendo si el nuevo héroe es en realidad un villano disfrazado",
+   "a un técnico de laboratorio susurrando que uno de los sujetos de prueba salió atravesando una pared",
+   "a un funcionario de registro diciendo que se ha filtrado la lista de supers sin registrar",
+   "al dueño de un colmado quejándose de que ahora el dinero de la protección se lo lleva alguien que vuela",
+   "a unos sanitarios comparando quemaduras que brillan un poco bajo los focos",
+   "a un héroe retirado mascullando que su viejo enemigo nunca murió de verdad",
+   "a dos influencers planeando grabar un rescate que todavía no ha ocurrido",
+   "a un vigilante diciendo que saltó la alarma de la cámara acorazada pero en las grabaciones no se ve nada"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "los faroles se mecen suavemente bajo los aleros, cada uno de un color",
+   "un gato duerme enroscado en una jardinera al sol",
+   "las tazas de té cuelgan de ganchitos a lo largo de una viga",
+   "guirnaldas de banderines desvaídos van de poste en poste",
+   "ramilletes de lavanda seca cuelgan de las vigas",
+   "el musgo ha crecido mullido y verde sobre los escalones del jardín",
+   "un cartel pintado a mano da la bienvenida con letras rizadas",
+   "una pila de libros de la biblioteca espera apoyada en la puerta",
+   "las luciérnagas parpadean sin prisa entre las malvarrosas",
+   "una colcha a medio coser descansa sobre el respaldo de una silla"
+  ],
+  "gm_sound": [
+   "una tetera empieza a silbar muy cerca",
+   "cien relojes hacen tictac sin acabar de ponerse de acuerdo",
+   "alguien tararea una nana mientras barre",
+   "un ganso grazna indignado junto al estanque",
+   "unas campanillas de viento tintinean en el porche",
+   "la lluvia repiquetea suave sobre un tejado de chapa",
+   "un violín arranca una giga en la plaza",
+   "las abejas zumban perezosas entre el trébol",
+   "crujen las páginas que alguien pasa despacio",
+   "una carreta traquetea al cruzar el puentecillo"
+  ],
+  "gm_smell": [
+   "bollos de canela, humo de leña y hojas mojadas",
+   "manzanilla, cera de abeja y libros viejos",
+   "pan recién hecho, romero y lluvia",
+   "flor de manzano y heno tibio",
+   "caramelo, agujas de pino y humo de vela",
+   "té de menta y sábanas calentadas al sol",
+   "sopa de calabaza, nuez moscada y manzanas asadas",
+   "flores de luna, musgo húmedo y miel"
+  ],
+  "gm_feature": [
+   "un sillón mullido con una manta doblada en el brazo",
+   "una alacena llena de tarros de mermelada desparejados",
+   "un banco junto a la ventana cubierto de cojines",
+   "un costurero que rebosa de cintas",
+   "un reloj de cuco que parece un poco tímido",
+   "un secadero de hierbas con los ramilletes etiquetados",
+   "un gnomo de jardín con cara de curiosidad",
+   "un escritorio con un cajón que se atasca",
+   "una carretilla llena de calabazas",
+   "una pajarera pintada como una casita",
+   "un tablón de anuncios lleno de notas de objetos perdidos",
+   "un cubreteteras de punto con forma de gallina"
+  ],
+  "gm_exit": [
+   "una portezuela que da al huerto",
+   "un puentecillo de arco sobre un arroyo parlanchín",
+   "un sendero de jardín bordeado de faroles",
+   "una escalerilla que sube a un desván acogedor",
+   "una puerta redonda que se abre al camino",
+   "un paso de piedras sobre el estanque",
+   "un túnel de rosas que sale al prado",
+   "un camino serpenteante hacia la aldea vecina"
+  ],
+  "gm_clue_form": [
+   "una flor prensada metida en una receta",
+   "un botón que no casa con ningún abrigo del pueblo",
+   "un rastro de huellas de harina",
+   "una cinta atada con un lazo en un poste de la valla",
+   "una llavecita colgada de un cordel",
+   "una carta sin firma sellada con una hoja",
+   "una taza aún tibia olvidada en el murete del jardín",
+   "una pluma escondida detrás de un postigo",
+   "un carné de biblioteca con muchos años de retraso",
+   "un mitón de punto, perdido hace bien poco"
+  ],
+  "gm_overheard": [
+   "a dos vecinos preguntándose quién deja bufandas en los umbrales",
+   "a la panadera apurada porque ha desaparecido su mejor rodillo",
+   "a un par de niños susurrando que el pozo viejo canta de noche",
+   "al cartero dándole vueltas a una carta dirigida a nadie",
+   "a una hortelana asegurando que sus calabacines crecen un poco cada hora",
+   "a dos abuelas discutiendo quién ganará este año el concurso de tartas",
+   "a la bibliotecaria suspirando porque los libros se han vuelto a escapar",
+   "a un granjero riéndose porque el ganso ha aprendido a abrir la cancela",
+   "a alguien preguntándose por qué las campanas de la capilla callan tanto",
+   "a una tendera susurrando que un forastero pagó el té con una bellota de plata"
+  ]
+ }
+}

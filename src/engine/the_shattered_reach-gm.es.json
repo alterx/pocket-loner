@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "las insignias de la Liga pintadas a mano se descascarillan en un mamparo maltrecho",
+   "alguien ha rayado un glifo anguloso en la escarcha de una portilla",
+   "un bucle de propaganda del Concordato se repite en una pantalla que nadie mira",
+   "las tiras de oración de los Unificadores ondean con la corriente de un respiradero",
+   "un fragmento de cristal oscuro en un estante atrapa una luz que no está ahí",
+   "las placas remendadas del casco aún lucen la pintura de tres bandos distintos",
+   "un polvo gris de Sable se ha asentado en cada junta",
+   "un muro conmemorativo enumera nombres de naves, algunos recién añadidos",
+   "las luces bajan con un ritmo lento, como si algo respirara",
+   "un crepúsculo de enana roja se cuela por una portilla mugrienta"
+  ],
+  "gm_sound": [
+   "una emisión del Concordato repite las normas del toque de queda con voz plana",
+   "un teotecnista canturrea en voz baja ante una reliquia que zumba",
+   "la estática iónica rompe en las comunicaciones como oleaje",
+   "en algún sitio escupe un soplete mientras una cuadrilla remienda daños de combate",
+   "un pulso grave recorre la cubierta, demasiado regular para ser maquinaria",
+   "la voz de un predicador de los Portadores del Fin llega desde el pasillo de al lado",
+   "un veterano de la Liga silba una vieja marcha militar",
+   "el casco tintinea y chasquea al enfriarse tras un encendido brusco",
+   "salta una alarma del escáner y se reinicia sola sin motivo",
+   "a lo lejos, unas abrazaderas de atraque se cierran con un chasquido como de disparo"
+  ],
+  "gm_smell": [
+   "aleación chamuscada, estática iónica y sangre vieja",
+   "aliento reciclado, polvo de Sable y filtros tibios",
+   "incienso, estaño de soldar y metal frío",
+   "salmuera, cuero mojado y algo vagamente vivo",
+   "aceite de armas, pasta de raciones y óxido",
+   "polvo quemado en los calefactores y té recocido",
+   "ozono y el deje mineral de las esquirlas de reliquia",
+   "musgo hidropónico, agua oxidada y hollín de motor"
+  ],
+  "gm_feature": [
+   "una taquilla de armas con un cierre de la Liga apañado",
+   "un fragmento predecesor expuesto bajo una cúpula rajada",
+   "un muro de oración unificador empapelado de notas",
+   "un nodo de vigilancia del Concordato con la luz encendida",
+   "un mamparo marcado, remendado con blindaje de desguace",
+   "una caja de fragmentos de ruinas vendidos al peso",
+   "una placa conmemorativa con tripulaciones caídas en la guerra",
+   "una mesa de navegación con viejas cartas de las Arcas",
+   "un escondrijo bajo una plancha suelta de la cubierta",
+   "una puerta estanca cubierta de glifos angulosos",
+   "un conjunto de sensores de chatarra conectado a una célula",
+   "una litera estrecha con una radio de contrabando debajo"
+  ],
+  "gm_exit": [
+   "una compuerta blindada aún chamuscada por la guerra",
+   "un pozo de servicio que baja a las Cubiertas Inferiores",
+   "un brazo de atraque hacia un carguero con los motores fríos",
+   "una esclusa sin registrar detrás de una capilla unificadora",
+   "un pasadizo que usan los correos de la Liga para esquivar controles",
+   "un tranvía de carga que va hacia el anillo de cuarentena",
+   "una escalerilla de mantenimiento que sube al casco exterior",
+   "un túnel de contrabandistas abierto en un viejo tanque de combustible"
+  ],
+  "gm_clue_form": [
+   "un chip de orden de busca del Concordato con el sello rajado",
+   "una tira de chapa con un mensaje cifrado rayado",
+   "un envoltorio de raciones con glifos angulosos dibujados",
+   "una placa de identificación de la Liga con el nombre limado",
+   "una astilla de cristal predecesor, tibia al tacto",
+   "una cuenta de rastreo de la División Espectral",
+   "una nota de oración en el dialecto de una colonia muerta",
+   "un panfleto de los Portadores del Fin con una matrícula",
+   "una hoja de bitácora de las Arcas, fechada hace generaciones",
+   "un transpondedor quemado de una nave dada por destruida"
+  ],
+  "gm_overheard": [
+   "a dos chatarreros discutiendo quién se queda con un fragmento que zumba",
+   "a una correo de la Liga avisando de que una patrulla del Concordato peina el sistema vecino",
+   "a un teotecnista asegurando que las reliquias han empezado a soñar a la vez",
+   "a un estibador mascullando que llegó una nave sin tripulación y con los motores calientes",
+   "a un converso de los Portadores del Fin contando hacia atrás entre dientes",
+   "a un oficial del Concordato ordenando a un subordinado que pierda cierto manifiesto",
+   "a una comerciante jurando que han visto una nave biológica escondida en el campo de restos",
+   "a dos veteranos recordando una batalla de la Guerra de las Generaciones que los registros oficiales niegan",
+   "a una piloto quejándose de que su ordenador de navegación no para de trazar rumbo a los Alcances Exteriores",
+   "a un médico susurrando que los pacientes despiertan dibujando las mismas formas angulosas"
+  ]
+ }
+}

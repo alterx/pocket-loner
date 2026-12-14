@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "your light reaches only a few paces before the dark swallows it",
+   "bones lie neatly stacked against one wall",
+   "scrape marks on the floor show a heavy slab was dragged aside",
+   "pale roots hang from cracks in the vaulted ceiling",
+   "a smear of glowing slime trails away down the passage",
+   "old soot stains mark where someone once made camp",
+   "water beads and runs down the walls in thin threads",
+   "a faded chalk arrow points back the way you came",
+   "the flagstones ahead are suspiciously free of dust",
+   "cobwebs hang so thick they sag like grey cloth"
+  ],
+  "gm_sound": [
+   "a pebble rattles down a shaft for far too long",
+   "something skitters across stone just beyond your light",
+   "a slow drip echoes from a hidden chamber",
+   "a grinding of stone on stone comes from within the walls",
+   "your own footsteps echo back a beat too late",
+   "a faint draught moans through a crack",
+   "distant goblin voices bicker and then fall quiet",
+   "a chain rattles once somewhere below",
+   "something wet slaps against stone in the dark",
+   "the torch flame hisses and sputters in the damp"
+  ],
+  "gm_smell": [
+   "wet stone, mould, and bat guano",
+   "old smoke, rancid fat, and rust",
+   "stagnant water and rotting wood",
+   "sulphur and hot rock",
+   "damp earth, fungus, and bone dust",
+   "goblin musk, spoiled meat, and wet straw",
+   "lamp oil, sweat, and cold iron",
+   "stale air and something long dead"
+  ],
+  "gm_feature": [
+   "a toppled statue with an empty gem socket",
+   "a rusted portcullis winch",
+   "a heap of rubble hiding a crawlspace",
+   "a stone sarcophagus with a cracked lid",
+   "a dry fountain clogged with coins and grime",
+   "a rotted weapon rack with one spear left",
+   "an alcove holding a skeleton still in its armour",
+   "a mosaic floor with one tile out of place",
+   "a collapsed bookcase swollen with damp",
+   "a lever set into the wall, rusted halfway",
+   "a pool of black water of unknown depth",
+   "a bricked-up doorway with a few loose bricks"
+  ],
+  "gm_exit": [
+   "a narrow crack you could squeeze through sideways",
+   "a stair spiralling down into colder air",
+   "a rusted grate over a drainage tunnel",
+   "a rope hanging down a shaft from above",
+   "a corridor sloping steeply downward",
+   "a secret door behind a swivelling statue",
+   "a flooded passage you would have to swim",
+   "a rickety bridge over a dark chasm"
+  ],
+  "gm_clue_form": [
+   "a half-burned page from an explorer's journal",
+   "a broken key with an odd triangular bit",
+   "a dented helmet with a name scratched inside",
+   "a chalk map scrawled on a flat stone",
+   "a snuffed torch, its pitch still soft",
+   "a gnawed bone wearing a copper ring",
+   "a scrap of cloak caught on a nail",
+   "a slate covered in goblin tally marks",
+   "a coin from a kingdom long fallen",
+   "a vial of something that glows faintly green"
+  ],
+  "gm_overheard": [
+   "two goblins squabbling over who has to feed the thing in the pit",
+   "a lost adventurer muttering that the map was a lie",
+   "a prisoner pleading with someone to bring back the key",
+   "a pair of kobolds whispering that the boss below wants fresh meat",
+   "rival delvers arguing over who claims the next vault",
+   "a voice beyond the wall counting coins and cursing",
+   "the echo of someone warning not to touch the third door",
+   "a hobgoblin sentry grumbling that the night patrol never came back",
+   "a hushed chant from below calling on the sleeper to wake",
+   "a wounded torchbearer gasping that the others took the left stair"
+  ]
+ }
+}

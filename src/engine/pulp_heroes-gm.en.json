@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "neon from the hotel sign across the street bleeds red through the blinds",
+   "rainwater sheets off a fire escape and drums on a row of ash cans",
+   "a newspaper with tomorrow's date skitters along the gutter",
+   "a black sedan sits at the curb, its engine ticking as it cools",
+   "chalk outlines from an old shooting have nearly washed off the pavement",
+   "steam rolls out of a manhole and swallows the streetlamp",
+   "a searchlight sweeps the low clouds above the rooftops",
+   "a row of bullet holes stitches the plaster at chest height",
+   "a half-eaten plate of hash sits abandoned beside an open cash register",
+   "campaign posters for the mayor are pasted three deep, every one slashed"
+  ],
+  "gm_sound": [
+   "a tommy gun chatters far off, then the sirens start",
+   "an elevated train screeches past and rattles every window",
+   "a radio announcer reads the late scores through a thin wall",
+   "a cornet wails a blues from a basement club below",
+   "a newsboy hollers an extra about a jailbreak",
+   "tyres squeal around a corner and keep going",
+   "a telephone rings and rings in an empty office",
+   "footsteps stop on the landing just below you",
+   "a foghorn groans from the river, low and slow",
+   "glass breaks somewhere above, and a woman screams once"
+  ],
+  "gm_smell": [
+   "bathtub gin, cigar smoke, and wet wool",
+   "coal smoke, horse manure, and frying onions",
+   "river fog, creosote, and rotting fish",
+   "cheap perfume, face powder, and spilled beer",
+   "burnt cordite, motor oil, and rain on hot asphalt",
+   "printer's ink, cold coffee, and pipe tobacco",
+   "boiled cabbage, lye soap, and tenement damp",
+   "gardenias, brilliantine, and a whiff of chloroform"
+  ],
+  "gm_feature": [
+   "a rolltop desk stuffed with unpaid markers",
+   "a wall safe behind a framed photo of a prizefighter",
+   "a candlestick telephone with a number scratched beside it",
+   "a hat stand holding a fedora with a bullet hole in the brim",
+   "a stack of bootleg crates labelled as canned peaches",
+   "a radiator clanking under a painted-shut window",
+   "a booth at the back with a clear view of the door",
+   "a laundry chute dropping to the basement",
+   "a dumbwaiter shaft with its rope freshly greased",
+   "a cigar box full of pawn tickets",
+   "a corkboard of clippings about a string of fires",
+   "a loose brick in the wall, its mortar scraped clean"
+  ],
+  "gm_exit": [
+   "a fire escape zigzagging down to the alley",
+   "a coal chute into the cellar next door",
+   "a skylight onto the tar-paper roof",
+   "a service door behind the kitchen's steam tables",
+   "a freight elevator with a gate that sticks halfway",
+   "a storm drain big enough to crawl through",
+   "a back stair that comes out behind a laundry",
+   "a plank laid across the gap to the next rooftop"
+  ],
+  "gm_clue_form": [
+   "a pawn ticket for a pearl-handled revolver",
+   "a racing form with one horse circled in lipstick",
+   "a speakeasy token stamped with a playing card",
+   "a calling card with a red thumbprint on the back",
+   "a carbon copy of a police report that was never filed",
+   "a cufflink engraved with a gentlemen's club crest",
+   "a slug flattened against a brass button",
+   "a train timetable with one departure underlined",
+   "a torn photograph of two men shaking hands",
+   "a key on a tag from a bus station locker"
+  ],
+  "gm_overheard": [
+   "two hoods arguing over who will tell the boss the shipment is short",
+   "a beat cop telling his partner to look the other way on the waterfront tonight",
+   "a nightclub singer whispering that someone paid the band to play louder at midnight",
+   "newsboys saying the masked man was seen on the bridge again",
+   "a cabbie swearing he drove a fare to the docks who paid in bloodstained bills",
+   "two aldermen laughing about a building inspector who suddenly retired",
+   "a bookie complaining that every bet on the fifth race comes from the same phone",
+   "a doorman muttering that the penthouse has had visitors with violin cases all week",
+   "a waitress telling the cook the commissioner's driver ate here with a known gunman",
+   "dockworkers grumbling that crates marked machine parts weigh far too little"
+  ]
+ }
+}

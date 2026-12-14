@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a strip light buzzes overhead, flaring brighter whenever you face the north wall",
+   "a pile of old wall calendars shows the same week circled in red, year after year",
+   "scorched grass forms a perfect circle, its edge as clean as a compass line",
+   "every clock in view reads a different time, and none of them is moving",
+   "a security camera swivels slowly toward you, though its cable hangs cut",
+   "a bank of unplugged monitors glows faintly in the dark",
+   "a government seal has been painted over, its outline still showing through",
+   "a neat, man-shaped patch of dry ground lies in the middle of the wet floor",
+   "a wall of photos is linked with red string, and someone has cut every strand",
+   "a compass needle on the desk spins lazily and never settles"
+  ],
+  "gm_sound": [
+   "a fax machine whirs to life and prints a blank page",
+   "a low hum sits just below hearing, felt more in the teeth than the ears",
+   "a radio scanner crackles with a flat voice counting down",
+   "a helicopter passes low overhead with no lights showing",
+   "the air conditioning cuts out, and something keeps breathing in the ducts",
+   "a dial tone drones from a phone left off the hook",
+   "a forgotten Geiger counter on a shelf starts to tick faster",
+   "tyres crunch slowly over the gravel outside, then stop",
+   "a tape recorder clicks on by itself and starts recording",
+   "a thin, high whistle climbs until every dog in earshot is howling"
+  ],
+  "gm_smell": [
+   "ozone, hot plastic, and burnt dust",
+   "stale coffee, toner, and carpet glue",
+   "jet fuel, sagebrush, and sun-baked asphalt",
+   "antiseptic, latex gloves, and refrigerated air",
+   "wet concrete, diesel, and rust",
+   "microwave popcorn, cigarette smoke, and damp cardboard",
+   "sulphur, scorched earth, and copper",
+   "cheap motel soap, mildew, and something metallic"
+  ],
+  "gm_feature": [
+   "a filing cabinet with the top drawer jimmied open",
+   "a computer still logged in to a restricted database",
+   "a ceiling tile pushed slightly out of place",
+   "a whiteboard wiped clean, a diagram still ghosting through",
+   "an evidence locker with a broken tamper seal",
+   "a server rack with one unlabelled drive blinking",
+   "a pickup with government plates and fogged windows",
+   "a wall safe behind a framed commendation",
+   "a shredder bin stuffed with half-shredded memos",
+   "a torn weather balloon snagged on a fence",
+   "a utility closet with a newer lock than its door",
+   "a reel-to-reel recorder loaded with unlabelled tape"
+  ],
+  "gm_exit": [
+   "a fire door with the alarm wire clipped",
+   "a service elevator that only goes down",
+   "a maintenance tunnel stencilled with an old civil-defence sign",
+   "a dirt access road past a rusted checkpoint",
+   "a roof stairwell propped open with a chair",
+   "a culvert running under the perimeter fence",
+   "a rental car in the back lot, its engine still warm",
+   "a side gate held shut with nothing but a zip tie"
+  ],
+  "gm_clue_form": [
+   "a microcassette labelled in a dead agent's hand",
+   "a photocopied memo with three lines blacked out",
+   "a visitor badge dated next year",
+   "a strip of film with one frame burned white",
+   "a soil sample bag that is warm to the touch",
+   "a business card bearing only a phone number and a symbol",
+   "a motel receipt billed to a closed case number",
+   "a dog tag stamped with a serial number that doesn't exist",
+   "a USB stick taped behind a light switch plate",
+   "a polaroid of the night sky, a shape blotting out the stars"
+  ],
+  "gm_overheard": [
+   "a deputy telling dispatch the cattle mutilations have started again, this time laid out in a ring",
+   "two technicians arguing over who requisitioned a hazmat team without paperwork",
+   "a waitress saying the men in grey suits paid cash and left not one cent in tips",
+   "a ranger muttering that his compass has pointed at the same ridge for a week",
+   "a clerk on the phone insisting that file was never digitised, so it can't have been deleted",
+   "a trucker swearing he lost forty minutes on the straight stretch past the old test site",
+   "an orderly whispering that the patient in isolation knows the evening news before it airs",
+   "a teenager bragging that the radio tower broadcasts a voice at 2 a.m. if you tune between stations",
+   "a senior agent telling someone to bury the report before the oversight committee sees it",
+   "a farmer saying the crows all left at once the night the lights came over the hill"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "heat shimmer turns the far end of the street to water",
+   "a tumbleweed snags against the hitching rail and shivers there",
+   "a fresh grave mound stands apart from the others, no marker yet",
+   "lamplight gutters behind a cracked pane patched with newspaper",
+   "buzzards circle slow and low beyond the ridge",
+   "a wanted poster flaps from a single nail, the reward scratched out and raised",
+   "a saddled horse stands riderless at the trough, reins trailing",
+   "bullet holes pock the false front of the building above head height",
+   "smoke rises thin and straight from a chimney that should be cold",
+   "the long shadow of the water tower falls across the street like a gallows"
+  ],
+  "gm_sound": [
+   "spurs jingle along the boardwalk and stop outside the door",
+   "a windmill creaks and clanks as it turns",
+   "a coyote yips somewhere out past the corrals",
+   "the tinny piano stops mid-tune",
+   "a train whistle carries from miles off across the flats",
+   "a revolver hammer is drawn back, slow and careful",
+   "cattle low uneasily in the pens",
+   "the telegraph sounder chatters, then goes silent",
+   "the church bell tolls once, though nobody rang for service",
+   "hooves drum past at a gallop and fade toward the hills"
+  ],
+  "gm_smell": [
+   "sagebrush, dust, and woodsmoke",
+   "coffee boiled black, bacon grease, and wet leather",
+   "kerosene, sawdust, and spilled rye",
+   "creosote bush after rain, mud, and manure",
+   "black powder, scorched hair, and sweat",
+   "lye soap, starch, and hot irons",
+   "cattle, alkali dust, and a dead campfire",
+   "coal smoke, hot iron, and axle grease"
+  ],
+  "gm_feature": [
+   "a gun rack with one rifle missing",
+   "a pigeonhole desk stuffed with land deeds",
+   "a water trough with something weighted at the bottom",
+   "a loose plank in the boardwalk",
+   "a saddle slung over a rail, its bags still buckled",
+   "a potbelly stove with the ashes still warm",
+   "a faro table with a marked deck in the drawer",
+   "a whiskey barrel with a false lid",
+   "a stack of dynamite crates under a tarp",
+   "a hayloft reached by a ladder",
+   "an iron safe painted with the bank's name",
+   "a well with its bucket rope cut short"
+  ],
+  "gm_exit": [
+   "a side window onto the alley behind the livery",
+   "a dry wash winding off toward the hills",
+   "a cattle trail leading up through the pass",
+   "a root cellar hatch under the kitchen table",
+   "a rope down from the hayloft door",
+   "a railroad cut where the train slows on the grade",
+   "a ford across the river, shallow this time of year",
+   "a narrow game trail up the canyon wall"
+  ],
+  "gm_clue_form": [
+   "a horseshoe with a nick in the iron",
+   "a poker chip from a saloon two towns over",
+   "a page torn from a land office ledger",
+   "a telegram folded small, signed with initials",
+   "a silver concho cut from a fancy saddle",
+   "a tintype of a woman, scratched across the face",
+   "a bloodied bandana knotted at one corner",
+   "a banknote from a bank that was robbed last spring",
+   "a hand-drawn map of a claim with one stake circled",
+   "a ticket stub for the eastbound train"
+  ],
+  "gm_overheard": [
+   "a rancher swearing his fences were cut by men with railroad money",
+   "the barkeep saying the new sheriff hasn't drawn once, not even at the hanging",
+   "two miners whispering that the assay office is lying about the silver",
+   "a gambler muttering that the stranger at the corner table never loses",
+   "homesteaders arguing about selling out before the water runs dry",
+   "a stage driver refusing to take the pass road after dark",
+   "the telegraph man telling a friend a wire came for someone who died last week",
+   "a deputy grumbling that the prisoner's friends rode in this morning",
+   "a widow saying her husband's horse came home without him, wearing someone else's brand",
+   "cowhands betting on whether the herd will reach the railhead before the rustlers strike"
+  ]
+ }
+}

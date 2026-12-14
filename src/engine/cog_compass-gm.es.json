@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "la luz de gas parpadea tras el cristal tiznado y lo baña todo de ámbar",
+   "una maraña de tuberías de cobre suda gotas de condensación",
+   "un manómetro tiembla justo por debajo de la línea roja",
+   "unos pistones suben y bajan tras una rejilla de latón con ritmo constante",
+   "el humo amarillo se aprieta contra las ventanas como lana mojada",
+   "un autómata permanece inmóvil en un rincón, con una lente ocular rajada",
+   "hay planos clavados en todas las paredes, la mitad anotados en tinta roja",
+   "la sombra de un dirigible se desliza despacio sobre los tejados",
+   "el polvo de carbón cubre cada superficie con una fina película negra",
+   "llueven chispas de un banco de trabajo donde un torno aún gira hasta detenerse"
+  ],
+  "gm_sound": [
+   "un silbato de vapor chilla el cambio de turno",
+   "unos engranajes hacen tic y clac en algún lugar dentro de las paredes",
+   "una caldera gime y luego suelta un chorro de vapor",
+   "los cables de amarre de un dirigible crujen en lo alto",
+   "un pájaro de cuerda canta tres notas y se queda sin cuerda",
+   "una dinamo silba hasta alcanzar toda su velocidad",
+   "un tubo neumático da un golpe al llegar una cápsula",
+   "un tren terrestre pasa traqueteando por los raíles de hierro de fuera",
+   "un manipulador de telégrafo repiquetea con urgencia en la sala de al lado",
+   "un vendedor de periódicos vocea una última edición sobre una explosión en la fábrica"
+  ],
+  "gm_smell": [
+   "humo de carbón, latón caliente y aceite de máquina",
+   "hollín mojado, estiércol de caballo y castañas asadas",
+   "ozono, barniz y cables chamuscados",
+   "gas de alumbrado, lana húmeda y té cargado",
+   "lona engomada, aceite de motor y aire frío de altura",
+   "azufre, escoria y sudor",
+   "cera de abejas, encuadernaciones de cuero y aceite de relojero",
+   "vapor de río, brea y pescado frito"
+  ],
+  "gm_feature": [
+   "un banco de trabajo lleno de engranajes a medio hacer",
+   "un tubo acústico con la boquilla abatible",
+   "un lector de tarjetas perforadas atascado a mitad de ciclo",
+   "una portezuela de caldera con quemaduras recientes en el borde",
+   "una vitrina cerrada con llave llena de válvulas de presión",
+   "un autómata inactivo desplomado sobre su llave de cuerda",
+   "una mesa de dibujo con un papel de calco aún sujeto",
+   "un colgador de gafas y mandiles de cuero, con un gancho vacío",
+   "una carbonera con un hueco detrás del montón",
+   "una batería de palancas, una conectada en la posición equivocada",
+   "una gran esfera de reloj con el panel trasero desatornillado",
+   "una terminal de correo neumático atestada de cápsulas sin entregar"
+  ],
+  "gm_exit": [
+   "una pasarela que se adentra sobre la nave de la fábrica",
+   "una rampa de carbón que baja a la sala de calderas",
+   "una escala de amarre que sube a un dirigible a la espera",
+   "un pasadizo de mantenimiento entre los trenes de engranajes",
+   "una trampilla al tejado, entre las chimeneas",
+   "un montacargas que se acciona con manivela",
+   "un conducto de alcantarillado alumbrado por mecheros de gas vacilantes",
+   "una plancha de vapor fluvial que baja al embarcadero"
+  ],
+  "gm_clue_form": [
+   "un engranaje de latón con un escudo desconocido",
+   "una tarjeta perforada cuyos agujeros forman una cifra",
+   "un certificado de caldera firmado por un inspector que no existe",
+   "una esquina rota de un plano de patente",
+   "una lente de gafas rajada en forma de estrella",
+   "un gemelo hecho con un diminuto mecanismo de reloj",
+   "un guante negro de carbón con la palma quemada",
+   "un sobre de correo aerostático escrito con tinta invisible",
+   "una lata de aceite marcada para una máquina que no es de nadie",
+   "un recibo de amarre de un dirigible que nunca atracó"
+  ],
+  "gm_overheard": [
+   "a dos fogoneros jurando que alguien manipuló la caldera del turno de noche",
+   "a un escribiente mascullando que alguien registró la misma patente una hora antes que el inventor",
+   "a unos amarradores diciendo que anoche llegó un dirigible sin luces y sin nombre",
+   "a un capataz de mina advirtiendo que la veta inferior está llena de grisú y a los dueños les da igual",
+   "a dos caballeros apostando qué fábrica volará por los aires la próxima",
+   "a un vendedor de autómatas insistiendo en que sus máquinas ya no se marchan solas",
+   "a un guardia rezongando que sus órdenes le llegan por tubo neumático de alguien a quien no conoce",
+   "a un cartógrafo asegurando que en las cartas de la semana pasada apareció una isla nueva",
+   "a un cochero contando que una dama le pagó con engranajes de oro para que olvidara una dirección",
+   "a unos obreros susurrando sobre una huelga y sobre quién desaparece de las reuniones"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un hombre junto a la ventana baja un dedo el periódico cuando pasas",
+   "el cenicero que vaciaste esta mañana tiene un cigarrillo nuevo a medio fumar",
+   "un sedán gris con matrícula diplomática espera al ralentí en la esquina",
+   "el retrato del jefe del Estado cuelga algo torcido, como si lo hubieran descolgado y vuelto a colgar",
+   "un camarero frota la misma copa durante demasiado tiempo",
+   "la escarcha cubre el cristal por dentro y nadie ha encendido la estufa",
+   "un auricular descolgado descansa sobre la mesa, con la línea aún abierta",
+   "en el último piso del ministerio arde una sola luz",
+   "el indicador del ascensor se detiene en tu planta, pero nadie sale",
+   "las cortinas del piso de enfrente se agitan y vuelven a quedarse quietas"
+  ],
+  "gm_sound": [
+   "una radio de onda corta recita una ristra de números tras una puerta cerrada con llave",
+   "un cuarteto de cuerda sigue tocando en el salón contiguo, un poco demasiado fuerte",
+   "el teléfono suena una vez y se calla",
+   "una máquina de escribir repiquetea, se detiene y vuelve a empezar con más cuidado",
+   "un aviso de la estación resuena en un idioma que finges no hablar",
+   "unos pasos acompasan los tuyos en la escalera y se detienen cuando te detienes",
+   "se oye un leve chasquido en la línea y luego un siseo",
+   "una puerta de coche se cierra con suavidad calle abajo y ningún motor arranca",
+   "las campanas de la iglesia dan la hora con dos minutos de retraso",
+   "el radiador golpea con un ritmo que casi parece un código"
+  ],
+  "gm_smell": [
+   "tabaco rancio, cera de suelos y café frío",
+   "abrigos mojados, humo de gasóleo y salchichas fritas",
+   "colonia cara, coñac y un puro recién encendido",
+   "papel quemado, líquido de revelado y yeso húmedo",
+   "humo de abedul, nieve y lana mojada",
+   "vapor de sauna, eucalipto y sudor",
+   "jabón fenicado, col hervida y humo de carbón",
+   "jazmín, asfalto caliente y gasolina"
+  ],
+  "gm_feature": [
+   "un radiador con un panel hueco detrás",
+   "una estantería con un único libro en el idioma equivocado",
+   "un armario con doble fondo y un trípode de cámara dentro",
+   "un teléfono con la base desatornillada y suelta",
+   "un rosetón del techo que parece más nuevo que el yeso",
+   "un perchero junto a la puerta con un abrigo que no es tuyo",
+   "un escritorio de hotel con el papel de cartas marcado en relieve",
+   "un banco del parque con un listón suelto por debajo",
+   "una estufa aún tibia con cenizas de papel quemado",
+   "un espejo que está un poco demasiado hundido en la pared",
+   "una cisterna con un paquete impermeable pegado por dentro",
+   "una fotografía enmarcada que oculta una pequeña caja fuerte"
+  ],
+  "gm_exit": [
+   "un montacargas de servicio que baja a la lavandería del hotel",
+   "una puerta trasera a un patio de tendederos",
+   "una ventanilla del coche cama que da al terraplén a oscuras",
+   "una carbonera que comunica con el edificio de al lado",
+   "una puerta cortafuegos calzada con un periódico doblado",
+   "una parada de tranvía justo cuando llega uno",
+   "un pasillo de cocina donde nadie levanta la vista de las ollas",
+   "una verja del cementerio que alguien dejó abierta en el otro extremo"
+  ],
+  "gm_clue_form": [
+   "una caja de cerillas con un teléfono anotado en la solapa",
+   "un bloc de cifrado de un solo uso al que le falta la primera hoja",
+   "una tira de microfilm escondida en una moneda hueca",
+   "una entrada de teatro para una función que se canceló",
+   "una postal con una sola palabra subrayada",
+   "un paquete de tabaco con un agujerito en el papel de plata",
+   "una foto de pasaporte con el sello en relieve algo desplazado",
+   "un resguardo de consigna de la estación central",
+   "una lista mecanografiada de nombres con uno tachado a lápiz",
+   "una barra de labios que se desenrosca y deja ver una lente diminuta"
+  ],
+  "gm_overheard": [
+   "a dos agregados coincidiendo en que a la delegación comercial le sobra un miembro",
+   "a un guardia fronterizo diciendo que el turno de noche tiene orden de registrar todos los coches cama",
+   "a un mozo del hotel contándole a un compañero que la habitación doce ha vuelto a rechazar la limpieza",
+   "al ayudante de un ministro quejándose de que el mismo expediente se ha retirado dos veces",
+   "a dos chóferes ante la embajada preguntándose por qué el embajador ha anulado su cena",
+   "a un camarero comentando que un extranjero no deja de preguntar por el hombre que se ahogó en el río",
+   "a un funcionario mascullando que la sala de cifra trabajó toda la noche y nadie dice por qué",
+   "a una mujer en una cabina repitiendo un parte meteorológico absurdo para la época del año",
+   "a dos oficiales bromeando con que alguien de la Dirección está a punto de sufrir un accidente",
+   "a un taxista diciendo que le pagaron por dar tres vueltas a la manzana con el coche vacío"
+  ]
+ }
+}

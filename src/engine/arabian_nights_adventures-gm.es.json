@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "la luz del sol cae por las celosías dibujando estrellas",
+   "telas recién teñidas cuelgan de las azoteas goteando añil",
+   "una lámpara de latón reluce en un estante polvoriento",
+   "una fuente murmura en medio de un patio de azulejos",
+   "las palomas levantan el vuelo desde un alminar contra el cielo ardiente",
+   "un camello arrodillado junto al muro rumia con total desdén",
+   "cojines de seda yacen esparcidos como si alguien se hubiera ido con prisa",
+   "sobre la puerta hay pintada una mano azul contra el mal de ojo",
+   "el calor reverbera sobre muros color arena",
+   "la luz de los faroles centellea a través de pantallas de cobre caladas"
+  ],
+  "gm_sound": [
+   "un mercader pregona su género con voz cantarina",
+   "la llamada a la oración flota sobre las azoteas",
+   "un laúd desgrana una melodía lenta tras una cortina",
+   "los cencerros de los camellos suenan al pasar una caravana",
+   "el agua salpica en una pila de mármol",
+   "unas sandalias se alejan a toda prisa por un callejón",
+   "los cascabeles de un halcón tintinean cuando se mueve en su percha",
+   "el viento sisea sobre las dunas como un susurro",
+   "los martillos repican a compás en la calle de los caldereros",
+   "risas y chismes resuenan desde un patio escondido"
+  ],
+  "gm_smell": [
+   "cardamomo, café y piedra caliente",
+   "jazmín, agua de rosas y polvo",
+   "camello, cuero y dátiles",
+   "sándalo, ámbar gris y humo de lámpara",
+   "arroz con azafrán, cordero a la brasa y hierbabuena",
+   "sal, brea y pescado seco",
+   "azahar y azulejo mojado",
+   "mirra, carbón y seda vieja"
+  ],
+  "gm_feature": [
+   "un arcón de cedro con incrustaciones de nácar",
+   "un montón de alfombras enrolladas contra la pared",
+   "una lámpara de latón sobre una mesa baja",
+   "una celosía con un hueco detrás",
+   "una gran tinaja de barro para el agua",
+   "una hornacina con un libro de poemas encuadernado",
+   "una pila de fuente revestida de azulejos azules",
+   "un diván cargado de cojines bordados",
+   "una balanza de mercader con sus pesas de latón",
+   "una jaula de pájaro que cuelga vacía de un gancho",
+   "un pozo con la soga deshilachada en la polea",
+   "un montón de alforjas de una caravana recién llegada"
+  ],
+  "gm_exit": [
+   "un salto de azotea a la casa de al lado",
+   "un callejón estrecho que serpentea hacia el zoco",
+   "una puerta de jardín oculta tras el jazmín",
+   "una escalera que baja a los aljibes bajo la ciudad",
+   "un arco de herradura que da al camino de las caravanas",
+   "una escala de cuerda hasta un dhow que espera abajo",
+   "un túnel de contrabandistas bajo la muralla",
+   "un balcón sobre un carro cargado de lana"
+  ],
+  "gm_clue_form": [
+   "una pluma negra hundida en un sello de lacre",
+   "una cuenta de vidrio azul en un cordón roto",
+   "una página de poesía con un verso subrayado",
+   "un anillo grabado con un sello de seis puntas",
+   "un retazo de seda que huele a sándalo",
+   "un tapón de botella tallado con letra diminuta",
+   "una moneda de un sultanato que ya no existe",
+   "una carta lacrada con el emblema de palacio",
+   "una ficha de caravana marcada con una media luna",
+   "un frasco de perfume sin tapón"
+  ],
+  "gm_overheard": [
+   "a dos porteadores susurrando que el jardín del visir tiene oídos nuevos",
+   "a un aguador quejándose de que el agua del oasis cuesta el doble",
+   "a un cuentacuentos insinuando que su próxima historia nombra a un ladrón vivo",
+   "a un mercader jurando que una lámpara que vendió volvió sola a su puesto",
+   "a dos guardias chismorreando que hace días que nadie ve al sultán",
+   "a un camellero avisando de que la ruta pasa junto a un pozo embrujado",
+   "a un perfumista murmurando sobre un cliente que quiere un aroma de olvido",
+   "a un marinero presumiendo de una isla que se hundió la mañana en que zarparon",
+   "a un mendigo asegurando que vio a la guardia nocturna aceptar oro",
+   "a una mujer suplicando a alguien que devuelva un anillo robado antes del alba"
+  ]
+ }
+}

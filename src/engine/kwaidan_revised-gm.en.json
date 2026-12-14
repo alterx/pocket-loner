@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a paper lantern burns blue at its heart, though its oil is ordinary",
+   "the shadow of a seated figure shows on the shoji, but the room beyond is empty",
+   "long black hairs trail across the tatami toward the alcove",
+   "a pair of straw sandals waits on the step, neatly turned toward the door",
+   "an ink-wash scroll shows a woman who seems to have turned her head",
+   "fallen camellias lie on the path, each bloom dropped whole like a severed head",
+   "a wet handprint dries slowly on the veranda boards",
+   "moonlight lays the shadow of a pine across the floor, but no pine grows there",
+   "a little heap of salt by the threshold has turned grey",
+   "a votive tablet hangs crooked, its painted horse scratched away"
+  ],
+  "gm_sound": [
+   "a wind bell rings once, though the air hangs still",
+   "a koto string snaps somewhere in the house",
+   "wooden geta clack along the road and stop at the gate",
+   "a temple bell carries across the valley, slow and far",
+   "someone is counting plates in a low voice, and always stops at nine",
+   "the frogs in the paddies fall silent all at once",
+   "the paper screens rustle as if someone has just walked past",
+   "a biwa is plucked somewhere in the dark, very softly",
+   "a fox barks twice in the cedars, sharp as a cough",
+   "a hand drum beats a festival rhythm from far up the mountain"
+  ],
+  "gm_smell": [
+   "incense, wet cedar, and pine resin",
+   "rice straw, charcoal smoke, and rain",
+   "hot-spring sulphur, moss, and cold stone",
+   "dried fish, seaweed, and salt wind",
+   "camphor, old silk, and sandalwood",
+   "plum blossom, fresh snow, and cold ash",
+   "sake lees, pickled radish, and smoke",
+   "rotting lotus, pond mud, and blood"
+  ],
+  "gm_feature": [
+   "a lacquered chest with a tarnished lock",
+   "a household altar with a mortuary tablet turned face down",
+   "a tokonoma alcove holding a hanging scroll",
+   "a sunken hearth with the ash raked into a pattern",
+   "a stone lantern furred with green moss",
+   "a covered well with a ladle laid across its lid",
+   "a folding screen painted with autumn grasses",
+   "a stack of quilted bedding in a sliding cupboard",
+   "a rack of straw raincoats and hats by the door",
+   "an old pine with paper prayer strips tied to its branches",
+   "a storehouse with a heavy iron-bound door",
+   "a mirror stand draped with faded silk"
+  ],
+  "gm_exit": [
+   "a sliding door onto the veranda",
+   "a stone stair climbing through the cedars",
+   "a plank bridge over a fast stream",
+   "a back gate of woven bamboo",
+   "a path between rice paddies, marked by scarecrows",
+   "a mountain trail past a row of stone jizō",
+   "a kitchen passage with an earthen floor",
+   "a ferry rope stretched across dark water"
+  ],
+  "gm_clue_form": [
+   "a tortoiseshell comb with long hairs still caught in it",
+   "a paper talisman torn cleanly down the middle",
+   "a love letter on fine paper, the ink run with tears",
+   "a single straw sandal, its thong snapped",
+   "a bronze mirror cracked across the back",
+   "a pilgrim's seal book with one shrine stamp missing",
+   "a child's spinning top painted with a fox face",
+   "a lacquered tablet bearing a posthumous name",
+   "a fan with a poem brushed in a woman's hand",
+   "a few grains of rice stained dark red"
+  ],
+  "gm_overheard": [
+   "a ferryman telling his son never to carry anyone who asks for the far shore after dusk",
+   "two maids whispering that the lady of the house casts no shadow on the screens",
+   "a peddler complaining that the coins he took last night had turned to leaves by morning",
+   "a monk admitting that someone secretly painted over the sutras on the north gate",
+   "a village headman saying the river kami has been owed a festival for three years",
+   "a palanquin bearer swearing they carried a woman up to the pass and set down an empty chair",
+   "an old woman warning that the new bride has the face of a girl drowned long ago",
+   "a ronin boasting that he killed a man on the mountain road who walks it still",
+   "a fisherman muttering that on moonless nights the nets come up full of hair",
+   "a nun saying the graves behind the temple have been dug at, from the inside"
+  ]
+ }
+}

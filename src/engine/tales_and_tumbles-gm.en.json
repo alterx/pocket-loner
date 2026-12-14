@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "glowing mushrooms light the path like little lamps",
+   "a line of ants marches past carrying a crumb of cake",
+   "bubbles float up from nowhere and pop with tiny giggles",
+   "a scarecrow waves cheerfully from the field",
+   "buttons and ribbons glitter in a magpie's nest",
+   "a rainbow-coloured puddle shimmers on the ground",
+   "a tiny door is set into the root of a tree",
+   "paper boats bob along a little stream",
+   "a cat in a paper crown snoozes on a footstool",
+   "painted stars on the ceiling twinkle as if they were real"
+  ],
+  "gm_sound": [
+   "a frog croaks something that sounds a lot like a song",
+   "somewhere a music box tinkles a tune",
+   "a squirrel chatters crossly from a branch",
+   "leaves crunch underfoot like breakfast cereal",
+   "a little bell jingles on a goat's collar",
+   "something giggles behind a bush",
+   "a baby dragon hiccups somewhere nearby",
+   "the wind whistles through a hollow log",
+   "a woodpecker drums a rhythm on a tree",
+   "a great big snore rumbles from behind a rock"
+  ],
+  "gm_smell": [
+   "strawberries, cut grass, and sunshine",
+   "warm cookies and cinnamon",
+   "popcorn, toffee apples, and candyfloss",
+   "rain, clover, and mud pies",
+   "pine cones and toasted marshmallows",
+   "peppermint, oranges, and fresh snow",
+   "sea salt and lemonade",
+   "hot cocoa and gingerbread"
+  ],
+  "gm_feature": [
+   "a toy chest with a squeaky lid",
+   "a hollow tree stump big enough to sit in",
+   "a pile of cushions shaped like clouds",
+   "a bookshelf where one book keeps wiggling",
+   "a mailbox shaped like a frog",
+   "a basket of yarn guarded by a kitten",
+   "a wishing well full of shiny pebbles",
+   "a giant teacup that someone uses as a bathtub",
+   "a cupboard painted with dancing bears",
+   "a rocking horse with a ribbon mane",
+   "a flowerpot with a tiny staircase inside",
+   "a bench carved like a sleeping turtle"
+  ],
+  "gm_exit": [
+   "a slide down a giant curly root",
+   "a rope bridge to the next treehouse",
+   "a round hole into a bunny burrow",
+   "a hidden door behind a curtain of ivy",
+   "a stepping-stone path of lily pads",
+   "a ladder made of stacked storybooks",
+   "a twisty path that smells of blueberries",
+   "a little rowboat tied up at the dock"
+  ],
+  "gm_clue_form": [
+   "a glowing feather tucked behind a leaf",
+   "a muddy little boot print with three toes",
+   "a sweet wrapper folded into a tiny star",
+   "a riddle scribbled on a paper aeroplane",
+   "a golden key no bigger than a fingernail",
+   "a trail of gingerbread crumbs",
+   "a ribbon tied around a twig in a bow",
+   "a button with a smiling face on it",
+   "a map drawn in crayon on a napkin",
+   "a shiny acorn with a hole through the middle"
+  ],
+  "gm_overheard": [
+   "two rabbits whispering that the carrots keep disappearing",
+   "a goose grumbling that someone borrowed her best hat",
+   "a pair of fairies giggling about a secret party under the bridge",
+   "the baker wondering who nibbled the top off every cupcake",
+   "a little troll sniffling that nobody laughs at his jokes",
+   "a squirrel insisting the moon dropped a silver button in the woods",
+   "two mice arguing about which way the cheese wagon went",
+   "an owl hooting that the stars spelled a new word tonight",
+   "a robot asking everyone what makes a joke funny",
+   "a frog boasting that he knows where the rainbow ends"
+  ]
+ }
+}

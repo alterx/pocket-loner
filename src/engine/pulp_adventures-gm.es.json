@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "las lianas han partido el dintel tallado y cuelgan cargadas de flores blancas",
+   "una hilera de rostros de piedra mira al frente con ojos de jade desconchado",
+   "la luz del farol tiembla sobre la arena amontonada contra el muro",
+   "la niebla se enrosca sobre el agua negra y lo cubre todo de gotas",
+   "un salacot aplastado yace junto a una hoguera apagada",
+   "el sol entra por un boquete del techo y cae sobre el mosaico de una serpiente emplumada",
+   "unas cajas con el nombre de un museo estarcido esperan apiladas y atadas para el envío",
+   "una nube de murciélagos brota de una grieta en la roca y se dispersa en el crepúsculo",
+   "una escala de cuerda deshilachada cuelga hacia la oscuridad, todavía oscilando",
+   "los monos observan en silencio desde las copas, sin que ninguno se mueva"
+  ],
+  "gm_sound": [
+   "el zumbido de un trimotor crece y se pierde por encima de las nubes",
+   "unos tambores se responden de una colina a otra",
+   "la sirena de un vapor gime dos veces sobre el puerto",
+   "la arena silba contra la piedra cuando cambia el viento",
+   "algo pesado rechina y se asienta muy por debajo de tus pies",
+   "un gramófono rasca un foxtrot detrás de una cortina de cuentas",
+   "los loros estallan en chillidos entre los árboles y luego callan",
+   "el agua gotea en algún punto dentro de los muros, constante como un reloj",
+   "el cerrojo de un rifle se cierra cerca, fuera de tu vista",
+   "unos porteadores discuten en una lengua que apenas entiendes y de pronto se callan"
+  ],
+  "gm_smell": [
+   "piedra mojada, guano de murciélago y aceite de lámpara",
+   "cardamomo, estiércol de camello y polvo caliente",
+   "hojas podridas, barro de río y citronela",
+   "combustible de aviación, lona y grasa de motor",
+   "incienso, lino viejo y algo que llevaba siglos sellado",
+   "copra, agua de sentina y puros baratos",
+   "té con hierbabuena, cuero de silla y humo de carbón",
+   "orquídeas, moho y pólvora reciente"
+  ],
+  "gm_feature": [
+   "un sarcófago de piedra con la tapa desplazada",
+   "un baúl de viaje cubierto de etiquetas de hoteles",
+   "un altar tallado con una mancha oscura en el centro",
+   "una hornacina con un pequeño ídolo envuelto en trapos",
+   "una mesa plegable de campaña llena de cartas y brújulas",
+   "un muro de glifos con un panel recién cincelado",
+   "un montón de cajas de expedición, una ya forzada",
+   "un gong de bronce verde de puro viejo",
+   "una tienda de campaña hundida, sujeta con piedras",
+   "un cofre con herrajes de latón medio enterrado en la arena",
+   "un mural con una procesión que avanza hacia una puerta sellada",
+   "una cesta de ofrendas colgada, seca desde hace mucho"
+  ],
+  "gm_exit": [
+   "un pasadizo angosto medio tapado por raíces",
+   "una escalera tallada en la roca que baja hacia la oscuridad",
+   "un puente de cuerda que se balancea sobre el desfiladero",
+   "una escotilla de carga que da al muelle bajo la luna",
+   "un canal seco que antes sacaba el agua del templo",
+   "una cornisa estrecha a lo largo del acantilado",
+   "una puerta con cortina hacia la trastienda del bazar",
+   "un hidroavión que cabecea al final de un embarcadero desvencijado"
+  ],
+  "gm_clue_form": [
+   "una página arrancada de un diario de campo, con la tinta corrida",
+   "un casquillo vacío de rifle de caza mayor",
+   "un pasaje de un vapor que zarpó hace dos días",
+   "un calco de glifos en papel de seda",
+   "una pitillera con monograma y una abolladura",
+   "una cuenta de jade en un cordón roto",
+   "un telegrama cifrado firmado con una sola inicial",
+   "un mapa a mano con un punto rodeado dos veces",
+   "una pluma teñida de un color que no luce ningún ave de la zona",
+   "una etiqueta de equipaje de un gran hotel de otro país"
+  ],
+  "gm_overheard": [
+   "a dos porteadores que se niegan a cruzar el próximo río, paguen lo que paguen",
+   "a un piloto presumiendo de haber llevado a alguien sobre el valle prohibido la semana pasada",
+   "a un anticuario regateando por una pieza que jura que salió de una tumba que nadie ha encontrado",
+   "a un oficial de barco mascullando sobre unos pasajeros que nunca salen del camarote",
+   "a un guía advirtiendo que los tambores anuncian que los viejos sacerdotes han despertado",
+   "a un aduanero cobrando por olvidarse de una caja declarada como aperos de labranza",
+   "al ayudante de un profesor susurrando que la traducción se falseó a propósito",
+   "a unos aldeanos contando que la última expedición subió a la montaña y solo volvieron las mulas",
+   "a dos hombres de traje planchado preguntando por alguien que sepa leer la escritura antigua",
+   "a un tabernero quejándose de que unos extranjeros han comprado toda la dinamita del pueblo"
+  ]
+ }
+}

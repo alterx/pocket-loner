@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "tu luz apenas alcanza unos pasos antes de que la trague la oscuridad",
+   "unos huesos yacen bien apilados contra una pared",
+   "unos arañazos en el suelo muestran que alguien apartó una losa pesada",
+   "raíces pálidas cuelgan de las grietas de la bóveda",
+   "un rastro de baba luminosa se aleja pasillo abajo",
+   "viejas manchas de hollín señalan dónde acampó alguien hace tiempo",
+   "el agua se perla y resbala por los muros en hilillos",
+   "una flecha de tiza desvaída apunta por donde has venido",
+   "las losas de delante están sospechosamente libres de polvo",
+   "las telarañas cuelgan tan espesas que se comban como trapos grises"
+  ],
+  "gm_sound": [
+   "una piedrecilla rebota por un pozo durante demasiado tiempo",
+   "algo corretea sobre la piedra justo al borde de tu luz",
+   "un goteo lento resuena desde una cámara oculta",
+   "desde dentro de los muros llega un roce de piedra contra piedra",
+   "tus propios pasos regresan en eco un instante tarde",
+   "una corriente débil gime a través de una grieta",
+   "unas voces lejanas de trasgos discuten y luego callan",
+   "una cadena tintinea una vez en algún lugar de abajo",
+   "algo húmedo chapotea contra la piedra en la oscuridad",
+   "la llama de la antorcha sisea y chisporrotea con la humedad"
+  ],
+  "gm_smell": [
+   "piedra mojada, moho y guano de murciélago",
+   "humo viejo, grasa rancia y óxido",
+   "agua estancada y madera podrida",
+   "azufre y roca caliente",
+   "tierra húmeda, hongos y polvo de hueso",
+   "almizcle de trasgo, carne pasada y paja mojada",
+   "aceite de lámpara, sudor y hierro frío",
+   "aire viciado y algo muerto hace mucho"
+  ],
+  "gm_feature": [
+   "una estatua derribada con el engaste de una gema vacío",
+   "un torno oxidado de rastrillo",
+   "un montón de escombros que oculta un hueco angosto",
+   "un sarcófago de piedra con la tapa rajada",
+   "una fuente seca atascada de monedas y mugre",
+   "un armero podrido con una sola lanza",
+   "una hornacina con un esqueleto aún dentro de su armadura",
+   "un suelo de mosaico con una tesela fuera de sitio",
+   "una estantería derrumbada e hinchada de humedad",
+   "una palanca empotrada en el muro, atascada por el óxido",
+   "un charco de agua negra de hondura incierta",
+   "una puerta tapiada con unos cuantos ladrillos sueltos"
+  ],
+  "gm_exit": [
+   "una grieta estrecha por la que se pasa de lado",
+   "una escalera de caracol que baja hacia un aire más frío",
+   "una reja oxidada sobre un túnel de desagüe",
+   "una cuerda que cuelga por un pozo desde arriba",
+   "un pasillo que desciende en fuerte pendiente",
+   "una puerta secreta tras una estatua giratoria",
+   "un pasaje inundado que habría que cruzar a nado",
+   "un puente desvencijado sobre una sima oscura"
+  ],
+  "gm_clue_form": [
+   "una página medio quemada del diario de un explorador",
+   "una llave rota con un paletón triangular",
+   "un yelmo abollado con un nombre rayado por dentro",
+   "un mapa a tiza garabateado en una piedra plana",
+   "una antorcha apagada con la brea aún blanda",
+   "un hueso roído que lleva un anillo de cobre",
+   "un jirón de capa enganchado en un clavo",
+   "una pizarra llena de rayas de cuentas trasgas",
+   "una moneda de un reino caído hace siglos",
+   "un frasco de algo que brilla con un leve tono verde"
+  ],
+  "gm_overheard": [
+   "a dos trasgos riñendo por quién tiene que dar de comer a la cosa del foso",
+   "a un aventurero perdido mascullando que el mapa era mentira",
+   "a un prisionero suplicando a alguien que le traiga la llave",
+   "a un par de kóbolds susurrando que el jefe de abajo quiere carne fresca",
+   "a unos saqueadores rivales discutiendo quién se queda la próxima cámara",
+   "a una voz tras el muro que cuenta monedas y maldice",
+   "el eco de alguien que advierte que no se toque la tercera puerta",
+   "a un centinela hobgoblin refunfuñando porque la ronda nocturna nunca volvió",
+   "un cántico apagado que sube desde abajo llamando al durmiente",
+   "a un portaantorchas herido jadeando que los demás bajaron por la escalera de la izquierda"
+  ]
+ }
+}

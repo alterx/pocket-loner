@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "la lluvia emborrona la publicidad rosa y azul sobre los charcos",
+   "una cámara de GridWatch gira para seguirte, con su punto rojo fijo",
+   "un anuncio holográfico falla y repite la misma sonrisa una y otra vez",
+   "alguien está derrumbado en un portal, con los ojos parpadeando por una señal de RV",
+   "unas pintadas ultravioleta brillan débilmente en la pared, solo visibles desde ciertos ángulos",
+   "el vapor sale a borbotones de una rejilla y se vuelve violeta bajo el neón",
+   "un dron de reparto flota ante una ventana, esperando una firma",
+   "brilla el cromo en los nudillos de un desconocido mientras enciende un cigarro",
+   "el logo de una torre corporativa arde entre el esmog, muy arriba",
+   "los carteles de desaparecidos se amontonan en tres capas sobre un pilar"
+  ],
+  "gm_sound": [
+   "un monorraíl pasa chirriando por encima y hace vibrar todas las ventanas",
+   "los graves de un club vecino retumban a través de la pared",
+   "una sintonía publicitaria se repite sin fin en un altavoz roto",
+   "la sirena de un dron policial aúlla dos veces y se aleja",
+   "la lluvia tamborilea sobre un toldo de plástico",
+   "alguien discute con una IA de atención al cliente que no escucha",
+   "un servo de implante zumba cuando alguien cambia de postura a tu espalda",
+   "una máquina expendedora anuncia una oferta a la calle vacía",
+   "una puerta hidráulica sisea y luego se oyen pasos sin prisa",
+   "un sintetizador barato suelta unas notas solitarias entre la lluvia"
+  ],
+  "gm_smell": [
+   "asfalto mojado, fideos fritos y ozono",
+   "plástico quemado, humo sintético barato y lluvia",
+   "antiséptico, cromo caliente y sangre",
+   "vapor de alcantarilla, salsa de soja y gasóleo",
+   "electrónica recalentada y bebida energética rancia",
+   "esmog, sudor y jazmín sintético",
+   "basura, incienso y ácido de batería",
+   "polvo de sala de servidores y refrigerante"
+  ],
+  "gm_feature": [
+   "un conector de datos público con el puerto chamuscado",
+   "un contenedor rebosante de ciberimplantes rotos",
+   "una expendedora de estimulantes y vasos de fideos",
+   "un panel de seguridad con la tapa forzada",
+   "una caja de cartón llena de chips de datos pirata",
+   "una bandeja de implantes de segunda mano de un matasanos",
+   "una taquilla de mensajería con la cerradura rota",
+   "un rótulo de neón que esconde una caja de empalmes",
+   "un holoterminal rajado con la sesión de otro abierta",
+   "una cápsula de dormir con la mampara atascada",
+   "un altarcito de velas LED bajo una valla apagada",
+   "una escalera de incendios atestada de antenas y cables"
+  ],
+  "gm_exit": [
+   "una escalera de incendios en zigzag hasta las azoteas",
+   "un ascensor de servicio con el panel de acceso pirateado",
+   "un callejón trasero iluminado solo por la publicidad",
+   "un túnel de mantenimiento bajo la línea del maglev",
+   "un conducto de lavandería que baja al sótano",
+   "una puerta de personal detrás de la barra de fideos",
+   "un colector pluvial por el que se pasa agachado",
+   "una pasarela aérea hasta la torre vecina, con la garita vacía"
+  ],
+  "gm_clue_form": [
+   "una púa de datos con un número de inventario corporativo",
+   "una identidad clonada con una cara que no acaba de cuadrar",
+   "un chip de memoria etiquetado solo con una fecha",
+   "una credencial corporativa con la foto rayada",
+   "un contrato de las Hojas Huecas medio quemado",
+   "un inyector de estimulante vacío con marca de banda",
+   "un dedo cibernético cortado que aún se crispa",
+   "un tique de fideos con un código de acceso detrás",
+   "un implante óptico destrozado con la grabación intacta",
+   "un buzón de datos con pintada del Desvanecimiento de Cristal"
+  ],
+  "gm_overheard": [
+   "a dos mercenarios callejeros discutiendo quién vendió al último equipo",
+   "a un intermediario prometiendo una buena tajada por un trabajo dentro de la Aguja",
+   "a una médica callejera susurrando que alguien compra implantes arrancados de cuerpos vivos",
+   "a un chaval de banda fanfarroneando de que GridWatch tiene un punto ciego en esta manzana esta noche",
+   "a un trajeado corporativo al teléfono diciendo que un problema tiene que desaparecer antes del amanecer",
+   "a una vendedora de fideos avisando a un habitual de que esta noche no se acerque al Borde",
+   "a dos netrunners comparando notas sobre un hielo negro que aprende",
+   "a un mensajero quejándose de que su último paquete hacía tictac",
+   "a un predicador del Coro vendiendo la salvación por suscripción mensual",
+   "a alguien asegurando que el alias de un amigo muerto acaba de volver a conectarse"
+  ]
+ }
+}

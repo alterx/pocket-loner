@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un fluorescente parpadea, y la oscuridad entre destello y destello parece acercarse",
+   "un dibujo infantil hecho con ceras cuelga de la pared, y ninguna de las figuras tiene ojos",
+   "los cristales están empañados por dentro, aunque aquí no respira nadie",
+   "un zapato solitario descansa en mitad del suelo, todavía atado",
+   "una mancha de humedad en el techo se extiende con la forma de una mano abierta",
+   "un televisor muestra nieve con el volumen al mínimo",
+   "en la pared cuelgan fotos de familia, y en cada marco hay una cara emborronada",
+   "un rastro de pisadas mojadas se detiene en mitad de la habitación",
+   "el cartel de salida brilla en rojo sobre una puerta sellada con pintura",
+   "las polillas se apiñan alrededor de la única bombilla que funciona"
+  ],
+  "gm_sound": [
+   "un teléfono suena dos veces en otra habitación y se calla",
+   "los cables de la luz zumban en una nota que casi llega a formar palabras",
+   "un perro ladra a lo lejos y se corta a medio ladrido",
+   "la nevera se estremece y enmudece, y el silencio es peor",
+   "algo se arrastra despacio por el suelo del piso de arriba",
+   "una caja de música se va apagando en algún lugar tras las paredes",
+   "la estática de una radio crece y se apaga, crece y se apaga, como una respiración",
+   "un coche espera al ralentí ahí fuera con los faros apagados",
+   "alguien da tres golpes suaves al otro lado de la pared",
+   "el viento abre y cierra una puerta mosquitera que chirría en su muelle"
+  ],
+  "gm_smell": [
+   "café quemado, lejía y algo dulzón por debajo",
+   "moqueta húmeda, tabaco y ambientador barato",
+   "hojas mojadas, aceite de motor y lluvia fría",
+   "tierra removida, óxido y monedas viejas",
+   "suavizante, moho y cerveza rancia",
+   "desinfectante, flores marchitas y polvo",
+   "agua de lago, resina de pino y humo de leña",
+   "leche agria, cables recalentados y sudor"
+  ],
+  "gm_feature": [
+   "un arcón congelador zumbando, con la tapa bajo candado",
+   "un tablón de corcho lleno de carteles de desaparecidos",
+   "un armario cuya puerta no se queda cerrada",
+   "una caja de herramientas oxidada a la que le falta el martillo",
+   "un colchón rajado a lo largo de una costura",
+   "una trampilla en el suelo atornillada desde arriba",
+   "un montón de cartas sin abrir a nombre de un antiguo inquilino",
+   "un contestador automático con la luz de mensajes parpadeando",
+   "una rejilla de alcantarilla suelta por una esquina",
+   "una máquina expendedora con algo encajado detrás",
+   "una ranchera vieja con las llaves puestas",
+   "un espejo tapado con una sábana, apoyado contra la pared"
+  ],
+  "gm_exit": [
+   "un pasillo de servicio iluminado por una bombilla que zumba",
+   "una puerta trasera sujeta abierta con un ladrillo",
+   "un camino de grava que se pierde entre los árboles",
+   "una escalera con las luces fundidas por debajo del rellano",
+   "un muelle de carga con la persiana a medio subir",
+   "un sendero que bordea la cuneta de desagüe",
+   "una escalerilla del desván bajada y colgando",
+   "una valla metálica con un hueco cortado a ras de suelo"
+  ],
+  "gm_clue_form": [
+   "una cinta de casete etiquetada solo con la fecha de mañana",
+   "un llavero de motel de una habitación que no existe",
+   "una polaroid de esta habitación, tomada desde el techo",
+   "una pulsera de hospital con el nombre tachado",
+   "un tique de caja impreso a las 3:17 de la madrugada",
+   "un diente de leche envuelto en una hoja de himnario",
+   "una caja de cerillas chamuscada de un bar que cerró hace años",
+   "un móvil con un mensaje sin enviar en borradores",
+   "un mechón de pelo atado con hilo rojo",
+   "un carné de biblioteca sellado hace décadas"
+  ],
+  "gm_overheard": [
+   "a una camarera contándole al cocinero que la familia nueva de la casa del final del camino ya no baja al pueblo",
+   "a dos chavales retándose a pasar la noche en el ala cerrada del hospital",
+   "a un camionero rezongando que el mismo autostopista le hizo señas en tres salidas distintas",
+   "a un pastor diciendo entre dientes que la campana de la iglesia volvió a sonar sola anoche",
+   "a una madre mandando callar a su hijo, que no deja de preguntar por el hombre del pasillo",
+   "a un agente jurando por radio que el coche de los excursionistas desaparecidos ha vuelto a cambiar de sitio",
+   "a un viejo advirtiendo que nadie abra la puerta si llaman dos veces",
+   "a un recepcionista de noche diciendo que la habitación doce lleva un año reservada cada noche y nunca se presenta nadie",
+   "a una enfermera susurrando que el paciente de la última cama no para de preguntar por gente que ya ha muerto",
+   "a alguien al teléfono suplicando a quien llama que deje de usar la voz de su hermana muerta"
+  ]
+ }
+}

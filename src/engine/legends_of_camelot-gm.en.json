@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a knight's shield hangs on a hook, its device painted over",
+   "the rushes on the floor are fresh-strewn and sweet",
+   "mist beads on every surface like a cold sweat",
+   "a carved cross stands beside a far older standing stone",
+   "pennons of a dozen houses flutter above the palisade",
+   "a hooded hawk sits on its perch, perfectly still",
+   "ivy has swallowed the Roman lettering on the wall",
+   "a ring of white mushrooms circles the grass outside",
+   "torchlight glints on a mail shirt hung up to dry",
+   "a single red rose lies on the threshold"
+  ],
+  "gm_sound": [
+   "a chapel bell rings for vespers",
+   "a harper tunes one string, again and again",
+   "hounds bay somewhere deep in the forest",
+   "a lance splinters with a crack in the distance",
+   "a horse whickers and stamps in the stable",
+   "monks chant softly beyond a stone wall",
+   "a Saxon horn calls low across the water",
+   "armour creaks as someone kneels to pray",
+   "ravens quarrel in the bare oaks",
+   "the clatter of a feast-day kitchen carries through the walls"
+  ],
+  "gm_smell": [
+   "mead, roasting boar, and rushes",
+   "horse, wet mail, and woodsmoke",
+   "beeswax, incense, and cold stone",
+   "lake water, reeds, and mist",
+   "crushed mistletoe, oak leaves, and loam",
+   "hawthorn blossom and river mud",
+   "burnt thatch and spilled ale",
+   "saddle soap, hay, and hot iron"
+  ],
+  "gm_feature": [
+   "a lectern bearing a chained gospel book",
+   "a stand of tilting lances",
+   "a long trestle table laid for an absent guest",
+   "a carved oak chair with its cushion still warm",
+   "a reliquary casket with a loosened lid",
+   "a hollow oak big enough to shelter a man",
+   "a well with a worn Roman inscription",
+   "a stone effigy of a knight upon a tomb",
+   "a tapestry of a white hart in a green wood",
+   "a hayloft above the horse stalls",
+   "a mossy standing stone with a hole through it",
+   "a herb garden gone wild along the wall"
+  ],
+  "gm_exit": [
+   "a postern gate hidden by ivy",
+   "a Roman road vanishing into the mist",
+   "a ford marked by a single white stone",
+   "a forest track barely wide enough for a horse",
+   "a stair leading up to the battlements",
+   "a boat drawn up among the reeds",
+   "a tunnel into the old Roman drains",
+   "a gap in the hawthorn hedge"
+  ],
+  "gm_clue_form": [
+   "a gauntlet bearing an unknown knight's device",
+   "a letter under the king's seal, but forged",
+   "a sprig of mistletoe cut clean with a golden blade",
+   "a broken spur crusted with dried mud",
+   "a single golden hair wound around a thorn",
+   "a Saxon arm-ring of twisted silver",
+   "a pilgrim's badge from a holy well",
+   "a lady's favour, a sleeve of green silk",
+   "a scrap of vellum bearing a riddle in Latin",
+   "a horseshoe forged in a foreign style"
+  ],
+  "gm_overheard": [
+   "two squires betting on who will be unhorsed at the next tourney",
+   "a pilgrim whispering that the hermit has not been seen in a week",
+   "a steward fretting that the king's cup has vanished from the high table",
+   "a woodsman swearing he saw a white hart vanish into the lake",
+   "a priest warning that the old stones have been ringed with fire again",
+   "a knight muttering that a nameless champion holds the ford",
+   "a maid claiming a lady weeps every night in the empty tower",
+   "a reeve complaining that Saxon boats were seen on the river at dawn",
+   "two courtiers hinting that the king's own nephew sends secret letters",
+   "a minstrel boasting that he knows where a lost sword lies"
+  ]
+ }
+}

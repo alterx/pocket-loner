@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "unas huellas gigantes han aplastado los escombros en charcos poco hondos",
+   "una red de camuflaje ondea sobre algo alto y anguloso",
+   "unas trazadoras parpadean en el horizonte, demasiado lejos para oírlas",
+   "unas banderas de peligro desvaídas cuelgan flácidas a lo largo de un cordón",
+   "la escotilla de una unidad caída está atornillada a la pared como homenaje",
+   "un dron parpadea en rojo muy alto, sin moverse",
+   "la ceniza se posa sobre todo en una película gris y fina",
+   "unos casquillos del tamaño de postes de valla yacen en el barro",
+   "un cartel de propaganda está medio arrancado y pintado encima",
+   "el armazón hueco de un mech muerto se apoya en un edificio y la lluvia lo atraviesa"
+  ],
+  "gm_sound": [
+   "la artillería retumba a lo lejos, lenta y paciente como un pulso",
+   "un siseo hidráulico y un golpe metálico resuenan muy cerca",
+   "una radio de campaña escupe coordenadas con voz cortante",
+   "un dron de vigilancia zumba por encima y se pierde",
+   "un generador traquetea y tartamudea, amenazando con pararse",
+   "el viento silba a través de un esqueleto de hormigón destripado",
+   "una mecánica maldice a un actuador agarrotado en tres idiomas",
+   "unas pisadas enormes hacen temblar el suelo, lejos pero acercándose",
+   "el canal de propaganda pregona una victoria que nadie se cree",
+   "un perro ladra y de pronto se calla"
+  ],
+  "gm_smell": [
+   "refrigerante, café frío y lona mojada",
+   "gasóleo quemado, pólvora y barro",
+   "líquido hidráulico caliente y pintura chamuscada",
+   "ceniza, piedra mojada y sacos terreros podridos",
+   "guiso de rancho, antiséptico y humo",
+   "ozono de un respiradero de reactor y tierra removida",
+   "lluvia ácida sobre hormigón y óxido",
+   "plástico derretido, aceite de armas y sudor"
+  ],
+  "gm_feature": [
+   "un montón de cajas de munición bajo una lona",
+   "una carcasa de actuador abollada donde cabe una persona",
+   "una radio de campaña montada sobre una caja volcada",
+   "un mapa mural con marcadores de unidad de colores",
+   "un trozo de muro derrumbado con un hueco detrás",
+   "una taquilla de raciones con el candado roto",
+   "una placa de blindaje de mech apoyada contra la pared",
+   "una posición de tiro con sacos terreros frente a la carretera",
+   "un armario de servidores parpadeando en un rincón polvoriento",
+   "un catre de campaña con una manta manchada de sangre",
+   "un remolque de combustible oxidado con bomba manual",
+   "una tableta de diagnóstico rajada sobre un banco de trabajo"
+  ],
+  "gm_exit": [
+   "una brecha en el muro que abrió el hombro de un mech",
+   "un túnel de servicio inundado que va hacia el este",
+   "una escalera llena de escombros que sube a la azotea",
+   "una pista de suministros oculta bajo redes de camuflaje",
+   "una alcantarilla de desagüe bajo la autopista",
+   "una puerta de hangar atascada a medio abrir",
+   "una línea de trincheras que corre hacia el bosque",
+   "una vía de tren que vuelve hacia el depósito"
+  ],
+  "gm_clue_form": [
+   "una tarjeta de caja negra con la carcasa rajada",
+   "un parche de unidad cosido encima de otro",
+   "una foto de satélite impresa con una zona rodeada",
+   "unos códigos de arranque escritos a mano",
+   "un fragmento de obús con marcas del bando equivocado",
+   "una placa de identificación enrollada en un perno",
+   "una orden de campaña con la firma arrancada",
+   "una acreditación de prensa de un corresponsal desaparecido",
+   "un chip de memoria de dron, todavía caliente",
+   "un folleto del alto el fuego con un mapa dibujado detrás"
+  ],
+  "gm_overheard": [
+   "a dos pilotos discutiendo si el alto el fuego durará la semana",
+   "a un mecánico mascullando que alguien cambia piezas en el turno de noche",
+   "a una refugiada jurando que un mech sin piloto pasó junto al campo al amanecer",
+   "a una oficial ordenando al radiooperador que borre la última hora de registros",
+   "a un chatarrero ofreciendo códigos de arranque a quien tenga combustible para cambiar",
+   "a un corresponsal de guerra preguntando adónde fue de verdad el convoy",
+   "a dos soldados susurrando que sus órdenes ahora apuntan a sus propios aliados",
+   "a una médica quejándose de que los últimos heridos vienen de un sector oficialmente tranquilo",
+   "a un contrabandista prometiendo un paso por el campo de minas, a cambio de un precio",
+   "a un inspector del tratado preguntando demasiado por un hangar sellado"
+  ]
+ }
+}

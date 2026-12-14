@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "the security camera above the door has been turned to face the wall",
+   "blue and red lights pulse faintly off the wet windows",
+   "a takeaway cup on the counter is still warm, a lipstick print on the lid",
+   "drag marks streak the carpet toward the back door",
+   "a car with tinted windows has been parked across the street since you arrived",
+   "the neon sign buzzes and stutters, washing the room red and back",
+   "someone has wiped the door handle clean, and only that",
+   "an envelope of cash pokes out from under a stack of menus",
+   "a phone lights up face down on the floor, then goes dark",
+   "rain runs in sheets down the glass, blurring the street into streaks of colour"
+  ],
+  "gm_sound": [
+   "a police scanner mutters codes from a parked car",
+   "a drone whines overhead and holds position",
+   "bass thumps through the wall from the club next door",
+   "a phone buzzes in a drawer, stops, and buzzes again",
+   "tyres hiss past on the wet street and slow down",
+   "a lift chimes on an empty floor",
+   "an argument in another language ends with a slammed door",
+   "the dryers in the laundromat thud and tumble without pause",
+   "a siren swells, passes, and doesn't fade far enough",
+   "keys rattle in the lock of a flat that should be empty"
+  ],
+  "gm_smell": [
+   "burnt coffee, bleach, and wet cardboard",
+   "cigarette smoke, rain, and diesel",
+   "fryer grease, cheap air freshener, and mildew",
+   "gunpowder, copper, and cleaning fluid",
+   "expensive perfume, new leather, and banknotes",
+   "exhaust fumes, hot concrete, and spilled beer",
+   "river mud, rust, and rotting fruit",
+   "vape smoke, energy drinks, and stale sweat"
+  ],
+  "gm_feature": [
+   "a ceiling tile sitting slightly askew",
+   "a cash register with a jammed drawer",
+   "a laptop left open with the screen locked",
+   "a dumpster with a fresh bag on top of the old ones",
+   "a vending machine pulled a few inches from the wall",
+   "a mattress with a slit sewn shut again",
+   "a CCTV monitor showing four camera feeds, one blank",
+   "a mailbox stuffed with final-demand letters",
+   "a toolbox holding more cash than tools",
+   "a whiteboard wiped in a hurry, the last words still faint",
+   "a back-room safe with a keypad",
+   "a row of lockers, one with a newer padlock than the rest"
+  ],
+  "gm_exit": [
+   "a loading bay onto the service road",
+   "a stairwell down to the underground car park",
+   "a kitchen door into the alley behind the bins",
+   "a fire exit with its alarm disconnected",
+   "a ramp up to the next level of the car park",
+   "a gap in the chain-link fence by the railway",
+   "a metro entrance half a block away",
+   "a rooftop door wedged open with a brick"
+  ],
+  "gm_clue_form": [
+   "a burner phone with one number in its call log",
+   "a receipt from an all-night pharmacy, stamped 3:12",
+   "a parking stub from a garage across town",
+   "a hotel key card with no hotel name on it",
+   "a designer earring with a snapped post",
+   "a betting slip from a bookmaker that closed last year",
+   "a SIM card taped under a takeaway menu",
+   "a dry-cleaning ticket for a suit nobody collected",
+   "a printout of bank transfers with one line highlighted",
+   "a spent casing with a scratch across the headstamp"
+  ],
+  "gm_overheard": [
+   "two uniforms saying the body in the river was moved before they got there",
+   "a bartender telling someone the cameras were off last night, by request",
+   "a lawyer on the phone promising the charges will vanish by Monday",
+   "two dealers arguing about who has been talking to the cops",
+   "a cleaner complaining she was told to skip the twelfth floor",
+   "a driver saying the boss has started paying everyone in cash again",
+   "kids on the corner bragging about a drone that follows a certain car",
+   "a detective muttering that the evidence locker came up short again",
+   "a developer's man asking who in the old block still won't sell",
+   "a nurse telling a colleague the gunshot victim discharged himself at midnight"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "lanterns sway gently from the eaves, each a different colour",
+   "a cat lies curled asleep in a sunny window box",
+   "teacups hang from little hooks along a beam",
+   "faded bunting is strung from post to post",
+   "bundles of dried lavender hang from the rafters",
+   "moss has grown soft and green over the garden steps",
+   "a hand-painted sign welcomes travellers in curly letters",
+   "a stack of library books leans against the door, waiting",
+   "fireflies blink lazily among the hollyhocks",
+   "a half-finished quilt is draped over the back of a chair"
+  ],
+  "gm_sound": [
+   "a kettle begins to whistle somewhere close by",
+   "a hundred clocks tick in comfortable disagreement",
+   "someone hums an old lullaby while sweeping",
+   "a goose honks indignantly by the pond",
+   "wind chimes tinkle on the porch",
+   "rain patters softly on a tin roof",
+   "a fiddle strikes up a jig in the square",
+   "bees drone lazily in the clover",
+   "pages rustle as someone turns them slowly",
+   "a cart rattles over the little bridge"
+  ],
+  "gm_smell": [
+   "cinnamon buns, woodsmoke, and wet leaves",
+   "chamomile, beeswax, and old books",
+   "fresh bread, rosemary, and rain",
+   "apple blossom and warm hay",
+   "toffee, pine needles, and candle smoke",
+   "mint tea and sun-warmed linen",
+   "pumpkin soup, nutmeg, and baked apples",
+   "moonflowers, damp moss, and honey"
+  ],
+  "gm_feature": [
+   "a squashy armchair with a blanket folded on the arm",
+   "a cupboard of mismatched jam jars",
+   "a window seat piled with cushions",
+   "a sewing basket overflowing with ribbon",
+   "a cuckoo clock that seems a little shy",
+   "a drying rack of neatly labelled herb bundles",
+   "a garden gnome with a curious expression",
+   "a writing desk with a sticky drawer",
+   "a wheelbarrow full of pumpkins",
+   "a birdhouse painted like a tiny cottage",
+   "a noticeboard covered in lost-and-found notes",
+   "a tea cosy knitted in the shape of a hen"
+  ],
+  "gm_exit": [
+   "a wicket gate into the orchard",
+   "a little arched bridge over a chattering stream",
+   "a garden path edged with lanterns",
+   "a ladder up to a snug attic",
+   "a round door opening onto the lane",
+   "a stepping-stone path across the pond",
+   "a tunnel of roses leading out to the meadow",
+   "a winding lane toward the next village"
+  ],
+  "gm_clue_form": [
+   "a pressed flower tucked inside a recipe card",
+   "a button that matches no coat in town",
+   "a trail of floury footprints",
+   "a ribbon tied in a bow on a fencepost",
+   "a little key strung on a piece of twine",
+   "an unsigned letter sealed with a leaf",
+   "a teacup, still warm, left on the garden wall",
+   "a feather tucked behind a shutter",
+   "a library card overdue by many years",
+   "a single knitted mitten, freshly lost"
+  ],
+  "gm_overheard": [
+   "two neighbours wondering who keeps leaving scarves on doorsteps",
+   "the baker fretting that her best rolling pin has gone missing",
+   "a pair of children whispering that the old well sings at night",
+   "the postman puzzling over a letter addressed to nobody",
+   "a gardener declaring her marrows grow a little taller every hour",
+   "two grannies debating who will win the pie contest this year",
+   "the librarian sighing that the books have wandered off again",
+   "a farmer chuckling that the goose has learned to open the gate",
+   "someone wondering why the chapel bells have gone so quiet",
+   "a shopkeeper whispering that a stranger paid for tea with a silver acorn"
+  ]
+ }
+}

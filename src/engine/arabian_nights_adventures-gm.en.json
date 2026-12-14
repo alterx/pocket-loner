@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "sunlight falls through carved lattices in starry patterns",
+   "freshly dyed cloth hangs from the rooftops, dripping indigo",
+   "a brass lamp glints from a dusty shelf",
+   "a fountain trickles in the middle of a tiled courtyard",
+   "pigeons burst from a minaret against the hot sky",
+   "a kneeling camel chews by the wall, thoroughly unimpressed",
+   "silk cushions lie scattered as if someone left in a hurry",
+   "a blue hand against the evil eye is painted above the door",
+   "heat shimmers above sand-coloured walls",
+   "lamplight sparkles through pierced copper shades"
+  ],
+  "gm_sound": [
+   "a merchant cries his wares in a singsong voice",
+   "the call to prayer drifts over the rooftops",
+   "an oud plays a slow melody behind a curtain",
+   "camel bells clank as a caravan passes",
+   "water splashes into a marble basin",
+   "sandals slap quickly away down an alley",
+   "a falcon's bells jingle as it shifts on its perch",
+   "the wind hisses over the dunes like a whisper",
+   "hammers tap in rhythm along the coppersmiths' row",
+   "laughter and gossip echo from a hidden courtyard"
+  ],
+  "gm_smell": [
+   "cardamom, coffee, and hot stone",
+   "jasmine, rosewater, and dust",
+   "camel, leather, and dates",
+   "sandalwood, ambergris, and lamp smoke",
+   "saffron rice, grilled lamb, and mint",
+   "salt, tar, and dried fish",
+   "orange blossom and wet tile",
+   "myrrh, charcoal, and old silk"
+  ],
+  "gm_feature": [
+   "a cedar chest inlaid with mother-of-pearl",
+   "a heap of rugs rolled against the wall",
+   "a brass lamp sitting on a low table",
+   "a latticed screen with a gap behind it",
+   "a great earthenware water jar",
+   "a niche holding a bound book of poems",
+   "a fountain basin lined with blue tiles",
+   "a divan piled with embroidered cushions",
+   "a merchant's scales with a set of brass weights",
+   "a birdcage hanging empty from a hook",
+   "a well whose rope is fraying at the pulley",
+   "a pile of saddlebags from a newly arrived caravan"
+  ],
+  "gm_exit": [
+   "a rooftop leap to the next house over",
+   "a narrow alley winding into the souk",
+   "a garden gate hidden behind the jasmine",
+   "a stair down to the cisterns beneath the city",
+   "a horseshoe arch onto the caravan road",
+   "a rope ladder down to a waiting dhow",
+   "a smugglers' tunnel under the city walls",
+   "a balcony above a cart piled high with wool"
+  ],
+  "gm_clue_form": [
+   "a black feather pressed into a wax seal",
+   "a blue glass bead on a snapped cord",
+   "a page of poetry with one verse underlined",
+   "a ring engraved with a six-pointed seal",
+   "a scrap of silk smelling of sandalwood",
+   "a bottle stopper carved with tiny writing",
+   "a coin from a sultanate that no longer exists",
+   "a letter sealed with a palace crest",
+   "a caravan token stamped with a crescent",
+   "a perfume flask with its stopper missing"
+  ],
+  "gm_overheard": [
+   "two porters whispering that the vizier's garden has new ears",
+   "a water-seller complaining that water at the oasis costs double",
+   "a storyteller hinting that his next tale names a living thief",
+   "a merchant swearing a lamp he sold came back to his stall by itself",
+   "two guards gossiping that the sultan has not been seen in days",
+   "a camel driver warning that the caravan route passes a haunted well",
+   "a perfumer muttering about a customer who wants a scent of forgetting",
+   "a sailor boasting of an island that sank the morning they left it",
+   "a beggar claiming he saw the night watch take a bribe in gold",
+   "a woman pleading with someone to return a stolen ring before dawn"
+  ]
+ }
+}

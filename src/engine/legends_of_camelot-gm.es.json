@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "el escudo de un caballero cuelga de un gancho con la divisa repintada",
+   "los juncos del suelo están recién esparcidos y huelen dulce",
+   "la bruma se perla sobre todas las cosas como un sudor frío",
+   "una cruz tallada se alza junto a una piedra mucho más antigua",
+   "los gallardetes de una docena de casas ondean sobre la empalizada",
+   "un halcón encapuchado aguarda inmóvil en su percha",
+   "la hiedra se ha tragado las letras romanas del muro",
+   "un corro de setas blancas rodea la hierba de fuera",
+   "la luz de las antorchas brilla en una cota de malla puesta a secar",
+   "una sola rosa roja yace en el umbral"
+  ],
+  "gm_sound": [
+   "la campana de la capilla toca a vísperas",
+   "un arpista afina una cuerda una y otra vez",
+   "unos sabuesos ladran en lo hondo del bosque",
+   "a lo lejos una lanza se astilla con un chasquido",
+   "un caballo resopla y patea en el establo",
+   "unos monjes cantan en voz baja tras un muro de piedra",
+   "un cuerno sajón llama, grave, al otro lado del agua",
+   "una armadura cruje cuando alguien se arrodilla a rezar",
+   "los cuervos riñen en los robles desnudos",
+   "el estrépito de las cocinas en día de banquete atraviesa los muros"
+  ],
+  "gm_smell": [
+   "hidromiel, jabalí asado y juncos",
+   "caballo, malla mojada y humo de leña",
+   "cera de abeja, incienso y piedra fría",
+   "agua de lago, carrizo y niebla",
+   "muérdago machacado, hojas de roble y mantillo",
+   "flor de espino y barro de río",
+   "paja quemada y cerveza derramada",
+   "grasa de silla, heno y hierro caliente"
+  ],
+  "gm_feature": [
+   "un atril con un evangeliario encadenado",
+   "un soporte cargado de lanzas de justa",
+   "una larga mesa de caballetes puesta para un invitado ausente",
+   "una silla de roble tallado con el cojín todavía tibio",
+   "un relicario con la tapa floja",
+   "un roble hueco donde cabría un hombre",
+   "un pozo con una inscripción romana gastada",
+   "una efigie de caballero yacente sobre un sepulcro",
+   "un tapiz con un ciervo blanco en un bosque verde",
+   "un pajar sobre las cuadras",
+   "una piedra alzada, musgosa y horadada",
+   "un huerto de hierbas asilvestrado junto al muro"
+  ],
+  "gm_exit": [
+   "un postigo escondido tras la hiedra",
+   "una calzada romana que se pierde en la niebla",
+   "un vado señalado por una única piedra blanca",
+   "una senda del bosque por la que apenas cabe un caballo",
+   "una escalera que sube al adarve",
+   "una barca varada entre los juncos",
+   "un túnel que lleva a las viejas cloacas romanas",
+   "un hueco en el seto de espino"
+  ],
+  "gm_clue_form": [
+   "un guantelete con la divisa de un caballero desconocido",
+   "una carta con el sello del rey, pero falsificada",
+   "una ramita de muérdago cortada limpiamente con hoja de oro",
+   "una espuela rota cubierta de barro seco",
+   "un solo cabello dorado enrollado en una espina",
+   "un brazalete sajón de plata trenzada",
+   "una insignia de peregrino de un pozo santo",
+   "una prenda de dama, una manga de seda verde",
+   "un retal de vitela con un acertijo en latín",
+   "una herradura forjada a la manera extranjera"
+  ],
+  "gm_overheard": [
+   "a dos escuderos apostando quién caerá del caballo en el próximo torneo",
+   "a un peregrino susurrando que hace una semana que nadie ve al ermitaño",
+   "a un senescal angustiado porque ha desaparecido la copa del rey de la mesa alta",
+   "a un leñador jurando que vio a un ciervo blanco desvanecerse en el lago",
+   "a un clérigo advirtiendo que han vuelto a rodear de fuego las piedras antiguas",
+   "a un caballero rezongando que un campeón sin nombre guarda el vado",
+   "a una doncella contando que una dama llora cada noche en la torre vacía",
+   "a un alguacil quejándose de que al alba se vieron barcas sajonas en el río",
+   "a dos cortesanos insinuando que el propio sobrino del rey envía cartas secretas",
+   "a un juglar presumiendo de saber dónde yace una espada perdida"
+  ]
+ }
+}

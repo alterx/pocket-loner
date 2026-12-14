@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "the gas giant's storm bands slide slowly past a scratched viewport",
+   "emergency strips pulse red along the deck, then settle",
+   "a Concord bulletin scrolls on a wall panel, half its text corrupted",
+   "frost feathers the edges of a hatch that should be warm",
+   "a repair drone hovers motionless, its single lens tracking you",
+   "loose cables dangle from an open ceiling panel, spitting sparks",
+   "jagged Driftclad paint marks a bulkhead as claimed",
+   "a stray bolt drifts lazily upward as the gravity stutters",
+   "blue storm-light crawls along the seams of the hull",
+   "a ring of dead satellites blinks in the dark beyond the glass"
+  ],
+  "gm_sound": [
+   "the hull groans as the station corrects its orbit",
+   "a docking clamp releases somewhere below with a hollow boom",
+   "a looped distress call murmurs from a forgotten speaker",
+   "the station AI announces a shift change to nobody in particular",
+   "air hisses thinly through a seal that isn't quite tight",
+   "the deck hums as a big freighter's engines spin down nearby",
+   "a pressure door grinds halfway shut and sticks",
+   "static on an open channel forms something almost like words",
+   "a cargo loader beeps its reversing warning over and over",
+   "the magnetic storm ticks and pops against the outer plating"
+  ],
+  "gm_smell": [
+   "ozone, stale coffee, and recycled breath",
+   "coolant, scorched insulation, and sweat",
+   "hydroponic soil, fertiliser, and warm plastic",
+   "reactor heat, machine grease, and old filters",
+   "noodle broth, cheap incense, and engine exhaust",
+   "antiseptic, synthetic blood, and cold metal",
+   "spent propellant and melted circuit boards",
+   "frost, dust, and something faintly organic"
+  ],
+  "gm_feature": [
+   "a sealed cryo-pod with a fogged viewing pane",
+   "a wall-mounted emergency locker, its seal broken",
+   "a dented cargo crate stencilled with a Combine logo",
+   "a flickering public terminal with a cracked screen",
+   "a ventilation grate held on by two loose screws",
+   "a fold-down bunk with a storage drawer beneath",
+   "an access panel hanging open over a nest of wiring",
+   "a pressure suit slumped on its rack like a sleeper",
+   "a magnetic tool board with several tools missing",
+   "a hydroponic tray of wilting synth-greens",
+   "a navigation console still showing an old course",
+   "a scorched patch of deck plating, recently welded"
+  ],
+  "gm_exit": [
+   "a pressure hatch with a manual release wheel",
+   "a narrow cable duct running between decks",
+   "a cargo lift that groans but still works",
+   "an emergency ladder well behind a sealed panel",
+   "a docking tube to a ship nobody admits owning",
+   "a service airlock and a short walk across the hull",
+   "a waste chute just big enough to crawl through",
+   "a transit pod waiting at a dimly lit platform"
+  ],
+  "gm_clue_form": [
+   "a datashard with a Concord evidence tag",
+   "a bloodied access badge for a restricted deck",
+   "a torn flight plan with one jump point circled",
+   "a spent energy cell from a military sidearm",
+   "an archivist's data crystal, still faintly warm",
+   "a transponder chip pried from its housing",
+   "a scrap of hull plating scratched with coordinates",
+   "a sleeper's cryo-tag with the name burned off",
+   "a Mindchain prayer-wire twisted into a knot",
+   "a cargo seal that has been cut and glued back"
+  ],
+  "gm_overheard": [
+   "two dockhands arguing over who leaked the jump coordinates",
+   "a pilot muttering that the relay buoy on the outer ring went silent twice tonight",
+   "a Combine broker promising triple pay for an unmarked cargo",
+   "a medic whispering that the quarantine dome keeps its lights on for a reason",
+   "a security officer complaining that the murder logs were wiped before anyone saw them",
+   "a pilgrim insisting the signal ghosts spoke a name last cycle",
+   "two smugglers haggling over a gap in the Concord patrol schedule",
+   "a mechanic swearing someone is feeding the reactor false readings",
+   "a drunk salvager boasting about a derelict that powered up when they touched it",
+   "a delegate's aide hissing that the summit is already lost"
+  ]
+ }
+}

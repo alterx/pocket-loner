@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un tubo fluorescente zumba en el techo y brilla más cada vez que miras hacia la pared norte",
+   "una pila de calendarios viejos tiene marcada en rojo la misma semana, año tras año",
+   "la hierba chamuscada dibuja un círculo perfecto, de borde tan limpio como trazado a compás",
+   "todos los relojes a la vista marcan una hora distinta, y ninguno se mueve",
+   "una cámara de seguridad gira despacio hacia ti, aunque su cable cuelga cortado",
+   "una fila de monitores desenchufados brilla débilmente en la oscuridad",
+   "alguien ha pintado encima de un sello oficial, pero su contorno todavía se transparenta",
+   "en mitad del suelo encharcado queda una mancha seca con forma de hombre",
+   "un muro de fotos está unido con hilo rojo, y alguien ha cortado cada hebra",
+   "la aguja de una brújula sobre la mesa gira perezosa sin llegar a asentarse"
+  ],
+  "gm_sound": [
+   "un fax se pone en marcha solo y escupe una hoja en blanco",
+   "un zumbido grave queda justo por debajo del oído y se nota más en los dientes",
+   "un escáner de radio chisporrotea con una voz plana que hace una cuenta atrás",
+   "un helicóptero pasa bajo, sin ninguna luz encendida",
+   "el aire acondicionado se detiene, y algo sigue respirando en los conductos",
+   "un teléfono descolgado deja escapar un tono continuo",
+   "un contador Geiger olvidado en un estante empieza a chasquear más deprisa",
+   "unos neumáticos crujen despacio sobre la grava de fuera y se detienen",
+   "una grabadora se enciende sola con un clic y empieza a grabar",
+   "un silbido fino y agudo sube hasta que todos los perros de los alrededores aúllan"
+  ],
+  "gm_smell": [
+   "ozono, plástico caliente y polvo quemado",
+   "café recalentado, tóner y pegamento de moqueta",
+   "queroseno de aviación, salvia silvestre y asfalto al sol",
+   "antiséptico, guantes de látex y aire de cámara frigorífica",
+   "hormigón mojado, gasóleo y óxido",
+   "palomitas de microondas, humo de tabaco y cartón húmedo",
+   "azufre, tierra calcinada y cobre",
+   "jabón barato de motel, moho y algo metálico"
+  ],
+  "gm_feature": [
+   "un archivador con el cajón de arriba forzado",
+   "un ordenador con sesión abierta en una base restringida",
+   "una placa del falso techo ligeramente desplazada",
+   "una pizarra blanca borrada en la que aún se adivina un esquema",
+   "una taquilla de pruebas con el precinto roto",
+   "un armario de servidores con un disco sin etiqueta parpadeando",
+   "una camioneta con matrícula oficial y los cristales empañados",
+   "una caja fuerte de pared tras un diploma enmarcado",
+   "una trituradora atascada con memorandos a medio cortar",
+   "un globo sonda roto, enganchado en una valla",
+   "un cuarto de limpieza con la cerradura más nueva que la puerta",
+   "un magnetófono de bobina cargado con cinta sin etiquetar"
+  ],
+  "gm_exit": [
+   "una puerta de incendios con el cable de la alarma cortado",
+   "un montacargas que solo baja",
+   "un túnel de mantenimiento con un viejo rótulo de defensa civil",
+   "una pista de tierra que pasa junto a un control oxidado",
+   "una escalera a la azotea sujeta abierta con una silla",
+   "una alcantarilla que cruza bajo la valla del perímetro",
+   "un coche de alquiler en el aparcamiento trasero, con el motor aún caliente",
+   "una cancela lateral cerrada solo con una brida"
+  ],
+  "gm_clue_form": [
+   "una microcasete etiquetada con la letra de un agente muerto",
+   "un memorando fotocopiado con tres líneas tachadas en negro",
+   "un pase de visitante fechado el año que viene",
+   "una tira de película con un fotograma quemado en blanco",
+   "una bolsa de muestras de tierra que está tibia al tacto",
+   "una tarjeta de visita con solo un teléfono y un símbolo",
+   "un recibo de motel cargado al número de un caso cerrado",
+   "una chapa de identificación con un número de serie inexistente",
+   "un pendrive pegado con cinta tras la placa de un interruptor",
+   "una polaroid del cielo de noche con una forma tapando estrellas"
+  ],
+  "gm_overheard": [
+   "a un ayudante del sheriff avisando por radio de que han vuelto las mutilaciones de ganado, esta vez dispuestas en círculo",
+   "a dos técnicos discutiendo quién pidió un equipo de materiales peligrosos sin rellenar ningún papel",
+   "a una camarera diciendo que los hombres de traje gris pagaron en efectivo y no dejaron ni una moneda de propina",
+   "a un guardabosques mascullando que su brújula lleva una semana apuntando a la misma cresta",
+   "a un administrativo insistiendo al teléfono en que ese expediente nunca se digitalizó, así que no pueden haberlo borrado",
+   "a un camionero jurando que perdió cuarenta minutos en la recta que pasa junto al viejo campo de pruebas",
+   "a un celador susurrando que el paciente en aislamiento sabe las noticias de la noche antes de que se emitan",
+   "a un adolescente presumiendo de que la torre de radio emite una voz a las dos de la madrugada si sintonizas entre emisoras",
+   "a un agente veterano ordenando que entierren el informe antes de que lo vea la comisión de supervisión",
+   "a un granjero contando que los cuervos se marcharon todos a la vez la noche que las luces cruzaron la colina"
+  ]
+ }
+}

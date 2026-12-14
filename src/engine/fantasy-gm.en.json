@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "thorn tendrils have crept through a gap in the shutters",
+   "a royal crest has been chiselled off the lintel",
+   "candle stubs burn in a ring around a cracked idol",
+   "pale lichen traces something like old runes on the wall",
+   "a tattered pennant bearing a crown of thorns hangs askew",
+   "beads of fused glass glitter where wild magic once struck",
+   "ash drifts down softly from somewhere above",
+   "a line of salt has been poured across the threshold",
+   "claw marks score the beams higher than any wolf could reach",
+   "lantern light catches a spider's web strung with dew"
+  ],
+  "gm_sound": [
+   "a distant horn sounds three short notes",
+   "something small scurries behind the wainscot",
+   "a whisperstone hums faintly, just at the edge of hearing",
+   "bells toll slowly from a far-off chapel",
+   "wind sighs through the brambles like someone breathing",
+   "a door creaks open on the floor above",
+   "hooves clatter over cobbles and then stop",
+   "a low chant rises and falls beyond the wall",
+   "a cart creaks past on the road outside",
+   "a branch snaps under a careful foot"
+  ],
+  "gm_smell": [
+   "pine resin, horse sweat, and wet leather",
+   "burnt honey, incense, and old dust",
+   "crushed thyme, ale dregs, and pipe smoke",
+   "marsh water, rot, and something sweetly floral",
+   "hot iron, coal smoke, and quenching oil",
+   "lamp oil, mouldering parchment, and beeswax",
+   "storm air and scorched grass",
+   "fresh bread, tallow, and wet dog"
+  ],
+  "gm_feature": [
+   "a soot-blackened hearth with a loose firebrick",
+   "an oak chest bound in iron and stamped with a crest",
+   "a prayer niche crowded with melted candles",
+   "a sagging shelf of mildewed spellbooks",
+   "a rain barrel with something wrapped at the bottom",
+   "a moth-eaten tapestry of a dragon hunt",
+   "a weapon rack missing a single sword",
+   "a cracked stone basin full of murky water",
+   "a straw pallet with a slit in its ticking",
+   "a mossy statue of a forgotten saint",
+   "a trapdoor half hidden under the rushes",
+   "a cold brazier heaped with grey ash"
+  ],
+  "gm_exit": [
+   "a narrow gap in a thorn hedge",
+   "a stone stair spiralling up into darkness",
+   "a low arch half choked with brambles",
+   "a rope ladder dangling from a high window",
+   "a muddy cart track leading into the trees",
+   "a sluice gate opening onto the moat",
+   "a rotted door leading down to the cellars",
+   "a plank footbridge over a dark stream"
+  ],
+  "gm_clue_form": [
+   "a wax-sealed writ with the name scraped away",
+   "a thorn-wrapped arrow with a note tied to the shaft",
+   "a cracked whisperstone, still faintly warm",
+   "a page torn from a prayer book, annotated in red",
+   "a tarnished brooch shaped like a closed eye",
+   "a pouch of foreign coins stamped with a wyrm",
+   "a lock of hair bound with blue thread",
+   "a bloodied glove embroidered with a crest",
+   "a wooden token from a halfling inn",
+   "a scrap of map showing a road that is not there"
+  ],
+  "gm_overheard": [
+   "two pikemen grumbling that the captain hangs a spy a week",
+   "a pedlar swearing the briar walls crept closer last night",
+   "a widow claiming her husband's grave was found empty",
+   "a pair of students arguing over what stirs atop the old spire",
+   "a relic dealer boasting of a buyer who pays in gold and asks nothing",
+   "a shepherd muttering about lights moving in the marsh at night",
+   "a guard warning a friend to stay away from the chapel after dark",
+   "an innkeeper complaining that the bridge toll has doubled again",
+   "a woodcutter insisting the forest path led him in a circle twice",
+   "a novice whispering that the abbot burns letters every night"
+  ]
+ }
+}

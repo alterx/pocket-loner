@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "la cámara de seguridad sobre la puerta está girada hacia la pared",
+   "unas luces azules y rojas laten débilmente en los cristales mojados",
+   "un vaso de café para llevar sigue tibio en la barra, con marca de pintalabios en la tapa",
+   "unas marcas de arrastre cruzan la moqueta hacia la puerta trasera",
+   "un coche con lunas tintadas lleva aparcado enfrente desde que llegaste",
+   "el rótulo de neón zumba y parpadea, tiñendo la sala de rojo a ratos",
+   "alguien ha limpiado el pomo de la puerta, y solo eso",
+   "un sobre con billetes asoma bajo un montón de cartas de menú",
+   "la pantalla de un móvil boca abajo se enciende en el suelo y vuelve a apagarse",
+   "la lluvia resbala en cortinas por el cristal y convierte la calle en manchas de color"
+  ],
+  "gm_sound": [
+   "un escáner policial murmura códigos desde un coche aparcado",
+   "un dron zumba en lo alto y se queda quieto",
+   "los bajos retumban a través de la pared desde el club de al lado",
+   "un móvil vibra en un cajón, se calla y vuelve a vibrar",
+   "unos neumáticos sisean por la calle mojada y frenan",
+   "un ascensor suena al llegar a una planta vacía",
+   "una discusión en otro idioma termina con un portazo",
+   "las secadoras de la lavandería golpean y giran sin descanso",
+   "una sirena crece, pasa y no se aleja lo suficiente",
+   "unas llaves tintinean en la cerradura de un piso que debería estar vacío"
+  ],
+  "gm_smell": [
+   "café quemado, lejía y cartón mojado",
+   "humo de tabaco, lluvia y gasóleo",
+   "grasa de freidora, ambientador barato y moho",
+   "pólvora, cobre y producto de limpieza",
+   "perfume caro, cuero nuevo y billetes",
+   "tubos de escape, hormigón caliente y cerveza derramada",
+   "barro de río, óxido y fruta podrida",
+   "vapor de cigarrillo electrónico, bebida energética y sudor rancio"
+  ],
+  "gm_feature": [
+   "una placa del falso techo un poco descolocada",
+   "una caja registradora con el cajón atascado",
+   "un portátil abierto con la pantalla bloqueada",
+   "un contenedor con una bolsa nueva encima de las viejas",
+   "una máquina expendedora separada unos centímetros de la pared",
+   "un colchón con un corte cosido de nuevo",
+   "un monitor de vigilancia con cuatro cámaras, una en negro",
+   "un buzón atiborrado de requerimientos de pago",
+   "una caja de herramientas con más dinero que herramientas",
+   "una pizarra borrada a toda prisa, aún con letras visibles",
+   "una caja fuerte con teclado numérico en la trastienda",
+   "una fila de taquillas, una con un candado más nuevo que el resto"
+  ],
+  "gm_exit": [
+   "un muelle de carga que da a la vía de servicio",
+   "una escalera que baja al aparcamiento subterráneo",
+   "una puerta de cocina al callejón, detrás de los contenedores",
+   "una salida de emergencia con la alarma desconectada",
+   "una rampa que sube a la siguiente planta del aparcamiento",
+   "un hueco en la valla metálica junto a las vías",
+   "una boca de metro a media manzana",
+   "una puerta de azotea calzada con un ladrillo"
+  ],
+  "gm_clue_form": [
+   "un móvil desechable con un único número en el registro de llamadas",
+   "un tique de una farmacia de guardia sellado a las 3:12",
+   "un tique de aparcamiento de un garaje al otro lado de la ciudad",
+   "una tarjeta de hotel sin el nombre del hotel",
+   "un pendiente de marca con el cierre partido",
+   "un boleto de una casa de apuestas que cerró el año pasado",
+   "una tarjeta SIM pegada bajo un folleto de comida a domicilio",
+   "un resguardo de tintorería de un traje que nadie recogió",
+   "un extracto de transferencias con una línea marcada en fosforito",
+   "un casquillo con una raya en el culote"
+  ],
+  "gm_overheard": [
+   "a dos agentes de uniforme diciendo que movieron el cadáver del río antes de que ellos llegaran",
+   "a un camarero contándole a alguien que anoche las cámaras estaban apagadas, por encargo",
+   "a un abogado al teléfono prometiendo que los cargos desaparecerán antes del lunes",
+   "a dos camellos discutiendo quién ha estado hablando con la policía",
+   "a una limpiadora quejándose de que le han dicho que se salte la planta doce",
+   "a un chófer comentando que el jefe vuelve a pagar a todo el mundo en efectivo",
+   "a unos chavales de la esquina presumiendo de un dron que sigue a cierto coche",
+   "a un inspector mascullando que en el depósito de pruebas vuelve a faltar material",
+   "al hombre de una promotora preguntando quién se niega todavía a vender en el bloque viejo",
+   "a una enfermera contándole a una compañera que el herido de bala pidió el alta a medianoche"
+  ]
+ }
+}

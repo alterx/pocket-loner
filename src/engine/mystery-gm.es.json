@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un mechero de gas sisea y derrama una luz amarillenta por la habitación",
+   "un fino rastro de polvos de arroz mancha el borde de la repisa de la chimenea",
+   "la niebla se aprieta contra los cristales como lana gris",
+   "una copa de oporto intacta aguarda junto a un sillón apartado a toda prisa",
+   "una huella de bota embarrada, pequeña y estrecha, cruza la alfombra del hogar",
+   "las cortinas siguen corridas a mediodía, con los bajos ennegrecidos de hollín",
+   "la corona de luto de la puerta cuelga del revés",
+   "un platillo rebosa de cabos de vela, todos consumidos hasta la misma altura",
+   "un cordón de campanilla cuelga cortado a un palmo del suelo",
+   "un espejo está vuelto contra la pared, como manda la costumbre cuando hay un muerto en la casa"
+  ],
+  "gm_sound": [
+   "las ruedas de un cabriolé traquetean sobre los adoquines y no se detienen",
+   "el reloj de la repisa da el cuarto con un minuto entero de retraso",
+   "la campanilla de un vendedor de bollos tintinea en algún punto de la niebla",
+   "la carraca de un agente de ronda suena dos calles más allá",
+   "una campanilla de servicio repica abajo, en la cocina, llamada desde un cuarto vacío",
+   "la sirena de un vapor gime a lo largo del río",
+   "una pluma rasga el papel sin pausa tras una puerta cerrada",
+   "unos pasos cruzan el piso de arriba y se detienen justo encima de ti",
+   "un organillo desgrana una tonada de music hall, algo desafinada",
+   "la lluvia tamborilea en una claraboya, y debajo alguien está llorando"
+  ],
+  "gm_smell": [
+   "humo de carbón, estiércol de caballo y fango del río",
+   "cera de abejas, lirios y láudano",
+   "humo de pipa, lacre y cuero viejo",
+   "niebla del Támesis, brea y repollo hervido",
+   "gas de alumbrado, maquillaje de teatro y piel de naranja",
+   "fenol, almidón y ropa chamuscada",
+   "brillantina, ceniza de puro y coñac derramado",
+   "yeso húmedo, sebo y perfume de violetas"
+  ],
+  "gm_feature": [
+   "un escritorio con un secante donde aún se lee tinta fresca",
+   "un cubo de carbón con algo pesado bajo los trozos",
+   "un tablero de campanillas con el nombre de cada estancia",
+   "una campana de cristal con pájaros disecados en una mesita",
+   "un arcón de marinero con el nombre de un barco estarcido",
+   "un perchero del que cuelga un abrigo de más",
+   "una losa del hogar suelta que cabecea al pisarla",
+   "una licorera con llave y un decantador a medio vaciar",
+   "un ropero con un falso fondo de tablillas de pino",
+   "un fajo de facturas de proveedores atado con cordel",
+   "una bomba de agua callejera con un jirón de tela en la palanca",
+   "un álbum de fotografías con varias páginas cortadas a navaja"
+  ],
+  "gm_exit": [
+   "una escalera de servicio estrecha que baja a la trascocina",
+   "una boca de carbonera que da a la acera",
+   "un callejón alumbrado por gas que atraviesa hasta la calle siguiente",
+   "una claraboya que da a un tejado de pizarras mojadas",
+   "una puerta del jardín que sale a un callejón de cocheras",
+   "una escalinata al río resbaladiza de algas verdes",
+   "un pasaje cubierto bajo un arco del ferrocarril",
+   "una puerta de comunicación con la casa vecina, empapelada por encima"
+  ],
+  "gm_clue_form": [
+   "una tarjeta de visita con una esquina doblada",
+   "una chapa de latón de cochero con su número de licencia",
+   "una horquilla de dama doblada a modo de ganzúa",
+   "un billete de tren roto, del último tren a la costa",
+   "una vitola de un puro que solo vende una tienda",
+   "una impronta de sello apretada en un cabo de vela",
+   "una etiqueta de botica de un somnífero, con el nombre raspado",
+   "un botón de azabache arrancado de un vestido de luto",
+   "un programa de teatro con un nombre subrayado",
+   "un impreso de telegrama con solo la primera palabra escrita"
+  ],
+  "gm_overheard": [
+   "a una criada contándole al limpiabotas que el señor ahora quema sus cartas antes del desayuno",
+   "a dos escribientes apostando qué director del banco será el próximo en huir del país",
+   "a un vendedor ambulante jurando que vieron al ahogado comprando ostras el día después de morir",
+   "a una dama de compañía confesando que su señora ha visitado a una médium todas las noches de esta semana",
+   "a un agente de ronda refunfuñando que el inspector le ordenó olvidar lo que vio en el callejón",
+   "a una florista quejándose de que un caballero le pagó un soberano por vigilar cierta puerta",
+   "a un sepulturero gruñendo que la tumba nueva del rincón la han cavado dos veces esta semana",
+   "al ayudante de un médico diciendo que el certificado de defunción se firmó antes de que llegara el doctor",
+   "a un estibador alardeando de una caja del último barco que ningún aduanero pudo abrir",
+   "a una anfitriona de sociedad susurrando que alguien en su cena usaba un nombre falso"
+  ]
+ }
+}

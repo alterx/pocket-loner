@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "la reverberación del calor convierte en agua el otro extremo de la calle",
+   "una planta rodadora se engancha en el poste de amarre y se queda temblando",
+   "un túmulo de tierra recién removida se alza apartado de las demás tumbas, aún sin cruz",
+   "la luz del quinqué vacila tras un cristal roto remendado con periódico",
+   "los zopilotes trazan círculos lentos y bajos más allá de la loma",
+   "un cartel de se busca ondea de un solo clavo, con la recompensa tachada y subida",
+   "un caballo ensillado espera sin jinete junto al abrevadero, con las riendas colgando",
+   "los balazos acribillan la falsa fachada del edificio por encima de las cabezas",
+   "de una chimenea que debería estar fría sube un hilo de humo recto",
+   "la sombra larga del depósito de agua cae sobre la calle como una horca"
+  ],
+  "gm_sound": [
+   "unas espuelas tintinean por la acera de tablones y se detienen ante la puerta",
+   "un molino de viento chirría y traquetea al girar",
+   "un coyote aúlla en algún punto más allá de los corrales",
+   "el piano destartalado se calla a mitad de la melodía",
+   "el silbido de un tren llega desde millas de distancia a través del llano",
+   "alguien amartilla un revólver, despacio y con cuidado",
+   "el ganado muge inquieto en los corrales",
+   "el receptor del telégrafo castañetea y luego enmudece",
+   "la campana de la iglesia da un solo toque, aunque nadie ha llamado a misa",
+   "unos cascos pasan al galope y se pierden hacia las colinas"
+  ],
+  "gm_smell": [
+   "artemisa, polvo y humo de leña",
+   "café hervido hasta ennegrecer, grasa de tocino y cuero mojado",
+   "queroseno, serrín y whisky de centeno derramado",
+   "chaparral tras la lluvia, barro y estiércol",
+   "pólvora negra, pelo chamuscado y sudor",
+   "jabón de sosa, almidón y planchas calientes",
+   "ganado, polvo alcalino y una hoguera apagada",
+   "humo de carbón, hierro caliente y grasa de ejes"
+  ],
+  "gm_feature": [
+   "un armero al que le falta un rifle",
+   "un escritorio de casilleros lleno de escrituras de tierras",
+   "un abrevadero con algo lastrado en el fondo",
+   "un tablón suelto en la acera de madera",
+   "una silla de montar sobre una baranda, con las alforjas aún abrochadas",
+   "una estufa panzuda con las cenizas todavía calientes",
+   "una mesa de faro con una baraja marcada en el cajón",
+   "un barril de whisky con la tapa falsa",
+   "un montón de cajas de dinamita bajo una lona",
+   "un pajar al que se sube por una escalera de mano",
+   "una caja fuerte de hierro con el nombre del banco pintado",
+   "un pozo con la soga del cubo cortada"
+  ],
+  "gm_exit": [
+   "una ventana lateral al callejón de detrás del establo",
+   "un cauce seco que serpentea hacia las colinas",
+   "una cañada de ganado que sube hacia el paso",
+   "una trampilla de bodega bajo la mesa de la cocina",
+   "una cuerda que baja desde la puerta del pajar",
+   "una trinchera del ferrocarril donde el tren aminora en la cuesta",
+   "un vado en el río, poco hondo en esta época del año",
+   "una senda estrecha de animales que trepa por la pared del cañón"
+  ],
+  "gm_clue_form": [
+   "una herradura con una muesca en el hierro",
+   "una ficha de póquer de un saloon a dos pueblos de aquí",
+   "una hoja arrancada del registro de la oficina de tierras",
+   "un telegrama doblado muy pequeño, firmado con iniciales",
+   "una concha de plata arrancada de una silla de montar lujosa",
+   "un ferrotipo de una mujer con la cara rayada",
+   "un pañuelo ensangrentado anudado por una punta",
+   "un billete de un banco que asaltaron la primavera pasada",
+   "un mapa a mano de una concesión minera con una estaca rodeada",
+   "un resguardo de billete del tren hacia el este"
+  ],
+  "gm_overheard": [
+   "a un ranchero jurando que le cortaron las cercas unos hombres pagados por el ferrocarril",
+   "al cantinero diciendo que el nuevo sheriff no ha desenfundado ni una vez, ni siquiera en el ahorcamiento",
+   "a dos mineros susurrando que la oficina de ensayos miente sobre la plata",
+   "a un tahúr mascullando que el forastero de la mesa del rincón no pierde nunca",
+   "a unos colonos discutiendo si vender antes de que se seque el agua",
+   "a un cochero de diligencia negándose a tomar el camino del paso después del anochecer",
+   "al telegrafista contándole a un amigo que ha llegado un telegrama para alguien que murió la semana pasada",
+   "a un ayudante del sheriff rezongando que los amigos del preso han llegado esta mañana",
+   "a una viuda diciendo que el caballo de su marido volvió sin él y marcado con un hierro ajeno",
+   "a unos vaqueros apostando si la manada llegará a la estación antes de que ataquen los cuatreros"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "departure boards flicker, half the flights marked delayed",
+   "cargo netting sags under crates stamped by three different customs offices",
+   "a ship's running lights sweep the room through a dusty window",
+   "heat shimmer rises off a landing pad still cooling from a burn",
+   "a trader's holo-sign cycles prices in four currencies",
+   "greasy handprints climb a ladder toward an open hatch",
+   "a customs drone idles by the door, its scanner light blinking green",
+   "alien script has been stencilled over an older human warning",
+   "a cracked cockpit canopy leans against the wall, waiting for a buyer",
+   "spilled coolant has dried into blue crystals across the floor"
+  ],
+  "gm_sound": [
+   "a departure announcement crackles, repeated in an alien tongue",
+   "an engine somewhere outside coughs through a cold start",
+   "a dockworker's loader whines under a heavy crate",
+   "haggling voices rise and fall in the next room",
+   "a proximity alarm chirps once, then thinks better of it",
+   "the wind drives grit against the hull plating in waves",
+   "a credit reader beeps twice, rejecting someone",
+   "the distant roar of a launch rolls in and rattles the windows",
+   "a radio behind the bar plays a frontier ballad through static",
+   "boots clang along a metal gantry overhead"
+  ],
+  "gm_smell": [
+   "jet exhaust, hot tarmac, and spiced street food",
+   "machine oil, stale beer, and rust",
+   "alien spices, damp canvas, and fuel",
+   "cargo-hold mustiness and fresh lubricant",
+   "burnt coolant and cheap cigarillos",
+   "dust, sunbaked metal, and sweat",
+   "sour fuel, wet rope, and something rotting in a crate",
+   "air freshener losing a battle with engine fumes"
+  ],
+  "gm_feature": [
+   "a pile of crates lashed down with frayed cable",
+   "a customs scanner left switched on and unattended",
+   "a dented fuel drum with a hand pump",
+   "a manifest board crowded with handwritten notes",
+   "a locker of spare parts tagged for a different ship",
+   "a bench bolted to the floor beside a public comm booth",
+   "a sealed shipping container under an unfamiliar seal",
+   "a broken-down cargo hauler with its engine cover off",
+   "a smuggling compartment behind a loose wall panel",
+   "a trader's display case of oddities from distant worlds",
+   "a toolbox chained to a workbench",
+   "a tarpaulin thrown over something large and angular"
+  ],
+  "gm_exit": [
+   "a loading ramp lowered onto the pad outside",
+   "a side hatch marked crew only",
+   "a cargo elevator down to the lower docks",
+   "a back door that opens onto the refuelling yard",
+   "a ventilation shaft just wide enough to squeeze through",
+   "a gangway to a ship whose engines are already warming",
+   "a maintenance tunnel under the landing pads",
+   "a freight conveyor running out to the warehouses"
+  ],
+  "gm_clue_form": [
+   "a cut cargo seal with its serial number still legible",
+   "a forged trade permit with a smudged stamp",
+   "a receipt for fuel bought three jumps away",
+   "a credit chip that triggers a trace when scanned",
+   "a bar tab with coordinates jotted on the back",
+   "a shard of alien ceramic, still faintly humming",
+   "a bill of lading that lists one crate too many",
+   "a docking ticket for a ship that never arrived",
+   "a pirate crew patch torn from a jacket",
+   "a blank customs stamp lifted from an office"
+  ],
+  "gm_overheard": [
+   "a trader cursing that the buyer has backed out and the cargo is spoiling",
+   "two customs officers joking about which ship they'll impound next",
+   "a smuggler asking quietly who knows the back way through the asteroid belt",
+   "a pilot claiming a pirate cutter is shadowing the outbound lane",
+   "a dock clerk complaining that someone paid to lose a ship's records",
+   "two merchants betting on how long the embargo will last",
+   "a mechanic warning someone that their FTL coupling won't survive another jump",
+   "a passenger insisting the distress beacon past the moon is no old probe",
+   "a fixer offering a cut to anyone with a fast ship and no questions",
+   "a miner swearing the research outpost stopped answering calls a week ago"
+  ]
+ }
+}

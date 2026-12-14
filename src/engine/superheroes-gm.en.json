@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a car is folded around a lamppost as if by a giant hand",
+   "a news drone hovers at the window, its red light blinking",
+   "scorch marks spiral across the ceiling in a pattern no fire makes",
+   "a crater in the pavement is cordoned off with yellow tape",
+   "a giant screen across the street replays last night's fight in slow motion",
+   "frost crusts one wall of the room and nothing else",
+   "a torn cape flaps from a broken flagpole",
+   "every light in the block flickers at the same moment",
+   "a crowd with phones held high has gathered at a safe distance",
+   "rubble hangs in the air a few inches off the ground, perfectly still"
+  ],
+  "gm_sound": [
+   "a sonic boom rattles the windows and car alarms start up",
+   "a news anchor's voice breaks in with a live report",
+   "metal groans overhead under a weight it was never built for",
+   "a hum rises through the floor, too low to be machinery",
+   "sirens converge from three directions",
+   "a helicopter thumps closer, a camera crew leaning out",
+   "someone in the crowd chants a hero's name, and someone else boos",
+   "a containment alarm whoops from a building down the block",
+   "glass rains down from high above, tinkling on the street",
+   "a heavy landing shakes the roof and dust sifts from the ceiling"
+  ],
+  "gm_smell": [
+   "ozone, melted asphalt, and burning plastic",
+   "concrete dust, smoke, and hot brakes",
+   "antiseptic, coffee, and latex gloves",
+   "rain on hot steel, exhaust, and street food",
+   "sulphur, scorched hair, and something like lightning",
+   "gym chalk, sweat, and fresh paint",
+   "sewer water, rust, and cheap disinfectant",
+   "hot electronics, wet tarmac, and spent fireworks"
+  ],
+  "gm_feature": [
+   "a vending machine crushed flat against the wall",
+   "a laptop open on a fan forum tracking hero sightings",
+   "a cracked power-suppression cuff on the floor",
+   "a locker holding a spare costume and a first-aid kit",
+   "a control panel sparking behind a twisted grille",
+   "a wall of monitors cycling through city camera feeds",
+   "a reinforced door bent outward from the inside",
+   "a scale model of the city with three districts circled",
+   "a support pillar cracked straight through",
+   "a stack of registration forms, half of them blank",
+   "an evidence case holding a glowing shard of rock",
+   "a news van parked with its satellite dish raised"
+  ],
+  "gm_exit": [
+   "a shattered window over a forty-storey drop",
+   "a maintenance shaft up to the roof",
+   "a subway tunnel behind a buckled service door",
+   "a dust-choked stairwell lit by emergency lights",
+   "a hole punched through the wall into the next building",
+   "a freight lift still running on emergency power",
+   "a sewer access hatch in the middle of the street",
+   "a helipad at the top of a narrow ladder"
+  ],
+  "gm_clue_form": [
+   "a scrap of fabric that shimmers when you touch it",
+   "a shell casing made of no metal you recognise",
+   "a shaky phone video that shows a face for one frame",
+   "a feather singed at the tip and warm as a coal",
+   "a registration badge with the name filed off",
+   "a scorched keycard from a lab that went bankrupt",
+   "a handprint melted into a steel railing",
+   "a hospital wristband from the night of the blackout",
+   "a coded flyer for a meeting of unregistered capes",
+   "a tooth-sized fragment of the meteor from the old crater"
+  ],
+  "gm_overheard": [
+   "two cops saying they've been ordered not to arrest anyone in a mask tonight",
+   "a news producer demanding footage of the fight, staged if necessary",
+   "teenagers arguing over whether the new hero is really a villain in disguise",
+   "a lab tech whispering that one of the test subjects walked out through a wall",
+   "a registration clerk saying the list of unregistered capes has leaked",
+   "a corner-shop owner complaining that the protection money now goes to someone who can fly",
+   "paramedics comparing burns that glow faintly under the lights",
+   "a retired hero muttering that the old enemy never really died",
+   "two influencers planning to film a rescue that hasn't happened yet",
+   "a security guard saying the vault alarm went off but nothing showed on camera"
+  ]
+ }
+}

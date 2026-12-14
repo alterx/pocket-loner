@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "unas setas luminosas alumbran el camino como farolillos",
+   "una fila de hormigas desfila cargando una miga de pastel",
+   "burbujas salidas de la nada suben y estallan con risitas",
+   "un espantapájaros saluda alegre desde el campo",
+   "botones y lazos relucen en un nido de urraca",
+   "un charco con todos los colores del arcoíris brilla en el suelo",
+   "una puerta diminuta se abre en la raíz de un árbol",
+   "unos barquitos de papel cabecean por un arroyuelo",
+   "un gato con corona de papel dormita sobre un taburete",
+   "las estrellas pintadas en el techo titilan como si fueran de verdad"
+  ],
+  "gm_sound": [
+   "una rana croa algo que suena mucho a canción",
+   "en algún sitio una caja de música toca una melodía",
+   "una ardilla parlotea enfadada desde una rama",
+   "las hojas crujen bajo los pies como cereales del desayuno",
+   "un cascabel suena en el collar de una cabra",
+   "algo suelta una risita detrás de un arbusto",
+   "un dragoncito tiene hipo muy cerca de aquí",
+   "el viento silba por dentro de un tronco hueco",
+   "un pájaro carpintero toca el tambor en un árbol",
+   "un ronquido enorme retumba detrás de una roca"
+  ],
+  "gm_smell": [
+   "fresas, hierba recién cortada y sol",
+   "galletas calentitas y canela",
+   "palomitas, manzanas de caramelo y algodón de azúcar",
+   "lluvia, trébol y pasteles de barro",
+   "piñas y nubes de azúcar tostadas",
+   "menta, naranjas y nieve recién caída",
+   "sal marina y limonada",
+   "chocolate caliente y pan de jengibre"
+  ],
+  "gm_feature": [
+   "un baúl de juguetes con la tapa chirriante",
+   "un tocón hueco tan grande que puedes sentarte dentro",
+   "un montón de cojines con forma de nube",
+   "una estantería donde un libro no para de moverse",
+   "un buzón con forma de rana",
+   "una cesta de lana custodiada por un gatito",
+   "un pozo de los deseos lleno de piedrecitas brillantes",
+   "una taza gigante que alguien usa de bañera",
+   "un armario pintado con osos que bailan",
+   "un caballito de balancín con crin de cintas",
+   "una maceta con una escalerita dentro",
+   "un banco tallado como una tortuga dormida"
+  ],
+  "gm_exit": [
+   "un tobogán que baja por una raíz gigante y rizada",
+   "un puente de cuerda hasta la siguiente casa del árbol",
+   "un agujero redondo que lleva a una madriguera de conejos",
+   "una puerta escondida tras una cortina de hiedra",
+   "un camino de nenúfares para cruzar dando saltos",
+   "una escalera hecha de cuentos apilados",
+   "un sendero retorcido que huele a arándanos",
+   "una barquita de remos atada al muelle"
+  ],
+  "gm_clue_form": [
+   "una pluma luminosa escondida detrás de una hoja",
+   "una huellita de bota embarrada con tres dedos",
+   "un envoltorio de caramelo doblado en forma de estrella",
+   "una adivinanza garabateada en un avión de papel",
+   "una llave dorada no más grande que una uña",
+   "un rastro de migas de galleta de jengibre",
+   "una cinta atada con un lazo a una ramita",
+   "un botón con una cara sonriente",
+   "un mapa dibujado con ceras en una servilleta",
+   "una bellota brillante con un agujerito en medio"
+  ],
+  "gm_overheard": [
+   "a dos conejos susurrando que las zanahorias no paran de desaparecer",
+   "a una oca refunfuñando porque alguien se ha llevado su mejor sombrero",
+   "a un par de hadas riéndose de una fiesta secreta bajo el puente",
+   "al panadero preguntándose quién ha mordisqueado la punta de todas las magdalenas",
+   "a un trolecito lloriqueando porque nadie se ríe con sus chistes",
+   "a una ardilla asegurando que la luna dejó caer un botón de plata en el bosque",
+   "a dos ratones discutiendo hacia dónde se fue el carro del queso",
+   "a un búho ululando que esta noche las estrellas han escrito una palabra nueva",
+   "a un robot preguntando a todo el mundo qué hace gracioso un chiste",
+   "a una rana presumiendo de que sabe dónde termina el arcoíris"
+  ]
+ }
+}

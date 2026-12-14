@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a Builder glyph pulses faintly blue on the far wall",
+   "moon-shards drift overhead, glinting in the hard light",
+   "red dust has drifted knee-deep against the doorway",
+   "skyship rigging creaks above, strung with bone charms",
+   "a rusted war machine lies half-buried, one eye still lit",
+   "glowing spores float through the air like slow sparks",
+   "the shadows here fall at the wrong angle for the sun",
+   "a bone crown has been carved into a pillar and daubed with ochre",
+   "cables of black metal snake out of the cracked floor",
+   "the horizon bends and doubles in the heat haze"
+  ],
+  "gm_sound": [
+   "a low hum rises from somewhere beneath the floor",
+   "an energy blade crackles to life nearby",
+   "a dune-strider grunts and shifts its weight outside",
+   "skyship engines throb somewhere overhead",
+   "a stone obelisk murmurs words in no known tongue",
+   "sand hisses as it pours through a crack",
+   "metal pings as it cools in the dusk air",
+   "a bone war-horn wails from the dunes",
+   "static snaps between two bronze pylons",
+   "gravel skitters as something climbs the rocks above"
+  ],
+  "gm_smell": [
+   "ozone, hot metal, and red dust",
+   "engine grease, sweat, and burnt spice",
+   "sun-baked hide and dune-strider dung",
+   "glowing fungus, damp moss, and something sweet",
+   "volcanic ash, sulphur, and blood",
+   "stale machine oil and cold stone",
+   "roasting cactus-fruit, smoke, and leather",
+   "thin cold air and the tang of lightning"
+  ],
+  "gm_feature": [
+   "a Builder console with one rune still glowing",
+   "a hide hammock slung between two rusted pylons",
+   "a water cistern sealed with a relic lock",
+   "a rack of crystal-tipped spears",
+   "a cracked obelisk shard humming faintly",
+   "a heap of salvage piled against a sealed hatch",
+   "a war-trophy totem hung with clan banners",
+   "a stasis pod fogged over from the inside",
+   "a sand-buried chest of strange grey metal",
+   "a mooring winch for tethering skyships",
+   "a mural of a sky-titan picked out in shell",
+   "a dead drone slumped in a corner"
+  ],
+  "gm_exit": [
+   "a skyship gangplank swaying over the void",
+   "a Builder door that slides open at a touch",
+   "a rope ladder down to a floating island below",
+   "a canyon trail marked with clan cairns",
+   "a shaft of light spiralling down into a vault",
+   "a sand-choked tunnel under the dunes",
+   "a rift that shimmers in the air like heat",
+   "a lift platform that groans when stepped on"
+  ],
+  "gm_clue_form": [
+   "a data shard that glows when warmed in the hand",
+   "a torn skyship flag knotted around a message",
+   "a void-iron shard cold enough to burn",
+   "a bone token carved with a warlord's mark",
+   "a map scratched on a strip of sky-titan hide",
+   "a crystal lens etched with tiny glyphs",
+   "a scorched energy cell, still faintly warm",
+   "a brass key with far too many teeth",
+   "a broken compass whose needle points down",
+   "a feather from a creature extinct for ages"
+  ],
+  "gm_overheard": [
+   "two sky-sailors arguing over a wreck that fell from the moon",
+   "a scavenger swearing a sealed vault opened by itself last night",
+   "a clan scout whispering that the Bone-Kings are hunting again",
+   "a trader complaining that the oasis vanished from the map overnight",
+   "a mechanic muttering that the old war machines are waking one by one",
+   "a cultist preaching that the sleeping god-machine is hungry",
+   "a mercenary bragging of a bounty big enough to buy a skyship",
+   "a child insisting the obelisks spoke her name",
+   "a scholar fretting that the rift outside town keeps growing",
+   "a caravan master warning that something follows the convoys at night"
+  ]
+ }
+}

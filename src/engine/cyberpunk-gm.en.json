@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "rain smears pink and blue advertising across the puddles",
+   "a GridWatch camera swivels to follow you, its red dot steady",
+   "a holo-ad glitches and repeats the same smile over and over",
+   "someone slumps in a doorway, eyes flickering with a VR feed",
+   "faint UV tags on the wall show up only from certain angles",
+   "steam pours from a grate and turns violet under the neon",
+   "a delivery drone hovers at a window, waiting for a signature",
+   "chrome glints on a stranger's knuckles as they light a cigarette",
+   "a corporate tower's logo burns through the smog far above",
+   "missing-person flyers are layered three deep on a pillar"
+  ],
+  "gm_sound": [
+   "a monorail screams past overhead and rattles every window",
+   "bass thumps through the wall from a club next door",
+   "an ad jingle loops endlessly from a broken speaker",
+   "a police drone's siren whoops twice and moves on",
+   "rain drums on a plastic awning",
+   "someone argues with a customer-service AI that won't listen",
+   "an implant servo whirs as someone shifts their weight behind you",
+   "a vending machine announces a special offer to the empty street",
+   "a hydraulic door hisses, followed by footsteps in no hurry",
+   "a cheap synth plays a few lonely notes through the rain"
+  ],
+  "gm_smell": [
+   "wet asphalt, fried noodles, and ozone",
+   "burnt plastic, cheap synth-smoke, and rain",
+   "antiseptic, hot chrome, and blood",
+   "sewer steam, soy sauce, and diesel",
+   "overheated electronics and stale energy drink",
+   "smog, sweat, and synthetic jasmine",
+   "garbage, incense, and battery acid",
+   "server-room dust and machine coolant"
+  ],
+  "gm_feature": [
+   "a public data jack with a scorched port",
+   "a dumpster overflowing with broken cyberware",
+   "a vending machine selling stims and noodle cups",
+   "a security panel with its cover pried off",
+   "a cardboard box full of pirated data chips",
+   "a ripperdoc's tray of second-hand implants",
+   "a courier locker with a broken lock",
+   "a neon sign hiding a junction box behind it",
+   "a cracked holo-terminal still logged into someone's account",
+   "a capsule bed with its privacy screen jammed",
+   "a shrine of LED candles under a dead billboard",
+   "a fire escape choked with antennas and cables"
+  ],
+  "gm_exit": [
+   "a fire escape zigzagging up to the rooftops",
+   "a service elevator with a hacked access panel",
+   "a back alley lit only by advertising",
+   "a maintenance tunnel under the maglev line",
+   "a laundry chute down to the basement",
+   "a staff door behind the noodle counter",
+   "a storm drain wide enough to crouch through",
+   "a skybridge to the next tower, its guard post empty"
+  ],
+  "gm_clue_form": [
+   "a data spike etched with a corporate asset number",
+   "a cloned ID with a face that doesn't quite match",
+   "a memory chip labelled only with a date",
+   "a corporate access badge with the photo scratched off",
+   "a Hollow Blades contract slip, half burned",
+   "a spent stim injector marked with a gang sign",
+   "a severed cyber-finger that still twitches",
+   "a noodle receipt with an access code on the back",
+   "a smashed optic implant, its recording intact",
+   "a tiny dead-drop drive marked with a Glass Fade tag"
+  ],
+  "gm_overheard": [
+   "two street mercs arguing over who sold out the last crew",
+   "a fixer promising a fat payday for a job inside the Spire",
+   "a street doc whispering that someone is buying implants cut from living bodies",
+   "a gang kid bragging that GridWatch has a blind spot on this block tonight",
+   "a corporate suit on a call, saying a problem has to disappear by morning",
+   "a noodle vendor warning a regular to stay out of the Verge tonight",
+   "two netrunners comparing notes on black ICE that learns",
+   "a courier complaining that their last package was ticking",
+   "a Choir preacher selling salvation by monthly subscription",
+   "someone insisting a dead friend's handle has just come back online"
+  ]
+ }
+}

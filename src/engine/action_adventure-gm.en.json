@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a helicopter's searchlight crawls across the wall and moves on",
+   "fresh drill holes ring an ancient lock, still dusted with stone powder",
+   "floodlights from a dig site throw long shadows over the ruins",
+   "a burned-out jeep sits nose-down in the ditch, still smoking",
+   "a carved serpent coils around the doorframe, its eyes recently pried out",
+   "men in identical grey suits are leaving through the far door",
+   "a wall of old maps has been slashed through the middle",
+   "candles still burn in front of a shrine nobody is tending",
+   "crates stamped with an insurance company's seal lie open and empty",
+   "a casino's lights glitter on the black water beyond the window"
+  ],
+  "gm_sound": [
+   "rotor blades thud closer, then hang overhead",
+   "a cassette player loops the same garbled message",
+   "temple bells ring out of time, as if struck in a hurry",
+   "a car alarm wails and is suddenly cut off",
+   "an engine coughs on the airstrip and refuses to catch",
+   "stone scrapes on stone somewhere ahead, slow and deliberate",
+   "a walkie-talkie crackles with a voice counting down",
+   "the crowd outside goes quiet all at once",
+   "a monsoon gust slams a tin shutter again and again",
+   "a silenced pistol coughs twice in the next room"
+  ],
+  "gm_smell": [
+   "jet fuel, wet concrete, and burnt rubber",
+   "moss, incense ash, and stagnant water",
+   "saffron, diesel smoke, and roasting meat",
+   "gun oil, sea salt, and expensive cologne",
+   "mountain snow, yak butter, and woodsmoke",
+   "ancient dust, dry rot, and cordite",
+   "jungle rot, mosquito repellent, and hot metal",
+   "champagne, cigar smoke, and sea spray"
+  ],
+  "gm_feature": [
+   "a display case with its alarm wires neatly cut",
+   "a stone pedestal with a pressure plate around its base",
+   "a pile of hard-shell cases stencilled with serial numbers",
+   "a radio set tuned to a numbers station",
+   "a carved door with a keyhole shaped like a sun",
+   "a tarp-covered motorcycle with the keys still in it",
+   "a desk drawer lined with forged passports",
+   "a cracked statue with something rattling inside",
+   "a ventilation grille with its screws missing",
+   "a map table weighted down with spent shell casings",
+   "a shrine with a hollow behind the offering bowl",
+   "a cargo net heaped with sandbags and rope"
+  ],
+  "gm_exit": [
+   "a zip line strung to the next rooftop",
+   "a flooded tunnel that might come up on the other side",
+   "a laundry chute down to the service level",
+   "a crumbling stair down the cliff to the river",
+   "a cargo ramp opening onto the runway",
+   "a maintenance ladder up into the bell tower",
+   "a back alley jammed with parked scooters",
+   "a hidden door behind the waterfall"
+  ],
+  "gm_clue_form": [
+   "a cassette labelled in a dead language",
+   "a casino chip with a number etched on the back",
+   "a burned passport photo with the face scratched out",
+   "a coin stamped with a forgotten emperor",
+   "a ticket stub for a cargo flight with no destination",
+   "a brass key with a temple glyph on its bow",
+   "a business card for an import firm that does not exist",
+   "a fragment of a stone tablet in a padded envelope",
+   "a mirrored lapel badge with the pin snapped off",
+   "a polaroid of a dig site with one trench circled"
+  ],
+  "gm_overheard": [
+   "two smugglers arguing over whether the crate is worth crossing the border tonight",
+   "a museum guard telling another that the night shift has been doubled for no reason",
+   "a pilot saying he was paid in gold to fly into the storm and not ask what he carried",
+   "monks whispering that the bell rang by itself before dawn",
+   "a fixer warning that three different buyers are asking about the same artifact",
+   "a hotel clerk telling a caller that the gentleman in room nine left in a hurry",
+   "two men in identical suits discussing which witnesses can be bought and which cannot",
+   "a market trader saying the old map seller hasn't opened his stall in a week",
+   "a guard grumbling that the vault downstairs was opened twice last night",
+   "soldiers at a checkpoint saying they've been told to stop any foreigner carrying a map tube"
+  ]
+ }
+}

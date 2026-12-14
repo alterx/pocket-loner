@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "los paneles de salidas parpadean, con la mitad de los vuelos retrasados",
+   "las redes de carga ceden bajo cajas selladas por tres aduanas distintas",
+   "las luces de posición de una nave barren la sala a través de un cristal polvoriento",
+   "el aire tiembla sobre una plataforma de aterrizaje que aún se enfría",
+   "el letrero holográfico de un comerciante alterna precios en cuatro monedas",
+   "unas huellas de manos grasientas suben por una escalerilla hacia una escotilla abierta",
+   "un dron de aduanas espera junto a la puerta con el piloto verde parpadeando",
+   "una escritura alienígena tapa una advertencia humana más antigua",
+   "una cúpula de cabina rajada descansa contra la pared, esperando comprador",
+   "el refrigerante derramado se ha secado en cristales azules por el suelo"
+  ],
+  "gm_sound": [
+   "un aviso de salida chisporrotea y se repite en una lengua alienígena",
+   "fuera, un motor tose al arrancar en frío",
+   "la cargadora de un estibador chirría bajo una caja pesada",
+   "unas voces regatean, suben y bajan en la sala de al lado",
+   "una alarma de proximidad pía una vez y se lo piensa mejor",
+   "el viento lanza ráfagas de arena contra las chapas del casco",
+   "un lector de créditos pita dos veces y rechaza a alguien",
+   "el estruendo lejano de un despegue hace temblar los cristales",
+   "una radio tras la barra suelta una balada fronteriza entre la estática",
+   "unas botas resuenan en una pasarela metálica sobre tu cabeza"
+  ],
+  "gm_smell": [
+   "gases de escape, asfalto caliente y comida callejera especiada",
+   "aceite de máquina, cerveza rancia y óxido",
+   "especias alienígenas, lona húmeda y combustible",
+   "humedad de bodega y lubricante recién puesto",
+   "refrigerante quemado y puritos baratos",
+   "polvo, metal recalentado al sol y sudor",
+   "combustible agrio, cuerda mojada y algo pudriéndose en una caja",
+   "ambientador perdiendo la batalla contra el humo de motor"
+  ],
+  "gm_feature": [
+   "una pila de cajas amarradas con cable deshilachado",
+   "un escáner de aduanas encendido y sin vigilancia",
+   "un bidón de combustible abollado con bomba manual",
+   "un tablón de manifiestos lleno de notas a mano",
+   "una taquilla de recambios etiquetados para otra nave",
+   "un banco atornillado junto a una cabina de comunicaciones",
+   "un contenedor cerrado con un precinto desconocido",
+   "un carguero averiado con la tapa del motor quitada",
+   "un compartimento de contrabando tras un panel suelto",
+   "una vitrina de rarezas traídas de mundos lejanos",
+   "una caja de herramientas encadenada a un banco de trabajo",
+   "una lona echada sobre algo grande y anguloso"
+  ],
+  "gm_exit": [
+   "una rampa de carga bajada sobre la plataforma",
+   "una escotilla lateral marcada solo tripulación",
+   "un montacargas que baja a los muelles inferiores",
+   "una puerta trasera que da al patio de repostaje",
+   "un conducto de ventilación justo para colarse",
+   "una pasarela hacia una nave con los motores ya calentando",
+   "un túnel de mantenimiento bajo las plataformas",
+   "una cinta de carga que sale hacia los almacenes"
+  ],
+  "gm_clue_form": [
+   "un precinto de carga cortado con el número de serie legible",
+   "un permiso comercial falso con el sello corrido",
+   "un recibo de combustible comprado a tres saltos de aquí",
+   "un chip de crédito que activa un rastreo al escanearlo",
+   "una cuenta de bar con coordenadas apuntadas al dorso",
+   "un fragmento de cerámica alienígena que aún zumba",
+   "un conocimiento de embarque con una caja de más",
+   "un resguardo de atraque de una nave que nunca llegó",
+   "un parche de tripulación pirata arrancado de una chaqueta",
+   "un sello de aduanas en blanco, robado de una oficina"
+  ],
+  "gm_overheard": [
+   "a un comerciante maldiciendo porque el comprador se ha echado atrás y la carga se estropea",
+   "a dos aduaneros bromeando sobre qué nave incautarán la próxima",
+   "a una contrabandista preguntando en voz baja quién conoce el paso trasero del cinturón de asteroides",
+   "a un piloto asegurando que un cúter pirata sigue de cerca la ruta de salida",
+   "a un empleado del muelle quejándose de que alguien pagó para borrar los registros de una nave",
+   "a dos mercaderes apostando cuánto durará el embargo",
+   "a una mecánica avisando a alguien de que su acoplamiento FTL no aguantará otro salto",
+   "a un pasajero empeñado en que la baliza de socorro de detrás de la luna no es ninguna sonda vieja",
+   "a un intermediario ofreciendo una parte a quien tenga nave rápida y pocas preguntas",
+   "a una minera jurando que el puesto de investigación lleva una semana sin responder"
+  ]
+ }
+}

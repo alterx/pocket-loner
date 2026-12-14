@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a gas jet hisses and throws a jaundiced light across the room",
+   "a fine dusting of face powder marks the edge of the mantelpiece",
+   "the fog presses against the panes like grey wool",
+   "an untouched glass of port stands beside a chair pushed hastily back",
+   "a muddy boot print, small and narrow, crosses the hearthrug",
+   "the curtains hang closed at midday, their hems blackened with soot",
+   "the mourning wreath on the door has been hung upside down",
+   "candle stubs crowd a saucer, each burned down to exactly the same height",
+   "a bell-pull hangs severed a foot above the floor",
+   "a looking glass has been turned to the wall, as is the custom after a death"
+  ],
+  "gm_sound": [
+   "a hansom's wheels rattle past on the cobbles and do not stop",
+   "the mantel clock strikes the quarter, a full minute late",
+   "a muffin man's bell tinkles somewhere down in the fog",
+   "a constable's rattle sounds two streets away",
+   "a servants' bell jangles below stairs, rung from a room that stands empty",
+   "a steamer's whistle moans along the river",
+   "a pen scratches steadily behind a closed door",
+   "footsteps cross the floor above and halt directly overhead",
+   "a barrel organ grinds out a music hall tune, slightly flat",
+   "rain drums on a skylight, and beneath it someone is weeping"
+  ],
+  "gm_smell": [
+   "coal smoke, horse dung, and river mud",
+   "beeswax polish, lilies, and laudanum",
+   "pipe smoke, sealing wax, and old leather",
+   "river fog, tar, and boiled cabbage",
+   "gas fumes, greasepaint, and orange peel",
+   "carbolic, starch, and scorched linen",
+   "pomade, cigar ash, and spilled brandy",
+   "damp plaster, tallow, and violet scent"
+  ],
+  "gm_feature": [
+   "a writing desk whose blotter still shows fresh ink",
+   "a coal scuttle with something heavy beneath the coals",
+   "a bell board listing every room in the house",
+   "a glass dome of stuffed songbirds on a side table",
+   "a sea chest stencilled with a ship's name",
+   "a hatstand hung with one coat too many",
+   "a loose hearthstone that rocks when trodden on",
+   "a locked tantalus with one decanter half empty",
+   "a wardrobe with a false back of thin deal boards",
+   "a bundle of tradesmen's bills tied with string",
+   "a street pump with a scrap of cloth caught on its handle",
+   "a photograph album with several pages razored out"
+  ],
+  "gm_exit": [
+   "a narrow back stair down to the scullery",
+   "a coal hole opening onto the pavement",
+   "a gaslit alley cutting through to the next street",
+   "a skylight onto a ridge of wet slates",
+   "a garden door into a mews lane",
+   "a river stair slick with green weed",
+   "a covered passage under a railway arch",
+   "a connecting door to the house next door, papered over"
+  ],
+  "gm_clue_form": [
+   "a calling card with one corner turned down",
+   "a cab driver's brass licence badge",
+   "a lady's hairpin bent into a crude pick",
+   "a torn railway ticket for the late train to the coast",
+   "a cigar band from a blend sold at only one shop",
+   "a seal impression pressed into a candle stub",
+   "a chemist's label for a sleeping draught, the name scraped off",
+   "a jet button torn from a mourning dress",
+   "a theatre programme with one name underlined",
+   "a telegram form with only the first word written"
+  ],
+  "gm_overheard": [
+   "a housemaid telling the boot boy that the master burns his letters before breakfast now",
+   "two clerks wagering on which bank director will be the next to leave the country",
+   "a costermonger swearing the drowned man was seen buying oysters the day after he died",
+   "a lady's companion confiding that her mistress has visited a medium every night this week",
+   "a constable grumbling that the inspector told him to forget what he saw in the alley",
+   "a flower seller complaining that a gentleman paid her a sovereign to watch a certain door",
+   "a sexton muttering that the new grave in the corner has been dug twice in one week",
+   "a doctor's assistant saying the death certificate was signed before the doctor arrived",
+   "a docker bragging about a crate off the last ship that no customs man was allowed to open",
+   "a society hostess whispering that someone at her dinner party was using an assumed name"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "unas enredaderas luminosas se cuelan por una ventana rota, latiendo débilmente",
+   "la ceniza cae en copos grises y lentos y se posa sobre todo",
+   "alguien ha pintado una cara sonriente encima de un trébol de radiación",
+   "hay huesos blanqueados apilados con cuidado junto a la puerta",
+   "un carillón de chatarra gira despacio con la brisa",
+   "las esporas cuelgan en el aire y atrapan la luz como polen",
+   "unas huellas de neumático viejas cruzan otras de botas más recientes en el polvo",
+   "una puerta de coche soldada a la pared hace de contraventana",
+   "un cartel pintado a mano advierte NO BEBER con letras de un metro",
+   "el horizonte tiembla con un verde enfermizo bajo un sol bajo"
+  ],
+  "gm_sound": [
+   "el contador Geiger de alguien chasquea sin prisa en su cinturón",
+   "el viento gime entre las costillas de un edificio en ruinas",
+   "una radio de manivela escupe estática y media canción",
+   "una chapa ondulada suelta golpea en algún tejado",
+   "los coyotes ladran a lo lejos, demasiados para contarlos",
+   "un generador tose con combustible malo y se muere",
+   "el eco de un goteo llega de algún sitio más abajo",
+   "unas motos de chatarra rugen a lo lejos por la autopista",
+   "una campana rajada suena una vez y calla",
+   "algo corretea entre los escombros, justo fuera de la vista"
+  ],
+  "gm_smell": [
+   "ceniza, óxido y madera podrida",
+   "hongos húmedos, agua estancada y humo",
+   "goma quemada y grasa derretida",
+   "esporas dulzonas y algo muerto debajo",
+   "polvo caliente, aceite de armas y cuerpos sin lavar",
+   "azufre de los manantiales y raíces hervidas",
+   "lona enmohecida, combustible malo y cabras",
+   "hormigón mojado y el ozono de una tormenta radiactiva que pasa"
+  ],
+  "gm_feature": [
+   "un depósito de agua oxidado con un filtro improvisado",
+   "un asiento de coche rescatado que hace de banco",
+   "una puerta atrancada con una tronera para escopeta",
+   "una máquina expendedora de antes del Colapso, destripada",
+   "una estantería caída que tapa un hueco para gatear",
+   "un hoyo para cocinar rodeado de ladrillos ennegrecidos",
+   "un fardo de trapos que tapa una caja de munición sellada",
+   "un panel solar rajado conectado a una batería de coche",
+   "un colchón relleno de algo lleno de bultos",
+   "un mural del viejo mundo medio borrado",
+   "una jaula de chatarra con unas cuantas gallinas flacas",
+   "una trampilla de refugio sujeta con alambre"
+  ],
+  "gm_exit": [
+   "un hueco en la valla de chatarra donde han cortado el alambre",
+   "un desagüe seco que pasa por debajo del pueblo",
+   "un puente de cuerda combado sobre un barranco",
+   "una escalera que baja a un sótano inundado",
+   "una vía de tren que se pierde hacia el páramo",
+   "una rampa de autopista rajada que sube hacia la calima",
+   "un túnel de los Arrabaleros, si te dejan pasar",
+   "un boquete abierto en la pared del fondo"
+  ],
+  "gm_clue_form": [
+   "un contador Geiger sin pila con un nombre rayado",
+   "una chapa de botella con la marca de un asentamiento",
+   "una ficha de ración de agua de un asentamiento lejano",
+   "una máscara de hueso ensangrentada con un ojo rajado",
+   "una tarjeta de acceso de antes del Colapso, con su cordón",
+   "un trozo de mapa dibujado en una caja de cereales",
+   "un vial de suero luminoso vacío del Frente Radiante",
+   "un cuchillo de saqueador con muescas recientes",
+   "un dibujo infantil de la puerta de una bóveda sellada",
+   "un cartucho de filtro atascado de esporas azules"
+  ],
+  "gm_overheard": [
+   "a dos comerciantes discutiendo si el pozo del norte se ha echado a perder",
+   "a un chatarrero jurando que la puerta de una bóveda sellada se abrió sola",
+   "a un guardia del asentamiento mascullando que han visto saqueadores explorando la loma",
+   "a un Santo del Óxido predicando que han robado una reliquia sagrada de la capilla",
+   "a una nómada del ferrocarril avisando de una tormenta radiactiva dentro de dos días",
+   "a una madre suplicando a alguien que le traiga a su hijo desaparecido",
+   "a un buhonero arrabalero ofreciendo el mapa de un alijo de antes del Colapso",
+   "a dos críos retándose a pasar más allá del indicador que brilla",
+   "a una curandera susurrando que la nueva enfermedad empezó cuando pasó la caravana",
+   "a un desertor del Enclave asegurando que el viejo control esconde algo bajo tierra"
+  ]
+ }
+}

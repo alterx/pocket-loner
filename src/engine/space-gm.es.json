@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "las franjas de tormenta del gigante gaseoso desfilan tras un ventanal rayado",
+   "las tiras de emergencia laten en rojo por la cubierta y luego se calman",
+   "un aviso del Concordato corre por un panel con la mitad del texto corrupto",
+   "la escarcha dibuja plumas en el marco de una escotilla que debería estar tibia",
+   "un dron de reparación flota inmóvil y su única lente te sigue",
+   "cuelgan cables sueltos de un panel del techo, escupiendo chispas",
+   "una pintura tosca de la Deriva marca un mamparo como territorio propio",
+   "un perno suelto sube flotando despacio mientras la gravedad tartamudea",
+   "una luz azul de tormenta trepa por las juntas del casco",
+   "un anillo de satélites muertos parpadea en la oscuridad tras el cristal"
+  ],
+  "gm_sound": [
+   "el casco gime cuando la estación corrige su órbita",
+   "una abrazadera de atraque se suelta más abajo con un golpe hueco",
+   "un altavoz olvidado murmura en bucle una llamada de socorro",
+   "la IA de la estación anuncia el cambio de turno a nadie en particular",
+   "el aire silba fino por una junta que no acaba de cerrar",
+   "la cubierta vibra mientras se apagan cerca los motores de un carguero",
+   "una puerta estanca rechina, se cierra a medias y se atasca",
+   "la estática de un canal abierto forma algo casi parecido a palabras",
+   "una cargadora pita su aviso de marcha atrás una y otra vez",
+   "la tormenta magnética chasquea y crepita contra el blindaje exterior"
+  ],
+  "gm_smell": [
+   "ozono, café rancio y aliento reciclado",
+   "refrigerante, aislante chamuscado y sudor",
+   "tierra hidropónica, fertilizante y plástico tibio",
+   "calor de reactor, grasa de máquina y filtros viejos",
+   "caldo de fideos, incienso barato y gases de motor",
+   "antiséptico, sangre sintética y metal frío",
+   "propelente quemado y placas de circuito fundidas",
+   "escarcha, polvo y algo vagamente orgánico"
+  ],
+  "gm_feature": [
+   "una cápsula criogénica sellada con el visor empañado",
+   "una taquilla de emergencia con el precinto roto",
+   "una caja de carga abollada con el logo del Consorcio",
+   "un terminal público que parpadea con la pantalla rajada",
+   "una rejilla de ventilación sujeta con dos tornillos flojos",
+   "una litera abatible con un cajón debajo",
+   "un panel de acceso abierto sobre un nido de cables",
+   "un traje presurizado desplomado en su soporte",
+   "un tablero magnético de herramientas con varios huecos",
+   "una bandeja hidropónica de verduras sintéticas mustias",
+   "una consola de navegación que aún muestra un rumbo viejo",
+   "un parche de chapa chamuscada, soldado hace poco"
+  ],
+  "gm_exit": [
+   "una escotilla estanca con rueda de apertura manual",
+   "un conducto de cables estrecho entre cubiertas",
+   "un montacargas que gime pero todavía funciona",
+   "un pozo de escalerilla de emergencia tras un panel sellado",
+   "un tubo de atraque hacia una nave que nadie reconoce como suya",
+   "una esclusa de servicio y un corto paseo por el casco",
+   "un vertedero de residuos justo lo bastante ancho para gatear",
+   "una cápsula de tránsito esperando en un andén en penumbra"
+  ],
+  "gm_clue_form": [
+   "un fragmento de datos con etiqueta de pruebas del Concordato",
+   "una credencial ensangrentada de una cubierta restringida",
+   "un plan de vuelo roto con un punto de salto marcado",
+   "una célula de energía gastada de un arma militar",
+   "un cristal de datos de los archivistas, aún tibio",
+   "un chip de transpondedor arrancado de su carcasa",
+   "un trozo de chapa del casco con coordenadas rayadas",
+   "una etiqueta criogénica con el nombre quemado",
+   "un hilo de oración de la Cadena Mental hecho un nudo",
+   "un precinto de carga cortado y vuelto a pegar"
+  ],
+  "gm_overheard": [
+   "a dos estibadores discutiendo quién filtró las coordenadas de salto",
+   "a una piloto mascullando que la baliza del anillo exterior se ha apagado dos veces esta noche",
+   "a un corredor del Consorcio ofreciendo triple paga por una carga sin marcar",
+   "a un médico susurrando que la cúpula en cuarentena no tiene las luces encendidas por casualidad",
+   "a una agente de seguridad quejándose de que borraron los registros del asesinato antes de que nadie los viera",
+   "a un peregrino jurando que los fantasmas de la señal pronunciaron un nombre el último ciclo",
+   "a dos contrabandistas regateando por un hueco en las patrullas del Concordato",
+   "a una mecánica jurando que alguien le está dando lecturas falsas al reactor",
+   "a un chatarrero borracho presumiendo de un pecio que se encendió cuando lo tocó",
+   "al ayudante de un delegado siseando que la cumbre ya está perdida"
+  ]
+ }
+}

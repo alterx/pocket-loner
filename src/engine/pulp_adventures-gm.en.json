@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "vines have split the carved lintel and hang thick with white flowers",
+   "a row of stone faces stares out, their eyes inlaid with chipped jade",
+   "lantern light wobbles over sand drifted knee-deep against the wall",
+   "mist curls off black water and beads on every surface",
+   "a pith helmet lies crushed beside a burned-out campfire",
+   "sunlight falls through a hole in the roof onto a mosaic of a feathered serpent",
+   "crates stencilled with a museum's name are stacked and roped for shipping",
+   "bats stream out of a crack in the rock and wheel into the dusk",
+   "a frayed rope ladder dangles into darkness, still swaying",
+   "monkeys watch silently from the canopy, not one of them moving"
+  ],
+  "gm_sound": [
+   "the drone of a trimotor rises and fades somewhere above the clouds",
+   "drums answer each other from two hills away",
+   "a steamer's whistle moans twice across the harbour",
+   "grit hisses against stone as the wind shifts",
+   "something heavy grinds and settles deep beneath your feet",
+   "a gramophone scratches out a foxtrot behind a beaded curtain",
+   "parrots erupt shrieking from the trees, then fall silent",
+   "water trickles somewhere inside the walls, steady as a clock",
+   "a rifle bolt slides home, close by and out of sight",
+   "porters argue in a language you only half know, then hush"
+  ],
+  "gm_smell": [
+   "wet stone, bat guano, and lamp oil",
+   "cardamom, camel dung, and hot dust",
+   "rotting leaves, river mud, and citronella",
+   "aviation fuel, canvas, and engine grease",
+   "incense, old linen, and something long sealed away",
+   "copra, bilge water, and cheap cigars",
+   "mint tea, saddle leather, and charcoal smoke",
+   "orchids, mildew, and fresh gunpowder"
+  ],
+  "gm_feature": [
+   "a stone sarcophagus with its lid pushed askew",
+   "a steamer trunk plastered with travel labels",
+   "a carved altar stained dark at the centre",
+   "a niche holding a small idol wrapped in rags",
+   "a folding camp table strewn with charts and compasses",
+   "a wall of glyphs with one panel newly chiselled",
+   "a pile of expedition crates, one already pried open",
+   "a bronze gong green with age",
+   "a collapsed tent weighted down with stones",
+   "a brass-bound chest half buried in sand",
+   "a mural of a procession leading toward a sealed door",
+   "a hanging basket of offerings, long since dried"
+  ],
+  "gm_exit": [
+   "a crawlway half choked with roots",
+   "a stair cut into the rock, descending into the dark",
+   "a rope bridge swaying over the gorge",
+   "a cargo hatch onto the moonlit quay",
+   "a dry channel that once carried water out of the temple",
+   "a narrow ledge along the cliff face",
+   "a curtained doorway into the back of the bazaar",
+   "a seaplane bobbing at the end of a rickety jetty"
+  ],
+  "gm_clue_form": [
+   "a torn page from a field journal, the ink smudged",
+   "a spent cartridge from a big-game rifle",
+   "a steamship ticket stub for a sailing two days ago",
+   "a rubbing of glyphs on tissue paper",
+   "a monogrammed cigarette case with a dent in it",
+   "a jade bead strung on a snapped cord",
+   "a telegram in code, signed with a single initial",
+   "a hand-drawn map with one landmark circled twice",
+   "a feather dyed a colour no local bird has",
+   "a luggage tag from a grand hotel in another country"
+  ],
+  "gm_overheard": [
+   "two porters refusing to go past the next river, whatever the pay",
+   "a pilot boasting that he flew someone over the forbidden valley last week",
+   "a dealer haggling over a piece he swears came from a tomb nobody has found",
+   "a ship's mate muttering about passengers who never leave their cabins",
+   "a guide warning that the drums mean the old priests are awake again",
+   "a customs clerk being paid to forget a crate marked as farm tools",
+   "a professor's assistant whispering that the translation was wrong on purpose",
+   "villagers saying the last expedition went up the mountain and only the mules came back",
+   "two men in pressed suits asking around for anyone who reads the old script",
+   "a barman complaining that a foreign party bought every stick of dynamite in town"
+  ]
+ }
+}

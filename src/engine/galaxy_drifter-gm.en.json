@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "travellers sleep in rows beneath a departure board nobody trusts",
+   "a guild clerk's lamp burns behind a grille while the queue stands still",
+   "condensation drips from overhead pipes into a line of tin cups",
+   "faded posters advertise berths to colonies that no longer exist",
+   "a Seeker has chalked a blue planet on the wall, with a question mark",
+   "stolen power cables snake across the floor toward a cluster of stalls",
+   "a family guards a mound of luggage strapped together with belts",
+   "the lights dim for a moment as the station sheds load",
+   "a security camera hangs by its wires, still dutifully turning",
+   "someone has scratched a tally of days into a bulkhead"
+  ],
+  "gm_sound": [
+   "a boarding call is announced, cancelled, and announced again",
+   "someone hushes a crying child somewhere among the bunks",
+   "a guild stamp thumps in a slow, bored rhythm",
+   "the ventilation rattles like loose change in a tin",
+   "an argument over a berth number grows louder",
+   "a vendor calls out prices for hot water by the cup",
+   "a ship's horn sounds far off, one long note for departure",
+   "someone hums a song about Earth that nobody knows the end of",
+   "heavy boots stop outside the door, then move on",
+   "a public screen drones through a list of lost luggage"
+  ],
+  "gm_smell": [
+   "too many bodies, boiled grain, and old socks",
+   "damp blankets, machine oil, and cheap soap",
+   "factory smog and fried protein cakes",
+   "rusty water, disinfectant, and stale bread",
+   "hot circuitry and the ghost of someone's perfume",
+   "wet concrete, mould, and cooking fat",
+   "spilled fuel, tea leaves, and sweat",
+   "dust, worn plastic, and ozone"
+  ],
+  "gm_feature": [
+   "a stack of bunks with a curtain drawn across the lowest",
+   "a luggage cage with a rusted padlock",
+   "a guild notice board crowded with passage offers",
+   "a public terminal that charges by the minute",
+   "a vendor's cart with a false bottom",
+   "a pile of abandoned luggage nobody has claimed",
+   "a hot-water urn chained to the wall",
+   "a lost-property locker that hasn't been opened in years",
+   "a little shrine of old Earth photos tucked into a recess",
+   "a ventilation grille someone has clearly unscrewed before",
+   "a row of pay-by-the-hour sleeping pods, one left ajar",
+   "a battered ticket kiosk with its screen smashed"
+  ],
+  "gm_exit": [
+   "a crowded boarding gate watched by a bored guard",
+   "a service corridor behind the baggage hall",
+   "a ladder down into the undercity tunnels",
+   "a freight lift the porters use after hours",
+   "a crew gangway onto a ship about to leave",
+   "a maintenance hatch that opens onto the docking ring",
+   "a back stair that comes out by the noodle stalls",
+   "a cargo tunnel the smugglers use to skip customs"
+  ],
+  "gm_clue_form": [
+   "a passage voucher with the name scraped off",
+   "a Seeker pamphlet with coordinates pencilled in the margin",
+   "a luggage tag from a ship that left last week",
+   "a Syndicate debt marker with a berth number on it",
+   "a guild receipt stamped twice on the same day",
+   "a photo of a blue sky with a date on the back",
+   "a cabin key card for a deck that was sealed off",
+   "a credit chip snapped cleanly in half",
+   "a station master's pass that looks slightly too new",
+   "a crumpled list of names, two of them crossed out"
+  ],
+  "gm_overheard": [
+   "two passengers whispering that someone sold the same berth three times",
+   "a porter complaining that the station master takes bribes to delay departures",
+   "a Seeker insisting the old guild archive holds a real map to Earth",
+   "a Syndicate collector asking a stallholder where a certain drifter sleeps",
+   "a Free Captain offering free passage to anyone who can fix a jump drive",
+   "a guild clerk muttering that the fees will double again by morning",
+   "a mother telling her children the next ship won't take them after all",
+   "two pickpockets splitting a haul of vouchers under a stairwell",
+   "a Tech Preserver warning that the station's systems are older than anyone admits",
+   "a passenger swearing the ship that left last night never reached the next port"
+  ]
+ }
+}

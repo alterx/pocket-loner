@@ -1,5 +1,15 @@
 {
   "symbols": {
+    "gm_overheard": [
+      "a dos voces discutiendo quién tenía que hacer guardia",
+      "a alguien jurando que ha visto a un forastero por aquí dos veces esta semana",
+      "una promesa apresurada de pagar lo que se debe mañana mismo",
+      "una risa que se corta en seco cuando alguien dice un nombre",
+      "un aviso de no acercarse al sitio viejo después de anochecer",
+      "rumores de un trato que salió mal y de quien sigue rencoroso",
+      "a alguien preguntando, demasiado casual, si se ha visto a algún recién llegado",
+      "una riña por una deuda que nadie quiere nombrar en voz alta"
+    ],
     "gm_sight": [
       "las sombras se alargan por el suelo",
       "el polvo flota en un fino rayo de luz",
@@ -109,6 +119,20 @@
       "revuelto",
       "muy custodiado",
       "medio abandonado"
+    ],
+    "gm_rumor": [
+      "no todo lo que hay allí es lo que parece",
+      "alguien paga bien para que la gente no se acerque",
+      "allí empezaron los problemas, hace años",
+      "quien va allí de noche no quiere hablar de ello después",
+      "ha cambiado de manos dos veces este año, y las dos con prisas",
+      "hay más de lo que nadie admite",
+      "el último que husmeó por allí se marchó a toda prisa",
+      "trae mala suerte, aunque los sensatos lo llaman casualidad",
+      "allí se esconde algo por lo que alguien mataría",
+      "lo vigilan día y noche gente que no quiere ser vista",
+      "las viejas historias son ciertas, o casi",
+      "alguien nuevo ha estado preguntando por ello, y pregunta demasiado"
     ]
   },
   "gm": {
@@ -125,338 +149,249 @@
       ["salvó una vez a", "le debe la vida a"]
     ],
     "speech": {
+      "ask_info": [
+        "¿{Topic}? Oí {#gm_overheard}. Tú sabrás qué hacer con eso.",
+        "¿{Topic}? La gente dice que {rumor}.",
+        "Poco te puedo decir de {topic}. {O} sabrá más, eso sí.",
+        "De {topic}, poca cosa. Solo que {rumor}.",
+        "Ahora que hablas de {topic}: alguien dejó {#gm_clue_form} por aquí hace poco. Nadie lo ha reclamado.",
+        "Te digo lo mismo que al último que preguntó por {topic}: {rumor}.",
+        "Si lo que buscas es {topic}, yo empezaría por {place}.",
+        "Qué casualidad que lo preguntes. Ayer mismo oí {#gm_overheard}.",
+        "¿Raro? Solo que oí {#gm_overheard}.",
+        "Yo no he visto nada. {O} quizá sí.",
+        "Nada que pueda jurar. Aunque sí oí {#gm_overheard}."
+      ],
+      "ask_info_cold": [
+        "¿Y por qué iba a contarte nada de {topic}?",
+        "No sé nada de {topic}, y yo en tu lugar no querría saberlo.",
+        "Pregúntale a otro.",
+        "No es asunto mío, y tuyo tampoco.",
+        "¿{Topic}? Ni idea.",
+        "Haces muchas preguntas para ser alguien a quien no conozco."
+      ],
       "threat": [
-        "Cuidado, {hero}. Aprieta demasiado y descubrirás quién me cubre las espaldas.",
-        "Guarda eso. Si no hablo, te vas sin nada, y ambos lo sabemos.",
-        "¡Vale! Atrás. Te diré lo que sé, pero mantén las distancias.",
-        "¿Crees que eres el primero en presionarme? Pregúntale a {o} cómo acabó aquello.",
-        "Bien. Llévate lo que buscas y lárgate antes de que aparezca {#danger}.",
-        "Amenázame todo lo que quieras. No cambiará lo que viene {#when}."
+        "Tranquilo. Aprieta más y verás a quién conozco.",
+        "Guarda eso. Si me haces daño no sacas nada, y lo sabes.",
+        "¡Vale! Atrás. Te cuento lo que sé.",
+        "No eres el primero que me aprieta. Pregúntale a {o} cómo le fue.",
+        "Bien. Coge lo que quieras y vete, antes de que {#danger}.",
+        "Amenaza cuanto quieras. No cambiará lo que viene {#when}."
       ],
       "bargain": [
-        "Ahora hablamos el mismo idioma. Dame {#price} y te daré {#offer}.",
-        "Trato justo, pero mis condiciones son claras: quiero {want}, y pronto.",
-        "Eso no basta para el riesgo que corro. Mejora la oferta.",
-        "Hecho. No me hagas arrepentirme de confiar en ti, {hero}.",
-        "Puedo conseguirte lo que buscas sobre {topic}, por {#price}.",
-        "Quédate las monedas. Lo que quiero es un favor que me deberás {#when}."
+        "Eso ya es hablar. Dame {#price} y te doy {#offer}.",
+        "Puede ser. Lo que necesito es {want}, y pronto.",
+        "No basta para el riesgo. Mejóralo.",
+        "Trato hecho. No hagas que me arrepienta.",
+        "Por {#price}, te cuento lo que sé de {topic}.",
+        "Guárdate el dinero. Me deberás un favor, {#when}."
       ],
       "persuade": [
-        "Tienes parte de razón. Aun así, {#saying}",
-        "Puede que aciertes. Escucha bien, porque solo lo diré una vez.",
-        "Quiero creerte, {hero}. Dame una razón para no darme la vuelta.",
-        "Si te ayudo con {topic}, deja mi nombre fuera de esto. ¿De acuerdo?",
-        "Tienes valor, hay que reconocerlo. Esto es lo que vi de verdad.",
-        "Está bien. Contra mi mejor criterio, te escucho."
+        "Tienes razón en parte. Aun así, {#saying}",
+        "Puede que tengas razón. Lo diré una vez, así que escucha.",
+        "Quiero creerte. Dame un motivo para no marcharme.",
+        "Si te ayudo con {topic}, mi nombre queda fuera. ¿De acuerdo?",
+        "Está bien. Contra mi buen juicio, te escucho."
       ],
       "accuse": [
-        "¡Mide tus palabras! No tienes ni una prueba sobre {topic}.",
-        "¿Quién te dijo eso, {o}? Solo intenta tapar su propio rastro.",
-        "Espera… ¿cómo te has enterado de eso? Nadie debía saberlo.",
+        "Cuidado con lo que dices. No tienes ninguna prueba.",
+        "¿Quién te ha dicho eso? ¿{O}? Se está cubriendo las espaldas.",
+        "Espera. ¿Cómo te has enterado de eso?",
         "Vale, estuve en {place}. Eso no significa que hiciera lo que piensas.",
-        "Apuntas al blanco equivocado, {hero}. Fíjate mejor en {o}.",
-        "Repite eso donde alguien oiga y estamos ambos acabados."
+        "Te equivocas de persona. Fíjate mejor en {o}.",
+        "Repite eso donde alguien te oiga y estamos los dos acabados."
       ],
       "deceive": [
-        "Mmm. Eso no encaja del todo con lo que oí {#when}… pero sigue.",
+        "Mm. No es lo que yo oí {#when}, pero sigue.",
         "Si eso es verdad, la cosa está peor de lo que creía.",
         "O dices la verdad o mientes mejor que {o}.",
-        "Te tomaré la palabra, de momento. No la quemes.",
-        "Curiosa manera de contarlo. Veremos si tu historia aguanta.",
-        "De acuerdo, te sigo el juego. ¿Qué sacas tú de esto?"
+        "Te tomo la palabra, por ahora.",
+        "Curiosa forma de decirlo. Veremos si tu historia se sostiene.",
+        "Está bien, te sigo el juego. ¿Qué buscas en realidad?"
       ],
       "comfort": [
-        "Gracias. Hacía mucho que nadie preguntaba cómo aguanto.",
-        "Tienes buen fondo, {hero}. Raro por aquí. Déjame contarte algo útil.",
-        "Necesitaba oír eso. Mira: hay algo sobre {topic} que me callé.",
-        "Quizá todavía haya salida de este lío. Quédate cerca.",
-        "Te lo agradezco. Si te metes en problemas en {place}, da mi nombre."
-      ],
-      "ask_info": [
-        "¿Sobre {topic}? Baja la voz. Esto es lo que oí: {detail}",
-        "Si preguntas por {topic}, ya llegas tarde. Mira en {place}.",
-        "Vi {#sign} relacionado con {topic}, {#when}. No juraré nada más.",
-        "¿{Topic}? Habla con {o}. Ya andaba metido en ello antes de que llegaras.",
-        "Solo sé una cosa sobre {topic}: {detail}, y alguien pagó para enterrarlo.",
-        "Si escarbas en {topic}, ojo con {#danger}. Han desaparecido personas por menos."
+        "Gracias. Hacía mucho que nadie me preguntaba cómo estoy.",
+        "Qué amable. No abunda por aquí. Una cosa que sé de {topic}: {rumor}.",
+        "Necesitaba oír eso. Mira, de {topic}: {rumor}. No se lo he contado a nadie más.",
+        "Puede que haya una salida, después de todo.",
+        "Gracias. Si alguna vez tienes problemas en {place}, di mi nombre."
       ],
       "greet": [
-        "No esperaba verte por aquí, {hero}. ¿Qué te trae?",
-        "Tú otra vez. Dime que esta vez traes buenas noticias.",
-        "Sigue andando o siéntate: quedarse al descubierto atrae miradas.",
-        "Buen momento. Me preguntaba si aparecerías {#when}.",
-        "Habla bajo. ¿Qué necesitas?"
+        "¿Sí? ¿En qué puedo ayudarte?",
+        "No creo que nos conozcamos. ¿Qué necesitas?",
+        "Buenas. Pareces venir de lejos.",
+        "Llegas a tiempo. Estaba a punto de cerrar.",
+        "¿Puedo ayudarte en algo?"
       ],
       "farewell": [
-        "Cuídate las espaldas ahí fuera. {#weather}",
-        "No te pierdas… salvo que todo se tuerza. Entonces piérdete del todo.",
-        "Recuerda lo que dije sobre {topic}. Importará antes de lo que crees.",
-        "Ve. Mantendré la oreja puesta y te buscaré si algo cambia.",
-        "Buen camino, {hero}. Te va a hacer falta."
+        "Cuídate ahí fuera. {#weather}",
+        "Vuelve si necesitas algo.",
+        "Acuérdate de lo que te dije de {topic}.",
+        "Anda, ve. Estaré atento.",
+        "Buen camino."
       ],
       "followup": [
-        "¿Cuál es tu próximo paso, {hero}?",
-        "Entonces… ¿entras en esto o te largas?",
-        "Dime la verdad: ¿quién más sabe que estás preguntando?",
-        "Espera. Antes de irte: ¿qué piensas hacer con {topic}?",
-        "¿Y qué saco yo de quedarme callado?",
-        "¿De verdad puedo fiarme de ti con esto?"
+        "¿Y por qué lo preguntas?",
+        "¿Algo más?",
+        "¿Es eso lo que te trae por aquí?",
+        "No eres de por aquí, ¿verdad?",
+        "¿A quién más se lo has preguntado?",
+        "¿Y ahora qué vas a hacer?"
+      ],
+      "ask_self": [
+        "¿De verdad quieres saberlo? Quiero {want}.",
+        "Digamos que tengo mis motivos. {O} conoce algunos.",
+        "¿Yo? Solo intento no meterme en líos.",
+        "Es una historia larga. Resumiendo: quiero {want}, y se me acaba el tiempo.",
+        "Eso es asunto mío. Pero vale: quiero {want}."
+      ],
+      "ask_person": [
+        "¿{Topic}? Pasó por aquí hace un rato, camino de {place}.",
+        "¿{Topic}? Hoy no ha aparecido por aquí. Prueba en {place}.",
+        "¿{Topic}? Baja la voz. Tiene amigos aquí dentro.",
+        "¿{Topic}? Habla con {O}. Sabe más que yo.",
+        "¿{Topic}? Todo el mundo sabe quién es. No todo el mundo lo admite.",
+        "¿{Topic}? Esperaba no volver a oír ese nombre."
       ]
     },
     "react": {
       "inspect": [
-        "Al fijarte mejor en {focus}, descubres algo fácil de pasar por alto: {detail}. Alrededor, {#gm_sight}.",
-        "De cerca, {focus} cuenta una historia más precisa: {detail}. En el aire notas {#gm_smell}.",
-        "Examinas {focus} con atención. {Detail}. Por un instante, {#gm_sound}.",
-        "Nada en {focus} es tan corriente como parecía: {detail}. Alguien estuvo aquí hace poco.",
-        "Tu vista atrapa un detalle en {focus}: {detail}. Parece encajar con algo más grande ya en marcha."
+        "Te tomas tu tiempo con {focus}. {Detail}.",
+        "De cerca, {focus} te revela algo: {detail}.",
+        "Es fácil pasarlo por alto, pero ahí está, en {focus}: {detail}.",
+        "Examinas {focus} con cuidado y encuentras {detail}. {#Gm_sound}.",
+        "Al principio {focus} no parece nada. Luego ves {detail}.",
+        "{Detail}. Casi se te escapa al mirar {focus}."
       ],
       "search": [
-        "Registras {focus} con paciencia. Escondido fuera de la vista encuentras {detail}.",
-        "Al rebuscar en {focus} aparece {#sign} y, justo al lado, {detail}.",
-        "Alguien ya revolvió {focus}, pero se le pasó algo: {detail}.",
-        "Bajo el desorden de {focus}, tus dedos topan con {detail}. Cerca de allí, {#gm_sound}.",
-        "Lleva un minuto tenso, pero {focus} cede su secreto: {detail}."
+        "Registras {focus} con paciencia y das con {detail}.",
+        "Alguien ha registrado {focus} antes que tú, pero se le pasó {detail}.",
+        "Te lleva un rato. En el fondo de {focus}: {detail}.",
+        "Registras {focus} a conciencia. Escondido fuera de la vista hay {detail}.",
+        "Debajo de todo lo que hay en {focus}, tus dedos se cierran sobre {detail}.",
+        "Pones {focus} patas arriba. Solo te da {detail}, pero puede bastar."
       ],
       "listen": [
-        "Te quedas quieto y dejas que el lugar hable. {#gm_sound}. Debajo distingues {detail}.",
-        "Al escuchar cerca de {focus}, captas {detail}. El aire trae {#gm_smell}.",
-        "Al principio solo se oye {#gm_sound}; luego, muy tenue, {detail}.",
-        "Agudizas el oído hacia {focus}. Alguien —o algo— se delata: {detail}."
+        "Te quedas quieto y dejas que el sitio se calme. {#Gm_sound}. Debajo, alcanzas a oír {detail}.",
+        "Guardas silencio y escuchas. A través de {focus} alcanzas a oír {detail}.",
+        "Al principio solo hay esto: {#gm_sound}. Luego, apenas, {detail}.",
+        "Te pegas a {focus}. Alcanzas a oír {detail}.",
+        "Hace falta paciencia. Al final alcanzas a oír {detail}."
       ],
       "move": [
-        "Avanzas hacia {focus}. El aire cambia —{#gm_smell}— y {#gm_sight}.",
-        "Al entrar en {focus}, el ambiente cambia al instante: {#feeling}. Delante ves {detail}.",
-        "Cruzas hacia {focus}. {#gm_sound}. Desde aquí alcanzas a ver {detail}.",
-        "Moverte por {focus} te pone en terreno nuevo. {#gm_sight}, y {detail}."
+        "Te diriges a {focus}. {#Gm_sight}. En el aire: {#gm_smell}.",
+        "Llegas a {focus}. {#Gm_sound}, y se respira {#feeling}.",
+        "{Focus}, por fin. {#Gm_sight}, y te fijas en {#gm_feature}.",
+        "Llegas a {focus}. Lo primero que ves es {#gm_feature}; lo segundo, que se respira {#feeling}.",
+        "Llegas a {focus} sin contratiempos. {#Gm_sound}."
       ],
       "action_tense": [
-        "El momento se tensa en cuanto te lanzas. {Detail}: todo depende de si te sale limpio.",
-        "Te mueves sobre {focus} sabiendo que apenas hay margen de error. {#gm_sound}.",
-        "Al dar el paso, {#danger} queda lo bastante cerca como para torcerlo todo. Una tirada decidirá.",
-        "El aire se detiene mientras lo intentas. {Detail}. Es un riesgo real: deja que decidan los dados."
+        "Ya no hay marcha atrás. Si esto sale mal, {#danger}.",
+        "Te lanzas. Un desliz aquí y todo se vuelve contra ti.",
+        "Todo depende de esto. {#Gm_sound}, y sigues adelante.",
+        "Es un riesgo de verdad, y lo sabes. {#Gm_sound}.",
+        "Vas a por ello. Muy cerca, {#danger} podría torcerlo todo."
       ],
       "action_quiet": [
-        "El momento se asienta a tu alrededor. {#gm_sight}, y por ahora nadie te detiene.",
-        "Te tomas tu tiempo. Cerca, {#gm_sound}, mientras {detail}.",
-        "Todo se mantiene en calma un instante. En el silencio te llama la atención un detalle: {detail}.",
-        "El mundo te concede un respiro breve. Alrededor notas {#gm_smell}, y {detail}."
+        "De momento nadie te lo impide. {#Gm_sight}.",
+        "El momento se asienta. Cerca, {#gm_sound}.",
+        "Sale como esperabas, por ahora. Te fijas en {detail}.",
+        "Todo se mantiene en calma. En el aire: {#gm_smell}."
       ],
       "world_pulse": [
-        "Mientras valoras la situación, la escena cambia: {#gm_sound}, y {detail}.",
-        "Un leve cambio recorre {place}: {#gm_sight}. {Detail}.",
-        "Algo en segundo plano se niega a quedarse quieto: {detail}.",
-        "Por el rabillo del ojo, {#gm_sight}. Te recuerda que {detail}."
+        "Mientras te orientas, la escena cambia: {#gm_sound}, y {detail}.",
+        "Algo cambia en {place}: {#gm_sight}. {Detail}.",
+        "Algo cerca no se está quieto: {detail}.",
+        "Por el rabillo del ojo, {#gm_sight}. Te recuerda {detail}.",
+        "No muy lejos, alcanzas a oír {#gm_overheard}."
+      ],
+      "make": [
+        "Le dedicas tiempo y cariño a {focus}, y el resultado merece la pena.",
+        "Trabajas en {focus} hasta terminar. {#Gm_sound}.",
+        "Pierdes la noción del tiempo con {focus}. Cuando levantas la vista, {#gm_sight}.",
+        "Terminado: {focus}. No es perfecto, pero es tuyo."
+      ],
+      "rest": [
+        "Las horas pasan. {#Gm_sound}.",
+        "Duermes, más o menos. Al despertar, {#gm_sight}.",
+        "Cae la noche sobre {place}. En algún lugar, {#gm_sound}.",
+        "Descansas mientras puedes. En el aire: {#gm_smell}."
+      ],
+      "pray": [
+        "Esperas en silencio. Durante un buen rato, nada. Luego, {#gm_sound}.",
+        "Las palabras salen despacio. Al levantar la vista, {#gm_sight}.",
+        "Haces tu ofrenda y esperas. El silencio parece escuchar."
+      ],
+      "vista": [
+        "Abarcas con la vista {focus}. {#Gm_sight}.",
+        "Desde aquí lo ves todo: {focus}. {#Gm_sight} y, más lejos, {#gm_sound}.",
+        "{Focus} se extiende ante ti. {#Gm_sight}."
       ]
     },
     "oracle": {
       "stealth": {
-        "yes_and": [
-          "Te mueves como una sombra, sin ser visto ni oído, y desde ahí divisas {detail}.",
-          "No se gira ni una cabeza. Aún mejor: tienes vista libre hacia {detail}."
-        ],
-        "yes": [
-          "Te cuelas sin hacer ruido. Nadie se da cuenta.",
-          "Limpio y silencioso. Mantienes la cobertura y el paso firme."
-        ],
-        "yes_but": [
-          "Logras pasar, pero {#gm_sound}: alguien se detiene y entrecierra los ojos hacia donde estabas.",
-          "Consigues colarte, aunque dejas {#sign} que no tardará en llamar la atención."
-        ],
-        "no_but": [
-          "Un cambio de luz te delata antes de cruzar, pero ves {detail} como alternativa.",
-          "Tienes que frenar antes de llegar, aunque todavía no saben exactamente dónde estás."
-        ],
-        "no": [
-          "Cruje una tabla o te vende tu sombra. Las miradas se clavan en tu posición.",
-          "Sin suerte: pierdes la cobertura antes de ponerte a salvo."
-        ],
-        "no_and": [
-          "Te descubren de lleno, y justo quienes no debían: {#danger} se te echa encima.",
-          "No solo te ven, sino que te cortan la retirada fácil."
-        ]
+        "yes_and": ["Te mueves como una sombra, sin ser visto ni oído, y desde ahí divisas {detail}.", "No se gira ni una cabeza. Aún mejor: tienes vista libre hacia {detail}."],
+        "yes": ["Te cuelas sin hacer ruido. Nadie se da cuenta.", "Limpio y silencioso. Mantienes la cobertura y el paso firme."],
+        "yes_but": ["Logras pasar, pero {#gm_sound}: alguien se detiene y entrecierra los ojos hacia donde estabas.", "Consigues colarte, aunque dejas {#sign} que no tardará en llamar la atención."],
+        "no_but": ["Un cambio de luz te delata antes de cruzar, pero ves {detail} como alternativa.", "Tienes que frenar antes de llegar, aunque todavía no saben exactamente dónde estás."],
+        "no": ["Cruje una tabla o te vende tu sombra. Las miradas se clavan en tu posición.", "Sin suerte: pierdes la cobertura antes de ponerte a salvo."],
+        "no_and": ["Te descubren de lleno, y justo quienes no debían: {#danger} se te echa encima.", "No solo te ven, sino que te cortan la retirada fácil."]
       },
       "combat": {
-        "yes_and": [
-          "Tu golpe entra limpio y duro, descolocando al rival y abriendo una brecha decisiva.",
-          "Tomas la iniciativa por completo: retrocede tambaleándose."
-        ],
-        "yes": [
-          "Aprovechas el impulso y haces que cuente.",
-          "Ejecución limpia. Sostienes el pulso y le obligas a ceder terreno."
-        ],
-        "yes_but": [
-          "Aciertas, pero te alcanzan en la réplica o te sacan de tu posición.",
-          "Funciona, aunque el esfuerzo te deja sin aliento y al descubierto."
-        ],
-        "no_but": [
-          "Bloquea o se aparta a tiempo, pero su postura deja un hueco claro para tu próximo intento.",
-          "Tu ataque se queda corto, aunque mantienes la guardia y lees su ritmo."
-        ],
-        "no": [
-          "Te lee con demasiada facilidad y vuelve el intercambio en tu contra.",
-          "Tu maniobra falla y la presión regresa de golpe sobre ti."
-        ],
-        "no_and": [
-          "Todo sale mal: pierdes pie justo cuando {#danger} entra en escena.",
-          "Contraataca sin piedad y te deja contra las cuerdas mientras todo se complica."
-        ]
+        "yes_and": ["Tu golpe entra limpio y duro, descolocando al rival y abriendo una brecha decisiva.", "Tomas la iniciativa por completo: retrocede tambaleándose."],
+        "yes": ["Aprovechas el impulso y haces que cuente.", "Ejecución limpia. Sostienes el pulso y le obligas a ceder terreno."],
+        "yes_but": ["Aciertas, pero te alcanzan en la réplica o te sacan de tu posición.", "Funciona, aunque el esfuerzo te deja sin aliento y al descubierto."],
+        "no_but": ["Bloquea o se aparta a tiempo, pero su postura deja un hueco claro para tu próximo intento.", "Tu ataque se queda corto, aunque mantienes la guardia y lees su ritmo."],
+        "no": ["Te lee con demasiada facilidad y vuelve el intercambio en tu contra.", "Tu maniobra falla y la presión regresa de golpe sobre ti."],
+        "no_and": ["Todo sale mal: pierdes pie justo cuando {#danger} entra en escena.", "Contraataca sin piedad y te deja contra las cuerdas mientras todo se complica."]
       },
       "social": {
-        "yes_and": [
-          "Tus palabras dan en el blanco. No solo cede: deja escapar {detail}.",
-          "Le lees a la perfección. Baja la guardia y ofrece más de lo que pedías."
-        ],
-        "yes": [
-          "Se lo traga —o ve sentido en lo que dices— y coopera.",
-          "Tus palabras calan bien. Consigues la respuesta que buscabas."
-        ],
-        "yes_but": [
-          "Acepta, aunque con ojos recelosos: querrá {#price} a cambio.",
-          "Le convences por los pelos, y vigilará de cerca que cumplas tu parte."
-        ],
-        "no_but": [
-          "Niega con la cabeza, sin ceder, pero su reacción delata qué le importa de verdad.",
-          "Todavía no hay trato, aunque notas una grieta por donde insistir."
-        ],
-        "no": [
-          "Cierra la puerta en seco. Tus palabras rebotan sin hacer mella.",
-          "No compra ni una sílaba y el ambiente se enfría."
-        ],
-        "no_and": [
-          "Tocas una fibra peligrosa. Su gesto se endurece y ahora juega activamente en tu contra.",
-          "Te sale el tiro por la culata: alza la voz lo bastante para atraer miradas indeseadas."
-        ]
+        "yes_and": ["Tus palabras dan en el blanco. No solo cede: deja escapar {detail}.", "Le lees a la perfección. Baja la guardia y ofrece más de lo que pedías."],
+        "yes": ["Se lo traga —o ve sentido en lo que dices— y coopera.", "Tus palabras calan bien. Consigues la respuesta que buscabas."],
+        "yes_but": ["Acepta, aunque con ojos recelosos: querrá {#price} a cambio.", "Le convences por los pelos, y vigilará de cerca que cumplas tu parte."],
+        "no_but": ["Niega con la cabeza, sin ceder, pero su reacción delata qué le importa de verdad.", "Todavía no hay trato, aunque notas una grieta por donde insistir."],
+        "no": ["Cierra la puerta en seco. Tus palabras rebotan sin hacer mella.", "No compra ni una sílaba y el ambiente se enfría."],
+        "no_and": ["Tocas una fibra peligrosa. Su gesto se endurece y ahora juega activamente en tu contra.", "Te sale el tiro por la culata: alza la voz lo bastante para atraer miradas indeseadas."]
       },
       "investigate": {
-        "yes_and": [
-          "Las piezas encajan de golpe: además de lo que buscabas, descubres {detail}.",
-          "Tu vista atrapa el indicio que todos pasaron por alto, apuntando directo a {detail}."
-        ],
-        "yes": [
-          "Estaba ahí en cuanto sabes cómo mirar. Obtienes una respuesta clara.",
-          "La búsqueda da fruto: encuentras justo lo que buscabas."
-        ],
-        "yes_but": [
-          "Encuentras la respuesta, aunque removerlo deja rastro o te cuesta un tiempo valioso.",
-          "Atas cabos, pero lo que descubres trae una complicación incómoda."
-        ],
-        "no_but": [
-          "Lo que buscabas no está aquí, pero su ausencia es pista suficiente: {detail}.",
-          "No aparece lo esperado, aunque encuentras {#sign} que señala adónde mirar después."
-        ],
-        "no": [
-          "Nada cede su secreto. Lo que había aquí está bien escondido o hace tiempo que se fue.",
-          "El rastro se enfría justo entre tus dedos."
-        ],
-        "no_and": [
-          "No solo no hallas nada útil, sino que tropiezas con {#danger} mientras buscas.",
-          "Curiosear atrae la atención equivocada y algo se gira en tu contra."
-        ]
+        "yes_and": ["Las piezas encajan de golpe: además de lo que buscabas, descubres {detail}.", "Tu vista atrapa el indicio que todos pasaron por alto, apuntando directo a {detail}."],
+        "yes": ["Estaba ahí en cuanto sabes cómo mirar. Obtienes una respuesta clara.", "La búsqueda da fruto: encuentras justo lo que buscabas."],
+        "yes_but": ["Encuentras la respuesta, aunque removerlo deja rastro o te cuesta un tiempo valioso.", "Atas cabos, pero lo que descubres trae una complicación incómoda."],
+        "no_but": ["Lo que buscabas no está aquí, pero su ausencia es pista suficiente: {detail}.", "No aparece lo esperado, aunque encuentras {#sign} que señala adónde mirar después."],
+        "no": ["Nada cede su secreto. Lo que había aquí está bien escondido o hace tiempo que se fue.", "El rastro se enfría justo entre tus dedos."],
+        "no_and": ["No solo no hallas nada útil, sino que tropiezas con {#danger} mientras buscas.", "Curiosear atrae la atención equivocada y algo se gira en tu contra."]
       },
       "arcane": {
-        "yes_and": [
-          "El poder responde con limpieza y llega más lejos de lo previsto, revelando {detail}.",
-          "La fuerza se pliega a tu voluntad con precisión inquietante y te deja un eco a favor."
-        ],
-        "yes": [
-          "El efecto se sostiene y cumple exactamente lo que buscabas.",
-          "Responde a tu llamada con limpieza, sin rebote."
-        ],
-        "yes_but": [
-          "Funciona, pero te agota o deja una huella inconfundible en el ambiente.",
-          "El efecto prende, aunque con una secuela extraña que no pediste."
-        ],
-        "no_but": [
-          "El impulso se apaga antes de cuajar, pero el eco te muestra {detail}.",
-          "Se te escapa entre los dedos, aunque entiendes cómo encauzarlo en el próximo intento."
-        ],
-        "no": [
-          "La fuerza se niega a responder. Solo silencio y estática te empujan atrás.",
-          "El intento se deshace antes de tomar forma."
-        ],
-        "no_and": [
-          "Rebota con dureza y atrae {#danger} hacia ti como un faro.",
-          "Algo responde que no debía: el aire se hiela y la situación se vuelve peligrosa."
-        ]
+        "yes_and": ["El poder responde con limpieza y llega más lejos de lo previsto, revelando {detail}.", "La fuerza se pliega a tu voluntad con precisión inquietante y te deja un eco a favor."],
+        "yes": ["El efecto se sostiene y cumple exactamente lo que buscabas.", "Responde a tu llamada con limpieza, sin rebote."],
+        "yes_but": ["Funciona, pero te agota o deja una huella inconfundible en el ambiente.", "El efecto prende, aunque con una secuela extraña que no pediste."],
+        "no_but": ["El impulso se apaga antes de cuajar, pero el eco te muestra {detail}.", "Se te escapa entre los dedos, aunque entiendes cómo encauzarlo en el próximo intento."],
+        "no": ["La fuerza se niega a responder. Solo silencio y estática te empujan atrás.", "El intento se deshace antes de tomar forma."],
+        "no_and": ["Rebota con dureza y atrae {#danger} hacia ti como un faro.", "Algo responde que no debía: el aire se hiela y la situación se vuelve peligrosa."]
       },
       "survival": {
-        "yes_and": [
-          "Lo superas con soltura y hasta detectas un paso más seguro o algo aprovechable.",
-          "Tu instinto te saca adelante con margen de sobra."
-        ],
-        "yes": [
-          "Atraviesas el tramo intacto y sin perder el rumbo.",
-          "Pulso firme y aguante te llevan al otro lado."
-        ],
-        "yes_but": [
-          "Pasas, aunque castiga tu equipo o te deja magullado y sin aliento.",
-          "Lo consigues por poco, pero el rodeo te hace perder terreno."
-        ],
-        "no_but": [
-          "El paso no cede, pero encuentras resguardo u otro ángulo antes de que empeore.",
-          "Te obliga a retroceder, aunque ahora conoces bien el peligro del terreno."
-        ],
-        "no": [
-          "El entorno puede más que tú y te obliga a ceder terreno.",
-          "Resulta demasiado empinado, resbaladizo o feroz para cruzar así."
-        ],
-        "no_and": [
-          "El suelo o el paso cede: te llevas un golpe duro mientras {#danger} se acerca.",
-          "Te saca del camino por completo, desgastado y en un aprieto mayor."
-        ]
+        "yes_and": ["Lo superas con soltura y hasta detectas un paso más seguro o algo aprovechable.", "Tu instinto te saca adelante con margen de sobra."],
+        "yes": ["Atraviesas el tramo intacto y sin perder el rumbo.", "Pulso firme y aguante te llevan al otro lado."],
+        "yes_but": ["Pasas, aunque castiga tu equipo o te deja magullado y sin aliento.", "Lo consigues por poco, pero el rodeo te hace perder terreno."],
+        "no_but": ["El paso no cede, pero encuentras resguardo u otro ángulo antes de que empeore.", "Te obliga a retroceder, aunque ahora conoces bien el peligro del terreno."],
+        "no": ["El entorno puede más que tú y te obliga a ceder terreno.", "Resulta demasiado empinado, resbaladizo o feroz para cruzar así."],
+        "no_and": ["El suelo o el paso cede: te llevas un golpe duro mientras {#danger} se acerca.", "Te saca del camino por completo, desgastado y en un aprieto mayor."]
       },
       "craft": {
-        "yes_and": [
-          "Con un clic limpio, cede… y funciona incluso mejor de lo que esperabas.",
-          "Tus manos dan con el truco a la primera, sin dejar ni una marca."
-        ],
-        "yes": [
-          "Clic. Cede con limpieza bajo tus manos.",
-          "El arreglo aguanta y cumple su papel."
-        ],
-        "yes_but": [
-          "Lo haces ceder, pero cruje demasiado fuerte o desgasta tus herramientas.",
-          "Aguanta por ahora, aunque no resistirá un segundo esfuerzo."
-        ],
-        "no_but": [
-          "Todavía no cede, pero ya ves exactamente qué pieza lo mantiene trabado.",
-          "Falla el primer intento, aunque sabes qué truco o herramienta lo resolverá."
-        ],
-        "no": [
-          "Se atasca con terquedad y se niega a ceder.",
-          "Nada: el mecanismo resiste tu esfuerzo."
-        ],
-        "no_and": [
-          "Algo se quiebra por dentro con un chasquido seco y arruina la entrada limpia.",
-          "Se rompe o dispara un seguro, metiéndote en problemas al instante."
-        ]
+        "yes_and": ["Con un clic limpio, cede… y funciona incluso mejor de lo que esperabas.", "Tus manos dan con el truco a la primera, sin dejar ni una marca."],
+        "yes": ["Clic. Cede con limpieza bajo tus manos.", "El arreglo aguanta y cumple su papel."],
+        "yes_but": ["Lo haces ceder, pero cruje demasiado fuerte o desgasta tus herramientas.", "Aguanta por ahora, aunque no resistirá un segundo esfuerzo."],
+        "no_but": ["Todavía no cede, pero ya ves exactamente qué pieza lo mantiene trabado.", "Falla el primer intento, aunque sabes qué truco o herramienta lo resolverá."],
+        "no": ["Se atasca con terquedad y se niega a ceder.", "Nada: el mecanismo resiste tu esfuerzo."],
+        "no_and": ["Algo se quiebra por dentro con un chasquido seco y arruina la entrada limpia.", "Se rompe o dispara un seguro, metiéndote en problemas al instante."]
       },
       "general": {
-        "yes_and": [
-          "Todo cae a tu favor con fuerza, abriendo más de lo que esperabas.",
-          "Las piezas se alinean: consigues lo que querías y una ventaja extra."
-        ],
-        "yes": [
-          "Sale como querías, limpio y sin trabas.",
-          "Lo sacas adelante tal como esperabas."
-        ],
-        "yes_but": [
-          "Funciona, aunque no gratis: hay una pega esperando justo detrás.",
-          "Consigues lo que buscabas, a un precio incómodo."
-        ],
-        "no_but": [
-          "No sale como querías, pero algo útil asoma en el tropiezo.",
-          "Esa puerta sigue cerrada, aunque se abre una rendija cerca."
-        ],
-        "no": [
-          "No cuaja. La ocasión se te escapa.",
-          "Sin suerte: las cosas se niegan a ceder."
-        ],
-        "no_and": [
-          "Se viene abajo y el golpe afila todo el problema.",
-          "No solo fracasa: el mundo aprovecha el hueco para devolverte el golpe."
-        ]
+        "yes_and": ["Todo cae a tu favor con fuerza, abriendo más de lo que esperabas.", "Las piezas se alinean: consigues lo que querías y una ventaja extra."],
+        "yes": ["Sale como querías, limpio y sin trabas.", "Lo sacas adelante tal como esperabas."],
+        "yes_but": ["Funciona, aunque no gratis: hay una pega esperando justo detrás.", "Consigues lo que buscabas, a un precio incómodo."],
+        "no_but": ["No sale como querías, pero algo útil asoma en el tropiezo.", "Esa puerta sigue cerrada, aunque se abre una rendija cerca."],
+        "no": ["No cuaja. La ocasión se te escapa.", "Sin suerte: las cosas se niegan a ceder."],
+        "no_and": ["Se viene abajo y el golpe afila todo el problema.", "No solo fracasa: el mundo aprovecha el hueco para devolverte el golpe."]
       }
     },
     "open": {
@@ -494,18 +429,84 @@
       ]
     },
     "clues": [
-      "{#gm_clue_form} que vincula a {who} con {thread}",
-      "rastros frescos de {#sign} que van desde {place} hacia {thread}",
-      "un nombre susurrado que liga a {faction} con {thread}",
-      "pruebas de que alguien llegó antes a {place} tras la pista de {thread}",
-      "una marca oculta en {focus} con el sello inconfundible de {who}",
-      "un detalle pasado por alto que conecta {place} con lo que busca {who}"
+      "{#gm_clue_form}",
+      "{#gm_clue_form}, abandonado con prisas",
+      "{#gm_clue_form} que alguien se esforzó en esconder",
+      "{#gm_clue_form}, y no puede llevar aquí mucho tiempo",
+      "{#gm_clue_form} que apunta directamente a {who}",
+      "{#gm_clue_form}, justo lo que llevaría encima {who}",
+      "señales de que alguien llegó antes que tú a {place}, y hace poco",
+      "{#gm_clue_form}, con un rastro que se aleja hacia {place}",
+      "restos frescos de {#sign} que nadie de aquí debería haber dejado",
+      "un detalle que no encaja: {#gm_clue_form}",
+      "un nombre rayado donde pocos mirarían, que liga a {faction} con todo esto",
+      "algo sobre {who} que cambia lo que creías saber"
     ],
     "lore": [
-      "Mucho antes de tu llegada, {focus} estuvo ligado a {detail}.",
-      "Los lugareños aún hablan en voz baja de {focus}: dicen que {detail}.",
-      "Los registros solo mencionan {focus} dos veces, ambas junto a {detail}.",
-      "Quienes saben del asunto afirman que en {focus} hay algo oculto: {detail}, aunque probarlo cuesta {#price}."
-    ]
+      "Si preguntas por {focus}, todos dicen lo mismo: {detail}.",
+      "La gente baja la voz al hablar de {focus}. Dicen que {detail}.",
+      "Lo que se cuenta de {focus} es esto: {detail}.",
+      "Todo el mundo ha oído algo de {focus}. La versión que más se repite: {detail}.",
+      "Sobre {focus}, quien sabe del asunto te dirá que {detail}, si pagas {#price}."
+    ],
+    "speech_gentle": {
+      "ask_info": [
+        "¡Ay, {topic}! Oí {#gm_overheard}.",
+        "¿{Topic}? Todo el mundo dice que {rumor}. ¿A que es curioso?",
+        "No sabría decirte, cielo. {O} lo sabrá, seguro.",
+        "Déjame pensar… Yo probaría en {place}. Allí las cosas suelen aparecer.",
+        "¡Qué casualidad! Esta misma mañana oí {#gm_overheard}.",
+        "Yo no he notado nada, cielo. Aunque sí oí {#gm_overheard}."
+      ],
+      "ask_info_cold": [
+        "Prefiero no decirlo, si no te importa.",
+        "Mm. Pregúntamelo otra vez cuando me haya tomado el té.",
+        "No lo sé, y me fastidia un poquito no saberlo."
+      ],
+      "threat": ["¡Por favor, no hace falta eso! Te lo cuento, te lo cuento.", "Guarda eso, haz el favor. Aquí no hacemos esas cosas."],
+      "bargain": [
+        "¿Un trueque? Qué bonito. Aceptaría {#offer}, si lo tienes.",
+        "¡Hecho! Y te pongo algo dulce de propina.",
+        "¿Por eso? Bueno, podría ayudarte con {topic}."
+      ],
+      "persuade": [
+        "¿Sabes qué? Tienes toda la razón.",
+        "Bueno, vale. Me has convencido.",
+        "No sé decirle que no a esa cara."
+      ],
+      "accuse": [
+        "¿Yo? ¡Jamás! Bueno. No a propósito.",
+        "Eso no es justo. Pregúntale a {o} si no me crees.",
+        "Vaya. Supongo que tendré que explicarme."
+      ],
+      "deceive": [
+        "¿De verdad? Qué interesante.",
+        "¡Si tú lo dices! Me encantan las buenas historias.",
+        "Mm. Me lo creeré cuando silbe la tetera."
+      ],
+      "comfort": [
+        "Gracias, qué detalle.",
+        "Me has alegrado el día, ¿sabes?",
+        "Me hacía falta. Un secretito sobre {topic}: {rumor}."
+      ],
+      "greet": [
+        "¡Hola, hola! Pasa, no te quedes al fresco.",
+        "¡Anda, una visita! ¿Qué se te ofrece?",
+        "¡Buenos días! Cuidado con el gato."
+      ],
+      "farewell": [
+        "¡Vuelve pronto!",
+        "Cuídate, y llévate una galleta para el camino.",
+        "Venga, ve. ¡Suerte con todo!"
+      ],
+      "followup": [
+        "¿Te quedas a tomar un té?",
+        "¿Qué te trae por aquí?",
+        "¿Has desayunado?",
+        "¿Necesitas algo más, cielo?"
+      ],
+      "ask_self": ["¿Yo? Si te soy sincera, me encantaría {want}.", "Aquí, con mis cosas. Aunque sueño con {want}."],
+      "ask_person": ["¿{Topic}? Pasa por aquí de vez en cuando. Prueba en {place}.", "¿{Topic}? Un encanto. Ya te cruzarás, tarde o temprano."]
+    }
   }
 }

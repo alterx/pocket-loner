@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "la luz del farol barre la cubierta con cada balanceo del casco",
+   "las gaviotas giran sobre un pecio cuyas cuadernas asoman con la bajamar",
+   "una bandera negra cuelga lacia de un tope en el horizonte",
+   "la brea burbujea entre las tablas de cubierta con el calor del mediodía",
+   "una hilera de jaulas de ajusticiados chirría sobre la bocana del puerto",
+   "el humo de la pólvora aún flota en un banco bajo sobre el agua",
+   "un casco carenado yace sobre la arena con la mitad de los percebes raspados",
+   "las palmeras se agitan cuando el viento rola de golpe al sur",
+   "un bote está varado en la playa con los remos aún dentro",
+   "unos cabos de vela chisporrotean en botellas sobre una mesa llena de tajos de cuchillo"
+  ],
+  "gm_sound": [
+   "la jarcia cruje y un motón golpea contra el palo",
+   "silba el pito del contramaestre y los pies descalzos retumban en cubierta",
+   "el oleaje revienta en el arrecife más allá de la punta",
+   "un violín rasga una giga bajo cubierta y luego titubea",
+   "un cañón del fuerte dispara un solo tiro, aviso o saludo",
+   "el cable del ancla gime cuando el barco bornea con la marea",
+   "un loro grazna una blasfemia en tres idiomas",
+   "unos remos se hunden con suavidad en algún punto de la oscuridad",
+   "una vela restalla como un pistoletazo al llenarse",
+   "unas voces borrachas berrean una saloma desde la taberna de la playa"
+  ],
+  "gm_smell": [
+   "brea de pino, salitre y agua de sentina",
+   "ron, sudor y pólvora quemada",
+   "algas podridas, pescado y arena mojada",
+   "tabaco, velas de sebo y galleta enmohecida",
+   "melaza, humo de leña y pez caliente",
+   "humo de cañón, sangre y lona mojada",
+   "frangipani, fango y fruta pasada",
+   "cabo de cáñamo, vinagre y agua rancia de barrica"
+  ],
+  "gm_feature": [
+   "un cofre marinero con el cierre roto",
+   "una mesa de capitán cubierta de cartas sujetas con pistolas",
+   "un barril de ron cuya espita se seca demasiado pronto",
+   "un cañón de nueve libras en batería con el tapabocas puesto",
+   "una adujada de cable lo bastante grande para esconderse detrás",
+   "una hamaca que aún se mece, sin su dueño",
+   "un farol de barco colgado de un bao",
+   "una tabla suelta en el mamparo",
+   "un tonel de cerdo salado con la tapa levantada",
+   "un mascarón de proa tallado apoyado contra la pared",
+   "un armero de alfanjes con un hueco vacío",
+   "un barril de pólvora envuelto en hule"
+  ],
+  "gm_exit": [
+   "una escala que baja por la escotilla al sollado",
+   "una ventana de popa sobre la estela revuelta",
+   "una plancha que baja al muelle",
+   "una escala de flechastes que sube a la cofa",
+   "una poterna en la muralla del fuerte, sobre las rocas",
+   "un sendero de selva que sube desde la playa",
+   "un chinchorro colgado de sus pescantes, listo para arriar",
+   "un caño de manglar demasiado estrecho para que lo siga una balandra"
+  ],
+  "gm_clue_form": [
+   "un doblón con un agujero taladrado",
+   "un trozo de carta náutica con las sondas raspadas",
+   "una carta lacrada con el sello de un gobernador",
+   "un fragmento de porcelana azul y blanca de un galeón español",
+   "una brújula de latón con la aguja que se atasca",
+   "una tarja con muescas para contar las partes del botín",
+   "una hoja del cuaderno de bitácora con la última entrada arrancada",
+   "un botón de la Armada arrancado de una casaca",
+   "un cuerno de pólvora con el mapa de una isla grabado",
+   "un mechón de pelo atado con bramante embreado"
+  ],
+  "gm_overheard": [
+   "a dos marineros rezongando que el intendente lleva un segundo libro de cuentas",
+   "a un pescador jurando que vio pasar a la deriva un barco sin tripulación más allá de la punta",
+   "a un escribano del puerto presumiendo de la nueva recompensa del gobernador contra la Hermandad",
+   "a una tabernera diciendo que un oficial de la Armada invita a beber a quien quiera hablar",
+   "a dos marineros discutiendo si el tesoro se enterró en la playa norte o en la sur",
+   "a un mercader susurrando que la próxima flota de la plata zarpa antes de tiempo y con poca escolta",
+   "al cocinero mascullando que alguien echó a perder el agua de las barricas a propósito",
+   "a un explorador cimarrón advirtiendo que se han visto soldados en las colinas",
+   "a un viejo artillero asegurando que el capitán piensa zarpar sin pagar las partes",
+   "a dos contrabandistas regateando por el rumor de una presa española encallada en los bajíos"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "las moscas recorren una mancha de sangre seca sobre la piedra",
+   "los buitres giran despacio contra un cielo blanco de calor",
+   "un ídolo de latón con ojos de rubí sonríe con malicia desde su pedestal",
+   "el humo de las lámparas se enrosca bajo un techo negro de hollín",
+   "las lianas de la selva han partido los relieves tallados",
+   "una tinaja rajada derrama grano por el suelo",
+   "los huesos de una bestia enorme blanquean al sol",
+   "las cortinas de seda se mecen aunque no corre el aire",
+   "un anillo de llama verde chisporrotea en un cuenco de bronce",
+   "la calima hace temblar el muro del fondo como si fuera agua"
+  ],
+  "gm_sound": [
+   "unos dados tabletean en un cubilete y alguien maldice",
+   "un tambor de guerra late en algún lugar tras las murallas",
+   "un chacal aúlla y otro le contesta desde las dunas",
+   "unas ajorcas de bronce tintinean cuando alguien se escabulle",
+   "el canto monótono de un hechicero sube desde muy abajo",
+   "restalla un látigo y un hombre grita",
+   "el río golpea contra los pilotes de madera",
+   "algo pesado se arrastra entre la maleza",
+   "los gongs del templo retumban dos veces y callan",
+   "una hoja sisea al salir de la vaina"
+  ],
+  "gm_smell": [
+   "arena caliente, estiércol de camello y mirra",
+   "vino agrio, sudor y aceite de lámpara",
+   "humo de opio, agua de rosas y podredumbre",
+   "barro de río, juncos podridos y almizcle de cocodrilo",
+   "azufre, carne chamuscada e incienso",
+   "humedad de selva, orquídeas aplastadas y sangre",
+   "grasa de cabra, comino y humo de boñiga",
+   "bronce viejo, polvo y hierbas secas"
+  ],
+  "gm_feature": [
+   "un cofre con flejes de bronce y cerradura de serpiente",
+   "una piedra de altar con canales para la sangre",
+   "un montón de pieles sobre un diván bajo",
+   "un haz de lanzas con las puntas melladas y ennegrecidas",
+   "una tinaja de barro donde cabría un hombre",
+   "un ídolo tallado con el vientre hueco",
+   "una reja de aljibe medio comida por el óxido",
+   "un narguile enjoyado sobre un estrado de cojines",
+   "una hornacina repleta de calaveras",
+   "una cortina de cuentas que oculta un rincón",
+   "un montón de botín bajo un cuero manchado",
+   "un brasero de trípode costroso de viejas ofrendas"
+  ],
+  "gm_exit": [
+   "una escalera desmoronada que baja a las criptas",
+   "un puente de cuerdas que se balancea sobre un desfiladero",
+   "un túnel de desagüe resbaladizo de inmundicia",
+   "una senda abierta a machete entre las lianas",
+   "una ventana estrecha sobre una caída a pico hasta el río",
+   "un panel oculto tras un friso del templo",
+   "un canal al que se baja por escalones resbaladizos",
+   "una brecha en la muralla donde han caído las piedras"
+  ],
+  "gm_clue_form": [
+   "una máscara de oro con una cuenca rajada",
+   "una punta de lanza de bronce con la marca de un ejército perdido",
+   "un frasco de veneno de Lunhai, medio vacío",
+   "un pañuelo de seda translúcida que huele a jazmín",
+   "una tablilla de arcilla grabada con una maldición",
+   "una ficha negra con forma de garra colgada de un cordón",
+   "un dedo cortado que aún lleva un sello",
+   "un retazo de papiro con el plano de un templo",
+   "un dado de hueso tallado con glifos extraños",
+   "un amuleto de jade partido limpiamente en dos"
+  ],
+  "gm_overheard": [
+   "a dos mercenarios regateando el precio de la cabeza de un sacerdote",
+   "a un caravanero jurando que anoche los muertos caminaron por la estepa",
+   "a un tratante de esclavos presumiendo de un cautivo que habla una lengua muerta",
+   "a un guardia del templo murmurando que los sacerdotes ya eligen al próximo sacrificio",
+   "a un cortabolsas fanfarroneando de un trabajo que nadie en el gremio se atreve a aceptar",
+   "a un pescador susurrando que algo arrastró a su hermano al fondo del canal",
+   "a un mercenario borracho asegurando que a su compañía le pagaron por perder una batalla",
+   "a dos bailarinas compartiendo rumores de un hechicero que compra sangre joven",
+   "a un mendigo empeñado en que vio meter oro de noche en el viejo zigurat",
+   "a un mercader maldiciendo a los bandidos que han cerrado el paso de montaña"
+  ]
+ }
+}

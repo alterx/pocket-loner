@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "el humo cuelga azulado bajo el techo de turba",
+   "una hilera de escudos de pintura desconchada cubre la pared",
+   "una cabeza de dragón tallada mira torva desde el hastial",
+   "la escarcha cubre la cara interior de la puerta",
+   "una piedra rúnica se alza muy cerca, con los nombres recién teñidos de rojo",
+   "un telar sostiene un paño de lana basta a medio tejer",
+   "peces abiertos en canal se secan en zarzos de madera",
+   "un cuervo observa desde la cumbrera, con la cabeza ladeada",
+   "el fuego del hogar se ha consumido hasta quedar en brasas rojas",
+   "huellas frescas en la nieve se alejan hacia el establo"
+  ],
+  "gm_sound": [
+   "el mar muele los guijarros de la playa",
+   "un perro gruñe por lo bajo junto al hogar",
+   "el ganado muge inquieto en el establo",
+   "la voz de un escaldo se alza sobre el entrechocar de cuernos",
+   "el viento aúlla por el agujero del humo",
+   "un hacha muerde madera en algún lugar de fuera",
+   "el hielo cruje y gime sobre el fiordo",
+   "los remos chirrían al unísono mar adentro",
+   "alguien hace sonar un cuerno desde el promontorio",
+   "un huso chasquea mientras alguien hila a oscuras"
+  ],
+  "gm_smell": [
+   "humo de turba, lana mojada y aceite de pescado",
+   "suero agrio, sebo y ganado",
+   "brea de pino, sal y algas",
+   "cordero asado, cerveza y enebro",
+   "azufre de las fuentes termales y turba mojada",
+   "pescado ahumado y humo de abedul",
+   "hierro frío y sangre vieja",
+   "agua de turbera, musgo y caballo"
+  ],
+  "gm_feature": [
+   "un sitial alto flanqueado por pilares tallados",
+   "un arcón marinero con cierre de hierro",
+   "un banco de dormir cubierto de pieles",
+   "un hogar de piedra que recorre la casa larga",
+   "un telar con pesas de piedra colgando de la urdimbre",
+   "un arcón de armas bajo los escudos de la pared",
+   "un hoyo de despensa bajo una losa suelta",
+   "una tina de hidromiel con un cucharón tallado",
+   "una piedra rúnica al borde del patio",
+   "una pila de madera de deriva contra la pared",
+   "un tabique de zarzo y barro que cierra el establo",
+   "un yunque de herrero encajado en un tocón"
+  ],
+  "gm_exit": [
+   "un pasadizo con muros de turba que lleva al establo",
+   "un sendero de guijarros que baja al embarcadero",
+   "un fiordo helado que se extiende bajo las estrellas",
+   "una trocha de cabras que sube a los pastos altos",
+   "un agujero del humo por el que alguien podría escurrirse",
+   "una puertecilla lateral que usan los siervos",
+   "un vado señalado por piedras alzadas",
+   "una senda entre abedules que sube a los montes"
+  ],
+  "gm_clue_form": [
+   "un palito rúnico encajado en una grieta",
+   "un brazalete partido a hachazos para pagar al peso",
+   "una pluma de cuervo trenzada en la crin de un caballo",
+   "una moneda recortada de un pago de weregild",
+   "una fusayola de esteatita con una marca rayada",
+   "un seax ensangrentado con empuñadura de hueso",
+   "un broche de factura extranjera, de allende el mar",
+   "una tira de lana basta teñida de un color raro",
+   "una pieza tallada de hnefatafl lejos de su tablero",
+   "un peine de marfil de morsa con una púa rota"
+  ],
+  "gm_overheard": [
+   "a dos siervos susurrando que el túmulo de la colina está abierto",
+   "a un pescador mascullando que el mar devolvió un barco sin tripulación",
+   "a una mujer contando que las vacas de su vecino murieron una a una en la noche",
+   "a un par de guerreros retándose a desafiar a un berserkr famoso",
+   "a un mercader presumiendo de una plata del sur que nadie sabe explicar",
+   "a un anciano refunfuñando que han comprado al recitador de la ley",
+   "a un pastor jurando que al anochecer vio arder una luz sobre el túmulo",
+   "a dos mujeres diciendo que una vieja enemistad va a reavivarse por un caballo robado",
+   "a un timonel advirtiendo que la piedra solar se ha apagado",
+   "a un escaldo insinuando unos versos que avergonzarían a un hombre poderoso"
+  ]
+ }
+}

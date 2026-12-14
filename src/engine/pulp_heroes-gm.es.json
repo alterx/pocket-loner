@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "el neón del hotel de enfrente sangra en rojo a través de las persianas",
+   "el agua de lluvia chorrea por una escalera de incendios y tamborilea sobre los cubos de ceniza",
+   "un periódico con la fecha de mañana se arrastra por la cuneta",
+   "un sedán negro aguarda junto al bordillo, con el motor aún chasqueando al enfriarse",
+   "las siluetas de tiza de un viejo tiroteo casi se han borrado de la acera",
+   "el vapor sube de una alcantarilla y se traga la farola",
+   "un reflector barre las nubes bajas por encima de los tejados",
+   "una ristra de agujeros de bala cose el yeso a la altura del pecho",
+   "un plato de picadillo a medio comer quedó abandonado junto a la caja registradora abierta",
+   "los carteles electorales del alcalde se amontonan en capas, todos rajados"
+  ],
+  "gm_sound": [
+   "una Thompson tabletea a lo lejos y enseguida empiezan las sirenas",
+   "un tren elevado chirría al pasar y hace temblar todos los cristales",
+   "un locutor de radio lee los últimos resultados al otro lado de una pared delgada",
+   "una corneta llora un blues desde un club del sótano",
+   "un voceador anuncia a gritos una edición especial sobre una fuga de la cárcel",
+   "unos neumáticos chirrían al doblar la esquina y se alejan",
+   "un teléfono suena y suena en una oficina vacía",
+   "unos pasos se detienen en el rellano justo debajo de ti",
+   "una sirena de niebla gime desde el río, grave y lenta",
+   "se rompe un cristal en algún piso de arriba y una mujer grita una sola vez"
+  ],
+  "gm_smell": [
+   "ginebra de bañera, humo de puro y lana mojada",
+   "humo de carbón, estiércol de caballo y cebolla frita",
+   "niebla del río, creosota y pescado podrido",
+   "perfume barato, polvos de arroz y cerveza derramada",
+   "pólvora quemada, aceite de motor y lluvia sobre asfalto caliente",
+   "tinta de imprenta, café frío y tabaco de pipa",
+   "col hervida, jabón de sosa y humedad de casa de vecinos",
+   "gardenias, brillantina y un rastro de cloroformo"
+  ],
+  "gm_feature": [
+   "un escritorio de persiana atiborrado de pagarés sin cobrar",
+   "una caja fuerte oculta tras la foto enmarcada de un boxeador",
+   "un teléfono de candelero con un número rayado al lado",
+   "un perchero con un fedora agujereado de bala en el ala",
+   "un montón de cajas de contrabando rotuladas como melocotón en almíbar",
+   "un radiador que golpetea bajo una ventana sellada por la pintura",
+   "un reservado al fondo con vista despejada de la puerta",
+   "un conducto de ropa sucia que baja al sótano",
+   "un montaplatos con la cuerda recién engrasada",
+   "una caja de puros llena de papeletas de empeño",
+   "un tablón de corcho con recortes sobre una racha de incendios",
+   "un ladrillo suelto en la pared, con la argamasa raspada"
+  ],
+  "gm_exit": [
+   "una escalera de incendios que zigzaguea hasta el callejón",
+   "una rampa de carbón que da al sótano de al lado",
+   "una claraboya que sale al tejado de tela asfáltica",
+   "una puerta de servicio detrás de los fogones de la cocina",
+   "un montacargas con una reja que se atasca a media altura",
+   "un desagüe pluvial lo bastante ancho para arrastrarse",
+   "una escalera trasera que sale detrás de una lavandería",
+   "un tablón tendido sobre el hueco hasta la azotea vecina"
+  ],
+  "gm_clue_form": [
+   "una papeleta de empeño de un revólver con cachas de nácar",
+   "un boletín de carreras con un caballo rodeado en carmín",
+   "una ficha de club clandestino con una carta de baraja grabada",
+   "una tarjeta de visita con una huella roja en el reverso",
+   "una copia en papel carbón de un parte policial nunca presentado",
+   "un gemelo grabado con el escudo de un club de caballeros",
+   "una bala aplastada contra un botón de latón",
+   "un horario de trenes con una salida subrayada",
+   "una fotografía rota de dos hombres estrechándose la mano",
+   "una llave con la chapa de una consigna de la estación de autobuses"
+  ],
+  "gm_overheard": [
+   "a dos matones discutiendo quién le dirá al jefe que falta mercancía en el envío",
+   "a un guardia de ronda pidiéndole a su compañero que esta noche mire hacia otro lado en los muelles",
+   "a una cantante de club susurrando que alguien pagó a la orquesta para tocar más fuerte a medianoche",
+   "a unos voceadores contando que han vuelto a ver al enmascarado en el puente",
+   "a un taxista jurando que llevó a los muelles a un cliente que pagó con billetes manchados de sangre",
+   "a dos concejales riéndose de un inspector de obras que se jubiló de repente",
+   "a un corredor de apuestas quejándose de que todas las apuestas a la quinta carrera llegan del mismo teléfono",
+   "a un portero mascullando que el ático lleva toda la semana recibiendo visitas con estuches de violín",
+   "a una camarera contándole al cocinero que el chófer del comisionado comió aquí con un pistolero conocido",
+   "a unos estibadores protestando porque las cajas de piezas de maquinaria pesan demasiado poco"
+  ]
+ }
+}

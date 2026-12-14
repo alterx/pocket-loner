@@ -93,7 +93,7 @@ HOOK_SLOTS = {"who", "foe", "ally", "thread", "place", "lost", "faction", "goal"
 LINE_SLOTS = HOOK_SLOTS | {"x", "X", "o", "self"}
 READ_SLOTS = {"item", "gear", "who", "faction", "thread", "cond", "track", "trouble"}
 VOICE_SLOTS = {"hero", "self"}
-GM_SLOTS = LINE_SLOTS | {"focus", "Focus", "detail", "Detail", "topic", "Topic", "want", "item"}
+GM_SLOTS = LINE_SLOTS | {"focus", "Focus", "detail", "Detail", "topic", "Topic", "want", "item", "rumor", "O"}
 
 
 def merge(a, b):
@@ -148,7 +148,7 @@ def check(eng: dict):
             def scan(where, texts, slots):
                 for t in texts:
                     for h, k in re.findall(r"\{(#?)(\w+)\}", t):
-                        if h and k not in syms:
+                        if h and k not in syms and k[:1].lower() + k[1:] not in syms:  # {#Word} is {#word}, capitalised
                             warn.append(f"{lang}/{group} {where}: undefined symbol #{k}: {t[:70]}")
                         elif not h and k not in slots:
                             warn.append(f"{lang}/{group} {where}: unknown slot {k}: {t[:70]}")
@@ -251,6 +251,9 @@ def load_packs() -> dict:
 
 def main():
     packs = load_packs()
+    # Spanish contracts "de el" and "a el" before a common noun ("del rey", "al mercado"); the translations sometimes don't
+    packs["es"] = json.loads(re.sub(r'(?<![\w])(de|a) el (?=[a-záéíóúñ])', lambda m: "del " if m.group(1) == "de" else "al ",
+                                    json.dumps(packs["es"], ensure_ascii=False)))
     data = json.dumps(packs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = (HERE / "src/app.html").read_text().replace("/*PACKS*/{}", data)
     eng = json.dumps(engine(), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "glowing vines creep through a cracked window, pulsing faintly",
+   "ash drifts down in slow grey flakes and settles on everything",
+   "someone has painted a smiling face over a radiation trefoil",
+   "bleached bones are stacked neatly beside the doorway",
+   "a scrap-metal wind chime turns slowly in the breeze",
+   "spores hang in the air, catching the light like pollen",
+   "old tyre tracks cross newer boot prints in the dust",
+   "a car door has been welded into the wall as a window shutter",
+   "a hand-painted sign warns DON'T DRINK in letters a metre tall",
+   "the horizon shimmers a sickly green under a low sun"
+  ],
+  "gm_sound": [
+   "a Geiger counter on someone's belt clicks lazily",
+   "wind moans through the ribs of a ruined building",
+   "a hand-crank radio sputters static and half a song",
+   "a loose sheet of corrugated tin bangs somewhere on a roof",
+   "coyotes yip in the distance, too many to count",
+   "a generator coughs on bad fuel and dies",
+   "dripping water echoes from somewhere below",
+   "scrap bikes snarl far off on the highway",
+   "a cracked bell clangs once, then stops",
+   "something scuttles through the rubble just out of sight"
+  ],
+  "gm_smell": [
+   "ash, rust, and dry rot",
+   "wet fungus, stagnant water, and smoke",
+   "burnt rubber and rendered fat",
+   "sweet spores and something dead beneath them",
+   "hot dust, gun oil, and unwashed bodies",
+   "sulphur from the springs and boiled roots",
+   "mildewed canvas, bad fuel, and goats",
+   "wet concrete and the ozone of a passing fallout storm"
+  ],
+  "gm_feature": [
+   "a rusted water tank with a crude filter rig",
+   "a salvaged car seat used as a bench",
+   "a barricaded door with a shotgun slot",
+   "a pre-Collapse vending machine, gutted and padlocked",
+   "a collapsed shelf unit hiding a crawlspace",
+   "a cooking pit ringed with blackened bricks",
+   "a bundle of rags covering a sealed ammo can",
+   "a cracked solar panel wired to a car battery",
+   "a mattress stuffed with something lumpy",
+   "a mural of the old world, half scrubbed away",
+   "a scrap cage holding a few skinny chickens",
+   "a storm-cellar hatch held shut with wire"
+  ],
+  "gm_exit": [
+   "a gap in the scrap fence where the wire is cut",
+   "a dry storm drain running under the town",
+   "a sagging rope bridge over a gully",
+   "a stairwell down into a flooded basement",
+   "a rail line running out toward the wastes",
+   "a cracked highway ramp climbing into the haze",
+   "a Gutterkin tunnel, if they let you through",
+   "a hole knocked through the back wall"
+  ],
+  "gm_clue_form": [
+   "a Geiger counter with a dead battery and a name scratched on",
+   "a bottle cap stamped with a settlement's mark",
+   "a water ration token from a settlement far away",
+   "a bloodied bone-mask with one eye hole cracked",
+   "a pre-Collapse keycard still on its lanyard",
+   "a scrap of map drawn on a cereal box",
+   "an empty glow-serum vial with a Radiant Front mark",
+   "a raider's tally knife with fresh notches",
+   "a child's drawing of a sealed vault door",
+   "a filter canister clogged with blue spores"
+  ],
+  "gm_overheard": [
+   "two traders arguing over whether the north well has gone bad",
+   "a scavenger swearing that a sealed vault door opened by itself",
+   "a settlement guard muttering that raiders were seen scouting the ridge",
+   "a Rust Saint preaching that a holy relic has been stolen from the chapel",
+   "a railcar nomad warning of a fallout storm due in two days",
+   "a mother begging someone to bring back her missing son",
+   "a Gutterkin peddler offering a map to a pre-Collapse stash",
+   "two kids daring each other to walk past the glowing marker",
+   "a healer whispering that the new sickness started after the caravan came through",
+   "an Enclave deserter claiming the old checkpoint hides something underground"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "giant footprints have pressed the rubble into shallow pools",
+   "a camouflage net ripples over something tall and angular",
+   "tracer fire flickers on the horizon, too far off to hear",
+   "faded hazard flags hang limp along a cordon",
+   "a cockpit hatch from a fallen unit is bolted up as a memorial",
+   "a drone blinks red high overhead, holding position",
+   "ash settles on everything in a fine grey film",
+   "spent shell casings the size of fence posts lie in the mud",
+   "a propaganda poster has been half torn down and painted over",
+   "the hollow shell of a dead mech leans on a building, rain pouring through it"
+  ],
+  "gm_sound": [
+   "distant artillery thuds, slow and patient as a heartbeat",
+   "a hydraulic hiss and a heavy clank echo from somewhere close",
+   "a field radio crackles with coordinates in a clipped voice",
+   "a surveillance drone buzzes overhead and fades away",
+   "a generator chugs and stutters, threatening to quit",
+   "wind whistles through a gutted concrete shell",
+   "a mechanic swears at a seized actuator in three languages",
+   "heavy footfalls shake the ground, far off but coming closer",
+   "the propaganda channel blares news of a victory nobody believes",
+   "a dog barks, then falls silent all at once"
+  ],
+  "gm_smell": [
+   "coolant, cold coffee, and wet canvas",
+   "burnt diesel, cordite, and mud",
+   "hot hydraulic fluid and scorched paint",
+   "ash, wet stone, and rotting sandbags",
+   "ration stew, antiseptic, and smoke",
+   "reactor-vent ozone and churned earth",
+   "acid rain on concrete and rust",
+   "melted plastic, gun oil, and sweat"
+  ],
+  "gm_feature": [
+   "a stack of ammunition crates under a tarp",
+   "a dented actuator housing big enough to hide in",
+   "a field radio set up on an upturned crate",
+   "a wall map pinned with coloured unit markers",
+   "a collapsed section of wall with a gap behind it",
+   "a ration locker with a broken padlock",
+   "a torn-off mech armour plate propped against a wall",
+   "a sandbagged firing position facing the road",
+   "a server rack blinking in a dusty corner",
+   "a field cot with a bloodstained blanket",
+   "a rusted fuel trailer with a working hand pump",
+   "a cracked diagnostic tablet left on a workbench"
+  ],
+  "gm_exit": [
+   "a breach in the wall left by a mech's shoulder",
+   "a flooded service tunnel heading east",
+   "a rubble-strewn stairwell up to the roof",
+   "a supply road screened by camouflage netting",
+   "a drainage culvert under the highway",
+   "a hangar door jammed half open",
+   "a trench line running toward the treeline",
+   "a rail track leading back toward the depot"
+  ],
+  "gm_clue_form": [
+   "a black-box data card with a cracked casing",
+   "a unit patch stitched over another unit's patch",
+   "a printed satellite photo with one area circled",
+   "a set of handwritten ignition codes",
+   "a shell fragment stamped with the wrong side's markings",
+   "a dog tag on a chain wrapped around a bolt",
+   "a field order with the signature torn away",
+   "a press badge from a correspondent reported missing",
+   "a drone memory chip, still warm from use",
+   "a ceasefire leaflet with a map sketched on the back"
+  ],
+  "gm_overheard": [
+   "two pilots arguing over whether the ceasefire will last the week",
+   "a mechanic muttering that someone has been swapping parts on the night shift",
+   "a refugee insisting a mech with no pilot walked past the camp at dawn",
+   "an officer telling a radio operator to erase the last hour of logs",
+   "a scavenger offering ignition codes to anyone with fuel to trade",
+   "a war correspondent asking where the convoy really went",
+   "two soldiers whispering that their orders now point at their own allies",
+   "a medic complaining that the latest wounded came from a sector that is officially quiet",
+   "a smuggler promising a path through the minefield, for a price",
+   "a treaty inspector asking too many questions about a sealed hangar"
+  ]
+ }
+}

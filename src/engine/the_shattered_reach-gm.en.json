@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "hand-painted League insignia flake from a battered bulkhead",
+   "an angular glyph has been scratched into the frost on a viewport",
+   "a Concordat propaganda loop plays on a screen nobody watches",
+   "prayer strips in Unifier script flutter in the draught from a vent",
+   "a shard of dark crystal on a shelf catches light that isn't there",
+   "patched hull plates still wear three different factions' paint",
+   "fine grey Sable dust has settled into every seam",
+   "a memorial wall lists ship names, a few of them freshly added",
+   "the lights dim in a slow rhythm, like something breathing",
+   "red-dwarf twilight bleeds through a grimy porthole"
+  ],
+  "gm_sound": [
+   "a Concordat broadcast repeats the curfew rules in a calm, flat voice",
+   "a Technotheist chants softly to a humming relic",
+   "ion static breaks over the comms like surf",
+   "a welding torch spits somewhere as a crew patches battle damage",
+   "a low pulse thrums through the deck, too regular to be machinery",
+   "an Endbringer preacher's voice carries from the next corridor",
+   "a League veteran whistles an old marching tune",
+   "the hull pings and ticks as it cools after a hard burn",
+   "a scanner alarm trills, then resets itself for no reason",
+   "distant docking clamps lock with a crack like a gunshot"
+  ],
+  "gm_smell": [
+   "scorched alloy, ion static, and old blood",
+   "recycled breath, Sable dust, and warm filters",
+   "incense, solder, and cold metal",
+   "brine, wet leather, and something faintly alive",
+   "gun oil, ration paste, and rust",
+   "burning dust on the heaters and stewed tea",
+   "ozone and the mineral tang of relic shards",
+   "hydroponic moss, rusty water, and engine soot"
+  ],
+  "gm_feature": [
+   "a weapon locker with a League lock jury-rigged on",
+   "a Predecessor shard displayed under a cracked dome",
+   "a Unifier prayer wall plastered with notes",
+   "a Concordat surveillance node, its light still on",
+   "a scarred bulkhead patched with salvaged armour plate",
+   "a crate of ruin fragments sold by weight",
+   "a memorial plaque listing crews lost in the war",
+   "a dusty navigation table spread with old Ark charts",
+   "a hidden cache under a loose deck plate",
+   "a pressure door painted over with angular glyphs",
+   "a scavenged sensor array wired to a power cell",
+   "a narrow bunk with a contraband radio stashed beneath"
+  ],
+  "gm_exit": [
+   "a blast door still scorched from the war",
+   "a service shaft down to the Lower Decks",
+   "a docking spur to a freighter with cold engines",
+   "an unlisted airlock behind a Unifier chapel",
+   "a crawlway the League couriers use to dodge checkpoints",
+   "a cargo tram bound for the quarantine ring",
+   "a maintenance ladder up toward the outer hull",
+   "a smugglers' tunnel cut through an old fuel tank"
+  ],
+  "gm_clue_form": [
+   "a Concordat warrant chip with a cracked seal",
+   "a strip of hull plating scratched with a coded message",
+   "a ration wrapper with angular glyphs sketched on the back",
+   "a League dog tag with the name filed off",
+   "a sliver of Predecessor crystal, warm to the touch",
+   "a Spectral Division tracking bead",
+   "a Unifier prayer note in a dead colony's dialect",
+   "an Endbringer pamphlet marked with a ship's registry",
+   "a logbook page from an Ark ship, dated generations ago",
+   "a burned transponder from a ship listed as destroyed"
+  ],
+  "gm_overheard": [
+   "two salvagers arguing over who gets to sell a humming shard",
+   "a League courier warning that a Concordat patrol is sweeping the next system",
+   "a Technotheist insisting the relics have started dreaming in unison",
+   "a dockhand muttering that a ship came in with no crew and its engines still hot",
+   "an Endbringer convert counting down to something under their breath",
+   "a Concordat officer telling a subordinate to lose a certain manifest",
+   "a trader swearing a bioship has been seen hiding in the debris field",
+   "two veterans recalling a Generation War battle the official records deny",
+   "a pilot complaining that her nav computer keeps plotting a course for the Outer Reaches",
+   "a medic whispering that patients keep waking up drawing the same angular shapes"
+  ]
+ }
+}

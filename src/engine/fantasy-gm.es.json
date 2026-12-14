@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "zarcillos de espino se han colado por una rendija de los postigos",
+   "alguien ha borrado a cincel un escudo real del dintel",
+   "cabos de vela arden en corro alrededor de un ídolo rajado",
+   "un liquen pálido dibuja en el muro algo parecido a runas",
+   "un pendón raído con una corona de espinas cuelga torcido",
+   "cuentas de vidrio fundido brillan donde golpeó la magia salvaje",
+   "la ceniza cae despacio desde algún lugar de arriba",
+   "alguien ha vertido una raya de sal a lo ancho del umbral",
+   "unos zarpazos marcan las vigas más alto de lo que llegaría un lobo",
+   "la luz del farol arranca destellos de una telaraña cuajada de rocío"
+  ],
+  "gm_sound": [
+   "un cuerno lejano da tres toques cortos",
+   "algo pequeño corretea detrás del zócalo",
+   "una piedra susurrante zumba apenas, al borde del oído",
+   "unas campanas doblan despacio en una capilla lejana",
+   "el viento suspira entre las zarzas como si alguien respirara",
+   "una puerta chirría en el piso de arriba",
+   "unos cascos resuenan sobre el empedrado y se detienen de golpe",
+   "un canto grave sube y baja al otro lado del muro",
+   "una carreta pasa chirriando por el camino de fuera",
+   "una rama cruje bajo un pie que procura no hacer ruido"
+  ],
+  "gm_smell": [
+   "resina de pino, sudor de caballo y cuero mojado",
+   "miel quemada, incienso y polvo viejo",
+   "tomillo aplastado, posos de cerveza y humo de pipa",
+   "agua de marisma, podredumbre y algo dulzón como de flor",
+   "hierro al rojo, humo de carbón y aceite de templar",
+   "aceite de lámpara, pergamino enmohecido y cera de abeja",
+   "aire de tormenta y hierba chamuscada",
+   "pan recién hecho, sebo y perro mojado"
+  ],
+  "gm_feature": [
+   "un hogar renegrido con un ladrillo suelto",
+   "un arcón de roble con herrajes y un blasón grabado",
+   "una hornacina de oración llena de velas derretidas",
+   "una estantería combada de grimorios enmohecidos",
+   "un tonel de lluvia con algo envuelto en el fondo",
+   "un tapiz apolillado de una cacería de dragón",
+   "un armero al que le falta una sola espada",
+   "una pila de piedra rajada llena de agua turbia",
+   "un jergón de paja con un corte en la funda",
+   "una estatua musgosa de un santo olvidado",
+   "una trampilla medio oculta bajo los juncos",
+   "un brasero frío colmado de ceniza gris"
+  ],
+  "gm_exit": [
+   "un hueco estrecho en un seto de espinos",
+   "una escalera de caracol que sube hacia la oscuridad",
+   "un arco bajo medio ahogado por las zarzas",
+   "una escala de cuerda que cuelga de una ventana alta",
+   "un camino de carros embarrado que se pierde entre los árboles",
+   "una compuerta que da al foso",
+   "una puerta podrida que baja a las bodegas",
+   "una pasarela de tablones sobre un arroyo oscuro"
+  ],
+  "gm_clue_form": [
+   "una orden lacrada con el nombre raspado",
+   "una flecha envuelta en espinas con una nota atada",
+   "una piedra susurrante rajada, todavía tibia",
+   "una hoja arrancada de un libro de horas, anotada en rojo",
+   "un broche deslustrado con forma de ojo cerrado",
+   "una bolsa de monedas extranjeras acuñadas con un dragón",
+   "un mechón de pelo atado con hilo azul",
+   "un guante ensangrentado con un blasón bordado",
+   "una ficha de madera de una posada mediana",
+   "un trozo de mapa con un camino que no existe"
+  ],
+  "gm_overheard": [
+   "a dos piqueros quejándose de que el capitán ahorca a un espía por semana",
+   "a un buhonero jurando que los muros de zarzas se acercaron anoche",
+   "a una viuda contando que hallaron vacía la tumba de su marido",
+   "a dos estudiantes discutiendo qué se agita en lo alto de la vieja aguja",
+   "a un vendedor de reliquias presumiendo de un comprador que paga en oro y no pregunta",
+   "a un pastor murmurando sobre luces que se mueven de noche en la marisma",
+   "a un guardia advirtiendo a un amigo que no se acerque a la capilla de noche",
+   "a un posadero protestando porque el peaje del puente ha vuelto a doblarse",
+   "a un leñador asegurando que la senda del bosque le hizo dar dos vueltas",
+   "a un novicio susurrando que el abad quema cartas cada noche"
+  ]
+ }
+}

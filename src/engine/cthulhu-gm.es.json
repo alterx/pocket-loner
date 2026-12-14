@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "una bombilla decae hasta un mortecino resplandor anaranjado y luego se recupera",
+   "una costra de sal cubre los alféizares, aunque el mar queda lejos",
+   "un calendario de pared sigue abierto en un mes de hace varios años",
+   "unos trazos de tiza recorren el zócalo en una escritura que ningún profesor sabría nombrar",
+   "una pecera vacía conserva apenas un dedo de agua verde e inmóvil",
+   "hojas arrancadas de un himnario cubren el suelo en abanico, con cada verso tachado",
+   "un retrato en sepia muestra a una familia con los ojos demasiado separados",
+   "el yeso del techo se abomba como si algo pesado lo hubiera empujado desde arriba",
+   "la aguja del gramófono descansa en el último surco mientras el disco sigue girando",
+   "gotas de agua oscura perlan las tablas del suelo, aunque el tejado está sano"
+  ],
+  "gm_sound": [
+   "un gramófono toca un foxtrot a la velocidad equivocada",
+   "suena la sirena de niebla, y otra nota más grave le responde",
+   "un chapoteo húmedo, como de pies descalzos sobre piedra, pasa bajo el suelo",
+   "una máquina de escribir teclea tras una puerta cerrada y se calla en cuanto escuchas",
+   "la radio chisporrotea y capta un cántico en una lengua que no conoces",
+   "un chotacabras canta una vez, y de pronto una docena más le contestan a coro",
+   "las tuberías golpean con un ritmo que parece casi deliberado",
+   "un silbato de tren suena a lo lejos, en una línea que desmantelaron hace años",
+   "arriba, alguien lee en voz alta con un sonsonete lento y monótono",
+   "un zumbido de enjambre sube y baja sin que se vea un solo insecto"
+  ],
+  "gm_smell": [
+   "salitre, algas podridas y aceite de lámpara",
+   "tabaco de pipa, papel amarillento y loción de afeitar",
+   "ginebra de contrabando, humo de cigarrillo y perfume barato",
+   "formol, jabón fenicado y polvo viejo",
+   "agua de marisma, piedra mojada y pescado pasado",
+   "humo de carbón, gases de motor y lluvia",
+   "sebo de vela, terciopelo enmohecido y mirra",
+   "tierra removida, ozono y pelo quemado"
+  ],
+  "gm_feature": [
+   "un baúl de viaje cerrado y forrado de etiquetas de navieras",
+   "un escritorio de persiana atestado de cartas sin responder",
+   "una vitrina de libros con un tomo encuadernado en piel gris",
+   "una chimenea fría con páginas carbonizadas en la rejilla",
+   "un radiador de hierro fundido con algo encajado detrás",
+   "un frasco de muestras con algo que no es del todo un pez",
+   "un teléfono de pared con el cable cortado limpiamente",
+   "una carta náutica enmarcada con alfileres sobre el arrecife",
+   "una maqueta de barco cuyo casco esconde un panel corredizo",
+   "una puerta de sótano con un candado nuevo en madera vieja",
+   "un pozo de piedra con la tapa sujeta por pedruscos",
+   "una sombrerera llena de recortes de prensa atados en fajos"
+  ],
+  "gm_exit": [
+   "una escalera trasera que baja a un callejón mojado por la lluvia",
+   "una rampa de carbón que se hunde en la oscuridad",
+   "un sendero de arena que bordea la marisma salada",
+   "una parada de tranvía al final de la manzana",
+   "una puerta de servicio que da al sótano del edificio de al lado",
+   "un embarcadero desvencijado con un bote amarrado",
+   "un camino de carros que sube hacia las colinas",
+   "un túnel bajo de ladrillo viejo que rezuma agua"
+  ],
+  "gm_clue_form": [
+   "una copia al carbón de un telegrama medio tachado",
+   "una ficha de préstamo de un libro que no figura en el catálogo",
+   "una moneda de un oro pálido y extraño con relieves de peces",
+   "una caja de cerillas de un garito con un teléfono dentro",
+   "un resguardo de pasaje de un vapor que zarpó la semana pasada",
+   "una partitura con notas que ninguna mano podría tocar",
+   "una placa fotográfica con una estrella que no debería estar",
+   "una ficha de sanatorio con el diagnóstico en blanco",
+   "un boceto de un símbolo anguloso en papel de fumar",
+   "un mechón de pelo áspero y húmedo que huele a mar"
+  ],
+  "gm_overheard": [
+   "a un estibador diciendo que la pesca de anoche llegó repleta, aunque no salió ningún barco",
+   "a dos estudiantes cuchicheando que el profesor lleva tres días sin salir de la sección restringida",
+   "a un contrabandista de licor quejándose de que sus chicos ya no se acercan a la iglesia vieja del cabo",
+   "a la mujer de un granjero contándole al tendero que las colinas vuelven a retumbar bajo el granero",
+   "a un periodista jurando que el forense selló el informe del ahogado antes de que nadie viera el cuerpo",
+   "a una enfermera murmurando que todos los pacientes de la sala despertaron tarareando la misma melodía",
+   "a un revisor rezongando que hace años que nadie de los pueblos de la costa compra un billete tierra adentro",
+   "a una señora de buena sociedad cotilleando que cierta logia solo se reúne en las noches sin luna",
+   "al hijo de un pescador asegurando que vio luces moviéndose en el arrecife, bajo el agua",
+   "a un anticuario refunfuñando que alguien le ganó la puja por una caja de libros que nunca vio catalogada"
+  ]
+ }
+}

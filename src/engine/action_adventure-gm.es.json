@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "el foco de un helicóptero repta por la pared y sigue de largo",
+   "unos taladros recientes rodean una cerradura antigua, aún cubierta de polvo de piedra",
+   "los focos de una excavación proyectan sombras largas sobre las ruinas",
+   "un jeep calcinado yace de morros en la cuneta, todavía humeante",
+   "una serpiente tallada se enrosca en el marco de la puerta, con los ojos recién arrancados",
+   "unos hombres con trajes grises idénticos salen por la puerta del fondo",
+   "una pared de mapas antiguos ha sido rajada por la mitad",
+   "aún arden velas ante un altar que nadie atiende",
+   "unas cajas con el sello de una aseguradora yacen abiertas y vacías",
+   "las luces de un casino centellean en el agua negra al otro lado de la ventana"
+  ],
+  "gm_sound": [
+   "las palas de un rotor retumban cada vez más cerca y se quedan suspendidas encima",
+   "un radiocasete repite en bucle el mismo mensaje distorsionado",
+   "las campanas del templo tañen a destiempo, como golpeadas con prisa",
+   "una alarma de coche aúlla y se corta en seco",
+   "un motor tose en la pista de aterrizaje y no llega a arrancar",
+   "piedra raspa contra piedra en algún punto más adelante, despacio y a propósito",
+   "un walkie-talkie chisporrotea con una voz que lleva una cuenta atrás",
+   "la multitud de fuera se calla de golpe",
+   "una ráfaga del monzón golpea una y otra vez una persiana de chapa",
+   "una pistola con silenciador tose dos veces en la habitación de al lado"
+  ],
+  "gm_smell": [
+   "queroseno, hormigón mojado y goma quemada",
+   "musgo, ceniza de incienso y agua estancada",
+   "azafrán, humo de gasóleo y carne asada",
+   "aceite de armas, sal marina y colonia cara",
+   "nieve de montaña, mantequilla de yak y humo de leña",
+   "polvo antiguo, madera podrida y pólvora",
+   "podredumbre de selva, repelente de mosquitos y metal caliente",
+   "champán, humo de puro y espuma de mar"
+  ],
+  "gm_feature": [
+   "una vitrina con los cables de la alarma cortados con limpieza",
+   "un pedestal de piedra con una placa de presión alrededor de la base",
+   "un montón de maletines rígidos con números de serie estarcidos",
+   "una radio sintonizada en una emisora de números",
+   "una puerta tallada con una cerradura en forma de sol",
+   "una moto tapada con una lona y con la llave puesta",
+   "un cajón de escritorio forrado de pasaportes falsos",
+   "una estatua agrietada con algo que suena dentro",
+   "una rejilla de ventilación a la que le faltan los tornillos",
+   "una mesa de mapas sujeta con casquillos vacíos",
+   "un altar con un hueco detrás del cuenco de ofrendas",
+   "una red de carga llena de sacos terreros y cuerda"
+  ],
+  "gm_exit": [
+   "una tirolina tendida hasta la azotea de al lado",
+   "un túnel inundado que quizá salga al otro lado",
+   "un conducto de lavandería que baja a la planta de servicio",
+   "una escalera desmoronada que baja por el acantilado hasta el río",
+   "una rampa de carga que da a la pista",
+   "una escalerilla de mantenimiento que sube al campanario",
+   "un callejón trasero atestado de motos aparcadas",
+   "una puerta oculta detrás de la cascada"
+  ],
+  "gm_clue_form": [
+   "un casete con una etiqueta escrita en una lengua muerta",
+   "una ficha de casino con un número grabado en el reverso",
+   "una foto de pasaporte quemada con la cara rayada",
+   "una moneda acuñada por un emperador olvidado",
+   "un resguardo de un vuelo de carga sin destino",
+   "una llave de latón con un glifo del templo en el ojo",
+   "una tarjeta de una empresa de importación que no existe",
+   "un fragmento de tablilla de piedra en un sobre acolchado",
+   "una insignia de solapa espejada con el alfiler partido",
+   "una polaroid de una excavación con una zanja rodeada en rojo"
+  ],
+  "gm_overheard": [
+   "a dos contrabandistas discutiendo si la caja merece cruzar la frontera esta noche",
+   "a un vigilante del museo contándole a otro que han doblado el turno de noche sin motivo",
+   "a un piloto diciendo que le pagaron en oro por volar hacia la tormenta sin preguntar qué llevaba",
+   "a unos monjes susurrando que la campana sonó sola antes del alba",
+   "a un intermediario advirtiendo que tres compradores distintos preguntan por la misma pieza",
+   "a un recepcionista diciéndole a alguien por teléfono que el caballero de la nueve se marchó a toda prisa",
+   "a dos hombres con trajes idénticos hablando de qué testigos se pueden comprar y cuáles no",
+   "a un comerciante del mercado comentando que el vendedor de mapas lleva una semana sin abrir su puesto",
+   "a un guardia rezongando que anoche abrieron dos veces la cámara del sótano",
+   "a unos soldados del control diciendo que tienen orden de parar a cualquier extranjero con un tubo de planos"
+  ]
+ }
+}

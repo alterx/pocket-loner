@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un glifo de los Constructores late con un leve fulgor azul en la pared del fondo",
+   "los fragmentos de luna flotan en lo alto, centelleando bajo la luz dura",
+   "el polvo rojo se ha amontonado hasta la rodilla contra la entrada",
+   "arriba cruje el aparejo de una nave voladora, cargado de amuletos de hueso",
+   "una máquina de guerra oxidada yace medio enterrada, con un ojo aún encendido",
+   "esporas luminosas flotan en el aire como chispas lentas",
+   "aquí las sombras caen en un ángulo que no corresponde al sol",
+   "alguien ha tallado una corona de hueso en una columna y la ha untado de ocre",
+   "cables de metal negro serpentean desde el suelo agrietado",
+   "el horizonte se dobla y se desdobla en la calima"
+  ],
+  "gm_sound": [
+   "un zumbido grave sube de algún lugar bajo el suelo",
+   "una hoja de energía chisporrotea al encenderse muy cerca",
+   "fuera, un zancudo de las dunas gruñe y cambia de pata",
+   "los motores de una nave laten en algún punto del cielo",
+   "un obelisco de piedra murmura palabras en una lengua desconocida",
+   "la arena sisea al colarse por una grieta",
+   "el metal chasquea al enfriarse en el aire del ocaso",
+   "un cuerno de guerra de hueso aúlla desde las dunas",
+   "la estática restalla entre dos pilones de bronce",
+   "la grava rueda cuando algo trepa por las rocas de arriba"
+  ],
+  "gm_smell": [
+   "ozono, metal caliente y polvo rojo",
+   "grasa de motor, sudor y especias quemadas",
+   "cuero tostado al sol y estiércol de zancudo",
+   "hongos luminosos, musgo húmedo y algo dulzón",
+   "ceniza volcánica, azufre y sangre",
+   "aceite de máquina rancio y piedra fría",
+   "fruta de cactus asada, humo y cuero",
+   "aire fino y frío y un regusto a relámpago"
+  ],
+  "gm_feature": [
+   "una consola de los Constructores con una runa aún encendida",
+   "una hamaca de cuero colgada entre dos pilones oxidados",
+   "una cisterna de agua sellada con una cerradura de reliquia",
+   "un haz de lanzas con punta de cristal",
+   "una esquirla de obelisco rajada que zumba débilmente",
+   "un montón de chatarra apilado contra una escotilla sellada",
+   "un tótem de trofeos colgado de estandartes de clan",
+   "una cápsula de estasis empañada por dentro",
+   "un cofre de un extraño metal gris medio enterrado en la arena",
+   "un cabrestante para amarrar naves voladoras",
+   "un mural de un titán del cielo hecho con conchas",
+   "un dron muerto desplomado en un rincón"
+  ],
+  "gm_exit": [
+   "una pasarela de nave voladora que se balancea sobre el vacío",
+   "una puerta de los Constructores que se abre al rozarla",
+   "una escala de cuerda que baja a una isla flotante",
+   "una senda de cañón marcada con mojones de clan",
+   "un pozo de luz que baja en espiral hasta una cámara",
+   "un túnel medio cegado de arena bajo las dunas",
+   "una grieta que reverbera en el aire como el calor",
+   "una plataforma elevadora que gime al pisarla"
+  ],
+  "gm_clue_form": [
+   "un fragmento de datos que brilla al calentarlo en la mano",
+   "una bandera de nave rasgada y anudada en torno a un mensaje",
+   "una esquirla de hierro del vacío tan fría que quema",
+   "una ficha de hueso tallada con la marca de un señor de la guerra",
+   "un mapa rayado en una tira de piel de titán del cielo",
+   "una lente de cristal grabada con glifos diminutos",
+   "una célula de energía chamuscada, todavía tibia",
+   "una llave de latón con demasiados dientes",
+   "una brújula rota cuya aguja apunta hacia abajo",
+   "una pluma de una criatura extinta hace eras"
+  ],
+  "gm_overheard": [
+   "a dos tripulantes discutiendo por un pecio que cayó de la luna",
+   "a un chatarrero jurando que anoche se abrió sola una cámara sellada",
+   "a un explorador de clan susurrando que los Reyes Hueso vuelven a cazar",
+   "a un comerciante quejándose de que el oasis desapareció del mapa de la noche a la mañana",
+   "a un mecánico murmurando que las viejas máquinas de guerra despiertan una a una",
+   "a un sectario predicando que el dios-máquina dormido tiene hambre",
+   "a un mercenario fanfarroneando de una recompensa que da para comprar una nave",
+   "a una niña asegurando que los obeliscos dijeron su nombre",
+   "a un erudito inquieto porque la grieta junto al pueblo no deja de crecer",
+   "a un jefe de caravana avisando de que algo sigue a los convoyes de noche"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a man by the window lowers his newspaper an inch as you pass",
+   "the ashtray you emptied this morning holds a fresh, half-smoked cigarette",
+   "a grey sedan with diplomatic plates idles at the corner",
+   "the portrait of the head of state hangs slightly crooked, as if lifted and replaced",
+   "a waiter polishes the same glass for far too long",
+   "frost has formed on the inside of the window, and nobody has lit the stove",
+   "a telephone receiver lies off the hook, the line still open",
+   "a single light burns on the top floor of the ministry",
+   "the lift indicator stops at your floor, but nobody gets out",
+   "the curtains in the flat opposite twitch and fall still"
+  ],
+  "gm_sound": [
+   "a shortwave set murmurs a string of numbers behind a locked door",
+   "a string quartet plays on in the next room, a little too loudly",
+   "the telephone rings once and stops",
+   "a typewriter clatters, pauses, and starts again more carefully",
+   "a station announcement echoes in a language you pretend not to speak",
+   "footsteps match yours in the stairwell, then stop when you stop",
+   "a faint click on the line, then a hiss",
+   "a car door closes softly down the street, and no engine starts",
+   "church bells mark the hour two minutes late",
+   "the radiator knocks in a rhythm that sounds almost like code"
+  ],
+  "gm_smell": [
+   "stale cigarettes, floor polish, and cold coffee",
+   "wet overcoats, diesel fumes, and frying sausage",
+   "expensive cologne, cognac, and a freshly lit cigar",
+   "burnt paper, developing fluid, and damp plaster",
+   "birch smoke, snow, and wet wool",
+   "sauna steam, eucalyptus, and sweat",
+   "carbolic soap, boiled cabbage, and coal smoke",
+   "jasmine, hot asphalt, and petrol"
+  ],
+  "gm_feature": [
+   "a radiator with a hollow panel behind it",
+   "a bookshelf with one volume in the wrong language",
+   "a wardrobe with a false back and a camera tripod inside",
+   "a telephone with its base unscrewed and left loose",
+   "a ceiling rose that looks newer than the plaster",
+   "a coat stand by the door holding a coat that isn't yours",
+   "a hotel writing desk with indented notepaper",
+   "a park bench with a loose slat underneath",
+   "a stove still warm with the ashes of burned paper",
+   "a mirror set a little too deep into the wall",
+   "a toilet cistern with a waterproof bundle taped inside",
+   "a framed photograph hiding a small wall safe"
+  ],
+  "gm_exit": [
+   "a service lift down to the hotel laundry",
+   "a back door into a courtyard of washing lines",
+   "a sleeper-car window onto the dark embankment",
+   "a coal cellar that connects to the building next door",
+   "a fire door propped open with a folded newspaper",
+   "a tram stop just as a tram pulls in",
+   "a kitchen corridor where nobody looks up from the pots",
+   "a cemetery gate left unlocked on the far side"
+  ],
+  "gm_clue_form": [
+   "a matchbook with a phone number inside the flap",
+   "a one-time pad with the top sheet torn away",
+   "a strip of microfilm hidden in a hollow coin",
+   "a theatre ticket for a performance that was cancelled",
+   "a postcard with a single word underlined",
+   "a cigarette packet with a pinhole through the foil",
+   "a passport photo with the embossed stamp slightly off",
+   "a left-luggage ticket from the central station",
+   "a typed list of names with one crossed out in pencil",
+   "a lipstick case that unscrews to reveal a tiny lens"
+  ],
+  "gm_overheard": [
+   "two attachés agreeing that the trade delegation has one member too many",
+   "a border guard saying the night shift has orders to search every sleeper car",
+   "a hotel porter telling a colleague that room twelve refused the maid again",
+   "a minister's aide complaining that the same file was signed out twice",
+   "two drivers outside the embassy wondering why the ambassador cancelled his evening",
+   "a barman saying a foreigner keeps asking about the man who drowned in the river",
+   "a clerk muttering that the cipher room worked all night and nobody will say why",
+   "a woman in a phone box repeating a weather report that makes no sense for the season",
+   "two officers joking that someone in the directorate is about to have an accident",
+   "a cab driver saying he was paid to circle the block three times with an empty car"
+  ]
+ }
+}

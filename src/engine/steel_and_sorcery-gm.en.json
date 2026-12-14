@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "flies crawl over a smear of dried blood on the stones",
+   "vultures wheel slowly against a white-hot sky",
+   "a brass idol with ruby eyes leers from its plinth",
+   "lamp smoke curls under a ceiling black with soot",
+   "jungle vines have split the carved reliefs apart",
+   "a cracked jar spills grain across the floor",
+   "the bones of some great beast lie bleached in the sun",
+   "silk curtains stir though there is no breeze",
+   "a ring of green flame gutters in a bronze bowl",
+   "heat shimmer makes the far wall waver like water"
+  ],
+  "gm_sound": [
+   "dice rattle in a cup and someone curses",
+   "a war-drum throbs somewhere beyond the walls",
+   "a jackal yelps and is answered from the dunes",
+   "bronze bangles chime as someone slips out of sight",
+   "a sorcerer's chant drones from deep below",
+   "a whip cracks and a man cries out",
+   "the river slaps against wooden pilings",
+   "something heavy drags itself through the undergrowth",
+   "temple gongs boom twice and fall silent",
+   "a blade hisses free of its scabbard"
+  ],
+  "gm_smell": [
+   "hot sand, camel dung, and myrrh",
+   "sour wine, sweat, and lamp oil",
+   "opium smoke, rosewater, and rot",
+   "river mud, rotting reeds, and crocodile musk",
+   "sulphur, charred meat, and incense",
+   "jungle damp, crushed orchids, and blood",
+   "goat fat, cumin, and dung smoke",
+   "old bronze, dust, and dried herbs"
+  ],
+  "gm_feature": [
+   "a bronze-banded chest with a serpent-shaped lock",
+   "an altar stone grooved to channel blood",
+   "a pile of furs heaped on a low couch",
+   "a rack of spears with notched and blackened heads",
+   "a clay jar big enough to hide a man",
+   "a carved idol with a hollow belly",
+   "a cistern grate rusted half through",
+   "a jewelled hookah on a cushioned dais",
+   "a wall niche crammed with skulls",
+   "a beaded curtain screening an alcove",
+   "a heap of plunder under a stained hide",
+   "a tripod brazier crusted with old offerings"
+  ],
+  "gm_exit": [
+   "a crumbling stair down into the vaults",
+   "a rope bridge swaying over a gorge",
+   "a drain tunnel slick with filth",
+   "a jungle path hacked through the vines",
+   "a narrow window over a sheer drop to the river",
+   "a hidden panel behind a temple frieze",
+   "a canal reached by slippery water-steps",
+   "a breach in the wall where the stones have fallen"
+  ],
+  "gm_clue_form": [
+   "a gold mask with one eye socket cracked",
+   "a bronze spearhead etched with a lost army's mark",
+   "a vial of Lunhai poison, half empty",
+   "a translucent silk scarf smelling of jasmine",
+   "a clay tablet inscribed with a curse",
+   "a black talon-shaped token on a leather thong",
+   "a severed finger still wearing a signet",
+   "a scrap of papyrus marked with a temple's plan",
+   "a bone die carved with strange glyphs",
+   "a jade amulet broken clean in half"
+  ],
+  "gm_overheard": [
+   "two sellswords haggling over the price of a priest's head",
+   "a caravan driver swearing the dead walked the steppes last night",
+   "a slaver bragging of a captive who speaks a dead tongue",
+   "a temple guard muttering that the priests are choosing the next sacrifice",
+   "a cutpurse boasting of a job nobody in the guild dares take",
+   "a fisherman whispering that something dragged his brother under the canal",
+   "a drunk mercenary claiming his company was paid to lose a battle",
+   "two dancers trading rumours of a sorcerer who buys young blood",
+   "a beggar insisting he saw gold carried into the old ziggurat at night",
+   "a merchant cursing the bandits who have closed the mountain pass"
+  ]
+ }
+}

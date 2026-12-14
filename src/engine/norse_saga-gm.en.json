@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "smoke hangs blue beneath the turf roof",
+   "shields line the wall, their paint faded and chipped",
+   "a carved dragon-head glares from the gable end",
+   "frost rimes the inside of the door",
+   "a runestone stands nearby, its names freshly reddened",
+   "a loom stands with half-woven wadmal on its warp",
+   "split fish hang drying on wooden racks",
+   "a raven watches from the ridge-pole, head cocked",
+   "the long fire has burned down to red embers",
+   "fresh tracks in the snow lead off toward the byre"
+  ],
+  "gm_sound": [
+   "the sea grinds on the shingle below",
+   "a dog growls low from beside the hearth",
+   "cattle low uneasily in the byre",
+   "a skald's voice rises over the clatter of drinking horns",
+   "wind howls through the smoke-hole",
+   "an axe bites wood somewhere outside",
+   "ice cracks and groans out on the fjord",
+   "oars creak in unison out on the water",
+   "a horn is blown from the headland",
+   "a spindle whorl clicks as someone spins in the dark"
+  ],
+  "gm_smell": [
+   "peat smoke, wet wool, and fish oil",
+   "sour whey, tallow, and cattle",
+   "pine tar, salt, and seaweed",
+   "roasting mutton, ale, and juniper",
+   "sulphur from the hot springs and wet turf",
+   "smoked fish and birch smoke",
+   "cold iron and old blood",
+   "bog water, moss, and horse"
+  ],
+  "gm_feature": [
+   "a high-seat flanked by carved pillars",
+   "a sea chest with an iron hasp",
+   "a sleeping bench heaped with furs",
+   "a stone-lined hearth running down the hall",
+   "a warp-weighted loom with its stones hanging",
+   "a weapon chest beneath the shields on the wall",
+   "a storage pit under a loose flagstone",
+   "a mead vat with a carved ladle",
+   "a runestone at the edge of the yard",
+   "a pile of driftwood stacked against the wall",
+   "a wattle partition walling off the byre",
+   "a smith's anvil set into a tree stump"
+  ],
+  "gm_exit": [
+   "a turf-walled passage to the byre",
+   "a shingle path down to the boat landing",
+   "a frozen fjord stretching away under the stars",
+   "a goat track climbing to the high pastures",
+   "a smoke-hole wide enough to squeeze through",
+   "a small side door used by the thralls",
+   "a ford marked by standing stones",
+   "a birchwood trail up into the fells"
+  ],
+  "gm_clue_form": [
+   "a rune-stick wedged into a crack",
+   "an arm-ring hacked in half for silver",
+   "a raven's feather braided into a horse's mane",
+   "a clipped silver coin from a weregild payment",
+   "a soapstone spindle whorl with a mark scratched on it",
+   "a bloodied seax with a bone grip",
+   "a brooch of foreign make from over the sea",
+   "a strip of wadmal dyed a rare colour",
+   "a carved hnefatafl piece far from its board",
+   "a walrus-ivory comb with a broken tooth"
+  ],
+  "gm_overheard": [
+   "two thralls whispering that the barrow on the hill stands open",
+   "a fisherman muttering that the sea gave back a ship with no crew",
+   "a goodwife claiming her neighbour's cattle died one by one in the night",
+   "a pair of warriors daring each other to challenge a famed berserkr",
+   "a trader boasting of southern silver nobody can account for",
+   "an old man grumbling that the lawspeaker has been bought",
+   "a shepherd swearing he saw a light burning on the barrow at dusk",
+   "two women saying an old feud will flare up again over a stolen horse",
+   "a steersman warning that the sun-stone has gone dim",
+   "a skald hinting at a verse that would shame a powerful man"
+  ]
+ }
+}

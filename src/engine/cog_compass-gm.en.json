@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "gaslight flickers behind sooty glass, washing everything in amber",
+   "a tangle of copper pipes sweats beads of condensation",
+   "a pressure gauge trembles just below the red line",
+   "pistons rise and fall behind a brass grille in a steady rhythm",
+   "yellow smog presses against the windows like wet wool",
+   "an automaton stands motionless in the corner, one eye-lens cracked",
+   "blueprints are pinned to every wall, half of them annotated in red ink",
+   "an airship's shadow slides slowly across the rooftops",
+   "coal dust lies in a fine black film over every surface",
+   "sparks rain from a workbench where a lathe is still spinning down"
+  ],
+  "gm_sound": [
+   "a steam whistle shrieks the change of shift",
+   "gears tick and click somewhere inside the walls",
+   "a boiler groans, then sighs out a jet of steam",
+   "the mooring cables of an airship creak overhead",
+   "a clockwork bird sings three notes and winds down",
+   "a dynamo whines up to full speed",
+   "a pneumatic tube thumps as a capsule arrives",
+   "a land train clatters past along the iron rails outside",
+   "a telegraph key taps urgently in the next room",
+   "a newsboy cries a late edition about an explosion at the works"
+  ],
+  "gm_smell": [
+   "coal smoke, hot brass, and machine oil",
+   "wet soot, horse dung, and roasting chestnuts",
+   "ozone, varnish, and singed wiring",
+   "lamp gas, damp wool, and strong tea",
+   "doped canvas, engine oil, and thin cold air",
+   "sulphur, slag, and sweat",
+   "beeswax, leather bindings, and clock oil",
+   "river steam, tar, and fried fish"
+  ],
+  "gm_feature": [
+   "a brass-bound workbench scattered with half-built gears",
+   "a speaking tube with a hinged mouthpiece",
+   "a punched-card reader jammed mid-cycle",
+   "a boiler hatch with fresh scorch marks around the rim",
+   "a locked cabinet of glass-fronted pressure valves",
+   "a dormant automaton slumped over its winding key",
+   "a drafting table with a sheet of tracing paper still pinned",
+   "a rack of goggles and leather aprons, one hook empty",
+   "a coal bunker with a gap behind the pile",
+   "a bank of levers, one wired in the wrong position",
+   "a great clock face with its back panel unscrewed",
+   "a pneumatic post terminal stuffed with undelivered capsules"
+  ],
+  "gm_exit": [
+   "a gantry running out over the factory floor",
+   "a coal chute down to the boiler room",
+   "a mooring ladder up to a waiting airship",
+   "a maintenance crawlway between the gear trains",
+   "a hatch onto the roof among the chimney stacks",
+   "a cargo lift worked by a hand crank",
+   "a sewer conduit lit by flickering gas jets",
+   "a steamboat gangplank down to the landing"
+  ],
+  "gm_clue_form": [
+   "a brass cog stamped with an unfamiliar crest",
+   "a punched card whose holes spell out a cipher",
+   "a boiler certificate signed by an inspector who doesn't exist",
+   "a torn corner of a patent drawing",
+   "a goggle lens cracked in a starburst",
+   "a cufflink made from a tiny watch movement",
+   "a coal-black glove with a burned palm",
+   "a balloon-post envelope addressed in invisible ink",
+   "a tin of oil marked for a machine nobody owns",
+   "a mooring receipt for an airship that never docked"
+  ],
+  "gm_overheard": [
+   "two stokers swearing the night boiler was tampered with",
+   "a clerk muttering that someone filed the same patent an hour before the inventor",
+   "riggers saying an airship came in last night with no lights and no name",
+   "a pit foreman warning that the lower seam is full of firedamp and the owners don't care",
+   "two gentlemen betting on which works will blow up next",
+   "an automaton seller insisting his machines never wander off on their own, not anymore",
+   "a constable grumbling that his orders arrive by pneumatic tube from nobody he knows",
+   "a cartographer claiming a new island appeared on last week's charts",
+   "a cabman saying a lady paid him in gold cogs to forget an address",
+   "workers whispering about a strike, and about who keeps vanishing from the meetings"
+  ]
+ }
+}

@@ -652,9 +652,10 @@ const FAM=p=>p?.family?PACKS.filter(q=>q.family===p.family&&q.key!==p.key):[];
    Old saves with borrowing switched off read as "off". The kin packs are picked once (two of the same genre) until you choose your own. */
 const MIX=[0,.12,.25,.5];
 const mixOf=g=>g.mix??(g.borrow===false?0:2);
+/* a gentle pack: cozy or children's stories, with troublemakers instead of foes */
+const soft=k=>!!(ENG.en?.[k]?.gentle);
 function sources(g){const p=PK[g.pack]||null;
  // gentle packs (cozy, children's) only borrow from each other
- const soft=k=>!!(ENG.en?.[k]?.gentle);
  if(!g.kin)g.kin=p?shuffle(FAM(p).filter(q=>q.tables.length>12&&(!soft(p.key)||soft(q.key)))).slice(0,2).map(q=>q.key):[];
  const kin=mixOf(g)?g.kin.filter(k=>PK[k]&&k!==g.pack).map(k=>PK[k]):[];
  return{p,kin}}
@@ -738,7 +739,7 @@ function openAnswer(g,kind,q=''){
   return{a,sub:nm||tx('A telling weakness','Un punto débil'),clue:nm&&!a.startsWith(nm)?`${nm}: ${a}`:a};
  }
  if(sub==='what_lore'){
-  const topic=pr.focus||pr.who?.name||pr.place?.name||thPlain(openTh(g)[0]?.text)||tx('this place','este lugar');
+  const topic=pr.focus||pr.who?.name||pr.place?.name||(scenePlace(g)?midS(scenePlace(g).name):'')||tx('this place','este lugar');
   const r=synthLore(g,topic);
   return{a:r.text,sub:r.known?tx('Established lore','Historia conocida'):tx('New lore recorded','Nueva historia guardada'),lore:{topic,text:r.text}};
  }
@@ -768,7 +769,9 @@ function openAnswer(g,kind,q=''){
   const kn=g.places||[];if(kn.length&&rnd(5)<2){const x=stale(kn,g.scene);return{a:x.name,sub:tx('Somewhere you have been','Un lugar donde ya estuviste')}}
   const r=catRoll(g,'place');return{a:short(r.text),sub:[r.text!==short(r.text)?snip(r.text):'',r.from&&tx('from ','de ')+r.from].filter(Boolean).join(' · ')}
  }
- const known=g.cast.filter(x=>x.kind!=='faction');
+ // someone you named by role ("Who is the bartender?") is a person here, with a name and a want, never a monster from the cast
+ if(pr.role){const rc=roleNPC(g,pr.role);if(rc){if(rc.fresh)delete rc.fresh;return{a:rc.name,sub:[up(rc.role),tagOf(rc,'wants')&&tx('wants ','quiere ')+lcFirst(tagOf(rc,'wants'))].filter(Boolean).join(' · ')}}}
+ const known=g.cast.filter(x=>x.kind!=='faction'&&(x.kind!=='threat'||!/(is|are|was|es|son|era)/i.test(q)||rnd(3)===0));
  if(known.length&&rnd(2)){const x=stale(known,g.scene);const rl=relsOf(g,x.id)[0];return{a:x.name,sub:[tx('Someone you know','Alguien que conoces'),x.att==='enemy'?tx('an enemy','un enemigo'):x.att==='ally'?tx('an ally','un aliado'):'',rl?relText(g,rl,x.id):''].filter(Boolean).join(' · ')}}
  const n=genNPC(g,false);return{a:n.name,sub:[n.tags.concept,n.tags.wants&&tx('wants ','quiere ')+n.tags.wants].filter(Boolean).join(' · ')||tx('Someone new','Alguien nuevo'),npc:n};
 }
@@ -868,6 +871,8 @@ function W(g){const k=EK(g);if(W.k!==k){const L=ENG[LANG()]||ENG.en||{},P=L[g?.p
   // a gentle pack (cozy, children's) skips its genre family, and its own pools replace the listed core ones
   let v=mergeW(mergeW(L.core||{},P.gentle?{}:L[famOf(g)]||{}),P);
   for(const path of P.own||[]){const[a,b]=path.split('.'),src=b?P[a]?.[b]:P[a];if(src&&(Array.isArray(src)?src.length:Object.keys(src).length)){if(b)v[a]={...v[a],[b]:src};else v[a]=src}}
+  // a pack's own place words (sights, smells, fixtures…) replace the shared ones: a saloon has no filing cabinet
+  for(const[k,a]of Object.entries(P.symbols||{}))if(k.startsWith('gm_')&&a?.length)v.symbols={...v.symbols,[k]:a};
   W.v=v;W.k=k}return W.v}
 /* A deck, not dice: every entry that fits comes up once before any repeats. */
 function deal(g,key,arr,ok=()=>true){if(!arr?.length)return null;
@@ -877,7 +882,7 @@ function deal(g,key,arr,ok=()=>true){if(!arr?.length)return null;
 const slotsOf=t=>[...String(t).matchAll(/\{(\w+)\}/g)].map(m=>m[1]);
 /* Grow a template: {#symbol} draws from the symbol's pool (which can nest), {slot} asks the story. */
 function expand(g,t,slot,depth=0){return String(t??'').replace(/\{(#?)(\w+)\}/g,(m,h,k)=>{
- if(h){const sy=W(g).symbols?.[k];return sy?.length&&depth<6?expand(g,deal(g,EK(g)+'s:'+k,sy),slot,depth+1):''}
+ if(h){const lo=!W(g).symbols?.[k]&&/^\p{Lu}/u.test(k)?lcFirst(k):'',sy=W(g).symbols?.[lo||k];const x=sy?.length&&depth<6?expand(g,deal(g,EK(g)+'s:'+(lo||k),sy),slot,depth+1):'';return lo?up(x):x}
  const v=slot(k);return v==null?'':v})}
 /* Tidy what the grammar made: spacing, doubled stops, capitals at the start of sentences. */
 const finish=t=>String(t).replace(/(\p{L})s['’]s(?!\p{L})/gu,'$1s’').replace(/[ \t]{2,}/g,' ').replace(/\s+([,.;:!?…])/g,'$1').replace(/([?!…][”»"]?)\./g,'$1').replace(/([?!][”»"]?)\?/g,'$1').replace(/,\./g,'.').replace(/\.\.(?!\.)/g,'.')
@@ -1070,13 +1075,13 @@ const lcKeep=(g,t)=>[...g.cast,...(g.places||[])].some(x=>x.name&&String(t||'').
 /* Dynamic Pack Miner: indexes the active pack's tables and lore sections once per pack/language so scenes,
    inspections, clues, lore, and dialogue draw from the pack's entire vocabulary without repeating. */
 const PM_CACHE={};
-const PM_RULES=/\b(roll|d6|d66|luck|advantage|disadvantage|oracle|twist counter|table|protagonist|scene|conflict|tags?|meter|tirada|suerte|ventaja|desventaja|oráculo|tabla|escena|etiqueta)\b/i;
+const PM_RULES=/\b(roll|d6|d66|luck|advantage|disadvantage|oracle|twist counter|table|protagonist|scene|conflict|tags?|meter|tirada|suerte|ventaja|desventaja|oráculo|tabla|escena|etiqueta|yes, and|yes, but|no, and|no, but|sí, y|sí, pero|no, y|no, pero|e\.g\.|p\. ej\.)\b|\.\.:|^\w[\w ,]{0,20}:/i;
 function packMine(p){
  if(!p)return{item:[],creature:[],clue:[],faction:[],lore:[]};
  const ck=LANG()+'/'+p.key;if(PM_CACHE[ck])return PM_CACHE[ck];
  const M={item:[],creature:[],clue:[],faction:[],lore:[]};
  // whole rows short enough to sit inside a sentence: a cut-off row reads like a glitch
- const add=(arr,t)=>{for(const r of t.rows||[]){const x=String(r[2]||'').trim().replace(/\.$/,'');if(x&&x.length<=70&&!/[.!?]\s/.test(x))arr.push(x)}};
+ const add=(arr,t)=>{for(const r of t.rows||[]){const x=String(r[2]||'').trim().replace(/\.$/,'');if(x&&x.length<=70&&!/[.!?]\s/.test(x)&&!/\b(?:Action|Acción|Roll|Tira|Effect|Efecto)\s*:|\bthe hero\b|\bel héroe\b|\bprotagonist|protagonista|\byou\b|\btú\b/i.test(x))arr.push(x)}};
  for(const t of p.tables||[]){
   const nm=String(t.en||t.name||'');
   if(/gear|item|loot|artifact|artefact|weapon|relic|treasure|trinket|equip|tool|tech|gadget|cyber|cargo|object/i.test(nm))add(M.item,t);
@@ -1105,11 +1110,24 @@ const STOP_W=new Set('about,after,again,against,almost,along,already,also,always
 
 /* World Graph: persistent place anatomy, directed NPC/faction relationships, clues, and canon lore. */
 function sceneOf(g){return[...g.log].reverse().find(x=>x.k==='scene')||null}
-function scenePlace(g){const sc=sceneOf(g);return(sc?.pid&&(g.places||[]).find(x=>x.id===sc.pid))||(g.places||[])[(g.places||[]).length-1]||null}
+function scenePlace(g){const sc=sceneOf(g),pp=g.places||[];
+ // where you went since the scene began (a move or a look around somewhere new), else where the scene is
+ if(g.here?.sc===g.scene){const h=pp.find(x=>x.id===g.here.id);if(h)return h}
+ return(sc?.pid&&pp.find(x=>x.id===sc.pid))||pp[pp.length-1]||null}
+/* a place you go to or look around in your own words: the one you know by that name, or a new one */
+function goPlace(g,name){
+ const n=String(name||'').trim();if(n.length<3)return null;
+ const low=n.toLowerCase().replace(/^(the|a|an|el|la|los|las|un|una) /,'');
+ const cur=scenePlace(g),same=x=>{const xl=x.name.toLowerCase().replace(/^(the|a|an|el|la|los|las|un|una) /,'');return xl===low||xl.startsWith(low+',')||low.length>=4&&new RegExp(`(?<!\\p{L})${low.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}(?!\\p{L})`,'u').test(xl)||low.includes(xl)&&xl.length>=6};
+ let pl=cur&&same(cur)?cur:[...(g.places||[])].reverse().find(same);
+ if(!pl){pl={id:uid(),name:up(n),text:'',mem:[]};(g.places??=[]).push(pl)}
+ ensurePlace(g,pl);pl.seen=g.scene;
+ // arriving somewhere new leaves the people of the last place behind (the note that moved you still counts)
+ if(g.here?.id!==pl.id)g.here={id:pl.id,sc:g.scene,at:g.log.length};return pl}
 /* Who is here: people the player has named or spoken to since the scene began, latest first.
    The scene frame's WHO is only a suggestion until you bring them in. */
 function sceneCast(g){
- const i=g.log.map(x=>x.k).lastIndexOf('scene'),out=[];
+ const i=Math.max(g.log.map(x=>x.k).lastIndexOf('scene'),g.here?.sc===g.scene&&g.here.at?g.here.at-2:-1),out=[];
  for(const x of g.log.slice(i+1).reverse()){
   if(!['note','ask','talk','open'].includes(x.k))continue;
   const txt=String(x.k==='note'?x.text:x.q||'').toLowerCase();
@@ -1175,12 +1193,12 @@ function addLore(g,topic,text){
    and a stem ending in "!" must also end one. */
 const rxW=(en,es)=>new RegExp((en?`\\b(?:${en})\\b`:'')+(en&&es.length?'|':'')+(es.length?`(?<!\\p{L})(?:${es.map(x=>x.endsWith('!')?x.slice(0,-1)+'(?!\\p{L})':x).join('|')})`:''),'iu');
 const DOM_RX=[
- ['stealth',rxW('sneak|creep|hide|slip|shadow|stealth|quietly|unseen|unnoticed|duck|tiptoe|blend|ambush|pickpocket|tail',['escond','ocult','colar','cuelo!','sigilo','sin que me vean','escabull','agach'])],
+ ['stealth',rxW('sneak|creep|hide|slip|shadow|stealth|quietly|unseen|unnoticed|duck|tiptoe|blend|ambush|pickpocket|tail|follow|steal|swipe|filch|snatch|pinch|pilfer|eavesdrop on',['escond','ocult','colar','cuelo!','sigilo','sin que me vean','escabull','agach','sigo a!','sigo al!','robo!','birlo!','hurto!','le quito','me llevo a escondidas'])],
  ['combat',rxW('fight|attack|strike|slash|shoot|stab|punch|dodge|block|parry|grapple|charge|duel|kill|defend|throw|fire at|swing|tackle|subdue',['atac','golpe','golpeo!','dispar[oaé]','esquiv','bloqueo!','bloquear','pelea','peleo!','luch','apuñal','derrib','defiend','defender','placo!','placar','empuj'])],
- ['social',rxW('persuade|convince|bluff|lie|deceive|bribe|bargain|haggle|threaten|intimidate|charm|flatter|plead|beg|negotiate|calm|talk .+ down|interrogate|question|ask .+ for',['convenc','persuad','engañ','miento!','mentir','farol','soborn','negoci','regate','amenaz','intimid','seduc','suplic','ruego!','rogar','interrog','calmo!','calmar','tranquiliz'])],
+ ['social',rxW('persuade|convince|bluff|lie|deceive|bribe|bargain|haggle|threaten|intimidate|charm|flatter|plead|beg|negotiate|calm|talk .+ down|interrogate|question|ask .+ for|sing|perform|play (?:a|the|my) \\w+|tell (?:a|the) (?:story|tale)|dance|toast|entertain|preach|rally|buy a round',['canto!','toco (?:el|la|un|una)','bailo!','brindo!','cuento una historia','invito a una ronda','arengo!','convenc','persuad','engañ','miento!','mentir','farol','soborn','negoci','regate','amenaz','intimid','seduc','suplic','ruego!','rogar','interrog','calmo!','calmar','tranquiliz'])],
  ['investigate',rxW('search|investigate|examine|inspect|study|clue|track|deduce|decipher|translate|decode|read|analyze|notice|spot|scan|forensic|autopsy|trace',['investig','examin','inspeccion','pista','rastr','descifr','traduc','deduzc','deducir','analiz','registr','busco!','buscar','observ','leo (?:el|la|los|las|un|una)','leer'])],
  ['arcane',rxW('cast|spell|ritual|magic|enchant|summon|banish|ward|curse|hex|channel|psychic|hack|decrypt|bypass|jack in|override|uplink|neural|cyber|drone|psi',['hechiz','conjur','ritual','magia','invoc','maldici','psíquic','hacke','piratear','pirateo!','implante'])],
- ['craft',rxW('pick the lock|lockpick|unlock|pry|force open|repair|fix|build|rig|hotwire|disarm|defuse|craft|forge|mend|splice|jam|sabotage|break open',['cerradura','ganzúa','forzar','fuerzo!','repar[oaé]','reparar','arregl','desactiv','sabote','hacer un puente','abrir a la fuerza','palanca'])],
+ ['craft',rxW('pick the lock|lockpick|unlock|pry|force open|repair|fix|rig|hotwire|disarm|defuse|mend|splice|jam|sabotage|break open|set fire|set .{1,30} on fire|burn down|torch|blow up|light the fuse|plant (?:a|the) (?:bomb|charge|explosive)',['prendo fuego','incendio!','quemo!','hago volar','vuelo por los aires','coloco (?:la|una) carga','cerradura','ganzúa','forzar','fuerzo!','repar[oaé]','reparar','arregl','desactiv','sabote','hacer un puente','abrir a la fuerza','palanca'])],
  ['survival',rxW('climb|jump|leap|swim|run|outrun|flee|escape|chase|endure|brace|weather|navigate|shelter|heal|treat|bandag|forage|hunt|ride|pilot|steer|drive',['escalo!','escalar','salto!','saltar','nado!','nadar','corro!','correr','huir','huyo!','escap','persig','persegu','aguant','resisto!','resistir','refugi','curar','curo!','vendar','vendo la','naveg','piloto!','pilotar','conduzco!','conducir','cabalg'])]
 ];
 /* small things to search: a pocket holds a letter, not a cart */
@@ -1188,11 +1206,11 @@ const SMALL_RX=rxW('pocket|pockets|purse|wallet|glove|boot|sleeve|lining|locket|
 const SPEECH_RX=[
  ['threat',rxW("threaten|warn|intimidate|or else|kill you|hurt you|hand it over|don't test me|shut up|back off|draw my|point my",['amenaz','intimid','o si no','te mato!','entrégalo','cállate','apunto con','saco mi'])],
  ['bargain',rxW('offer|deal|trade|bribe|pay|coin|credits|gold|price|exchange|favor|favour|split|hire|buy|sell|what do you want',['trato!','ofrezc','soborn','pago!','pagar','te pago','moneda','crédito','oro!','precio','cambio!','a cambio','favor','contrat','compro!','comprar','vendo!','vender','qué quieres'])],
- ['accuse',rxW('accuse|lied|lying|betray|you killed|you stole|you took|you know|you were there|admit|confess|guilty|your fault|cover up',['acus','mientes!','mentiste','traicion','robaste','mataste','confiesa','admite','culpa','estabas allí'])],
+ ['accuse',rxW('accuse|lied|lying|betray|you killed|you stole|you took|you know what you did|you knew|you were there|admit|confess|guilty|your fault|cover up',['acus','mientes!','mentiste','traicion','robaste','mataste','confiesa','admite','culpa','estabas allí'])],
  ['deceive',rxW('lie|bluff|pretend|claim|fake|make up|tell .+ that i am|disguise|forge',['miento!','engañ','finjo!','farol','me hago pasar','invento!'])],
- ['comfort',rxW("comfort|reassure|thank|apologize|sorry|help you|trust me|you're safe|you are safe|calm down|promise|here to help|are you okay|tend to",['consuel','tranquil','gracias','perdón','lo siento','ayudarte','confía','a salvo','prometo','estás bien'])],
+ ['comfort',rxW("comfort|reassure|thank|thanks|cheers|much obliged|apologize|sorry|help you|trust me|you're safe|you are safe|calm down|promise|here to help|are you okay|tend to",['consuel','tranquil','gracias','perdón','lo siento','ayudarte','confía','a salvo','prometo','estás bien'])],
  ['persuade',rxW('persuade|convince|please|beg|plead|appeal|reason with|need your help|listen to me|hear me out|we have to|for the sake',['convenc','persuad','por favor','suplic','escúchame','necesito tu ayuda','razona'])],
- ['farewell',rxW('goodbye|farewell|see you|gotta go|have to leave|walk away|take my leave|bye',['adiós','hasta luego','me voy!','me marcho','nos vemos'])],
+ ['farewell',rxW('goodbye|farewell|see you|gotta go|have to leave|walk away|take my leave|bye|and leave|then leave',['adiós','hasta luego','me voy!','me marcho','nos vemos'])],
  ['greet',/^\s*[“"«']?\s*(hi|hello|hey|greetings|good evening|good morning|hola|buenas|saludos)(?!\p{L})/iu],
  ['ask_info',/[?¿]|^\s*(ask|question|inquire|what|who|where|why|how|tell me|do you know)\b|\b(ask)\b|(?<!\p{L})(pregunt|dime(?!\p{L})|sabes(?!\p{L})|cuéntame|qué(?!\p{L})|quién|dónde|por qué|cómo(?!\p{L}))/iu]
 ];
@@ -1200,14 +1218,26 @@ function extractFocus(raw){
  const s=plain(raw).replace(/[“"«][^”"»]*[”"»]/g,' ').trim();
  const pats=[
   /\b(?:examine|inspect|study|check|look at|look inside|look in|look under|peer into|read|open|search|rummage through|unlock|pry open|touch|grab|take|follow|approach|enter|head (?:down |up |back |over )?(?:to|into)|go (?:down |up |back )?(?:to|into)|walk (?:down |up )?(?:to|into)|climb (?:up |down )?|return to|know about|remember about|tell me about|listen to|listen at|inside|behind|under|beneath|about|into|in|on|within)\s+((?:the |a |an |this |that |my |his |her |their )?[a-z][\w' -]{2,58}?)(?=[.,;!?]|\s+(?:and|but|for|with|to|from|while|before|after|because|so|in order|quietly|carefully)\b|$)/i,
-  /\b(?:examino|inspecciono|observo|miro|leo|abro|registro|busco en|rebusco en|toco|cojo|sigo|me acerco a|entro en|voy (?:hacia|a)|camino hacia|bajo a|bajo al|subo a|subo al|vuelvo a|vuelvo al|sé sobre|recuerdo de|háblame de|escucho en|escucho|dentro del|dentro de|detrás del|detrás de|bajo|sobre|en)\s+((?:el |la |los |las |un |una |este |esta |ese |esa |mi )?[\p{L}][\p{L}' -]{2,58}?)(?=[.,;!?]|\s+(?:y|pero|para|con|desde|mientras|antes|después|porque|sin|en busca)\b|$)/iu
+  /\b(?:examino|inspecciono|observo|miro|leo|abro|registro|busco en|rebusco en|toco|cojo|sigo|me acerco a|entro en|voy (?:hacia|a)|camino hacia|bajo a|bajo al|subo a|subo al|vuelvo a|vuelvo al|sé sobre|recuerdo de|háblame de|se dice de(?:l)?|se sabe de(?:l)?|dicen de(?:l)?|cuentan de(?:l)?|rumores sobre|rumores de(?:l)?|escucho en|escucho|dentro del|dentro de|detrás del|detrás de|bajo|sobre|en)\s+((?:el |la |los |las |un |una |este |esta |ese |esa |mi )?[\p{L}][\p{L}' -]{2,58}?)(?=[.,;!?]|\s+(?:y|pero|para|con|desde|mientras|antes|después|porque|sin|en busca)\b|$)/iu
  ];
  for(const re of pats){const m=re.exec(s);if(m){let f=m[1].trim().replace(/\s+/g,' ');
   if(ES()&&/\b(del|al)\s*$/i.test(m[0].slice(0,m[0].length-m[1].length))&&!/^(el|la|los|las|un|una)\s/i.test(f))f='el '+f;
-  f=f.replace(/^al\s+/i,'el ').replace(/^del\s+/i,'el ');
+  f=f.replace(/^al\s+/i,'el ').replace(/^del\s+/i,'el ').replace(/^(?:junto a|cerca de|al lado de|near|by|next to|beside)\s+(?:la |las |los )?/i,m=>/la |las |los $/.test(m)?m.replace(/^.*?\s(la|las|los) $/,'$1 '):'').replace(/^(?:junto al|cerca del|al lado del)\s+/i,'el ');
   if(f.length>=2&&!/^(it|them|him|her|me|us|here|there|around|esto|eso|aquí|allí|algo|nada|busca)$/i.test(f))return f}}
  return'';
 }
+/* where you are going, from the sentence that moves you: "ride the lift down to deck nine" → deck nine,
+   "push through the batwing doors of the saloon" → the saloon */
+function moveFocus(x){
+ const s=plain(x||'').replace(/[“"«][^”"»]*[”"»]/g,' ');
+ const en=/\b(?:to|into|toward|towards|onto|through|for|around|inside|board|enter|reach)\s+((?:the |a |an |my |our |that |this )?[a-z][\w' -]{1,48}?)(?=[.,;!?]|\s+(?:and|but|with|while|before|after|because|so|to see|to find|looking)\b|$)/gi;
+ const es=/(?<!\p{L})(a|al|hacia|hasta|en|por|hasta el|alrededor de|alrededor del)\s+((?:el |la |los |las |un |una |mi |nuestro |nuestra )?\p{L}[\p{L}' -]{1,48}?)(?=[.,;!?]|\s+(?:y|pero|con|mientras|antes|después|porque|para|a ver|en busca)(?!\p{L})|$)/giu;
+ let m,last='';for(const re of[en,es]){re.lastIndex=0;if(!last&&(m=re.exec(s)))last=re===es?(/(al|del|hasta el)$/.test(m[1])&&!/^(el|la|los|las|un|una|mi) /i.test(m[2])?'el ':'')+m[2]:m[1]}
+ let f=last.trim().replace(/\s+/g,' ');
+ f=f.replace(/^(?:the |a |an |el |la |las |los |un |una )?(?:[\w-]+ )?(?:doors?|gates?|entrance|threshold|hatch|airlock|puertas?|portón|entrada|escotilla|umbral) (?:of|to|into|de|del|de la|al|a la) /i,m=>/del |al $/.test(m)?'el ':'');
+ f=f.replace(/^al /i,'el ').replace(/^del /i,'el ');
+ if(/^(?:it|them|him|her|here|there|me|us|work|bed|sleep|myself|around|aquí|allí|ello|mí|sí|casa|cama)$/i.test(f)||/^(?:a|al|la|el)$/i.test(f)||/^(?:mi |tu |su )?alrededor$/i.test(f))return'';
+ return f}
 function placeIn(g,q){
  const lq=plain(q).toLowerCase();
  return(g.places||[]).slice().sort((a,b)=>b.name.length-a.name.length).find(p=>p.name.length>=4&&lq.includes(p.name.toLowerCase()))||null;
@@ -1216,13 +1246,65 @@ function threadIn(g,q){
  const lq=plain(q).toLowerCase();
  return openTh(g).find(t=>sigWords(t.text).filter(w=>hasW(lq,w)).length>=2)||null;
 }
+/* People by what they do: "the bartender", "una guardia". Someone you mention by role can be spoken to,
+   and gets a name (and a place in the cast) the first time they answer. */
+const ROLE_EN='bartender|barkeep|barman|barmaid|innkeeper|landlord|landlady|lodger|tenant|proprietor|owner|host|hostess|porter|doorman|doorkeeper|gatekeeper|guard|sentry|watchman|soldier|officer|captain|sergeant|lieutenant|sheriff|deputy|marshal|constable|cop|policeman|policewoman|detective|inspector|clerk|bursar|banker|broker|merchant|trader|vendor|shopkeeper|storekeeper|peddler|smith|blacksmith|farmer|farmhand|miller|baker|butcher|cook|servant|maid|butler|valet|footman|groom|stablehand|stable boy|liveryman|hostler|priest|priestess|monk|nun|cleric|acolyte|healer|herbalist|doctor|medic|nurse|surgeon|scholar|librarian|archivist|student|professor|sage|scribe|mechanic|engineer|technician|tech|pilot|navigator|deckhand|sailor|crewman|crewwoman|dockhand|dockworker|longshoreman|smuggler|pirate|bosun|quartermaster|driver|cabbie|cabman|coachman|boatman|ferryman|fisherman|fisherwoman|hunter|trapper|ranger|scout|beggar|urchin|thief|pickpocket|fence|fixer|dealer|bouncer|hacker|runner|courier|messenger|herald|knight|squire|noble|nobleman|noblewoman|steward|jailer|gaoler|warden|prisoner|miner|foreman|gambler|preacher|undertaker|gravedigger|widow|stranger|traveller|traveler|pilgrim|old man|old woman|woman|man|girl|boy|kid|child|waitress|waiter|receptionist|janitor|attendant|android|robot|droid|mercenary|merc|bandit|outlaw|cowboy|cowhand|rancher|prospector|telegraphist|clerk|shaman|witch|wizard|mage|alchemist|bard|minstrel|jester|villager|townsman|townswoman|local|elder|chief|headman|mayor|governor|judge|lawyer|journalist|reporter|photographer|scientist|researcher|agent|spy|informant|witness|survivor|scavenger|raider|trader';
+const ROLE_ES='tabernero|tabernera|camarero|camarera|posadero|posadera|casero|casera|patrona|dueño|dueña|huésped|inquilino|inquilina|anfitrión|anfitriona|portero|portera|guardia|guarda|centinela|vigilante|soldado|oficial|capitán|capitana|sargento|teniente|sheriff|ayudante|alguacil|agente|policía|detective|inspector|inspectora|empleado|empleada|oficinista|tesorero|tesorera|banquero|banquera|corredor|corredora|mercader|comerciante|vendedor|vendedora|tendero|tendera|buhonero|buhonera|herrero|herrera|granjero|granjera|campesino|campesina|molinero|molinera|panadero|panadera|carnicero|carnicera|cocinero|cocinera|criado|criada|sirviente|sirvienta|mayordomo|ama de llaves|mozo|moza|mozo de cuadra|caballerizo|sacerdote|sacerdotisa|cura|monje|monja|clérigo|clériga|acólito|sanador|sanadora|herborista|médico|médica|enfermero|enfermera|cirujano|cirujana|erudito|erudita|bibliotecario|bibliotecaria|archivero|archivera|estudiante|profesor|profesora|sabio|sabia|escriba|mecánico|mecánica|ingeniero|ingeniera|técnico|técnica|piloto|navegante|marinero|marinera|tripulante|estibador|estibadora|contrabandista|pirata|contramaestre|intendente|conductor|conductora|taxista|cochero|cochera|barquero|barquera|pescador|pescadora|cazador|cazadora|trampero|explorador|exploradora|batidor|mendigo|mendiga|pilluelo|ladrón|ladrona|carterista|perista|intermediario|intermediaria|traficante|matón|gorila|hacker|mensajero|mensajera|heraldo|caballero|escudero|noble|carcelero|carcelera|prisionero|prisionera|preso|presa|minero|minera|capataz|jugador|jugadora|tahúr|predicador|predicadora|enterrador|enterradora|sepulturero|viuda|viudo|forastero|forastera|desconocido|desconocida|viajero|viajera|peregrino|peregrina|anciano|anciana|viejo|vieja|mujer|hombre|chica|chico|muchacha|muchacho|niño|niña|crío|cría|recepcionista|conserje|androide|robot|droide|mercenario|mercenaria|bandido|bandida|forajido|forajida|vaquero|vaquera|ranchero|ranchera|buscador|buscadora|telegrafista|chamán|chamana|bruja|brujo|mago|maga|alquimista|bardo|juglar|bufón|aldeano|aldeana|vecino|vecina|lugareño|lugareña|anciano del pueblo|jefe|jefa|alcalde|alcaldesa|gobernador|gobernadora|juez|jueza|abogado|abogada|periodista|reportero|reportera|fotógrafo|fotógrafa|científico|científica|investigador|investigadora|espía|informante|testigo|superviviente|chatarrero|chatarrera|saqueador|saqueadora';
+const ROLE_RX_EN=new RegExp(`\\b(the|a|an|that|this|some)\\s+(?:[a-z'-]+\\s+){0,2}?(${ROLE_EN})\\b`,'gi');
+const ROLE_RX_ES=new RegExp(`(?<!\\p{L})(el|la|un|una|ese|esa|aquel|aquella|al|del)\\s+(?:(?:viejo|vieja|joven|anciano|anciana|pobre|gran|buen|buena|otro|otra)\\s+)?(${ROLE_ES})(?!\\p{L})`,'giu');
+const FEM_EN=/^(barmaid|landlady|hostess|priestess|nun|maid|waitress|widow|woman|old woman|girl|policewoman|noblewoman|fisherwoman|crewwoman|townswoman|witch)$/;
+/* the last person named by role in a text: {role, g:'f'|'m'|'', at} */
+function roleIn(t){
+ const s=plain(t),out=[];let m;
+ for(const re of[ROLE_RX_EN,ROLE_RX_ES]){re.lastIndex=0;while((m=re.exec(s))){const r=m[2].toLowerCase(),art=m[1].toLowerCase();
+  const fem=re===ROLE_RX_ES?/^(la|una|esa|aquella)$/.test(art)||/a$/.test(r)&&!/^(guardia|policía|pirata|centinela|piloto|navegante|espía|testigo|periodista|tripulante|agente|taxista|telegrafista|alquimista|recepcionista|herborista|contrabandista|intendente|traficante|superviviente|informante|estudiante)$/.test(r):FEM_EN.test(r);
+  out.push({role:r,g:fem?'f':re===ROLE_RX_ES&&/^(el|un|ese|aquel|al|del)$/.test(art)?'m':'',at:m.index})}}
+ return out.sort((a,b)=>a.at-b.at).pop()||null}
+const roleName=(r,def=true)=>ES()?(r.g==='f'?'la ':'el ')+r.role:(def?'the ':'')+r.role;
+/* the person behind a role in this scene: met already (same role, same scene) or met now */
+function roleNPC(g,r,make=true){
+ if(!r)return null;
+ const c=g.cast.find(x=>x.role===r.role&&(x.roleSc===g.scene||x.met===g.scene))||g.cast.find(x=>x.role===r.role&&x.pid&&x.pid===scenePlace(g)?.id);
+ if(c||!make)return c||null;
+ const n=genNPC(g,false,r.g);n.tags.concept=up(r.role);
+ const nc=meet(g,{name:n.name,kind:'npc',tags:n.tags},g.scene);nc.role=r.role;nc.roleG=r.g;nc.roleSc=g.scene;nc.pid=scenePlace(g)?.id||'';nc.fresh=1;
+ return nc}
+/* who you are talking to: the last person you named, or named by role, since the scene began (creatures only by name) */
+function speakerFor(g,pr){
+ const w=pr.quoted?pr.addr:pr.who;
+ if(w&&w.kind!=='faction')return w;
+ if(pr.role)return roleNPC(g,pr.role);
+ const i=Math.max(g.log.map(x=>x.k).lastIndexOf('scene'),g.here?.sc===g.scene&&g.here.at?g.here.at-2:-1);
+ for(const x of g.log.slice(i+1).reverse()){
+  if(!['note','ask','talk','open'].includes(x.k))continue;
+  if(x.k==='talk'){const c=g.cast.find(y=>y.id===x.wid);if(c&&c.kind!=='faction')return c}
+  const t=String(x.k==='note'?x.text:x.q||'').replace(/[“"«][^”"»]*[”"»]/g,' '),lk=(x.links||[]).map(l=>g.cast.find(c=>c.id===l.id)).find(c=>c&&c.kind==='npc');
+  const nm=lk||g.cast.find(c=>c.kind==='npc'&&c.name.length>2&&t.toLowerCase().includes(c.name.toLowerCase()));
+  const rr=roleIn(t);
+  if(nm&&rr)return t.toLowerCase().lastIndexOf(nm.name.toLowerCase())>rr.at?nm:roleNPC(g,rr);
+  if(nm)return nm;if(rr)return roleNPC(g,rr);
+ }
+ return null}
+/* "I", or a verb with no subject ("Search the desk"): your hero acting, not the world happening around you */
+const ACT_NOT_ME_ES=/^(?:y |luego |entonces |pero )?(?:el|la|los|las|un|una|unos|unas|su|sus|alguien|algo|nadie|todos|todo|ella|él|ellos|ellas|usted|ustedes|se|este|esta|ese|esa)(?!\p{L})/iu;
+function mine(g,x){
+ if(g.cast.some(c=>c.name.length>2&&x.toLowerCase().startsWith(c.name.toLowerCase())))return false;
+ if(ES())return!ACT_NOT_ME_ES.test(x);
+ return/\b(i|we|i'm|i've|i'll|i'd|let's|me)\b/i.test(x)||!/^(?:the|a|an|his|her|their|its|someone|something|nobody|everyone|he|she|they|it|this|that|there|then the)\b/i.test(x)}
+const MAKE_RX=/\b(?:bake|cook|brew|make|craft|knit|sew|carve|whittle|build|forge|paint|weave|prepare)\s+((?:a |an |some |the |two |three |a few |a batch of |a pot of |a loaf of )[a-z][\w' -]{2,30}?)(?=[.,;!?]|\s+(?:for|with|from|and|but|to|out of)\b|$)/i;
+const MAKE_RX_ES=/(?:horneo|cocino|preparo|tejo|coso|tallo|pinto|construyo|fabrico|forjo|hago|elaboro)\s+((?:un|una|unos|unas)\s+\p{L}[\p{L}' -]{2,30}?)(?=[.,;!?]|\s+(?:para|con|y|pero|en)(?!\p{L})|$)/iu;
+/* a move with somewhere to go ("to the mill"), as opposed to "I climb the stairs", which is yours to narrate */
+const focus0=a=>!!moveFocus(a);
 function parseInput(g,raw){
  const text=String(raw||'').trim(),pText=plain(text),low=pText.toLowerCase();
  const qm=/[“"«]([^”"»]{2,220})[”"»]/.exec(text)||/(?:^|\s)'([^']{4,180})'/.exec(text);
  const quoted=qm?qm[1].trim():'';
  const links=findLinks(g,text);
  const lCast=links.find(l=>l.t==='c'&&l.id),lPlace=links.find(l=>l.t==='p'&&l.id),lThread=links.find(l=>l.t==='t'&&l.id);
- const who=(lCast&&g.cast.find(c=>c.id===lCast.id))||castIn(g,pText)||null;
+ // who you are speaking to is named outside the quote; anyone inside it ("Have you seen the man in the red coat?") is what you ask about
+ const outside=quoted?pText.replace(plain(quoted),' '):pText;
+ const role=roleIn(outside),who=(lCast&&g.cast.find(c=>c.id===lCast.id))||castIn(g,pText)||(role&&roleNPC(g,role,false))||null;
+ const addr=quoted?castIn(g,outside)||(role&&roleNPC(g,role,false))||null:who;
  const place=(lPlace&&(g.places||[]).find(p=>p.id===lPlace.id))||placeIn(g,pText)||null;
  const thread=(lThread&&g.threads.find(t=>t.id===lThread.id))||threadIn(g,pText)||null;
  let domain='general';
@@ -1232,20 +1314,30 @@ function parseInput(g,raw){
  for(const[a,re]of SPEECH_RX)if(re.test(spSrc)){speechAct=a;break}
  // talking means the hero's own words: "I say / I ask…" (Spanish verbs here are already first person); "she says" is narration
  const talkVerb=rxW("i (?:\\w+ly )?(?:say|ask|tell|whisper|shout|call out|speak|reply|answer|warn|greet|thank|apologi[sz]e|offer|bribe|threaten|accuse|confront|persuade|convince|lie to|bluff|plead|beg)",['digo!','le digo','pregunto!','le pregunto','susurro!','grito!','hablo!','respondo!','contesto!','le advierto','saludo!','le ofrezco','soborno!','amenazo!','acuso!','convenzo!','le miento','suplico!']);
- const inspectVerb=rxW('examine|inspect|look at|look around|look closely|study|check|read|peer|observe|survey|describe|scan',['examino!','inspecciono!','miro!','observo!','estudio!','leo (?:el|la|los|las|un|una)','compruebo!','describ','echo un vistazo']);
+ const surveyVerb=rxW('look around|glance around|look about|survey|take in the|scan the (?:room|area|place|street|deck|hall|crowd|bar|square|camp)|get my bearings|have a look around|case the',['miro alrededor','miro a mi alrededor','echo un vistazo (?:a|al|por)','observo el lugar','recorro (?:con la mirada|el lugar|la sala)','me hago una idea del','estudio el lugar']);
+ const inspectVerb=rxW('examine|inspect|look at|look closely|study|check|read|peer|observe|describe|scan|pull up|look up|go through the',['examino!','inspecciono!','miro!','observo!','estudio!','leo (?:el|la|los|las|un|una)','compruebo!','describ','echo un vistazo','consulto!','reviso!']);
  const searchVerb=rxW('search|rummage|ransack|dig|open|unlock|loot|check inside|look inside|look under|look behind|pat down',['busco!','registro!','rebusco!','abro!','escudriño!','reviso']);
  const listenVerb=rxW('listen|eavesdrop|hear|smell|sniff|sense|feel the air',['escucho!','oigo!','huelo!','presto oído','pego la oreja']);
- const moveVerb=rxW('go (?:down |up |back )?(?:to|into)|head (?:down |up |back |over )?(?:to|into)|walk (?:down |up )?(?:to|into)|enter|step into|cross into|leave|exit|return to|travel to|climb|descend|follow|slip into|sneak into',['voy (?:al|a la|a los|a las|hacia)!','me dirijo','entro en','cruzo!','salgo!','vuelvo (?:al|a la)!','bajo (?:al|a la)!','subo (?:al|a la)!','me acerco a']);
- const loreVerb=rxW('what do i know|do i remember|do i recall|recall|history of|lore|tell me about|what is the story',['qué sé (?:sobre|de)','recuerdo (?:algo )?(?:sobre|de)','historia de','háblame de','cuéntame sobre']);
+ const moveVerb=rxW('go (?:down |up |back |over |out )?(?:to|into|through)|head (?:down |up |back |over |out )?(?:to|into|for|toward)|walk (?:down |up |back )?(?:to|into|through)|enter|step (?:into|through|inside)|push (?:through|into)|cross (?:into|to)|leave|exit|return to|travel to|climb (?:up|down) to|descend to|slip into|sneak into|(?:ride|take) (?:[\\w-]+ ){0,3}?(?:down |up |out |back |over |across )?(?:to|into|toward)|fly to|sail to|drive to|board|make (?:my|our) way|set (?:off|out) for|hurry (?:to|into)|run (?:to|into)|take the (?:lift|elevator|stairs|train|shuttle|tram|ferry|boat|road|path|trail)',['voy (?:al|a la|a los|a las|hacia)!','vamos (?:al|a la|a los|a las|hacia)!','me dirijo','nos dirigimos','entro (?:en|al|a la)!','entramos (?:en|al|a la)!','cruzo!','atravieso!','salgo!','vuelvo (?:al|a la)!','bajo (?:al|a la|hasta)!','subo (?:al|a la|hasta)!','me acerco (?:al|a la)!','me encamino','me adentro','cabalgo hacia','monto en','subo a bordo','embarco!','tomo el (?:ascensor|tren|camino|sendero|transbordador)','me cuelo en']);
+ const loreVerb=rxW('what do i know|do i remember|do i recall|recall what|history of|lore|tell me about|what is the story|ask around about|dig up what i can about',['qué sé (?:sobre|de)','recuerdo (?:algo )?(?:sobre|de)','historia de','háblame de','cuéntame sobre','pregunto por ahí']);
  // what the hero does: the last sentence with an action in it (earlier ones usually set the scene: "The landlady says… I go up.")
  const sents=pText.replace(/[“"«][^”"»]*[”"»]/g,' ').split(/(?<=[.!?;])\s+/).map(x=>x.trim()).filter(Boolean);
- const intentOf=l=>loreVerb.test(l)?'lore':searchVerb.test(l)?'search':listenVerb.test(l)?'listen':inspectVerb.test(l)?'inspect':moveVerb.test(l)?'move':DOM_RX.some(([,re])=>re.test(l))?'risky_action':'';
+ const restVerb=rxW('sleep|take a nap|nap|bed down|make camp|camp for the night|lie down|turn in|get some rest|rest (?:until|till|for)|rest a while',['duermo!','dormimos!','echo una siesta','acampo!','acampamos!','me acuesto','paso la noche','descanso!','descansamos!']);
+ const prayVerb=rxW('pray|meditate|commune with|ask the (?:gods|spirits|stars|ancestors)|seek a sign|make an offering|light a candle|consult the (?:cards|bones|stars)',['rezo!','medito!','hago una ofrenda','pido una señal','enciendo una vela','consulto (?:las cartas|los huesos|las estrellas)']);
+ const makeVerb=rxW("bake|cook|brew|knit|sew|carve|whittle|paint|plant|weave|make (?!my way|our way|a deal|sure|it |camp|for|a run|a break)|craft|build|forge|prepare (?:a|an|some)",['horneo!','cocino!','preparo (?:un|una|unos|unas)','tejo!','coso!','tallo!','pinto!','planto!','construyo!','fabrico!','forjo!','hago (?:un|una|unos|unas)!','elaboro!']);
+ const intentOf=l=>restVerb.test(l)?'rest':prayVerb.test(l)?'pray':loreVerb.test(l)?'lore':surveyVerb.test(l)?'survey':searchVerb.test(l)?'search':listenVerb.test(l)?'listen':moveVerb.test(l)?'move':inspectVerb.test(l)?'inspect':makeVerb.test(l)?'make':DOM_RX.some(([,re])=>re.test(l))?'risky_action':'';
  let intent='quiet_note',actS='';
- for(const x of sents){const it=intentOf(x.toLowerCase());if(it){intent=it;actS=x}}
- if(/^\s*[“"«]/.test(text)||talkVerb.test(low))intent='dialogue';
+ // only your hero's sentences: "The doors open on frost" is the world, not you opening anything
+ for(const x of sents){if(!mine(g,x))continue;const it=intentOf(x.toLowerCase());if(it){intent=it;actS=x}}
+ // talking: words in quotes, or "I ask / tell / say…" when nothing else happens ("I thank her and climb the stairs" is a move)
+ if(/^\s*[“"«]/.test(text)||talkVerb.test(low)&&(quoted||intent==='quiet_note'))intent='dialogue';
+ if(intent==='move'&&!focus0(actS))intent='quiet_note';
+ // everyday climbing (stairs, a ladder, into the saddle) is just getting about, unless you make it a race
+ if(intent==='risky_action'&&/\b(?:climb|go|head|walk|run|hurry)\s+(?:up|down)?\s*(?:the|a|some)?\s*(?:stairs|staircase|steps|ladder|stairwell)\b|\bclimb (?:in|into|aboard|onto (?:the|my) (?:horse|saddle|cart|wagon))\b|(?<!\p{L})(?:subo|bajo|subimos|bajamos) (?:por )?(?:las|unas) (?:escaleras|escalones)|(?<!\p{L})(?:subo|bajo) por la escalera/iu.test(actS)&&!/\b(?:try|attempt|before|quickly|without (?:being|anyone))\b|(?<!\p{L})(?:intento|antes de|sin que)(?!\p{L})/iu.test(actS))intent='quiet_note';
  // open-question sub-intent
  let openSub=openKind(pText);
  if(!openSub&&/^(describe|tell me about|explain|what's|whats|háblame de|descríbeme|cuéntame)\b/i.test(low))openSub='what';
+ if(openSub==='what'&&rxW("(?:people|they|folks|locals|everyone|anyone|the locals|the crew|the townsfolk) (?:say|said|think|know|whisper)|said about|known about|rumou?rs?|reputation|legends?|history of|story of|stories about|what do i know|do i know about|heard about|tell about",['se dice','se sabe','dicen de','dicen sobre','cuentan de','cuentan sobre','rumor','reputación','leyenda','historia de','qué sé','he oído','sabe la gente','opina la gente']).test(low))openSub='what_lore';
  if(openSub==='what'){
   // order matters: what you perceive or what is going on beats "what is in…", which only means contents for a container
   if(rxW('letter|note|page|book|diary|journal|scroll|sign|message|inscription|writing|ledger|written|file|log|record|shard|say|says',['carta','nota!','notas!','página','libro','diario','pergamino','mensaje','inscripción','escrito','registro!','expediente','pone!','dice!']).test(low))openSub='what_text';
@@ -1255,9 +1347,15 @@ function parseInput(g,raw){
   else if(rxW('inside|in it|in there|pocket|chest|box|drawer|bag|crate|safe|locker|contain|contains|carry|carrying',['dentro','caja','cajón','bolsillo','cofre','bolsa','maleta','baúl','contiene','lleva!','llevan!']).test(low))openSub='what_contents';
   else if(rxW('know|remember|recall|history|legend|rumou?r|reputation|origin|about',['sé!','sabe!','sabemos!','recuerdo!','historia','leyenda','rumor','origen','sobre!']).test(low))openSub='what_lore';
  }
- const focus=extractFocus(actS||pText);
+ let focus=extractFocus(actS||pText);
+ if(intent==='move'||intent==='survey')focus=moveFocus(actS)||(intent==='move'?focus:'');
+ if(intent==='make'){const mm=MAKE_RX.exec(actS)||MAKE_RX_ES.exec(actS);if(mm)focus=mm[1].trim()}
+ // looking out over something big (the bay, the city, the plain) is a view, not a close look
+ if(intent==='inspect'&&rxW('look (?:out )?(?:at|over|across|down at|out over)|get a look at|take in|scan|watch|survey',['contemplo!','oteo!','miro (?:hacia|el|la)','observo (?:el|la)','echo un vistazo']).test(actS.toLowerCase())&&rxW('bay|sea|ocean|harbou?r|valley|city|town|village|street|streets|square|plaza|horizon|plains?|desert|forest|woods|crowd|camp|river|coast|shore|skyline|sky|fleet|fields?|ruins|road|docks|rooftops|canyon|mountains?|hills',['bahía','mar!','océano','puerto','valle','ciudad','pueblo','aldea','calle','plaza','horizonte','llanura','desierto','bosque','multitud','campamento','río','costa','orilla','cielo','flota','campo','ruinas','camino','muelles','tejados','cañón','montaña','colinas']).test(focus))intent='vista';
  if(actS){const ad=DOM_RX.find(([,re])=>re.test(actS.toLowerCase()));if(ad)domain=ad[0]}
- return{raw:text,plain:pText,low,quoted,who,place,thread,focus,domain,speechAct,intent,openSub};
+ // getting at information (a manifest, the records, a map) is finding things out, whatever tool you use for it
+ if(['arcane','craft','general'].includes(domain)&&rxW('manifest|records?|logs?|files?|data|database|archives?|ledger|registry|register|schedule|footage|feed|maps?|list|dossier|correspondence|accounts|charts?',['manifiesto','registros?!','archivos?!','datos','base de datos','libro de cuentas','expediente','mapas?!','lista!','grabaci','cartas!','cuentas!']).test(actS||low))domain='investigate';
+ return{raw:text,plain:pText,low,quoted,who,addr,role,place,thread,focus,domain,speechAct,intent,openSub,act:actS};
 }
 
 /* Grounded detail synthesizer: draws from relationships, clues, threads, place anatomy, pack tables,
@@ -1270,11 +1368,12 @@ function synthDetail(g,mode,ctx={}){
   const rs=relsOf(g,ctx.who.id);
   if(rs.length){const rt=relText(g,pick(rs),ctx.who.id);if(rt)pushC(tx(`word is that ${rt}`,`se dice que ${rt}`))}
  }
- if(th.length&&(mode==='clue'||mode==='inspect'||mode==='shift')){
+ if(mode==='clue'||mode==='inspect'||mode==='shift'){
   // clue templates that would quote a thread's title are left out: the world doesn't know what you call your threads
-  const clt=deal(g,EK(g)+'gm:clt',gmData(g).clues||[],x=>fits(x,storyCtx(g,{who:c}).has,{focus:!!ctx.focus,thread:false}));
+  const tie=!!c&&(c.att==='enemy'||c.kind==='threat'||rnd(4)===0);
+  const clt=deal(g,EK(g)+'gm:clt',gmData(g).clues||[],x=>fits(x,storyCtx(g,{who:c}).has,{focus:!!ctx.focus,thread:false,who:tie}));
   if(clt){const sc=storyCtx(g,{who:c});pushC(expand(g,clt,k=>k==='focus'?lcArt(ctx.focus||pl?.name||tx('it','esto')):sc.slot(k)))}
-  else pushC(tx('a trace that ties back to what you are chasing','un rastro que conecta con lo que persigues'));
+  else if(th.length)pushC(tx('a trace that ties back to what you are chasing','un rastro que conecta con lo que persigues'));
  }
  if(mode==='clue'||mode==='inspect'){
   const pm=minePick(g,'clue');if(pm)pushC(pm);
@@ -1287,8 +1386,7 @@ function synthDetail(g,mode,ctx={}){
  if(mode==='shift'||mode==='listen'){
   const cl=(g.clocks||[]).filter(x=>x.seg>0);
   if(cl.length){const k=pick(cl);pushC(tx(`word that ${facS(k.name)} is closer to ${lcFirst(k.goal)}`,`rumores de que ${facS(k.name)} está más cerca de ${lcFirst(k.goal)}`))}
-  const ru=catRoll(g,'quiet');if(ru?.text)pushC(short(ru.text));
-  const tr=catRoll(g,'trouble');if(tr?.text&&(g.tension??4)>=5)pushC(short(tr.text));
+  if(mode==='listen')pushC(gmSym(g,'gm_overheard'));
  }
  if((g.lost||[]).length&&rnd(4)===0)pushC(tx(`a sign of your missing ${pick(g.lost)}`,`un rastro de tu ${pick(g.lost)}`));
  if(!cand.length)pushC(gmSym(g,'gm_clue_form'));
@@ -1298,22 +1396,22 @@ function synthDetail(g,mode,ctx={}){
 /* Canon lore synthesizer: checks existing lore, clues, cast, places, and pack sections first;
    if the topic is new, invents persistent canon and remembers it for the rest of the story. */
 function synthLore(g,topic){
- const lt=String(topic||'').trim(),low=lt.toLowerCase();
+ const lt=String(topic||'').trim(),low=lt.toLowerCase(),rum=()=>lcFirst(gmSym(g,'gm_rumor'));
  const hit=(g.lore||[]).find(x=>x.topic.toLowerCase()===low||low.includes(x.topic.toLowerCase())||x.topic.toLowerCase().includes(low));
- if(hit){
-  const extra=minePick(g,'lore')||synthDetail(g,'clue',{focus:lt});
-  return{known:true,text:hit.text+(extra&&!hit.text.includes(extra)?' '+tx('You also recall: ','También recuerdas: ')+up(extra)+'.':'')};
- }
- const p=PK[g.pack],M=packMine(p),ws=sigWords(lt);
- const secHit=ws.length&&M.lore.find(s=>ws.some(w=>s.toLowerCase().includes(w)));
+ // something you already know, and one more thing people say
+ if(hit)return{known:true,text:finish(hit.text+' '+tx(`You also hear that ${rum()}.`,`También se dice que ${rum()}.`))};
+ const p=PK[g.pack],M=packMine(p),ws=sigWords(lt).filter(w=>w.length>=5&&!/^(place|places|thing|things|there|where|lugar|lugares|sitio|cosas?)$/.test(w));
  const cHit=g.cast.find(x=>x.name.toLowerCase().includes(low)||low.includes(x.name.toLowerCase()));
- const pHit=(g.places||[]).find(x=>x.name.toLowerCase().includes(low)||low.includes(x.name.toLowerCase()));
- const cDesc=cHit&&(tagOf(cHit,'concept')||tagOf(cHit,'goal')||relsOf(g,cHit.id).map(r=>relText(g,r,cHit.id)).join('; ')||String(cHit.tags||'').replace(/\b\w+:\s*/g,''));
- let det=secHit||cDesc||(pHit&&pHit.text)||minePick(g,'lore')||synthDetail(g,'clue',{focus:lt});
- if(det.length>140)det=snip(det);
- const tpl=deal(g,EK(g)+'gm:lr',gmData(g).lore||[])||tx('People still speak softly of {focus}—they say {detail}.','Aún se habla en voz baja de {focus}: dicen que {detail}.');
- const text=finish(expand(g,tpl,k=>({focus:lt,Focus:up(lt),detail:lcKeep(g,det),Detail:up(det)})[k]??null));
- return{known:false,text};
+ const pHit=(g.places||[]).find(x=>x.text&&(x.name.toLowerCase().includes(low)||low.includes(x.name.toLowerCase())));
+ // the pack's own world text, when it really is about this (a whole word, not a word inside another)
+ const secHit=!cHit&&ws.length&&M.lore.find(s=>s.length<=150&&ws.some(w=>hasW(s.toLowerCase(),w)));
+ let lead='',det='';
+ if(cHit){const rl=relsOf(g,cHit.id)[0],wa=tagOf(cHit,'wants')||tagOf(cHit,'goal'),co=tagOf(cHit,'concept');
+  det=rl?relText(g,rl,cHit.id):wa?tx(`${cHit.name} wants ${lcFirst(wa)}`,`${cHit.name} quiere ${lcFirst(wa)}`):co?tx(`${cHit.name} is ${withArt(co)}`,`${cHit.name} es ${withArt(co)}`):rum()}
+ else{if(pHit)lead=up(snip(pHit.text.split(/(?<=[.!?])\s/)[0]));else if(secHit)lead=up(secHit);det=rum()}
+ const tpl=deal(g,EK(g)+'gm:lr',gmData(g).lore||[])||tx('Folks lower their voices about {focus}. They say {detail}.','La gente baja la voz al hablar de {focus}. Dicen que {detail}.');
+ const body=finish(expand(g,tpl,k=>({focus:lcArt(lt),Focus:up(lt),detail:lcKeep(g,det),Detail:up(det)})[k]??null));
+ return{known:false,text:finish([lead&&(/[.!?]$/.test(lead)?lead:lead+'.'),body].filter(Boolean).join(' '))};
 }
 
 /* Stateful multi-turn NPC conversation engine: tracks trust, mood, speech acts, world-graph knowledge,
@@ -1367,6 +1465,26 @@ function meSecret(t,es=ES()){
  r=es?r.replace(/(?<!\p{L})suy([oa])(?!\p{L})/gu,(m,a)=>'mí'+a).replace(/ de su vida/g,' de mi vida')
   :r.replace(/\btheir own\b/g,'my own').replace(/\btheirs\b/g,'mine').replace(/\btheir\b/g,'my').replace(/\bthemselves\b/g,'myself');
  return r}
+/* what a line of dialogue asks about: the last thing named in it ("…with a copper teapot?" → a copper teapot) */
+function quoteTopic(q){
+ const s=plain(q||'').replace(/(?<!\p{L})(a|de)l(?=\s)/giu,'$1 el'),arts=ES()?'el|la|los|las|un|una|unos|unas|ese|esa|esos|esas|este|esta|aquel|aquella':'the|a|an|that|this|those|these';
+ const STOP=/^(who|which|that|whom|que|quien|quienes|cual|cuyo|you|me|him|her|them|us|is|was|are|were|in|on|at|of|to|for|with|from|by|and|or|but|upstairs|downstairs|here|there|now|today|tonight|again|lately|recently|last|before|after|es|era|está|estaba|en|con|por|para|y|o|pero|aquí|allí|ahora|hoy|anoche|arriba|abajo|antes|después)$/i;
+ const BAD=/^(name|nombre|one|uno|thing|cosa|way|time|day|vez|día|manera|forma|hour|hours|horas?|night|noche|morning|mañana|moment|momento|year|año|week|semana|someone|something|anyone|anything|alguien|algo|nadie|nada|lot|bit|poco)$/i;
+ const re=new RegExp(`(?<!\\p{L})(${arts})\\s+(\\p{L}[\\p{L}'-]*(?:\\s+\\p{L}[\\p{L}'-]*){0,6})`,'giu');let m,last='';
+ while((m=re.exec(s))){
+  const ws=m[2].split(/\s+/),keep=[];
+  for(const w of ws){if(STOP.test(w)&&!(ES()&&/^(de|del)$/.test(w)))break;keep.push(w);if(keep.length>=3)break}
+  // "the man in the grey suit", "the woman with the scar"
+  const k0=keep.length;if(!ES()&&/^(in|with|from)$/i.test(ws[k0]||'')&&/^(the|a|an)$/i.test(ws[k0+1]||'')){const tail=[];for(const w of ws.slice(k0+2,k0+4)){if(STOP.test(w))break;tail.push(w)}if(tail.length)keep.push(ws[k0],ws[k0+1],...tail)}
+  // "de la/del X" belongs to the noun ("la casa del molinero")
+  if(ES()){const k=m[2].match(/^(\p{L}[\p{L}'-]*(?:\s+(?:de|del)\s+(?:la |las |los |el )?\p{L}[\p{L}'-]*(?:\s+\p{L}[\p{L}'-]*)?)?)/u);if(k){const kw=k[1].split(/\s+/);if(kw.length>3&&STOP.test(kw[kw.length-1]))kw.pop();keep.length=0;keep.push(kw.join(' '))}}
+  if(keep.length&&!BAD.test(keep[0]))last=m[1]+' '+keep.join(' ')}
+ last=last.replace(/(?<!\p{L})de el(?=\s)/giu,'del');
+ return last.length>4?last:''}
+/* what they want, in their own mouth: "to prove themselves" → "to prove myself", "recuperar su honor" → "recuperar mi honor" */
+const meWant=w=>{w=lcFirst(String(w||'').replace(/\.$/,'')).replace(/^que le /,'que me ');
+ return ES()?w.replace(/(?<!\p{L})su(?!\p{L})/gu,'mi').replace(/(?<!\p{L})sus(?!\p{L})/gu,'mis').replace(/(?<!\p{L})(\p{L}+[aei]r)se(?!\p{L})/gu,'$1me')
+  :w.replace(/\bthemselves\b/g,'myself').replace(/\btheir\b/g,'my').replace(/\bthem\b/g,'me').replace(/\bthey\b/g,'I')};
 function converseNPC(g,c,raw=''){
  ensureRel(g,c);
  c.chat??={trust:c.att==='ally'?1:c.att==='enemy'?-1:0,mood:'',turns:0,asked:[],lastAct:''};
@@ -1374,16 +1492,21 @@ function converseNPC(g,c,raw=''){
  const dTrust={comfort:1,persuade:1,bargain:0,greet:0,ask_info:0,farewell:0,deceive:0,accuse:-1,threat:-1}[act]||0;
  c.chat.trust=Math.max(-3,Math.min(3,(c.chat.trust||0)+dTrust));
  c.chat.turns=(c.chat.turns||0)+1;c.chat.lastAct=act;c.chat.mood=npcMood(c);
- const v=voiceOf(c,g),C2=storyCtx(g,{self:c}),others=g.cast.filter(y=>y.id!==c.id&&y.kind!=='faction');
+ const v=voiceOf(c,g),C2=storyCtx(g,{self:c}),others=g.cast.filter(y=>y.id!==c.id&&y.kind==='npc');
+ // somewhere to send you: a place you know that isn't where you're standing
+ const elsewhere=(g.places||[]).filter(x=>x.id!==pl?.id&&x.name.length<=40),away=elsewhere.length?midS(stale(elsewhere,g.scene).name):'';
  const o=others.length?stale(others,g.scene).name:'';
  // what you asked about, in your words; never a thread's title (people in the story can't read your journal)
- const topic=pr.place?.name||(pr.who&&pr.who.id!==c.id?pr.who.name:'')||pr.focus||(pl&&pl.name.length<=32?midS(pl.name):'')||tx('all this','todo esto');
+ const named=pr.place?.name||(pr.who&&pr.who.id!==c.id?pr.who.name:'')||quoteTopic(pr.quoted||raw)||pr.focus||'';
+ const topic=named||(pl&&pl.name.length<=32?midS(pl.name):'')||tx('all this','todo esto');
  if(topic&&!c.chat.asked.includes(topic))c.chat.asked=c.chat.asked.concat(topic).slice(-8);
  const want=tagOf(c,'wants')||tagOf(c,'goal')||draw(g,ANY,anyT('want'));
  const det=synthDetail(g,act==='ask_info'||act==='accuse'?'clue':'rel',{who:c,place:pl,focus:topic});
- const slot=s=>({topic:lcArt(topic),Topic:up(topic),detail:det,Detail:up(det),want:lcFirst(want).replace(/^que le /,'que me '),x:lcArt(topic),X:up(topic),o:o||tx('someone else','otra persona'),self:c.name,hero:g.hero.name||tx('friend','amigo'),place:pl?midS(pl.name):tx('this place','este lugar')})[s]??C2.slot(s);
- const bodyKey=c.chat.trust>=1||c.att==='ally'?'gm_body_warm':c.chat.trust<=-1||c.att==='enemy'?'gm_body_cold':'gm_body';
- const body=finish(`${c.name} ${lcFirst(gmSym(g,bodyKey))}.`);
+ const slot=s=>({topic:lcArt(topic),Topic:up(topic),detail:det,Detail:up(det),rumor:lcFirst(gmSym(g,'gm_rumor')),want:meWant(want),x:lcArt(topic),X:up(topic),o:o||tx('someone else','otra persona'),O:up(o||tx('someone else','otra persona')),self:c.name,hero:g.hero.name||tx('friend','amigo'),place:away})[s]??C2.slot(s);
+ const bodyKey=c.chat.trust>=1||c.att==='ally'||soft(g.pack)&&c.att!=='enemy'?'gm_body_warm':c.chat.trust<=-1||c.att==='enemy'?'gm_body_cold':'gm_body';
+ let body=finish(`${c.name} ${lcFirst(gmSym(g,bodyKey))}.`);
+ // someone you met by role gives their name the first time they answer
+ if(c.fresh&&c.role){delete c.fresh;body=finish(tx(`${up(roleName({role:c.role,g:c.roleG}))}, who goes by ${c.name}, ${lcFirst(gmSym(g,bodyKey))}.`,`${up(roleName({role:c.role,g:c.roleG}))}, que se llama ${c.name}, ${lcFirst(gmSym(g,bodyKey))}.`))}
  let line='',clueOut='';
  // 1. Grounded world-graph knowledge if asked directly about another cast member or known place
  const relHit=pr.who&&pr.who.id!==c.id&&relsOf(g,c.id).find(r=>r.a===pr.who.id||r.b===pr.who.id);
@@ -1393,14 +1516,21 @@ function converseNPC(g,c,raw=''){
  }else if(pr.place&&(pr.place.mem?.length||pr.place.state)){
   const pm=pr.place.mem?.[pr.place.mem.length-1]?.text||pr.place.state;
   line=voiced(g,c,v,tx(`${pr.place.name}? Last I heard: ${lcFirst(String(pm).replace(/\.$/,''))}. Watch yourself there.`,`¿${pr.place.name}? Lo último que supe: ${lcFirst(String(pm).replace(/\.$/,''))}. Ten cuidado allí.`),slot);
- }else if((act==='accuse'||act==='comfort'||c.chat.trust>=2)&&!c.secretKnown&&c.kind!=='faction'&&rnd(3)===0){
+ }else if((act==='accuse'||c.chat.trust>=3)&&!c.secretKnown&&c.kind!=='faction'&&rnd(3)===0){
   revealSecret(g,c);
   line=voiced(g,c,v,tx(`All right—keep your voice down. It's true: I ${meSecret(v.secret)}. Please don't ruin me.`,`Vale… baja la voz. Es verdad: ${meSecret(v.secret)}. Por favor, no me arruines.`),slot);
  }else{
-  const spPool=gmData(g).speech?.[act]||[];
+  // a question about them ("Why have you locked yourself in?") gets an answer about them
+  const qq=pr.quoted||raw,self=act==='ask_info'&&/\b(?:you|your|yourself)\b|(?<!\p{L})(?:usted|tú|te|tu|tus|contigo)(?!\p{L})/iu.test(qq)&&!/\b(?:about|regarding|seen|heard|know of)\b|(?<!\p{L})(?:sobre|acerca|visto|oído|sabe de|sabes de)(?!\p{L})/iu.test(qq)&&!pr.place&&!(pr.who&&pr.who.id!==c.id);
+  // rumours speak of "it": fine for a place or a thing, wrong for a person, who gets lines of their own
+  const personT=act==='ask_info'&&(!!(pr.who&&pr.who.id!==c.id&&pr.who.kind==='npc')||roleIn(named)?.at===0);
+  const cold=act==='ask_info'&&(c.att==='enemy'||(c.chat.trust||0)<0),key=self?(cold?'ask_info_cold':'ask_self'):cold?'ask_info_cold':personT&&gmData(g).speech?.ask_person?'ask_person':act,SP=soft(g.pack)&&gmData(g).speech_gentle?.[key]?.length?gmData(g).speech_gentle:gmData(g).speech;
+  const spPool=SP?.[key]||[];
   const useSp=spPool.length&&(raw||act!=='greet'||rnd(2));
   if(useSp){
-   const tpl=deal(g,EK(g)+'gm:sp:'+act,spPool);
+   // a line about "{topic}" only when you asked about something; "Seen anything strange?" gets an answer about nothing in particular
+   const ok=x=>(away||!x.includes('{place}'))&&(o||!x.includes('{O}'))&&!(personT&&x.includes('{rumor}'))&&(act!=='ask_info'||key!=='ask_info'||(named?/\{[Tt]opic\}/.test(x):!/\{[Tt]opic\}/.test(x)));
+   const tpl=deal(g,EK(g)+'gm:sp:'+(SP===gmData(g).speech?'':'g:')+key,spPool,ok)||deal(g,EK(g)+'gm:sp:'+key,spPool);
    line=voiced(g,c,v,finish(expand(g,tpl,slot)),slot);
    if(act==='ask_info'||act==='accuse')clueOut=det;
   }else{
@@ -1410,7 +1540,7 @@ function converseNPC(g,c,raw=''){
  // Follow-up prompt from the NPC on active turns so the dialogue pulls forward
  let fup='';
  if(act!=='farewell'&&rnd(10)<6){
-  const ft=deal(g,EK(g)+'gm:fup',gmData(g).speech?.followup||[]);
+  const ft=deal(g,EK(g)+'gm:fup',(soft(g.pack)&&gmData(g).speech_gentle?.followup)||gmData(g).speech?.followup||[]);
   if(ft)fup=finish(expand(g,ft,slot));
  }
  // Contextual reply chips
@@ -1445,23 +1575,40 @@ function narrateOracle(g,e,target,pr){
  return finish(expand(g,tpl,k=>k==='detail'?det:k==='Detail'?up(det):k==='focus'?(pr?.focus||pl?.name||''):C2.slot(k)));
 }
 
+/* the yes/no question for what you just wrote: "I patch into the terminal" → "Do I patch into the terminal?";
+   in Spanish the sentence stays as written, with the question after it */
+function askOf(a){
+ a=String(a||'').trim().replace(/[.!;]+$/,'');if(a.length<6||a.length>140)return'';
+ if(ES())return`${up(a)}. ¿Lo consigo?`;
+ const m=/\b(?:I|we)\b\s+(.*)$/i.exec(a);if(!m)return'';
+ let rest=m[1].replace(/^(?:try to|attempt to|want to|need to)\s+/i,''),we=/\bwe\b/i.test(a.slice(0,m.index+3));
+ if(/^(?:am|'m)\b/i.test(rest))return`Am I ${rest.replace(/^(?:am|'m)\s+/i,'')}?`;
+ if(/^(?:can|could|will|should)\b/i.test(rest))return`${up(rest.split(' ')[0])} ${we?'we':'I'} ${rest.split(' ').slice(1).join(' ')}?`;
+ return`Do ${we?'we':'I'} ${rest}?`}
 /* Responsive GM Narration Engine: reads what you wrote and composes a crisp, grounded in-world
    GM beat (sensory texture + causal link + contextual next-move chips), without hijacking your hero. */
 function gmCompose(g,raw,forceMode){
  const pr=parseInput(g,raw),mode=forceMode||pr.intent;
+ // Dialogue -> stateful NPC reply: someone you named, or named by role ("the bartender"), since the scene began.
+ // A creature answers only when you address it by name; talking to an empty room gets no invented reply.
+ if(mode==='dialogue'&&!forceMode){
+  // a question called out to the room: someone there answers
+  const sp=speakerFor(g,pr)||(/[?¿]/.test(pr.quoted||'')||/\b(?:shout|call out|ask (?:the room|around|everyone|anyone))\b|grito!|pregunto en voz alta|pregunto a todos/i.test(raw)?(gg=>roleNPC(g,{role:tx('local',gg==='f'?'lugareña':'lugareño'),g:gg}))(rnd(2)?'f':'m'):null);
+  return sp?{asTalk:true,speaker:sp,q:pr.quoted||raw}:null;
+ }
+ // going somewhere, or looking around somewhere you named, puts you there
+ if((mode==='move'||mode==='survey')&&pr.focus&&!forceMode){
+  const cur=scenePlace(g),fl=pr.focus.toLowerCase().replace(/^(the|a|an|el|la|los|las|un|una) /,'');
+  if(mode==='move'||!cur||!cur.name.toLowerCase().includes(fl))pr.place=goPlace(g,pr.place?.name||pr.focus);
+ }
  const pl=ensurePlace(g,pr.place||scenePlace(g)),c=pr.who||sceneNPC(g);
  const C2=storyCtx(g,{who:c}),th=openTh(g);
- // Dialogue -> stateful NPC reply!
- if(mode==='dialogue'&&!forceMode){
-  // only someone you named or who is already in the scene answers; talking to the room gets no invented reply
-  if(c&&c.kind!=='faction')return{asTalk:true,speaker:c,q:pr.quoted||raw};
-  return null;
- }
  // plain narration is yours: the GM answers what you do (look, search, listen, move, risk), or when you tap React
  if(mode==='quiet_note'&&!forceMode)return null;
  const focus=pr.focus||(pl?.feats?.length?pick(pl.feats):'')||pl?.name||tx('your surroundings','lo que te rodea');
- const detMode=mode==='search'?'search':mode==='inspect'||mode==='lore'?'clue':mode==='listen'||mode==='move'?'shift':'shift';
- const det=synthDetail(g,detMode,{who:c,place:pl,focus});
+ const detMode=mode==='search'?'search':mode==='inspect'||mode==='lore'?'clue':mode==='listen'?'listen':'shift';
+ // the card already names what you look at, so the detail doesn't repeat it
+ const det=mode==='listen'&&rnd(4)?lcFirst(gmSym(g,'gm_overheard')):synthDetail(g,detMode,{who:c,place:pl,focus:mode==='inspect'||mode==='search'?'':focus});
  const slot=k=>({focus:lcArt(focus),Focus:up(focus),detail:det,Detail:up(det),place:pl?midS(pl.name):tx('this place','este lugar'),hero:g.hero.name||tx('you','tú')})[k]??C2.slot(k);
  const chips=[];
  let label=tx('The world responds','El mundo responde'),text='',sub='',clue='',item='';
@@ -1471,6 +1618,18 @@ function gmCompose(g,raw,forceMode){
   sub=lr.known?tx('From established lore','De lo ya sabido'):tx('Added to World Lore','Añadido a la historia del mundo');
   chips.push({t:tx(`Ask about ${short(focus)}`,`Preguntar por ${short(focus)}`),k:'open',q:tx(`Who knows more about ${focus}?`,`¿Quién sabe más sobre ${focus}?`)});
   if(c&&c.kind!=='faction')chips.push({t:tx(`Ask ${c.name}`,`Preguntar a ${c.name}`),k:'talk',id:c.id,q:tx(`What do you know about ${focus}?`,`¿Qué sabes sobre ${focus}?`)});
+ }else if(mode==='survey'){
+  // the place as a whole: what it looks, sounds and smells like, what stands out, the way on, and who is here
+  label=tx('Around you','A tu alrededor');
+  const sn=pl?.sense||{sight:gmSym(g,'gm_sight'),sound:gmSym(g,'gm_sound'),smell:gmSym(g,'gm_smell')};
+  const fs=(pl?.feats||[]).slice(0,3),f1=fs[0]||gmSym(g,'gm_feature'),f2=fs[1],ex=fs[2];
+  const here=sceneCast(g).filter(x=>x.kind==='npc').map(x=>x.name);
+  text=finish([up(sn.sight)+'.',up(sn.sound)+'.',sn.smell?tx(`On the air: ${sn.smell}.`,`En el aire: ${sn.smell}.`):'',
+   f2?tx(`What stands out: ${f1}, and ${f2}.`,`Lo que destaca: ${f1}, y ${f2}.`):tx(`What stands out: ${f1}.`,`Lo que destaca: ${f1}.`),
+   ex?tx(`A way on: ${ex}.`,`Una salida: ${ex}.`):''].filter(Boolean).join(' '));
+  sub=here.length?tx(`Here: ${here.join(', ')}`,`Aquí: ${here.join(', ')}`):'';
+  for(const f of[f1,f2].filter(Boolean))chips.push({t:tx(`Examine ${short(f)}`,`Examinar ${short(f)}`),k:'act',v:tx(`I examine ${f}.`,`Examino ${f}.`)});
+  chips.push({t:tx('Anyone here? (Roll)','¿Hay alguien? (Tirada)'),k:'roll',q:tx(`Is anyone else here?`,`¿Hay alguien más aquí?`),o:{}});
  }else if(mode==='inspect'||mode==='search'||mode==='listen'){
   label=mode==='search'?tx('What you turn up','Lo que encuentras'):mode==='listen'?tx('What you catch','Lo que captas'):tx('Closer look','Más de cerca');
   const pool=gmData(g).react?.[mode]||gmData(g).react?.inspect||[];
@@ -1485,14 +1644,29 @@ function gmCompose(g,raw,forceMode){
   label=tx('New ground','Nuevo terreno');
   const dest=pr.place||((g.places||[]).find(p=>focus&&p.name.toLowerCase().includes(focus.toLowerCase())));
   const targetPl=dest?ensurePlace(g,dest):null;
-  if(targetPl){targetPl.seen=g.scene;targetPl.visits=(targetPl.visits||0)+1}
+  if(targetPl){targetPl.seen=g.scene;targetPl.visits=(targetPl.visits||0)+1;if(g.here?.id!==targetPl.id)g.here={id:targetPl.id,sc:g.scene,at:g.log.length}}
   const pool=gmData(g).react?.move||[];
   const tpl=deal(g,EK(g)+'gm:re:move',pool)||tx('You step into {focus}. {#gm_sight}, and {detail}.','Entras en {focus}. {#gm_sight}, y {detail}.');
-  text=finish(expand(g,tpl,k=>k==='focus'?(targetPl?targetPl.name:focus):k==='Focus'?up(targetPl?targetPl.name:focus):slot(k)));
-  if(targetPl?.sense)sub=`${up(targetPl.sense.sight)}.`;
-  chips.push({t:tx('Look around','Mirar alrededor'),k:'open',q:tx('What do I see here?','¿Qué veo aquí?')});
+  const tn=targetPl?lcArt(targetPl.name):lcArt(focus);
+  text=finish(expand(g,tpl,k=>k==='focus'?tn:k==='Focus'?up(tn):slot(k)));
+  chips.push({t:tx('Look around','Mirar alrededor'),k:'act',v:tx('I look around.','Miro a mi alrededor.')});
   chips.push({t:tx('Frame full scene here','Plantear escena aquí'),k:'scene',pid:targetPl?.id||'',pname:targetPl?'':up(focus)});
   chips.push({t:tx('Anyone waiting? (Roll)','¿Hay alguien? (Tirada)'),k:'roll',q:tx(`Is someone waiting for me at ${targetPl?targetPl.name:focus}?`,`¿Hay alguien esperándome en ${targetPl?targetPl.name:focus}?`),o:{}});
+ }else if(mode==='rest'||mode==='pray'||mode==='vista'){
+  // time passing, a prayer, a view: a short beat in the place's own words, and the choice that goes with it
+  label=mode==='rest'?tx('Time passes','Pasa el tiempo'):mode==='pray'?tx('In the quiet','En silencio'):tx('What you see','Lo que ves');
+  const tpl=deal(g,EK(g)+'gm:re:'+mode,gmData(g).react?.[mode]||[])||'{#Gm_sight}.';
+  text=finish(expand(g,tpl,k=>k==='focus'?lcArt(pr.focus||tx('it','ello')):k==='Focus'?up(pr.focus||''):slot(k)));
+  if(mode==='rest'){chips.push({t:tx('Rest and recover','Descansar y recuperarme'),k:'rest'});chips.push({t:tx('Does the night pass quietly? (Roll)','¿Pasa la noche tranquila? (Tirada)'),k:'roll',q:tx('Does the night pass quietly?','¿Pasa la noche tranquila?'),o:{}})}
+  else if(mode==='pray'){chips.push({t:tx('Is there an answer? (Roll)','¿Hay respuesta? (Tirada)'),k:'roll',q:tx('Do I receive a sign?','¿Recibo una señal?'),o:{}});chips.push({t:tx('What is the sign?','¿Cuál es la señal?'),k:'open',q:tx('What sign do I see?','¿Qué señal veo?')})}
+  else{chips.push({t:tx(`Head for ${short(pr.focus||'it')}`,`Ir hacia ${short(pr.focus||'allí')}`),k:'act',v:tx(`I head to ${lcArt(pr.focus||'it')}.`,`Me dirijo a ${lcArt(pr.focus||'allí')}.`)});chips.push({t:tx('Anything moving out there? (Roll)','¿Se mueve algo allí? (Tirada)'),k:'roll',q:tx(`Do I spot anything moving out there?`,`¿Veo algo moverse por allí?`),o:{}})}
+ }else if(mode==='make'){
+  // something you make: it gets made, and you can roll for a little extra
+  label=tx('Your handiwork','Manos a la obra');
+  const tpl=deal(g,EK(g)+'gm:re:make',gmData(g).react?.make||[])||tx('You work at {focus} until it is done.','Trabajas en {focus} hasta terminar.');
+  text=finish(expand(g,tpl,k=>k==='focus'?lcArt(pr.focus||tx('it','ello')):k==='Focus'?up(pr.focus||tx('it','ello')):slot(k)));
+  chips.push({t:tx('Does it turn out especially well? (Roll)','¿Sale especialmente bien? (Tirada)'),k:'roll',q:tx(`Does ${lcArt(pr.focus||'it')} turn out especially well?`,`¿Sale especialmente bien ${lcArt(pr.focus||'')}?`),o:{}});
+  if(c&&c.kind!=='faction')chips.push({t:tx(`Show ${c.name}`,`Enseñárselo a ${c.name}`),k:'talk',id:c.id});
  }else if(mode==='risky_action'){
   label=tx('Stakes rise','Sube la tensión');
   const pool=gmData(g).react?.action_tense||[];
@@ -1510,8 +1684,8 @@ function gmCompose(g,raw,forceMode){
    craft:tx(`Do I get ${focus} open cleanly?`,`¿Consigo abrir o arreglar ${focus}?`),
    survival:tx(`Do I make it through intact?`,`¿Salgo de esta de una pieza?`)
   }[pr.domain]||tx(`Do I pull this off cleanly?`,`¿Consigo sacarlo adelante?`);
-  chips.push({t:tx('Roll the oracle','Tirar el oráculo'),k:'roll',q:domQ,o:{st:hit?1:0,tag:hit||null,who:c?.id||'',social:pr.domain==='social'?1:0}});
-  if(c&&c.kind!=='faction')chips.push({t:tx(`Hear ${c.name}`,`Oír a ${c.name}`),k:'talk',id:c.id});
+  chips.push({t:tx('Roll the oracle','Tirar el oráculo'),k:'roll',q:askOf(pr.act)||domQ,o:{st:hit?1:0,tag:hit||null,who:c?.id||'',social:pr.domain==='social'?1:0}});
+  if(c&&c.kind!=='faction'&&pr.domain==='social')chips.push({t:tx(`Hear ${c.name}`,`Oír a ${c.name}`),k:'talk',id:c.id});
   chips.push({t:tx('What happens next?','¿Qué pasa ahora?'),k:'open',q:tx('What happens next?','¿Qué pasa ahora?')});
  }else{
   const pool=mode==='pulse'?(gmData(g).react?.world_pulse||[]):(gmData(g).react?.action_quiet||[]);
@@ -1556,7 +1730,17 @@ function proseOffers(g,text){const O=[],low=text.toLowerCase(),sent=low.split(/[
  const has=n=>(g.conds||[]).some(x=>x.text===n);
  const cn=RX.poison.test(low)?CONDS[7]:RX.tired.test(low)?CONDS[1]:RX.wound.test(low)?CONDS[0]:null;
  if(cn&&!has(cn[LX()]))O.push({t:tx(`Mark a condition: ${cn[LX()]}`,`Marcar un estado: ${cn[LX()]}`),fx:{cond:cn[LX()]}});
- const f=RX.find.exec(text)||RX.findEs.exec(text);if(f){const it=f[1].trim();if(!gearList(g).some(x=>x.toLowerCase()===it.toLowerCase()))O.push({t:tx(`Add “${it}” to your gear`,`Añadir «${it}» a tu equipo`),fx:{gain:1,item:it}})}
+ // a trade or a purchase: what you give leaves your gear, what you get can join it
+ const tr=/\b(?:trade|swap|sell|exchange|give|hand over)\s+(?:my |the |a |an )?([a-z][\w' -]{2,30}?)\s+for\s+(?:a |an |the |some )?([a-z][\w' -]{2,30}?)(?=[.,;!?]|\s+(?:at|from|with|and|but|to)\b|$)/i.exec(text)
+  ||/(?:cambio|intercambio|vendo|doy|entrego)\s+(?:mi |mis |el |la |un |una )?(\p{L}[\p{L}' -]{2,30}?)\s+por\s+(?:un |una |el |la |unos |unas )?(\p{L}[\p{L}' -]{2,30}?)(?=[.,;!?]|\s+(?:en|a|y|pero|con|para)(?!\p{L})|$)/iu.exec(text);
+ const by=!tr&&(/\b(?:buy|purchase|rent|hire)\s+(?:a |an |the |some )([a-z][\w' -]{2,30}?)(?=[.,;!?]|\s+(?:at|from|with|for|and|but)\b|$)/i.exec(text)||/(?:compro|alquilo|consigo)\s+(?:un|una|unos|unas)\s+(\p{L}[\p{L}' -]{2,30}?)(?=[.,;!?]|\s+(?:en|a|de|y|pero|con|por)(?!\p{L})|$)/iu.exec(text));
+ if(tr){const gv=gearList(g).find(x=>x.toLowerCase().includes(tr[1].trim().toLowerCase())||tr[1].trim().toLowerCase().includes(x.toLowerCase()));
+  if(gv&&!O.some(o=>o.fx.lose===gv))O.push({t:tx(`Mark ${lcFirst(gv)} as given away`,`Marcar ${lcFirst(gv)} como entregado`),fx:{lose:gv}});
+  const it=tr[2].trim();if(!gearList(g).some(x=>x.toLowerCase()===it.toLowerCase()))O.push({t:tx(`Add “${it}” to your gear`,`Añadir «${it}» a tu equipo`),fx:{gain:1,item:it}})}
+ else if(by&&!/^(?:round|drink|drinks|meal|beer|ale|wine|whiskey|rum|room|bed|bath|passage|fare|shot|ronda|copa|bebida|comida|cerveza|vino|habitación|cama|baño|pasaje|trago)\b/i.test(by[1].trim())){const it=by[1].trim();if(!gearList(g).some(x=>x.toLowerCase()===it.toLowerCase()))O.push({t:tx(`Add “${it}” to your gear`,`Añadir «${it}» a tu equipo`),fx:{gain:1,item:it}})}
+ const mk=!tr&&!by&&(MAKE_RX.exec(text)||MAKE_RX_ES.exec(text));
+ if(mk){const it=mk[1].trim().replace(/^(?:a|an|some|the|un|una|unos|unas) /i,'');if(!gearList(g).some(x=>x.toLowerCase()===it.toLowerCase()))O.push({t:tx(`Add “${it}” to your gear`,`Añadir «${it}» a tu equipo`),fx:{gain:1,item:it}})}
+ const f=!tr&&!by&&!mk&&(RX.find.exec(text)||RX.findEs.exec(text));if(f){const it=f[1].trim();if(!gearList(g).some(x=>x.toLowerCase()===it.toLowerCase()))O.push({t:tx(`Add “${it}” to your gear`,`Añadir «${it}» a tu equipo`),fx:{gain:1,item:it}})}
  return O.slice(0,3)}
 /* Names you typed without @ still link, when they are already in the story. */
 function implicitLinks(g,text,taken){const out=[],busy=(a,b)=>taken.concat(out).some(l=>a<l.at+l.len&&b>l.at);
@@ -1611,10 +1795,10 @@ function meet(g,pc,n){
 const TAGK={concept:'concepto',skills:'habilidades',frailty:'debilidad',gear:'equipo',goal:'objetivo',motive:'motivo',nemesis:'némesis',wants:'quiere',quirk:'rasgo',role:'papel',name:'nombre'};
 const tagsTxt=s=>ES()?String(s||'').replace(/\b(concept|skills|frailty|gear|goal|motive|nemesis|wants|quirk|role|name):/g,(m,k)=>TAGK[k]+':'):String(s||'');
 const castTags=c=>Object.entries(c.tags||{}).filter(([,v])=>v).map(([k,v])=>`${k}: ${v}`).join('; ')||c.text||'';
-function genNPC(g,hostile){
+function genNPC(g,hostile,gen=''){
  const{p}=sources(g),tr=p?.traits||{},R=k=>{const t=tr[k]&&findT(p,tr[k]);return t?draw(g,p,t):''};
  const mine=myTables(g,'name');
- const name=(mine.length&&rnd(3)?(()=>{const t=pick(mine);return draw(g,MINE,myAsT(t))})():'')||[R(rnd(2)?'name_female':'name_male')||R('name'),R('surname')].filter(Boolean).join(' ')||pick(ES()?['La desconocida','El viajero','La vigía','El lugareño','La mercader','El veterano','La vagabunda','El erudito']:['The stranger','The traveller','The watcher','The local','The merchant','The veteran','The drifter','The scholar']);
+ const name=(mine.length&&rnd(3)?(()=>{const t=pick(mine);return draw(g,MINE,myAsT(t))})():'')||[R(gen==='f'?'name_female':gen==='m'?'name_male':rnd(2)?'name_female':'name_male')||R('name'),R('surname')].filter(Boolean).join(' ')||pick(ES()?['La desconocida','El viajero','La vigía','El lugareño','La mercader','El veterano','La vagabunda','El erudito']:['The stranger','The traveller','The watcher','The local','The merchant','The veteran','The drifter','The scholar']);
  return{name,kind:hostile?'threat':'npc',tags:{concept:R('concept'),frailty:R('frailty'),wants:draw(g,ANY,anyT('want')),quirk:draw(g,ANY,anyT('quirk'))}};
 }
 function unmet(g,kinds){
@@ -1740,8 +1924,10 @@ function buildMoves(g,e){
  if(e.beat==='climax'&&e.tid){const t=g.threads.find(x=>x.id===e.tid);if(t)add('resolve',tx(`Settle it: ${short(t.text)}`,`Zanjarlo: ${short(t.text)}`),t.id)}
  if(e.kind==='meanwhile'){add('ask',tx('Does an ally act on their own?','¿Actúa algún aliado por su cuenta?'),tx('Does an ally act on their own?','¿Actúa algún aliado por su cuenta?'));add('ask',tx('Do I hear of it?','¿Me entero?'),w?tx(`Do I learn what ${w} did?`,`¿Me entero de lo que hizo ${w}?`):tx('Do I learn what they did?','¿Me entero de lo que hicieron?'));add('scene',tx('Back to the Protagonist','Volver al Protagonista'),'');return M}
  if(c){
-  if(e.kind==='dramatic'||c.att==='enemy')add('fight',tx(`Fight ${w}`,`Luchar contra ${w}`),c.name,{who:c.id});
-  if(c.att==='enemy')add('ask',tx(`Settle the score with ${w}`,`Ajustar cuentas con ${w}`),tx(`Do I finally get the better of ${w}?`,`¿Por fin le gano la partida a ${w}?`),{who:c.id,social:1});
+  // a gentle story has troublemakers, not foes: you win them round instead of fighting them
+  if(soft(g.pack)&&c.att==='enemy')add('ask',tx(`Win ${w} over`,`Ganarte a ${w}`),tx(`Can I win ${w} over?`,`¿Consigo ganarme a ${w}?`),{who:c.id,social:1});
+  else if(e.kind==='dramatic'||c.att==='enemy')add('fight',tx(`Fight ${w}`,`Luchar contra ${w}`),c.name,{who:c.id});
+  if(c.att==='enemy'&&!soft(g.pack))add('ask',tx(`Settle the score with ${w}`,`Ajustar cuentas con ${w}`),tx(`Do I finally get the better of ${w}?`,`¿Por fin le gano la partida a ${w}?`),{who:c.id,social:1});
   else if(c.att==='ally')add('ask',tx(`Ask ${w} for help`,`Pedir ayuda a ${w}`),tx(`Will ${w} help me?`,`¿Me ayudará ${w}?`),{who:c.id,social:1});
   else add('ask',tx(`Talk to ${w}`,`Hablar con ${w}`),e.kind==='dramatic'?tx(`Can I talk ${w} down?`,`¿Consigo calmar a ${w}?`):tx(`Does ${w} tell me something useful?`,`¿Me cuenta ${w} algo útil?`),{who:c.id,social:1});
   if(c.kind!=='faction')add('talk',tx(`Hear what ${w} says`,`Oír lo que dice ${w}`),c.id);
@@ -1852,7 +2038,7 @@ function entryHTML(e,i){
   let pnm=String(e.place||'');{const b=pnm.replace(/…$/,''),f=e.ptext||'';if(pnm.endsWith('…')&&f.startsWith(b)&&/[\p{L}\p{N}]/u.test(f[b.length]||'')){const sp=b.lastIndexOf(' ');if(sp>20)pnm=b.slice(0,sp).replace(/[\s,;:]+$/,'')+'…'}}
   let pt=e.ptext&&e.ptext!==e.place?e.ptext:'';const base=pnm.replace(/…$/,'');if(pt.startsWith(base))pt=pt.slice(base.length).replace(/^[\s—:.,;\-…)(]+/,'');
   if(e.place)cards.push(card(tx('Where','Dónde'),pnm,`${pt?`<span class="tx">${esc(snip(pt))}</span>`:''}${from(e.pfrom)}${e.pmem?`<span class="hand">${tx('last time','la última vez')}: ${esc(e.pmem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`));
-  if(e.who){const foe=e.att==='enemy',al=e.att==='ally';cards.push(card(`${tx('Who','Quién')}${foe?' · '+tx('Enemy','Enemigo'):al?' · '+tx('Ally','Aliado'):''}`,e.who,`${e.back?`<span class="tx">${tx('Returns.','Vuelve.')}</span>`:''}${e.mem?`<span class="hand">${esc(e.mem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`,foe?'foe':al?'ally':'','y'))}
+  if(e.who){const foe=e.att==='enemy',al=e.att==='ally';cards.push(card(`${tx('Who','Quién')}${foe?' · '+(soft(G()?.pack)?tx('Trouble','Problema'):tx('Enemy','Enemigo')):al?' · '+tx('Ally','Aliado'):''}`,e.who,`${e.back?`<span class="tx">${tx('Returns.','Vuelve.')}</span>`:''}${e.mem?`<span class="hand">${esc(e.mem.replace(/^(Scene|Escena) \d+: /,''))}</span>`:''}`,foe?'foe':al?'ally':'','y'))}
   if(e.hook){const s=short(e.hook),nm=s.endsWith('…')||s.length>40?'':s,rest=nm?e.hook.slice(s.length).replace(/^[\s—:.\-]+/,''):e.hook;
    cards.push(card(e.kind==='dramatic'?tx('Trouble','Problema'):e.kind==='quiet'?tx('Here','Aquí'):tx('Meanwhile','Mientras tanto'),nm,`${rest?`<span class="tx">${esc(rest)}</span>`:''}${from(e.from)}${e.clv||e.cl?`<span class="hand">${esc(e.clv?clText(e.clv):e.cl)}</span>`:''}`,'',''))}
   const lines=[e.air&&`<p><b>${tx('Air','Ambiente')}:</b> ${esc(e.air)}</p>`,e.thread&&`<p><b>${tx('On your mind','En tu cabeza')}:</b> ${esc(e.thread)}</p>`].filter(Boolean).join('');
@@ -2259,6 +2445,7 @@ document.addEventListener('click',e=>{
   if(ch.k==='open')return doOpen(ch.q,openKind(ch.q)||'what');
   if(ch.k==='clue')return act(tx('Clue recorded','Pista guardada'),g=>{addClue(g,ch.v,{wid:ch.wid,pid:ch.pid});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)},{scroll:false});
   if(ch.k==='gain')return act(tx('Added to gear','Añadido al equipo'),g=>{applyFx(g,{gain:1,item:ch.v});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)},{scroll:false});
+  if(ch.k==='rest')return act(tx('Rested','Descansado'),g=>{g.hero.luck=6;const n=(g.conds||[]).length;g.conds=[];g.tension=Math.max(1,(g.tension??4)-1);push(g,{k:'sys',text:tx(`You rest. Luck is back to 6${n?', and your conditions clear':''}.`,`Descansas. La Suerte vuelve a 6${n?' y tus estados desaparecen':''}.`)});g.log[+i].chips=g.log[+i].chips.filter((_,k)=>k!==+j)});
   if(ch.k==='scene'){const pl=ch.pid&&(G().places||[]).find(x=>x.id===ch.pid);return doScene(pl?{place:pl}:ch.pname?{pname:ch.pname}:{})}
   if(ch.k==='act')return act('',g=>{const n=push(g,{k:'note',text:ch.v});applyLinks(g,n);gmRespond(g,n)});
  }

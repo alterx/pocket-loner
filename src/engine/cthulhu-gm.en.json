@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "an electric bulb browns out to a dull orange glow, then steadies",
+   "salt crusts the window ledges, though the sea is miles off",
+   "a wall calendar still shows a month several years gone",
+   "chalk scratches run along the wainscot in a script no professor could name",
+   "a fishbowl stands empty but for an inch of green, unmoving water",
+   "pages torn from a hymnal lie fanned across the floor, every verse struck through",
+   "a sepia portrait shows a family whose eyes are all set a touch too wide",
+   "the ceiling plaster bulges as if something heavy once pressed on it from above",
+   "the gramophone needle rests in the run-out groove while the record turns",
+   "dark water beads on the floorboards, though the roof is sound"
+  ],
+  "gm_sound": [
+   "a gramophone somewhere plays a fox-trot at the wrong speed",
+   "the foghorn sounds, and a second, deeper note answers it",
+   "a wet slapping, like bare feet on stone, passes beneath the floor",
+   "a typewriter clacks behind a closed door and stops the moment you listen",
+   "the wireless crackles and picks up a chanting in no language you know",
+   "a whippoorwill calls once, then a dozen more take it up together",
+   "the pipes knock in a rhythm that sounds almost deliberate",
+   "a train whistle sounds far off, on a line torn up years ago",
+   "someone upstairs is reading aloud in a slow, droning monotone",
+   "a buzzing like a swarm rises and falls with no insect in sight"
+  ],
+  "gm_smell": [
+   "brine, rotting kelp, and lamp oil",
+   "pipe tobacco, foxed paper, and bay rum",
+   "bathtub gin, cigarette smoke, and cheap perfume",
+   "formaldehyde, carbolic soap, and old dust",
+   "marsh water, wet stone, and fish gone bad",
+   "coal smoke, motor exhaust, and rain",
+   "candle tallow, mildewed velvet, and myrrh",
+   "turned earth, ozone, and burnt hair"
+  ],
+  "gm_feature": [
+   "a locked steamer trunk plastered with shipping labels",
+   "a rolltop desk stuffed with unanswered letters",
+   "a glass-fronted bookcase with one volume bound in grey hide",
+   "a cold fireplace with charred pages in the grate",
+   "a cast-iron radiator with something wedged behind it",
+   "a specimen jar holding something not quite a fish",
+   "a wall telephone with its cord neatly cut",
+   "a framed chart of the coast with pins along the reef",
+   "a model ship whose hull hides a sliding panel",
+   "a cellar door with a fresh padlock on old wood",
+   "a stone well with its lid weighted down by rocks",
+   "a hatbox full of newspaper clippings tied in bundles"
+  ],
+  "gm_exit": [
+   "a back stair down to a rain-wet alley",
+   "a coal chute sloping into the dark",
+   "a sandy footpath along the salt marsh",
+   "a trolley stop at the end of the block",
+   "a service door into the next building's basement",
+   "a rickety jetty with a dory tied up",
+   "a cart track climbing toward the hills",
+   "a low brick tunnel, old and dripping"
+  ],
+  "gm_clue_form": [
+   "a carbon copy of a telegram, half the words blacked out",
+   "a library slip for a book the catalogue denies having",
+   "a coin of strange pale gold stamped with fish-like shapes",
+   "a speakeasy matchbook with a phone number inside",
+   "a ticket stub for a steamer that sailed last week",
+   "a page of sheet music with notes no hand could play",
+   "a photographic plate showing a star where none should be",
+   "a sanatorium admission card, the diagnosis left blank",
+   "a sketch of an angular symbol on a cigarette paper",
+   "a lock of coarse, damp hair that smells of the sea"
+  ],
+  "gm_overheard": [
+   "a dockhand saying the night catch came in heavy, though no boat went out",
+   "two students whispering that the professor hasn't left the restricted stacks in three days",
+   "a bootlegger complaining that his runners won't go near the old church on the point anymore",
+   "a farmer's wife telling the grocer the hills have been rumbling under the barn again",
+   "a reporter swearing the coroner sealed the drowning report before anyone saw the body",
+   "a nurse murmuring that every patient on the ward woke up humming the same tune",
+   "a conductor muttering that nobody from the coast villages has bought a ticket inland in years",
+   "a society matron gossiping that a certain lodge only meets on nights with no moon",
+   "a fisherman's boy claiming he saw lights moving out on the reef, under the water",
+   "an antiquarian grumbling that someone outbid him on a crate of books he never saw catalogued"
+  ]
+ }
+}

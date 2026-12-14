@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "un farol de papel arde con el corazón azul, aunque su aceite es corriente",
+   "en el papel de un shōji se recorta la sombra de alguien sentado, pero la sala de detrás está vacía",
+   "largos cabellos negros se arrastran por el tatami hacia la hornacina",
+   "un par de sandalias de paja espera en el escalón, bien colocadas hacia la puerta",
+   "una pintura a la tinta muestra a una mujer que parece haber girado la cabeza",
+   "camelias caídas cubren el sendero, cada flor desprendida entera como una cabeza cortada",
+   "la huella de una mano mojada se va secando despacio en las tablas de la galería",
+   "la luna proyecta en el suelo la sombra de un pino, pero allí no crece ningún pino",
+   "un montoncito de sal junto al umbral se ha vuelto gris",
+   "una tablilla votiva cuelga torcida, con el caballo pintado borrado a arañazos"
+  ],
+  "gm_sound": [
+   "una campanilla de viento tintinea una vez, aunque el aire está quieto",
+   "una cuerda de koto se rompe en algún lugar de la casa",
+   "unas geta de madera taconean por el camino y se detienen ante el portón",
+   "una campana de templo cruza el valle, lenta y lejana",
+   "alguien cuenta platos en voz baja, y siempre se detiene en el nueve",
+   "las ranas de los arrozales enmudecen todas a la vez",
+   "los paneles de papel susurran como si alguien acabara de pasar junto a ellos",
+   "alguien pulsa una biwa en la oscuridad, muy quedo",
+   "un zorro ladra dos veces entre los cedros, seco como una tos",
+   "un tamboril marca un ritmo de fiesta desde lo alto de la montaña"
+  ],
+  "gm_smell": [
+   "incienso, cedro mojado y resina de pino",
+   "paja de arroz, humo de carbón vegetal y lluvia",
+   "azufre de las aguas termales, musgo y piedra fría",
+   "pescado seco, algas y viento salado",
+   "alcanfor, seda vieja y sándalo",
+   "flor de ciruelo, nieve recién caída y ceniza fría",
+   "posos de sake, rábano encurtido y humo",
+   "lotos podridos, barro de estanque y sangre"
+  ],
+  "gm_feature": [
+   "un arcón lacado con una cerradura deslustrada",
+   "un altar doméstico con una tablilla funeraria boca abajo",
+   "una hornacina tokonoma con un rollo colgado",
+   "un hogar hundido con la ceniza rastrillada en un dibujo",
+   "una linterna de piedra cubierta de musgo verde",
+   "un pozo tapado con un cazo cruzado sobre la tapa",
+   "un biombo pintado con hierbas de otoño",
+   "una pila de futones en un armario de puertas correderas",
+   "un colgador con capas de paja y sombreros junto a la puerta",
+   "un pino viejo con tiras de papel de oración en las ramas",
+   "un almacén con una pesada puerta herrada",
+   "un tocador con espejo cubierto por una seda descolorida"
+  ],
+  "gm_exit": [
+   "una puerta corredera que da a la galería",
+   "una escalinata de piedra que sube entre los cedros",
+   "un puente de tablones sobre un arroyo rápido",
+   "una puerta trasera de bambú trenzado",
+   "un sendero entre arrozales, jalonado de espantapájaros",
+   "una senda de montaña que pasa junto a una fila de jizō de piedra",
+   "un pasillo de cocina con el suelo de tierra apisonada",
+   "una maroma de barca tendida sobre el agua oscura"
+  ],
+  "gm_clue_form": [
+   "una peineta de carey con unos cabellos largos aún enredados",
+   "un talismán de papel rasgado limpiamente por la mitad",
+   "una carta de amor en papel fino, la tinta corrida por el llanto",
+   "una sandalia de paja suelta con la tira rota",
+   "un espejo de bronce con el dorso agrietado",
+   "un libro de peregrino al que le falta el sello de un santuario",
+   "una peonza infantil pintada con una cara de zorro",
+   "una tablilla lacada con un nombre póstumo",
+   "un abanico con un poema escrito a pincel por mano de mujer",
+   "un puñado de granos de arroz manchados de rojo oscuro"
+  ],
+  "gm_overheard": [
+   "a un barquero advirtiendo a su hijo que nunca lleve a quien pida la otra orilla después del ocaso",
+   "a dos criadas cuchicheando que la señora de la casa no proyecta sombra en los biombos",
+   "a un buhonero quejándose de que las monedas que cobró anoche eran hojas secas al amanecer",
+   "a un monje admitiendo que alguien pintó en secreto encima de los sutras de la puerta norte",
+   "al jefe de la aldea diciendo que al kami del río se le debe una fiesta desde hace tres años",
+   "a un porteador de palanquín jurando que llevaron a una mujer hasta el paso y al bajar la silla estaba vacía",
+   "a una anciana avisando de que la novia recién llegada tiene la cara de una muchacha ahogada hace mucho",
+   "a un ronin fanfarroneando de que mató en el camino de la montaña a un hombre que todavía lo recorre",
+   "a un pescador mascullando que en las noches sin luna las redes suben llenas de pelo",
+   "a una monja diciendo que las tumbas de detrás del templo aparecen escarbadas, desde dentro"
+  ]
+ }
+}

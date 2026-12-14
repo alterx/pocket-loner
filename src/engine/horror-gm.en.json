@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "a fluorescent tube flickers, and the dark between flashes seems to lean closer",
+   "a child's crayon drawing is taped to the wall, every figure missing its eyes",
+   "the windows are fogged from the inside, though no one is here to breathe",
+   "a single shoe sits in the middle of the floor, still laced",
+   "a water stain on the ceiling spreads in the shape of a reaching hand",
+   "a television plays static with the sound turned all the way down",
+   "a row of family photos hangs on the wall, one face smudged in every frame",
+   "a trail of wet footprints stops halfway across the floor",
+   "the exit sign glows red over a door that has been painted shut",
+   "moths crowd the only working light, batting against the bulb"
+  ],
+  "gm_sound": [
+   "a phone rings twice in another room, then stops",
+   "the power lines hum a note that almost shapes itself into words",
+   "a dog barks far off, then cuts out mid-bark",
+   "the refrigerator shudders and goes quiet, and the silence is worse",
+   "something drags slowly across the floor upstairs",
+   "a music box winds down somewhere behind the walls",
+   "radio static swells and fades, swells and fades, like breathing",
+   "a car idles outside with its headlights off",
+   "someone knocks three times, softly, from the other side of the wall",
+   "the wind swings a screen door open and shut on its squealing spring"
+  ],
+  "gm_smell": [
+   "burnt coffee, bleach, and something sweet underneath",
+   "damp carpet, cigarette smoke, and cheap air freshener",
+   "wet leaves, motor oil, and cold rain",
+   "turned earth, rust, and old pennies",
+   "dryer sheets, mould, and stale beer",
+   "disinfectant, wilted flowers, and dust",
+   "lake water, pine sap, and woodsmoke",
+   "spoiled milk, hot wiring, and sweat"
+  ],
+  "gm_feature": [
+   "a chest freezer humming with its lid padlocked",
+   "a bulletin board crowded with missing-person flyers",
+   "a closet door that won't stay closed",
+   "a rusted toolbox with its hammer missing",
+   "a mattress slit open along one seam",
+   "a floor hatch screwed shut from above",
+   "a stack of unopened mail addressed to a former tenant",
+   "an answering machine blinking with new messages",
+   "a storm drain grating loose at one corner",
+   "a vending machine with something wedged behind it",
+   "an old station wagon with the keys still in it",
+   "a sheet-draped mirror leaning against the wall"
+  ],
+  "gm_exit": [
+   "a service corridor lit by one buzzing bulb",
+   "a back door propped open with a brick",
+   "a gravel road disappearing into the trees",
+   "a stairwell with the lights out below the landing",
+   "a loading dock with its shutter half raised",
+   "a footpath along the drainage ditch",
+   "an attic ladder pulled down and left hanging",
+   "a chain-link fence with a gap cut at the bottom"
+  ],
+  "gm_clue_form": [
+   "a cassette tape labelled only with tomorrow's date",
+   "a motel key fob for a room that doesn't exist",
+   "a polaroid of this room, taken from the ceiling",
+   "a hospital wristband with the name scratched out",
+   "a till receipt timestamped at 3:17 in the morning",
+   "a baby tooth wrapped in a page torn from a hymnal",
+   "a scorched matchbook from a bar that closed years ago",
+   "a phone with one unsent text still in drafts",
+   "a lock of hair tied with red thread",
+   "a library card stamped with a decades-old due date"
+  ],
+  "gm_overheard": [
+   "a waitress telling the cook that the new family at the end of the road has stopped coming into town",
+   "two teenagers daring each other to spend the night in the closed wing of the hospital",
+   "a trucker grumbling that the same hitchhiker waved him down at three different exits",
+   "a pastor saying under his breath that the church bell rang on its own again last night",
+   "a mother hushing her child, who keeps asking about the man in the hallway",
+   "a deputy on the radio insisting that the missing hikers' car has moved again",
+   "an old man warning that nobody should answer the door if it knocks twice",
+   "a night clerk saying room twelve has been booked every night for a year, and no one ever checks in",
+   "a nurse whispering that the patient in the end bed keeps asking for people who have died",
+   "someone on the phone begging the caller to stop using their dead sister's voice"
+  ]
+ }
+}

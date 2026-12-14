@@ -1,0 +1,86 @@
+{
+ "symbols": {
+  "gm_sight": [
+   "hay viajeros durmiendo en filas bajo un panel de salidas en el que nadie confía",
+   "la lámpara de un funcionario del Gremio arde tras una reja y la cola no avanza",
+   "la condensación gotea de las tuberías del techo en una fila de vasos de lata",
+   "unos carteles desvaídos anuncian literas hacia colonias que ya no existen",
+   "un Buscador ha pintado con tiza un planeta azul en la pared, con un interrogante",
+   "unos cables de corriente robada serpentean por el suelo hacia un racimo de puestos",
+   "una familia vigila un montón de equipaje atado con cinturones",
+   "la luz baja un momento mientras la estación recorta consumo",
+   "una cámara de seguridad cuelga de sus cables y sigue girando, obediente",
+   "alguien ha rayado en un mamparo una cuenta de días"
+  ],
+  "gm_sound": [
+   "anuncian un embarque, lo cancelan y vuelven a anunciarlo",
+   "alguien hace callar a un niño que llora entre las literas",
+   "un sello del Gremio golpea con un ritmo lento y aburrido",
+   "la ventilación traquetea como calderilla en una lata",
+   "una discusión por un número de litera va subiendo de tono",
+   "un vendedor pregona agua caliente a tanto el vaso",
+   "a lo lejos suena la sirena de una nave, una nota larga de partida",
+   "alguien tararea una canción sobre la Tierra cuyo final nadie conoce",
+   "unas botas pesadas se detienen ante la puerta y luego siguen",
+   "una pantalla pública recita sin ganas la lista de equipajes perdidos"
+  ],
+  "gm_smell": [
+   "demasiada gente, grano hervido y calcetines viejos",
+   "mantas húmedas, aceite de máquina y jabón barato",
+   "esmog de fábrica y tortas de proteína fritas",
+   "agua oxidada, desinfectante y pan duro",
+   "circuitos calientes y el rastro de un perfume ajeno",
+   "hormigón mojado, moho y grasa de cocina",
+   "combustible derramado, hojas de té y sudor",
+   "polvo, plástico gastado y ozono"
+  ],
+  "gm_feature": [
+   "una torre de literas con la cortina corrida en la de abajo",
+   "una jaula de equipajes con un candado oxidado",
+   "un tablón del Gremio repleto de ofertas de pasaje",
+   "un terminal público que cobra por minuto",
+   "un carrito de vendedor con doble fondo",
+   "un montón de equipaje abandonado que nadie reclama",
+   "un termo de agua caliente encadenado a la pared",
+   "una taquilla de objetos perdidos cerrada desde hace años",
+   "un altarcito de fotos de la Tierra en un hueco del muro",
+   "una rejilla de ventilación que alguien ya ha desatornillado",
+   "una fila de cápsulas de dormir de pago, una entreabierta",
+   "un quiosco de billetes maltrecho con la pantalla rota"
+  ],
+  "gm_exit": [
+   "una puerta de embarque abarrotada con un guardia aburrido",
+   "un pasillo de servicio detrás de la sala de equipajes",
+   "una escalerilla que baja a los túneles del inframundo",
+   "un montacargas que los mozos usan fuera de horario",
+   "una pasarela de tripulación hacia una nave a punto de zarpar",
+   "una escotilla de mantenimiento que da al anillo de atraque",
+   "una escalera trasera que sale junto a los puestos de fideos",
+   "un túnel de carga que usan los contrabandistas para saltarse la aduana"
+  ],
+  "gm_clue_form": [
+   "un bono de pasaje con el nombre raspado",
+   "un panfleto de los Buscadores con coordenadas al margen",
+   "una etiqueta de equipaje de una nave que ya zarpó",
+   "un pagaré del Sindicato con un número de litera",
+   "un recibo del Gremio sellado dos veces el mismo día",
+   "una foto de un cielo azul con una fecha detrás",
+   "una tarjeta de camarote de una cubierta clausurada",
+   "un chip de crédito partido limpiamente por la mitad",
+   "un pase de jefe de estación que parece demasiado nuevo",
+   "una lista arrugada de nombres, dos de ellos tachados"
+  ],
+  "gm_overheard": [
+   "a dos pasajeros susurrando que alguien vendió la misma litera tres veces",
+   "a un mozo quejándose de que el jefe de estación cobra sobornos por retrasar salidas",
+   "a una Buscadora asegurando que el viejo archivo del Gremio guarda un mapa auténtico de la Tierra",
+   "a un cobrador del Sindicato preguntando a un tendero dónde duerme cierto vagabundo",
+   "a una capitana libre ofreciendo pasaje gratis a quien sepa arreglar un motor de salto",
+   "a un funcionario del Gremio mascullando que las tasas volverán a doblarse por la mañana",
+   "a una madre diciendo a sus hijos que al final la próxima nave no los llevará",
+   "a dos carteristas repartiéndose un botín de bonos bajo una escalera",
+   "a un Preservador de Tecnología avisando de que los sistemas de la estación son más viejos de lo que nadie admite",
+   "a un pasajero jurando que la nave que salió anoche nunca llegó al siguiente puerto"
+  ]
+ }
+}
